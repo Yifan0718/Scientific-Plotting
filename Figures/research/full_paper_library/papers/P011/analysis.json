@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:A11",
+    "source_url": "https://arxiv.org/abs/2304.11477",
+    "pdf_url": "https://arxiv.org/pdf/2304.11477v3",
+    "version": "arXiv:2304.11477v3",
+    "pdf_sha256": "3b5c352222be84f8330459ccaf1025d4298389301f429732f3018fd310a3bb77",
+    "pdf_bytes": 2844380,
+    "pdf_pages": 8
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 2,
+    "numbered_tables": 1,
+    "unnumbered_listings": 4,
+    "total_items": 7,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P011",
+  "title": "LLM+P: Empowering Large Language Models with Optimal Planning Proficiency",
+  "reviewer": "reader-98073c",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "pdf_page_1based": 2,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P011-V002"
+    },
+    {
+      "item_id": "F2",
+      "pdf_page_1based": 6,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P011-V006"
+    },
+    {
+      "item_id": "T1",
+      "pdf_page_1based": 5,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P011-V005"
+    },
+    {
+      "item_id": "U1",
+      "pdf_page_1based": 1,
+      "kind": "listing",
+      "numbered": false,
+      "actual_view_event": "P011-V001"
+    },
+    {
+      "item_id": "U2",
+      "pdf_page_1based": 3,
+      "kind": "listing",
+      "numbered": false,
+      "actual_view_event": "P011-V003"
+    },
+    {
+      "item_id": "U3",
+      "pdf_page_1based": 3,
+      "kind": "listing",
+      "numbered": false,
+      "actual_view_event": "P011-V003"
+    },
+    {
+      "item_id": "U4",
+      "pdf_page_1based": 6,
+      "kind": "listing",
+      "numbered": false,
+      "actual_view_event": "P011-V006"
+    }
+  ],
+  "section_coverage": [
+    "abstract",
+    "introduction and motivating case",
+    "background classical planning/PDDL",
+    "method III.A-III.C",
+    "related work IV.A-IV.C",
+    "experimentsV.A-V.D",
+    "conclusion",
+    "complete references1-68"
+  ],
+  "formal_materials_status": "NO_SEPARATE_FORMAL_MATERIAL",
+  "supplement_check": {
+    "status": "NO_SEPARATE_FORMAL_MATERIAL",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2304.11477v3",
+      "https://github.com/Cranial-XIX/llm-pddl"
+    ],
+    "finding": "Fixed8-pagearXivv3 has no appendix; version landing and official repository provide no separate written supplement; repository supplies domains,prompts,experiments,code. No claim to unseen other version."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "F1 standard architecture with neural icons, not hand-drawn semantic comic; icon internals are not semantic nodes.",
+    "T1 parentheses feasible rates not uncertainty, and bold ours column not per-row maximum.",
+    "T1 seven equal20-task domains imply64/14045.7percentoptimal; do not reproduce majority-optimal prose as figure headline.",
+    "T1 caption LLM+P minus incorrectly repeated as LLM minus; use column identity.",
+    "U1 first illegal move step4 onto already occupiedb5.",
+    "PDDL snippets are excerpts with incomplete wrappers/parentheses; do not deliver them as tested runnable files.",
+    "F2 actual robot sequence6frames8actions; task cost22vs31 not latency.",
+    "F1 LiSungLight source font visually serif but not portable dependency."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "ccf64f68fdcf6632690c54caa78ac05ab340c7e7cd59df54bb06a8267c8dfd03",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P011-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "3b5c352222be84f8330459ccaf1025d4298389301f429732f3018fd310a3bb77",
+      "render_dpi": 135,
+      "render_sha256": "7898202853ab5246093f2964054192d8a6a9e83b52a469479215631c50ff0cc6",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P011-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "3b5c352222be84f8330459ccaf1025d4298389301f429732f3018fd310a3bb77",
+      "render_dpi": 135,
+      "render_sha256": "0a283befe5cfb3a136049eb66f061484dde9ae8f18e9e32f9625e0dd61d09028",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P011-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "3b5c352222be84f8330459ccaf1025d4298389301f429732f3018fd310a3bb77",
+      "render_dpi": 135,
+      "render_sha256": "efa3e53b734aff79da2fe5f2b6c8524419e33216933a0e078b64b0aa683e1598",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P011-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "3b5c352222be84f8330459ccaf1025d4298389301f429732f3018fd310a3bb77",
+      "render_dpi": 135,
+      "render_sha256": "8ebb956d3eebae11b8cd7e085e56b550fdd530563dde36857e408777fe098dd1",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P011-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "3b5c352222be84f8330459ccaf1025d4298389301f429732f3018fd310a3bb77",
+      "render_dpi": 135,
+      "render_sha256": "23824ba75732da07881fe55a4413567bcb213d0dd6ea6ddcc13d559ea0c61123",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

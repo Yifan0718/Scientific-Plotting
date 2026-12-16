@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.5-source-figure-identity-map-1",
+  "paper_id": "P153",
+  "analysis_sha256": "eb9d2dcfea08044b658bc4e8f2ead53f508e26f66e802595c70434025348769b",
+  "basis": "The complete arXiv v1 Figure 7 and official CVPR Figure 6 were both actually displayed by root during source/candidate preflight. They contain different scenes and method sets, so the original arXiv whole figure is retained in its own namespace. The original arXiv v1 full-paper reading and all 14 item analyses remain separate; the public paper is counted once.",
+  "source_figure_mappings": [
+    {
+      "source_id": "arxiv_v1",
+      "source_pdf_sha256": "f577f71689ddafb363e3c54850578ee35163ccbd3aac894a3c97bd5177c37e64",
+      "source_label": "F7",
+      "source_figure_number": "7",
+      "pdf_page_1based": 7,
+      "canonical_item_id": "F7",
+      "canonical_item_ids": [
+        "F7"
+      ],
+      "canonical_namespace": "arxiv_v1",
+      "analysis_file": "analysis_arxiv_v1.md",
+      "analysis_json": "analysis_arxiv_v1.json",
+      "analysis_sha256": "b5adfe98980c73b618cf1c62a3257d510dda8c9dd95468a3e9df93db92ca2f7a",
+      "actual_view_event": "P153-V007",
+      "identity_relation": "Exact original arXiv v1 complete 4-method × 3-scene figure (Cookie, Chicken, Lemon), 12 principal panels and 12 source close-ups. Not equivalent to official CVPR F6 with 5 methods and different scenes, nor official F7 Gaussian trajectories.",
+      "additional_actual_comparison_record": "qa/V1_5/preflight/root_qualitative_20261209/ROOT_QUALITATIVE_PREFLIGHT.json"
+    }
+  ]
+}

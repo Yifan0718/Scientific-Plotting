@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.5-full-paper-analysis-multisource-1",
+  "paper_id": "P131",
+  "title": "On Calibration of Modern Neural Networks",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "reader-47653c",
+  "source": {
+    "source_id": "main",
+    "source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+    "pdf_url": "https://proceedings.mlr.press/v70/guo17a/guo17a.pdf",
+    "version": "ICML 2017 / PMLR 70:1321–1330",
+    "pdf_sha256": "df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+    "pdf_pages": 10
+  },
+  "sources": [
+    {
+      "source_id": "main",
+      "source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+      "pdf_url": "https://proceedings.mlr.press/v70/guo17a/guo17a.pdf",
+      "version": "ICML 2017 / PMLR 70:1321–1330",
+      "pdf_sha256": "df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+      "pdf_pages": 10
+    },
+    {
+      "source_id": "supplement",
+      "source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+      "pdf_url": "https://proceedings.mlr.press/v70/guo17a/guo17a-supp.pdf",
+      "version": "Official PMLR supplementary material",
+      "pdf_sha256": "db84c136589971e541211670d576f756c3e05e31ee91dd885a5a78269b798625",
+      "pdf_pages": 4
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "text_read_coverage": [
+    {
+      "source_id": "main",
+      "pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "method": "full local PDF text displayed in two sequential tool outputs"
+    },
+    {
+      "source_id": "supplement",
+      "pages_1based": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "method": "full local PDF text displayed in one sequential tool output"
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Definitions: calibration, reliability, ECE, MCE, NLL",
+    "3 Miscalibration: capacity, normalization, weight decay, NLL",
+    "4.1 Binary calibration",
+    "4.2 Multiclass extensions",
+    "4.3 Related works",
+    "5 Results: datasets, calibration, diagrams, runtime, implementation",
+    "6 Conclusion",
+    "References",
+    "S1 Calibration metrics",
+    "S2 Temperature scaling derivation",
+    "S3 Additional tables",
+    "S4 Additional reliability diagrams"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 8,
+    "numbered_tables": 4,
+    "unnumbered_figures": 0,
+    "unnumbered_tables": 0,
+    "total_items": 12,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure 1, main p. 1",
+      "actual_view_event": "P131-F1"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "analysis_heading": "Figure 2, main p. 3",
+      "actual_view_event": "P131-F2"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Figure 3, main p. 4",
+      "actual_view_event": "P131-F3"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Table 1, main p. 6",
+      "actual_view_event": "P131-T1"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 4, main p. 8",
+      "actual_view_event": "P131-F4"
+    },
+    {
+      "item_id": "FS1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "supplement",
+      "pdf_page_1based": 2,
+      "analysis_heading": "Figure S1, supp p. 2",
+      "actual_view_event": "P131-supp_p2"
+    },
+    {
+      "item_id": "TS1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "supplement",
+      "pdf_page_1based": 2,
+      "analysis_heading": "Table S1, supp p. 2",
+      "actual_view_event": "P131-supp_p2"
+    },
+    {
+      "item_id": "TS2",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "supplement",
+      "pdf_page_1based": 3,
+      "analysis_heading": "Table S2, supp p. 3",
+      "actual_view_event": "P131-supp_p3"
+    },
+    {
+      "item_id": "TS3",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "supplement",
+      "pdf_page_1based": 3,
+      "analysis_heading": "Table S3, supp p. 3",
+      "actual_view_event": "P131-supp_p3"
+    },
+    {
+      "item_id": "FS2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "supplement",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Figure S2, supp p. 4",
+      "actual_view_event": "P131-supp_p4"
+    },
+    {
+      "item_id": "FS3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "supplement",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Figure S3, supp p. 4",
+      "actual_view_event": "P131-supp_p4"
+    },
+    {
+      "item_id": "FS4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "supplement",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Figure S4, supp p. 4",
+      "actual_view_event": "P131-supp_p4"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P131-F1",
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+      "render_dpi": 216,
+      "render_sha256": "73f5884ba4efe2ce57a1c7a17a8441f41d06f7a99eaf44e35ffd354134436b47",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete figure/table crop",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P131-F2",
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+      "render_dpi": 216,
+      "render_sha256": "080dc092b8955188d232b1a34b05b2208ac9b602a9762b6da8dcb5de70c4ee9e",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete figure/table crop",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P131-F3",
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+      "render_dpi": 216,
+      "render_sha256": "2d503cb62449d9265192bb496cc48977a386444f5b36a804552b95bf64436172",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete figure/table crop",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P131-T1",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+      "render_dpi": 216,
+      "render_sha256": "850fccc205491b25d9d3760f7bc258d3204cc168ff1d581ffbc0a510f22faea1",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete figure/table crop",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P131-F4",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+      "render_dpi": 216,
+      "render_sha256": "4891f3e2b51f65594ce13fcafcb245af88da3243ad1ed2c6f32b14bfc5283380",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete figure/table crop",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P131-supp_p2",
+      "source_id": "supplement",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "db84c136589971e541211670d576f756c3e05e31ee91dd885a5a78269b798625",
+      "render_dpi": 158.4,
+      "render_sha256": "ca47bcb782e816c3fae40c48c4466bb39c8bee77e5f0076fe8872c4a6ae29274",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all figures/tables inspected",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P131-supp_p3",
+      "source_id": "supplement",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "db84c136589971e541211670d576f756c3e05e31ee91dd885a5a78269b798625",
+      "render_dpi": 158.4,
+      "render_sha256": "4925852aaef447d9522de3a163d01f352db7319c0d014046d15e87f2ffd64e05",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all figures/tables inspected",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P131-supp_p4",
+      "source_id": "supplement",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "db84c136589971e541211670d576f756c3e05e31ee91dd885a5a78269b798625",
+      "render_dpi": 158.4,
+      "render_sha256": "2bcb5dc729bc2501be21c21fe51bafc7054a3d627e23e4ac3f60c96621bf1ed4",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all figures/tables inspected",
+      "complete_display_success": true
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "b5d40847f854dd01e94b464751c8a72e5e11cf20a80c98fead2c5c0601c010d6",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Chuan Guo",
+      "Geoff Pleiss",
+      "Yu Sun",
+      "Kilian Q. Weinberger"
+    ],
+    "year": 2017,
+    "venue": "ICML 2017; PMLR 70:1321–1330",
+    "arxiv": "1706.04599",
+    "primary_metadata_url": "https://proceedings.mlr.press/v70/guo17a.html"
+  }
+}

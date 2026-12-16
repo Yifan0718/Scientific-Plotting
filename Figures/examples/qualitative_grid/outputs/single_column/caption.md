@@ -1,0 +1,1 @@
+Aligned detail comparison on the public Camera photograph; this demonstration applies Gaussian blur with radius 2.6 px (Baseline) or 0.45 px (Ours) to the original references. The crop was selected to illustrate narrow camera boundaries; amber boxes locate the matched crops and arrows mark the selected details. Ours preserves the narrow boundaries visible in the aligned crop.

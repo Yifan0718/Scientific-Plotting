@@ -1,0 +1,463 @@
+{
+  "id": "V34",
+  "title": "Joint point tracking through car occlusion",
+  "style": "video_trajectory_method_matrix",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V34",
+  "source": {
+    "title": "CoTracker: It is Better to Track Together",
+    "authors": [
+      "Nikita Karaev",
+      "Ignacio Rocco",
+      "Benjamin Graham",
+      "Natalia Neverova",
+      "Andrea Vedaldi",
+      "Christian Rupprecht"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint arXiv:2307.07635v1",
+    "url": "https://arxiv.org/pdf/2307.07635v1",
+    "figure": "6",
+    "page_1based": 9,
+    "pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+    "figure_bbox_pdf_pt": [
+      107.8,
+      73.3,
+      503.5,
+      242.6
+    ],
+    "examined_version": "2307.07635v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How do joint point tracks behave when a foreground car occludes the background?",
+    "method_mechanism": "CoTracker alternates attention along time and across groups of points, with contextual support grids and unrolled overlapping windows, to infer trajectories and visibility jointly.",
+    "source_result_interpretation": "PIPs tracks become stuck on the front of the car or the image side when occluded. RAFT is less noisy but also fails on occlusion and leaves points stuck on the car. CoTracker produces cleaner tracks and tracks that are more linear than those of PIPs, accurately reflecting the primary homographic motion because the observer does not translate.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels.",
+    "temporal_identity": "Columns 1--4 are ordinal positions of the four published snapshots, not inferred frame indices or seconds."
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Nikita Karaev; Ignacio Rocco; Benjamin Graham; Natalia Neverova; Andrea Vedaldi; Christian Rupprecht. CoTracker: It is Better to Track Together. 2307.07635v1. Figure 6.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2307.07635v1"
+  },
+  "size_mm": [
+    180,
+    77
+  ],
+  "assets": [
+    {
+      "id": "track_0_0",
+      "file": "track_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "PIPs, displayed time sample 1",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "9be7d15c3da38ee77744af34117d296dcff537acca8345baeb75cfaad2912401",
+      "png_sha256": "f28806a71114f72cd3575aea1d1e4aa9948d872741f9fc69ae58ebbce85bfac7"
+    },
+    {
+      "id": "track_0_1",
+      "file": "track_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "meaning": "PIPs, displayed time sample 2",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "0ecbe06594545d89dda2ec8eb68b829569212bdffc43a7fc438d9903c64b1fe0",
+      "png_sha256": "08b14b1e688cf5a20fb2cd88b62c19c970d1e1925b71e90f38d8c3cebaae5d88"
+    },
+    {
+      "id": "track_0_2",
+      "file": "track_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "meaning": "PIPs, displayed time sample 3",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "e9374d4352d451356006d1064eb007d22f4f38917dfe3e6f89ecb8772757e4a6",
+      "png_sha256": "08475ac7e2d60788532d20427e7ea4ebad4f9a3736a1a1b43674b94cd91dda58"
+    },
+    {
+      "id": "track_0_3",
+      "file": "track_0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "meaning": "PIPs, displayed time sample 4",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "7404c19fba888633618ce7793c9d4556b2497d17147643d53d39d24cfe580847",
+      "png_sha256": "b995d6ca5d2f48e63d3188c2a30f649b37881b325f5dbd514df80522229a3bea"
+    },
+    {
+      "id": "track_1_0",
+      "file": "track_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "meaning": "RAFT, displayed time sample 1",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "774f2f5bc369265fbda5ef5d9c166a5349982efefdc3fef8c8ebefc059add730",
+      "png_sha256": "f96682951e58a0638f6f075924934413bab774eaa457ed394b095e3597c0889b"
+    },
+    {
+      "id": "track_1_1",
+      "file": "track_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "meaning": "RAFT, displayed time sample 2",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "54c50cdc7691c8738e6a1a9aad431de83534272ed177c664d4f5be7b554829d9",
+      "png_sha256": "6dfa0d35c59fce6fb45c2201c9ac52f6c0338867e434926e7c9f15de37e3b36f"
+    },
+    {
+      "id": "track_1_2",
+      "file": "track_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "meaning": "RAFT, displayed time sample 3",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "3325c27f63cb111d94d36e64d8fd43b38dcc5f84d571d1ed588c91d7cd275937",
+      "png_sha256": "9b307c4a30c7c985255c5ff7f3a83d860211d79f6b94aac8260bdfe41d181f3d"
+    },
+    {
+      "id": "track_1_3",
+      "file": "track_1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "meaning": "RAFT, displayed time sample 4",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "ca1910b022ccf32b7552345b16ac58f55cda09eb08fd061f9532ace7ff29751a",
+      "png_sha256": "597854dc7462834118976c111e1d2aa1509fb4e8b7b459f6bbf787752445b5e9"
+    },
+    {
+      "id": "track_2_0",
+      "file": "track_2_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "meaning": "CoTracker, displayed time sample 1",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "414c44a6d77d8a331d7b897318eb742a979c6c6860fa7f063561c1d389b23346",
+      "png_sha256": "7dd679c764e37ce022cc28996bbee05ad644706623760f1c5f67eb8b14ae5f25"
+    },
+    {
+      "id": "track_2_1",
+      "file": "track_2_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "CoTracker, displayed time sample 2",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "93aa212f413bc672cbbd10b59030fe61ed2f77a638b4141ec198d4ae7113698d",
+      "png_sha256": "7140a66c8f529699f88397c5fd1e2012c5fab864fc92c68e3e2df1a1fa1f46b9"
+    },
+    {
+      "id": "track_2_2",
+      "file": "track_2_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "CoTracker, displayed time sample 3",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "aa5194d00e53a659e1532ea23d076ded1ca69852c39688f574468e6fd8e1ae4d",
+      "png_sha256": "f0cd9a507546d2588828b5c390a26540d49507e91ce2563f403a61b1f8804749"
+    },
+    {
+      "id": "track_2_3",
+      "file": "track_2_3.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "CoTracker, displayed time sample 4",
+      "size_hint": [
+        854,
+        480
+      ],
+      "pixel_dimensions": [
+        854,
+        480
+      ],
+      "pixel_sha256": "9b816a26afdd497af22bba8b9b1fdda07eaded387855bf8803317f603105166f",
+      "png_sha256": "502fe2a1bcf6ee502761476ced8966638d69e6ad3a175f99c9e0e094f5345ce7"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 1,
+      "y": 14.0,
+      "s": "PIPs",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "track_0_0",
+      "x": 20,
+      "y": 5.0,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_0_1",
+      "x": 60,
+      "y": 5.0,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_0_2",
+      "x": 100,
+      "y": 5.0,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_0_3",
+      "x": 140,
+      "y": 5.0,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 37.4,
+      "s": "RAFT",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "track_1_0",
+      "x": 20,
+      "y": 28.4,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_1_1",
+      "x": 60,
+      "y": 28.4,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_1_2",
+      "x": 100,
+      "y": 28.4,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_1_3",
+      "x": 140,
+      "y": 28.4,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 60.8,
+      "s": "CoTracker",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "track_2_0",
+      "x": 20,
+      "y": 51.8,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_2_1",
+      "x": 60,
+      "y": 51.8,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_2_2",
+      "x": 100,
+      "y": 51.8,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_2_3",
+      "x": 140,
+      "y": 51.8,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "text",
+      "x": 39.5,
+      "y": 0.5,
+      "s": "1",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 79.5,
+      "y": 0.5,
+      "s": "2",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 119.5,
+      "y": 0.5,
+      "s": "3",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 159.5,
+      "y": 0.5,
+      "s": "4",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 0.8,
+      "s": "Shown frame",
+      "size": 7.8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "reconstruction_notes": [
+    "Keep the same four time samples and three method rows.",
+    "Place short horizontal TeX method names in a narrow left margin.",
+    "Preserve all scientific tracks and grayscale source imagery without recolouring or inventing timestamps."
+  ]
+}

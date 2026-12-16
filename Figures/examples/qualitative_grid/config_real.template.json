@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "figure_id": "my_qualitative_figure",
+  "title": "Your specific structural finding",
+  "methods": [
+    {
+      "id": "baseline",
+      "label": "Baseline"
+    },
+    {
+      "id": "ours",
+      "label": "Ours"
+    },
+    {
+      "id": "reference",
+      "label": "Reference"
+    }
+  ],
+  "method_order": [
+    "baseline",
+    "ours",
+    "reference"
+  ],
+  "focus_method": "ours",
+  "baseline_method": "baseline",
+  "alignment_confirmed": true,
+  "resampling_policy": "none",
+  "display_interpolation": "none",
+  "value_range": [
+    0,
+    255
+  ],
+  "residuals": {
+    "mode": "required",
+    "reference_method": "reference",
+    "exact_reference_confirmed": true,
+    "formula": "mean_absolute_channel_difference",
+    "scope": "roi",
+    "colormap": "magma",
+    "vmax": "data_max",
+    "zero_error_vmax": 1.0
+  },
+  "layout": {
+    "width_mm": 180,
+    "overview_height_mm": 28,
+    "detail_max_height_mm": 24,
+    "font_pt": 8.2,
+    "title_font_pt": 12,
+    "output_dpi": 300,
+    "proof_dpi": 96
+  },
+  "caption": {
+    "topic": "Aligned comparison on [dataset / evaluation setting].",
+    "selection": "Cases show [the structures targeted by the method].",
+    "takeaway": "Ours preserves [the specific structure established by the evidence].",
+    "body_example": "[Explain how the visible finding connects to the method and experiment.]",
+    "demo_note": ""
+  },
+  "cases": [
+    {
+      "id": "case_01",
+      "label": "Case 01: target structure",
+      "roi": [
+        80,
+        80,
+        120,
+        100
+      ],
+      "detail_label": "Matched crop: target structure",
+      "images": {
+        "baseline": "images/case_01/baseline.png",
+        "ours": "images/case_01/ours.png",
+        "reference": "images/case_01/gt.png"
+      },
+      "annotations": [
+        {
+          "id": "detail",
+          "view": "roi",
+          "methods": [
+            "baseline",
+            "ours",
+            "reference"
+          ],
+          "target": [
+            110,
+            110
+          ],
+          "tail": [
+            140,
+            140
+          ]
+        }
+      ]
+    }
+  ],
+  "output_dir": "outputs/my_qualitative_figure"
+}

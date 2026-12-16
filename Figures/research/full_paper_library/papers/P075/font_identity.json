@@ -1,0 +1,238 @@
+{
+  "1": [
+    {
+      "font": "TimesNewRomanPSMT",
+      "size_bp": 9.96,
+      "spans": 60
+    },
+    {
+      "font": "TimesNewRomanPSMT",
+      "size_bp": 8.04,
+      "spans": 17
+    },
+    {
+      "font": "TimesNewRomanPS-ItalicMT",
+      "size_bp": 9.96,
+      "spans": 7
+    },
+    {
+      "font": "TimesNewRomanPS-BoldMT",
+      "size_bp": 12.0,
+      "spans": 5
+    },
+    {
+      "font": "TimesNewRomanPS-BoldMT",
+      "size_bp": 8.04,
+      "spans": 5
+    },
+    {
+      "font": "TimesNewRomanPSMT",
+      "size_bp": 12.0,
+      "spans": 5
+    },
+    {
+      "font": "TimesNewRomanPS-BoldMT",
+      "size_bp": 9.0,
+      "spans": 3
+    },
+    {
+      "font": "Arial-BoldMT",
+      "size_bp": 9.0,
+      "spans": 2
+    },
+    {
+      "font": "Arial-BoldMT",
+      "size_bp": 18.0,
+      "spans": 1
+    },
+    {
+      "font": "TimesNewRomanPS-ItalicMT",
+      "size_bp": 8.04,
+      "spans": 1
+    }
+  ],
+  "3": [
+    {
+      "font": "TimesNewRomanPSMT",
+      "size_bp": 9.96,
+      "spans": 81
+    },
+    {
+      "font": "TimesNewRomanPS-BoldMT",
+      "size_bp": 9.0,
+      "spans": 5
+    },
+    {
+      "font": "Arial-BoldMT",
+      "size_bp": 9.0,
+      "spans": 3
+    },
+    {
+      "font": "Arial-BoldMT",
+      "size_bp": 8.52,
+      "spans": 1
+    },
+    {
+      "font": "TimesNewRomanPS-ItalicMT",
+      "size_bp": 9.96,
+      "spans": 1
+    }
+  ],
+  "4": [
+    {
+      "font": "TimesNewRomanPSMT",
+      "size_bp": 9.96,
+      "spans": 64
+    },
+    {
+      "font": "TimesNewRomanPS-ItalicMT",
+      "size_bp": 9.96,
+      "spans": 6
+    },
+    {
+      "font": "SymbolMT",
+      "size_bp": 9.96,
+      "spans": 4
+    },
+    {
+      "font": "TimesNewRomanPS-BoldMT",
+      "size_bp": 9.0,
+      "spans": 4
+    },
+    {
+      "font": "Arial-BoldMT",
+      "size_bp": 9.0,
+      "spans": 3
+    }
+  ],
+  "5": [
+    {
+      "font": "TimesNewRomanPSMT",
+      "size_bp": 9.96,
+      "spans": 79
+    },
+    {
+      "font": "TimesNewRomanPS-BoldMT",
+      "size_bp": 9.0,
+      "spans": 7
+    },
+    {
+      "font": "Arial-BoldMT",
+      "size_bp": 9.0,
+      "spans": 3
+    },
+    {
+      "font": "TimesNewRomanPS-ItalicMT",
+      "size_bp": 9.96,
+      "spans": 1
+    }
+  ],
+  "6": [
+    {
+      "font": "TimesNewRomanPSMT",
+      "size_bp": 9.96,
+      "spans": 65
+    },
+    {
+      "font": "Arial-ItalicMT",
+      "size_bp": 9.0,
+      "spans": 4
+    },
+    {
+      "font": "TimesNewRomanPS-BoldMT",
+      "size_bp": 9.0,
+      "spans": 3
+    },
+    {
+      "font": "Arial-BoldMT",
+      "size_bp": 9.0,
+      "spans": 2
+    },
+    {
+      "font": "TimesNewRomanPS-ItalicMT",
+      "size_bp": 9.96,
+      "spans": 2
+    }
+  ],
+  "7": [
+    {
+      "font": "TimesNewRomanPSMT",
+      "size_bp": 9.96,
+      "spans": 67
+    },
+    {
+      "font": "TimesNewRomanPS-BoldMT",
+      "size_bp": 9.0,
+      "spans": 5
+    },
+    {
+      "font": "Arial-BoldMT",
+      "size_bp": 9.0,
+      "spans": 2
+    },
+    {
+      "font": "Arial-ItalicMT",
+      "size_bp": 9.0,
+      "spans": 2
+    },
+    {
+      "font": "TimesNewRomanPS-ItalicMT",
+      "size_bp": 9.96,
+      "spans": 1
+    }
+  ],
+  "9": [
+    {
+      "font": "TimesNewRomanPSMT",
+      "size_bp": 9.96,
+      "spans": 79
+    },
+    {
+      "font": "TimesNewRomanPS-ItalicMT",
+      "size_bp": 9.96,
+      "spans": 36
+    },
+    {
+      "font": "Arial-ItalicMT",
+      "size_bp": 9.0,
+      "spans": 2
+    },
+    {
+      "font": "Arial-BoldMT",
+      "size_bp": 9.0,
+      "spans": 2
+    },
+    {
+      "font": "TimesNewRomanPS-BoldMT",
+      "size_bp": 9.0,
+      "spans": 1
+    }
+  ],
+  "10": [
+    {
+      "font": "TimesNewRomanPSMT",
+      "size_bp": 9.96,
+      "spans": 91
+    },
+    {
+      "font": "Arial-BoldMT",
+      "size_bp": 9.0,
+      "spans": 4
+    },
+    {
+      "font": "TimesNewRomanPS-BoldMT",
+      "size_bp": 9.0,
+      "spans": 3
+    },
+    {
+      "font": "Arial-ItalicMT",
+      "size_bp": 9.0,
+      "spans": 2
+    },
+    {
+      "font": "SimSun",
+      "size_bp": 9.96,
+      "spans": 1
+    }
+  ]
+}

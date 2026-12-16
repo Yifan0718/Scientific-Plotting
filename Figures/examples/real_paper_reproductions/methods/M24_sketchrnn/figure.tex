@@ -1,0 +1,270 @@
+\begingroup%
+\definecolor{SFWMink}{HTML}{233841}%
+\definecolor{SFWMmuted}{HTML}{63747C}%
+\definecolor{SFWMrule}{HTML}{CBD4D7}%
+\definecolor{SFWMpaper}{HTML}{FBF8F0}%
+\definecolor{SFWMteal}{HTML}{176C74}%
+\definecolor{SFWMtealsoft}{HTML}{E4F0EF}%
+\definecolor{SFWMblue}{HTML}{3E6996}%
+\definecolor{SFWMbluesoft}{HTML}{E9F0F8}%
+\definecolor{SFWMamber}{HTML}{AB6A13}%
+\definecolor{SFWMambersoft}{HTML}{FAE9C8}%
+\definecolor{SFWMrose}{HTML}{A34F64}%
+\definecolor{SFWMrosesoft}{HTML}{F5E7EC}%
+\definecolor{SFWMviolet}{HTML}{765590}%
+\definecolor{SFWMvioletsoft}{HTML}{EFE8F4}%
+\definecolor{SFWMwhite}{HTML}{FFFFFF}%
+\definecolor{SFWMgraysoft}{HTML}{F2F4F5}%
+\begin{tikzpicture}[x=1mm,y=-1mm,font=\FigLabelFont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (174,93);
+\node[inner sep=0pt] at (15,7) {\includegraphics[width=26mm,height=12mm,keepaspectratio]{\detokenize{assets/source_stroke_sketch.png}}};
+\draw[draw=SFWMink,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (29,7) -- (33,7);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (50,7) {$S=(S_1,\ldots,S_{N_s})$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (32,17) {Backward encoder};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (32,51) {Forward encoder};
+\begin{scope}[shift={(6.5,28)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (6.5,28) {RNN};
+\begin{scope}[shift={(6.5,62)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (6.5,62) {RNN};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (6.5,42) {$S_{N_s}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (6.5,77) {$S_{1}$};
+\draw[draw=SFWMteal,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (6.5,38.5) -- (6.5,34.5);
+\draw[draw=SFWMblue,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (6.5,73) -- (6.5,68.5);
+\begin{scope}[shift={(19,28)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (19,28) {RNN};
+\begin{scope}[shift={(19,62)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (19,62) {RNN};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (19,42) {$S_{N_s-1}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (19,77) {$S_{2}$};
+\draw[draw=SFWMteal,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (19,38.5) -- (19,34.5);
+\draw[draw=SFWMblue,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (19,73) -- (19,68.5);
+\begin{scope}[shift={(31.5,28)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (31.5,28) {RNN};
+\begin{scope}[shift={(31.5,62)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (31.5,62) {RNN};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (31.5,42) {$S_{N_s-2}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (31.5,77) {$S_{3}$};
+\draw[draw=SFWMteal,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (31.5,38.5) -- (31.5,34.5);
+\draw[draw=SFWMblue,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (31.5,73) -- (31.5,68.5);
+\begin{scope}[shift={(46,28)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (46,28) {RNN};
+\begin{scope}[shift={(46,62)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (46,62) {RNN};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (46,42) {$S_{2}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (46,77) {$S_{N_s-1}$};
+\draw[draw=SFWMteal,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (46,38.5) -- (46,34.5);
+\draw[draw=SFWMblue,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (46,73) -- (46,68.5);
+\begin{scope}[shift={(58.5,28)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (58.5,28) {RNN};
+\begin{scope}[shift={(58.5,62)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (58.5,62) {RNN};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (58.5,42) {$S_{1}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (58.5,77) {$S_{N_s}$};
+\draw[draw=SFWMteal,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (58.5,38.5) -- (58.5,34.5);
+\draw[draw=SFWMblue,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (58.5,73) -- (58.5,68.5);
+\draw[draw=SFWMteal,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (11.5,28) -- (14,28);
+\draw[draw=SFWMblue,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (11.5,62) -- (14,62);
+\draw[draw=SFWMteal,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (24,28) -- (26.5,28);
+\draw[draw=SFWMblue,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (24,62) -- (26.5,62);
+\draw[draw=SFWMteal,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (36.5,28) -- (41,28);
+\draw[draw=SFWMblue,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (36.5,62) -- (41,62);
+\draw[draw=SFWMteal,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (51,28) -- (53.5,28);
+\draw[draw=SFWMblue,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (51,62) -- (53.5,62);
+\begin{scope}[shift={(69,45)}]
+\draw[draw=SFWMink,line width=0.45pt,line join=round,line cap=round,fill=SFWMgraysoft] (-0.95,-22.3) rectangle (4.55,18.7);
+\draw[draw=SFWMink,line width=0.45pt,line join=round,line cap=round,fill=SFWMgraysoft] (-1.85,-21.4) rectangle (3.65,19.6);
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMgraysoft] (-2.75,-20.5) rectangle (2.75,20.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont}] at (69,45) {$h$};
+\draw[draw=SFWMteal,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (63.5,28) -- (66.25,28);
+\draw[draw=SFWMblue,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (63.5,62) -- (66.25,62);
+\begin{scope}[shift={(79,28)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (-2.5,0) .. controls (-2.5,-1.75) and (-1.0,-2.7) .. (0,-2.5) .. controls (1.75,-2.5) and (2.65,-1.25) .. (2.5,0) .. controls (2.5,1.75) and (0.875,2.7) .. (0,2.5) .. controls (-1.75,2.5) and (-2.65,1.0) .. (-2.5,0) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=3.8mm] at (79,28) {$\sigma$};
+\begin{scope}[shift={(79,62)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (-2.5,0) .. controls (-2.5,-1.75) and (-1.0,-2.7) .. (0,-2.5) .. controls (1.75,-2.5) and (2.65,-1.25) .. (2.5,0) .. controls (2.5,1.75) and (0.875,2.7) .. (0,2.5) .. controls (-1.75,2.5) and (-2.65,1.0) .. (-2.5,0) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=3.8mm] at (79,62) {$\mu$};
+\draw[draw=SFWMink,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (71.75,28) -- (76.5,28);
+\draw[draw=SFWMink,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (71.75,62) -- (76.5,62);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (88.5,5) {$\mathcal N(0,I)$};
+\begin{scope}[shift={(91,14)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (-3.0,0) .. controls (-3.0,-2.0999999999999996) and (-1.2000000000000002,-3.2) .. (0,-3.0) .. controls (2.0999999999999996,-3.0) and (3.15,-1.5) .. (3.0,0) .. controls (3.0,2.0999999999999996) and (1.0499999999999998,3.2) .. (0,3.0) .. controls (-2.0999999999999996,3.0) and (-3.15,1.2000000000000002) .. (-3.0,0) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=4.8mm] at (91,14) {$\epsilon$};
+\begin{scope}[shift={(91,28)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (-2.5,0) .. controls (-2.5,-1.75) and (-1.0,-2.7) .. (0,-2.5) .. controls (1.75,-2.5) and (2.65,-1.25) .. (2.5,0) .. controls (2.5,1.75) and (0.875,2.7) .. (0,2.5) .. controls (-1.75,2.5) and (-2.65,1.0) .. (-2.5,0) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=3.8mm] at (91,28) {$\times$};
+\begin{scope}[shift={(91,62)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (-2.5,0) .. controls (-2.5,-1.75) and (-1.0,-2.7) .. (0,-2.5) .. controls (1.75,-2.5) and (2.65,-1.25) .. (2.5,0) .. controls (2.5,1.75) and (0.875,2.7) .. (0,2.5) .. controls (-1.75,2.5) and (-2.65,1.0) .. (-2.5,0) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=3.8mm] at (91,62) {$+$};
+\draw[draw=SFWMink,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (91,17) -- (91,25.5);
+\draw[draw=SFWMink,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (81.5,28) -- (88.5,28);
+\draw[draw=SFWMink,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (81.5,62) -- (88.5,62);
+\draw[draw=SFWMink,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (91,30.5) -- (91,59.5);
+\begin{scope}[shift={(91,74)}]
+\draw[draw=SFWMamber,line width=0.6pt,line join=round,line cap=round,fill=SFWMambersoft,rounded corners=.65mm] (-5.0,-3.0) rectangle (5.0,3.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (91,74) {$\tanh$};
+\draw[draw=SFWMamber,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (91,64.5) -- (91,71);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMamber,font={\FigSmallFont}] at (95,67) {$z$};
+\draw[draw=SFWMamber,line width=0.5pt,line join=round,line cap=round] (93.5,62) -- (96.5,62) -- (96.5,82) -- (160.5,82);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMamber,font={\FigSmallFont}] at (169,82) {$z$};
+\begin{scope}[shift={(104,62)}]
+\draw[draw=SFWMrose,line width=0.6pt,line join=round,line cap=round,fill=SFWMrosesoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (104,62) {RNN};
+\begin{scope}[shift={(104,39)}]
+\draw[draw=SFWMviolet,line width=0.6pt,line join=round,line cap=round,fill=SFWMvioletsoft] (-6.75,-6.0) -- (6.75,-3.3000000000000003) -- (6.75,3.3000000000000003) -- (-6.75,6.0) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=10.3mm] at (104,39) {GMM\\+ pen};
+\draw[draw=SFWMrose,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (104,55.5) -- (104,43.65);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (105.1,51.8) {$y_{1}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMviolet,font={\FigSmallFont}] at (99.3,49) {$\tau$};
+\draw[draw=SFWMviolet,line width=0.4pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (100.5,48) -- (100.5,44.35);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (104,27) {$S^{\prime}_{1}$};
+\draw[draw=SFWMviolet,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (104,34.35) -- (104,30.5);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (104,77) {$S_{0}$};
+\draw[draw=SFWMink,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (104,73) -- (104,68.5);
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (100,82) -- (100,68.1);
+\begin{scope}[shift={(119,62)}]
+\draw[draw=SFWMrose,line width=0.6pt,line join=round,line cap=round,fill=SFWMrosesoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (119,62) {RNN};
+\begin{scope}[shift={(119,39)}]
+\draw[draw=SFWMviolet,line width=0.6pt,line join=round,line cap=round,fill=SFWMvioletsoft] (-6.75,-6.0) -- (6.75,-3.3000000000000003) -- (6.75,3.3000000000000003) -- (-6.75,6.0) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=10.3mm] at (119,39) {GMM\\+ pen};
+\draw[draw=SFWMrose,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (119,55.5) -- (119,43.65);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (120.1,51.8) {$y_{2}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMviolet,font={\FigSmallFont}] at (114.3,49) {$\tau$};
+\draw[draw=SFWMviolet,line width=0.4pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (115.5,48) -- (115.5,44.35);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (119,27) {$S^{\prime}_{2}$};
+\draw[draw=SFWMviolet,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (119,34.35) -- (119,30.5);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (119,77) {$S_{1}$};
+\draw[draw=SFWMink,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (119,73) -- (119,68.5);
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (115,82) -- (115,68.1);
+\begin{scope}[shift={(134,62)}]
+\draw[draw=SFWMrose,line width=0.6pt,line join=round,line cap=round,fill=SFWMrosesoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (134,62) {RNN};
+\begin{scope}[shift={(134,39)}]
+\draw[draw=SFWMviolet,line width=0.6pt,line join=round,line cap=round,fill=SFWMvioletsoft] (-6.75,-6.0) -- (6.75,-3.3000000000000003) -- (6.75,3.3000000000000003) -- (-6.75,6.0) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=10.3mm] at (134,39) {GMM\\+ pen};
+\draw[draw=SFWMrose,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (134,55.5) -- (134,43.65);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (135.1,51.8) {$y_{3}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMviolet,font={\FigSmallFont}] at (129.3,49) {$\tau$};
+\draw[draw=SFWMviolet,line width=0.4pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (130.5,48) -- (130.5,44.35);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (134,27) {$S^{\prime}_{3}$};
+\draw[draw=SFWMviolet,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (134,34.35) -- (134,30.5);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (134,77) {$S_{2}$};
+\draw[draw=SFWMink,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (134,73) -- (134,68.5);
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (130,82) -- (130,68.1);
+\begin{scope}[shift={(149.5,62)}]
+\draw[draw=SFWMrose,line width=0.6pt,line join=round,line cap=round,fill=SFWMrosesoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (149.5,62) {RNN};
+\begin{scope}[shift={(149.5,39)}]
+\draw[draw=SFWMviolet,line width=0.6pt,line join=round,line cap=round,fill=SFWMvioletsoft] (-6.75,-6.0) -- (6.75,-3.3000000000000003) -- (6.75,3.3000000000000003) -- (-6.75,6.0) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=10.3mm] at (149.5,39) {GMM\\+ pen};
+\draw[draw=SFWMrose,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (149.5,55.5) -- (149.5,43.65);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (150.6,51.8) {$y_{N_{\max}-1}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMviolet,font={\FigSmallFont}] at (144.8,49) {$\tau$};
+\draw[draw=SFWMviolet,line width=0.4pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (146,48) -- (146,44.35);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (149.5,27) {$S^{\prime}_{N_{\max}-1}$};
+\draw[draw=SFWMviolet,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (149.5,34.35) -- (149.5,30.5);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (149.5,77) {$S_{N_{\max}-2}$};
+\draw[draw=SFWMink,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (149.5,73) -- (149.5,68.5);
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (145.5,82) -- (145.5,80) -- (141,80) -- (141,73.5) -- (145.5,73.5) -- (145.5,68.1);
+\begin{scope}[shift={(164.5,62)}]
+\draw[draw=SFWMrose,line width=0.6pt,line join=round,line cap=round,fill=SFWMrosesoft] (-4.0,-6.25) .. controls (-2.0,-7.0) and (3.0,-6.2) .. (4.0,-6.4) .. controls (5.2,-5.5) and (5.0,5.5) .. (4.0,6.2) .. controls (0,6.65) and (-3.0,6.3) .. (-4.0,6.1) .. controls (-5.3,5.5) and (-5.2,-5.5) .. (-4.0,-6.25) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=6.8mm] at (164.5,62) {RNN};
+\begin{scope}[shift={(164.5,39)}]
+\draw[draw=SFWMviolet,line width=0.6pt,line join=round,line cap=round,fill=SFWMvioletsoft] (-6.75,-6.0) -- (6.75,-3.3000000000000003) -- (6.75,3.3000000000000003) -- (-6.75,6.0) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=10.3mm] at (164.5,39) {GMM\\+ pen};
+\draw[draw=SFWMrose,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (164.5,55.5) -- (164.5,43.65);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (165.6,51.8) {$y_{N_{\max}}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMviolet,font={\FigSmallFont}] at (159.8,49) {$\tau$};
+\draw[draw=SFWMviolet,line width=0.4pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (161,48) -- (161,44.35);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (164.5,27) {$S^{\prime}_{N_{\max}}$};
+\draw[draw=SFWMviolet,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (164.5,34.35) -- (164.5,30.5);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (164.5,77) {$S_{N_{\max}-1}$};
+\draw[draw=SFWMink,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (164.5,73) -- (164.5,68.5);
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (160.5,82) -- (160.5,80) -- (156,80) -- (156,73.5) -- (160.5,73.5) -- (160.5,68.1);
+\draw[draw=SFWMamber,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},preaction={draw=SFWMwhite,line width=2pt}] (96,74) -- (98,74) -- (98,62) -- (99,62);
+\node[anchor=east,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (97,58) {$h_0$};
+\draw[draw=SFWMrose,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (109,62) -- (114,62);
+\draw[draw=SFWMrose,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (124,62) -- (129,62);
+\draw[draw=SFWMrose,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (139,62) -- (144.5,62);
+\draw[draw=SFWMrose,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (154.5,62) -- (159.5,62);
+\draw[draw=SFWMviolet,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (104,24) -- (104,10) -- (113,10);
+\draw[draw=SFWMink,line width=0.85pt,line join=round,line cap=round] (113,12) .. controls (117,5) and (121,15) .. (126,10);
+\begin{scope}[shift={(126,10)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMink] (-0.6,0) .. controls (-0.6,-0.42) and (-0.24,-0.8) .. (0,-0.6) .. controls (0.42,-0.6) and (0.75,-0.3) .. (0.6,0) .. controls (0.6,0.42) and (0.21,0.8) .. (0,0.6) .. controls (-0.42,0.6) and (-0.75,0.24) .. (-0.6,0) -- cycle;
+\end{scope}
+\draw[draw=SFWMteal,line width=0.7pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (126,10) -- (137,7);
+\draw[draw=SFWMink,line width=0.45pt,line join=round,line cap=round,fill=SFWMpaper] (137,7) -- (137.45,4.95) -- (139.05,6.55) -- (137,7);
+\draw[draw=SFWMink,line width=0.3pt,line join=round,line cap=round,fill=SFWMink] (137,7) -- (137.14,6.36) -- (137.64,6.86) -- (137,7);
+\draw[draw=SFWMink,line width=0.55pt,line join=round,line cap=round,fill=SFWMambersoft] (137.45,4.95) -- (139.05,6.55) -- (144,1.7) -- (142.4,0.8) -- (137.45,4.95);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (134,17) {$\Delta x,\Delta y$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (163,17) {$p_1,p_2,p_3$};
+\draw[draw=SFWMink,line width=0.8pt,line join=round,line cap=round] (154,5) -- (160,5);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,dashed] (154,9) -- (160,9);
+\begin{scope}[shift={(167,7)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMink] (-1.0,0) .. controls (-1.0,-0.7) and (-0.4,-1.2) .. (0,-1.0) .. controls (0.7,-1.0) and (1.15,-0.5) .. (1.0,0) .. controls (1.0,0.7) and (0.35,1.2) .. (0,1.0) .. controls (-0.7,1.0) and (-1.15,0.4) .. (-1.0,0) -- cycle;
+\end{scope}
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (1.5,90) {Encoder: $h_i^B,h_i^F$; $h=[h_{\rightarrow};h_{\leftarrow}]$};
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (102,90) {Decoder: $h_0,h_1,\ldots,h_{N_{\max}-1}$};
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round] (11.5,27.1) -- (10.1,27.1) -- (10.1,28.9) -- (11.5,28.9);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round] (14,27.1) -- (15.4,27.1) -- (15.4,28.9) -- (14,28.9);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round] (11.5,61.1) -- (10.1,61.1) -- (10.1,62.9) -- (11.5,62.9);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round] (14,61.1) -- (15.4,61.1) -- (15.4,62.9) -- (14,62.9);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round] (24,27.1) -- (22.6,27.1) -- (22.6,28.9) -- (24,28.9);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round] (26.5,27.1) -- (27.9,27.1) -- (27.9,28.9) -- (26.5,28.9);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round] (24,61.1) -- (22.6,61.1) -- (22.6,62.9) -- (24,62.9);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round] (26.5,61.1) -- (27.9,61.1) -- (27.9,62.9) -- (26.5,62.9);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round] (36.5,27.1) -- (35.1,27.1) -- (35.1,28.9) -- (36.5,28.9);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round] (41,27.1) -- (42.4,27.1) -- (42.4,28.9) -- (41,28.9);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round] (36.5,61.1) -- (35.1,61.1) -- (35.1,62.9) -- (36.5,62.9);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round] (41,61.1) -- (42.4,61.1) -- (42.4,62.9) -- (41,62.9);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round] (51,27.1) -- (49.6,27.1) -- (49.6,28.9) -- (51,28.9);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round] (53.5,27.1) -- (54.9,27.1) -- (54.9,28.9) -- (53.5,28.9);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round] (51,61.1) -- (49.6,61.1) -- (49.6,62.9) -- (51,62.9);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round] (53.5,61.1) -- (54.9,61.1) -- (54.9,62.9) -- (53.5,62.9);
+\draw[draw=SFWMrose,line width=0.45pt,line join=round,line cap=round] (109,61.1) -- (107.6,61.1) -- (107.6,62.9) -- (109,62.9);
+\draw[draw=SFWMrose,line width=0.45pt,line join=round,line cap=round] (114,61.1) -- (115.4,61.1) -- (115.4,62.9) -- (114,62.9);
+\draw[draw=SFWMrose,line width=0.45pt,line join=round,line cap=round] (124,61.1) -- (122.6,61.1) -- (122.6,62.9) -- (124,62.9);
+\draw[draw=SFWMrose,line width=0.45pt,line join=round,line cap=round] (129,61.1) -- (130.4,61.1) -- (130.4,62.9) -- (129,62.9);
+\draw[draw=SFWMrose,line width=0.45pt,line join=round,line cap=round] (139,61.1) -- (137.6,61.1) -- (137.6,62.9) -- (139,62.9);
+\draw[draw=SFWMrose,line width=0.45pt,line join=round,line cap=round] (144.5,61.1) -- (145.9,61.1) -- (145.9,62.9) -- (144.5,62.9);
+\draw[draw=SFWMrose,line width=0.45pt,line join=round,line cap=round] (154.5,61.1) -- (153.1,61.1) -- (153.1,62.9) -- (154.5,62.9);
+\draw[draw=SFWMrose,line width=0.45pt,line join=round,line cap=round] (159.5,61.1) -- (160.9,61.1) -- (160.9,62.9) -- (159.5,62.9);
+\end{tikzpicture}%
+\endgroup%

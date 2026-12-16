@@ -1,0 +1,406 @@
+{
+  "id": "V32",
+  "title": "Depth structure as a generation condition",
+  "style": "depth_conditioned_generation",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V32",
+  "source": {
+    "title": "Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data",
+    "authors": [
+      "Lihe Yang",
+      "Bingyi Kang",
+      "Zilong Huang",
+      "Xiaogang Xu",
+      "Jiashi Feng",
+      "Hengshuang Zhao"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint arXiv:2401.10891v1",
+    "url": "https://arxiv.org/pdf/2401.10891v1",
+    "figure": "4",
+    "page_1based": 8,
+    "pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+    "figure_bbox_pdf_pt": [
+      309,
+      71.8,
+      545.8,
+      190.2
+    ],
+    "examined_version": "2401.10891v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How does the depth estimator affect structural conditioning for ControlNet image synthesis?",
+    "method_mechanism": "Depth Anything learns monocular depth from labelled data and a large collection of unlabelled images, using teacher-generated targets, strong student perturbations and a semantic feature constraint.",
+    "source_result_interpretation": "The source explicitly reports that Depth Anything depth predictions are more accurate than MiDaS and produce better synthesis, even when both maps condition ControlNet trained with MiDaS depth. These Figure 4 examples are distinct from the separately retrained Depth Anything ControlNet.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels."
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Lihe Yang; Bingyi Kang; Zilong Huang; Xiaogang Xu; Jiashi Feng; Hengshuang Zhao. Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data. 2401.10891v1. Figure 4.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2401.10891v1"
+  },
+  "size_mm": [
+    180,
+    94
+  ],
+  "assets": [
+    {
+      "id": "input_roundabout",
+      "file": "input_roundabout.png",
+      "selector": {
+        "type": "native",
+        "index": 15
+      },
+      "meaning": "Shared roundabout input",
+      "size_hint": [
+        211,
+        155
+      ],
+      "pixel_dimensions": [
+        211,
+        155
+      ],
+      "pixel_sha256": "1b3c4e09394b5f1cfe32f195b8f85e19462dcabd7be71bdbb0e9be1cd2d6e12e",
+      "png_sha256": "d93c8798f677da051ec74789555be3d86682d1355250e8d7d1eeea55a191306c"
+    },
+    {
+      "id": "input_graffiti",
+      "file": "input_graffiti.png",
+      "selector": {
+        "type": "native",
+        "index": 12,
+        "crop_px": [
+          0,
+          181,
+          247,
+          333
+        ]
+      },
+      "meaning": "Shared graffiti input; exact bottom-left source-composite quadrant visible in the paper",
+      "size_hint": [
+        247,
+        152
+      ],
+      "pixel_dimensions": [
+        247,
+        152
+      ],
+      "pixel_sha256": "14ad4b794bd2e90a712358eb2c898b178b9e2073b41fd9470757b4039e5901ee",
+      "png_sha256": "8d2975494c2cacff55cfa7e12ab7b61492404c34e001944c97b04052bd36c098"
+    },
+    {
+      "id": "depth_round_0",
+      "file": "depth_round_0.png",
+      "selector": {
+        "type": "native",
+        "index": 16
+      },
+      "meaning": "Depth Anything roundabout depth",
+      "size_hint": [
+        244,
+        150
+      ],
+      "pixel_dimensions": [
+        244,
+        150
+      ],
+      "pixel_sha256": "40dbfebf1adea34f6e60667ad59ba641687a2c2b44e1b77f3e38d6f47b197f1d",
+      "png_sha256": "5df1bf925daa9264194c2b215d745bc5432fa00eafa133f60f8ac0bd748e92cc"
+    },
+    {
+      "id": "depth_round_1",
+      "file": "depth_round_1.png",
+      "selector": {
+        "type": "native",
+        "index": 17
+      },
+      "meaning": "MiDaS roundabout depth",
+      "size_hint": [
+        244,
+        150
+      ],
+      "pixel_dimensions": [
+        244,
+        150
+      ],
+      "pixel_sha256": "aaebc7e0486b90190c363e6b5fad5311addee6b8d910322d7d5ca7521765c6e1",
+      "png_sha256": "5a3b183cf410e9a6b6816d60958e4f600e7b25899bd92d5e2892a1a0a68b374a"
+    },
+    {
+      "id": "depth_wall_0",
+      "file": "depth_wall_0.png",
+      "selector": {
+        "type": "native",
+        "index": 13,
+        "crop_px": [
+          261,
+          181,
+          508,
+          333
+        ]
+      },
+      "meaning": "Depth Anything graffiti depth; bottom-right source quadrant",
+      "size_hint": [
+        247,
+        152
+      ],
+      "pixel_dimensions": [
+        247,
+        152
+      ],
+      "pixel_sha256": "d226f41c3fa7ea9749486a6cff3a4bd0194cb6b612a11e0d21f0391ca607ee60",
+      "png_sha256": "69fdd4519c2706e758888cf0a19ab1f1db994aa0c8e0da440530b91617154ab6"
+    },
+    {
+      "id": "depth_wall_1",
+      "file": "depth_wall_1.png",
+      "selector": {
+        "type": "native",
+        "index": 14,
+        "crop_px": [
+          261,
+          0,
+          508,
+          152
+        ]
+      },
+      "meaning": "MiDaS graffiti depth; top-right source quadrant",
+      "size_hint": [
+        247,
+        152
+      ],
+      "pixel_dimensions": [
+        247,
+        152
+      ],
+      "pixel_sha256": "6c9130f2a1e5ddb06f2fbe4fa46f09925b77bbc48fcd67b2dd429e3793c30436",
+      "png_sha256": "e116287646d5549873cd2d106d9594cc33349421e3494e7fd7d1275a3acf145b"
+    },
+    {
+      "id": "generated_0",
+      "file": "generated_0.png",
+      "selector": {
+        "type": "native",
+        "index": 19
+      },
+      "meaning": "ControlNet roundabout from Depth Anything",
+      "size_hint": [
+        244,
+        150
+      ],
+      "pixel_dimensions": [
+        244,
+        150
+      ],
+      "pixel_sha256": "d9b82fd77f672a21123ca09030b33c47d54e9ba16972418fb928f156c5732f51",
+      "png_sha256": "87a82d8396744887c026f0955a02fe11b1f0ee0b7ab3a6a0df17080c111b4237"
+    },
+    {
+      "id": "generated_1",
+      "file": "generated_1.png",
+      "selector": {
+        "type": "native",
+        "index": 18
+      },
+      "meaning": "ControlNet roundabout from MiDaS",
+      "size_hint": [
+        244,
+        150
+      ],
+      "pixel_dimensions": [
+        244,
+        150
+      ],
+      "pixel_sha256": "8bffcf18998c15b568fabb9a5d9e9617de3f402ecae81c85dc5637ac20a399c0",
+      "png_sha256": "21f3f29378f4f6dddd5f471f818a0429ebe4ac8ab788cbf1dd53f2ee4ea956d9"
+    },
+    {
+      "id": "generated_2",
+      "file": "generated_2.png",
+      "selector": {
+        "type": "native",
+        "index": 20
+      },
+      "meaning": "ControlNet graffiti from Depth Anything",
+      "size_hint": [
+        244,
+        150
+      ],
+      "pixel_dimensions": [
+        244,
+        150
+      ],
+      "pixel_sha256": "bbfead6be32f3639fa511e937eddff2eb33a10a906e66f71744de45ea4a33d52",
+      "png_sha256": "f178c56b3b5816a01be501a30ee137ce10cf05f6e0ff5c12e4528be3b02eee6f"
+    },
+    {
+      "id": "generated_3",
+      "file": "generated_3.png",
+      "selector": {
+        "type": "native",
+        "index": 21
+      },
+      "meaning": "ControlNet graffiti from MiDaS",
+      "size_hint": [
+        244,
+        150
+      ],
+      "pixel_dimensions": [
+        244,
+        150
+      ],
+      "pixel_sha256": "ef88daf92601680c243fe707c16c779d719c7440a14aa1f47bcbe3d3ec08ff37",
+      "png_sha256": "6c2fd2e2e40c356f9cd5cce88f916532d57f75ef4d01f1a462deed4b9cc5b656"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "input_roundabout",
+      "x": 23.4,
+      "y": 6,
+      "w": 42.8,
+      "h": 25.8
+    },
+    {
+      "type": "text",
+      "x": 44.8,
+      "y": 1,
+      "s": "Roundabout input",
+      "size": 8.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "input_graffiti",
+      "x": 113.4,
+      "y": 6,
+      "w": 42.8,
+      "h": 25.8
+    },
+    {
+      "type": "text",
+      "x": 134.8,
+      "y": 1,
+      "s": "Graffiti input",
+      "size": 8.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 22.4,
+      "y": 34.3,
+      "s": "Depth Anything",
+      "size": 8.1,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "depth_round_0",
+      "x": 1,
+      "y": 39,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "image",
+      "asset": "generated_0",
+      "x": 1,
+      "y": 67,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "text",
+      "x": 67.4,
+      "y": 34.3,
+      "s": "MiDaS",
+      "size": 8.1,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "depth_round_1",
+      "x": 46,
+      "y": 39,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "image",
+      "asset": "generated_1",
+      "x": 46,
+      "y": 67,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "text",
+      "x": 112.4,
+      "y": 34.3,
+      "s": "Depth Anything",
+      "size": 8.1,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "depth_wall_0",
+      "x": 91,
+      "y": 39,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "image",
+      "asset": "generated_2",
+      "x": 91,
+      "y": 67,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "text",
+      "x": 157.4,
+      "y": 34.3,
+      "s": "MiDaS",
+      "size": 8.1,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "depth_wall_1",
+      "x": 136,
+      "y": 39,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "image",
+      "asset": "generated_3",
+      "x": 136,
+      "y": 67,
+      "w": 42.8,
+      "h": 26.31
+    }
+  ],
+  "reconstruction_notes": [
+    "Retain two shared-input groups with aligned depth and generated-image columns.",
+    "Extract the precise visible graffiti input/depth quadrants from the source composite image.",
+    "Use method labels once for each pair of depth and ControlNet outputs."
+  ]
+}

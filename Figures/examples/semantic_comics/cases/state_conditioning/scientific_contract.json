@@ -1,0 +1,48 @@
+{
+  "mechanism": "kinematic target-conditioned action with fixed target sequence",
+  "targets": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "observed_initial_state": [
+    0.3,
+    0.4
+  ],
+  "actions": [
+    [
+      0.7,
+      0.6
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "states_after_actions": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "state_invariants": [
+    "same map in all frames",
+    "same target identities and coordinates",
+    "current action equals next target minus current state"
+  ],
+  "focus": "targets persist; actions adapt",
+  "classification": "temporal semantic storyboard"
+}

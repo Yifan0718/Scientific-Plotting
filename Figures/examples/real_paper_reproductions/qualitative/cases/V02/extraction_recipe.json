@@ -1,0 +1,66 @@
+{
+  "source": {
+    "title": "Apparent Ridges for Line Drawing",
+    "authors": [
+      "Tilke Judd",
+      "Frédo Durand",
+      "Edward Adelson"
+    ],
+    "year": 2007,
+    "venue": "ACM Transactions on Graphics 26(3), SIGGRAPH 2007",
+    "url": "https://people.csail.mit.edu/tjudd/apparentLines.pdf",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "0f61ad102eb5926020803c8c3a8e2233067e062a8d996fb35c6eb1f489349ee6",
+    "figure_bbox_pdf_pt": [
+      63,
+      140,
+      549,
+      333
+    ],
+    "examined_version": "Author-hosted SIGGRAPH 2007 paper from MIT CSAIL."
+  },
+  "assets": [
+    {
+      "id": "view_0",
+      "file": "view_0.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      }
+    },
+    {
+      "id": "view_1",
+      "file": "view_1.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      }
+    },
+    {
+      "id": "view_2",
+      "file": "view_2.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    },
+    {
+      "id": "view_3",
+      "file": "view_3.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "view_4",
+      "file": "view_4.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

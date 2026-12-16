@@ -1,0 +1,105 @@
+{
+  "source": {
+    "title": "DROID-SLAM: Deep Visual SLAM for Monocular, Stereo, and RGB-D Cameras",
+    "authors": [
+      "Zachary Teed",
+      "Jia Deng"
+    ],
+    "year": 2021,
+    "venue": "arXiv preprint arXiv:2108.10869v1",
+    "url": "https://arxiv.org/pdf/2108.10869v1",
+    "figure": "5",
+    "page_1based": 10,
+    "pdf_sha256": "e036cf5c57d5a1267de7f6d3230fe1e8224001ce74bdecd4b97869e1df7832d5",
+    "figure_bbox_pdf_pt": [
+      108,
+      70.6,
+      504,
+      195.8
+    ],
+    "examined_version": "2108.10869v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "assets": [
+    {
+      "id": "estimate_0_0",
+      "file": "estimate_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    },
+    {
+      "id": "estimate_0_1",
+      "file": "estimate_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      }
+    },
+    {
+      "id": "estimate_0_2",
+      "file": "estimate_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "estimate_0_3",
+      "file": "estimate_0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "estimate_0_4",
+      "file": "estimate_0_4.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      }
+    },
+    {
+      "id": "estimate_1_0",
+      "file": "estimate_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      }
+    },
+    {
+      "id": "estimate_1_1",
+      "file": "estimate_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      }
+    },
+    {
+      "id": "estimate_1_2",
+      "file": "estimate_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      }
+    },
+    {
+      "id": "estimate_1_3",
+      "file": "estimate_1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      }
+    },
+    {
+      "id": "estimate_1_4",
+      "file": "estimate_1_4.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

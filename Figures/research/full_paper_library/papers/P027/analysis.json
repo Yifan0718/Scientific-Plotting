@@ -1,0 +1,520 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:B07",
+    "source_url": "https://openreview.net/forum?id=a68SUt6zFt",
+    "pdf_url": "https://arxiv.org/pdf/2304.07193v2",
+    "version": "arXiv:2304.07193v2, 2024-02-02; PDF states TMLR 01/2024",
+    "pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+    "pdf_bytes": 8049044,
+    "pdf_pages": 32
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 10,
+    "numbered_tables": 18,
+    "total_items": 28,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P027",
+  "title": "DINOv2: Learning Robust Visual Features without Supervision",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related work",
+    "3 Data processing",
+    "4 Discriminative self-supervised pre-training",
+    "5 Efficient implementation",
+    "6 Ablation studies",
+    "7.1 Image classification",
+    "7.2 Additional image and video benchmarks",
+    "7.3 Instance recognition",
+    "7.4 Dense recognition",
+    "7.5 Qualitative results",
+    "8 Fairness and bias analysis",
+    "9 Environmental impact",
+    "10 Conclusion",
+    "All References pp21–28",
+    "A.1 Uncurated data",
+    "A.2 Deduplication",
+    "A.3 Retrieval",
+    "A.4 Implementation",
+    "B.1 Pretraining",
+    "B.2 High-resolution adaptation",
+    "B.3 Linear probing",
+    "C Dataset list"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "analysis_heading": "跨外观对象的PCA首图",
+      "actual_view_event": "P027-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "analysis_heading": "八任务的规模与能力总览",
+      "actual_view_event": "P027-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "数据整理的有对象含义流程",
+      "actual_view_event": "P027-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "七个任务的数据×模型规模",
+      "actual_view_event": "P027-V009"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "蒸馏把小模型推近大教师",
+      "actual_view_event": "P027-V010"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "短高分辨率适配的效果",
+      "actual_view_event": "P027-V010"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "严格同步的稠密结果对比",
+      "actual_view_event": "P027-V017"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "域外艺术与动物输入的输出阵列",
+      "actual_view_event": "P027-V017"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "analysis_heading": "二十例共同PCA的密集展示",
+      "actual_view_event": "P027-V018"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "analysis_heading": "跨对象的稀疏语义连线",
+      "actual_view_event": "P027-V019"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "逐步累积的训练改进",
+      "actual_view_event": "P027-V008"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "数据整理的跨任务收益",
+      "actual_view_event": "P027-V008"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "两个正交组件的双任务小表",
+      "actual_view_event": "P027-V009"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "冻结特征的分类主表",
+      "actual_view_event": "P027-V012"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "冻结与微调的直接差值",
+      "actual_view_event": "P027-V012"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "域泛化四指标",
+      "actual_view_event": "P027-V013"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "图像和视频下游任务",
+      "actual_view_event": "P027-V013"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "十二细粒度分类的全宽表",
+      "actual_view_event": "P027-V014"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "检索任务的多层列头",
+      "actual_view_event": "P027-V014"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "分割探针的三数据集",
+      "actual_view_event": "P027-V015"
+    },
+    {
+      "item_id": "T11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "三种深度头与跨数据集迁移",
+      "actual_view_event": "P027-V016"
+    },
+    {
+      "item_id": "T12",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "analysis_heading": "收入和地域分组表现",
+      "actual_view_event": "P027-V019"
+    },
+    {
+      "item_id": "T13",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "analysis_heading": "多标签关联的分组统计",
+      "actual_view_event": "P027-V020"
+    },
+    {
+      "item_id": "T14",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "analysis_heading": "可复算的训练能耗估计",
+      "actual_view_event": "P027-V020"
+    },
+    {
+      "item_id": "T15",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 30,
+      "analysis_heading": "数据构成的完整台账",
+      "actual_view_event": "P027-V030"
+    },
+    {
+      "item_id": "T16",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 31,
+      "analysis_heading": "蒸馏与从零训练的超参",
+      "actual_view_event": "P027-V031"
+    },
+    {
+      "item_id": "T17",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 31,
+      "analysis_heading": "骨架规格与论文代码差异",
+      "actual_view_event": "P027-V031"
+    },
+    {
+      "item_id": "T18",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 32,
+      "analysis_heading": "数据集角色矩阵",
+      "actual_view_event": "P027-V032"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Maxime Oquab",
+      "Timothée Darcet",
+      "Théo Moutakanni",
+      "Huy V. Vo",
+      "Marc Szafraniec",
+      "Vasil Khalidov",
+      "Pierre Fernandez",
+      "Daniel Haziza",
+      "Francisco Massa",
+      "Alaaeldin El-Nouby",
+      "Mahmoud Assran",
+      "Nicolas Ballas",
+      "Wojciech Galuba",
+      "Russell Howes",
+      "Po-Yao Huang",
+      "Shang-Wen Li",
+      "Ishan Misra",
+      "Michael Rabbat",
+      "Vasu Sharma",
+      "Gabriel Synnaeve",
+      "Hu Xu",
+      "Hervé Jégou",
+      "Julien Mairal",
+      "Patrick Labatut",
+      "Armand Joulin",
+      "Piotr Bojanowski"
+    ],
+    "venue": "TMLR 01/2024",
+    "year": 2024,
+    "arxiv_version": "2304.07193v2"
+  },
+  "bibliographic_crosscheck": {
+    "fixed_version": "https://arxiv.org/abs/2304.07193v2",
+    "official_code": "https://github.com/facebookresearch/dinov2",
+    "tool_references": [
+      "turn678862584view0",
+      "turn141426177view0"
+    ],
+    "supplement_coverage": "All appendices A–C in fixed 32-page v2.",
+    "code_crosscheck_sha256": "7799a260f2d7d0fe197331d08502fb8c542f9b7424723650f6a39b64fa2639ea",
+    "SUN_RGBD_primary_sha256": "ab491b1f2f968d7fc27f16bad9d5dd5c99aeec6a3bf9f78cbccc92df6faee748"
+  },
+  "reading_completed_utc": "2026-12-08T21:02:15.293065+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "a2de290d4082c954059dd0472fc9849bcada5b5e601d08bcd98b6208805eb8f6",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P027-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "202d003d851f4c63ab978d1a5a330d11416c1ae5685db58f0c7421c7e5c413f0",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "589956c6f8c3e39b0feb5dca9c427f7bd17d02c10e98a7e054d8cb8d0267b934",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "4fc77d1b22e78197be15328f32a5fe8aa64225d106cb159396a93b2d58f48a93",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "c82fabd0057d90e53b1a5a32ce5b66cbf2ee5ef9bb59f17443092d7a0b704138",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "60795d3ef8f92c27d36274bd21050bcf86ff7ec67e946cefffcd22053721c8ac",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "e62cec4397c63de8090e8636983a62ebbbea21e585d77fbacc9e7a9f957954d3",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "8d12cd9a2fa4d1b643643c08573418a0e74bcabc0b8f1b06c0ca9e1855e8888b",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "5db2e4587a8430eb7a6bdcab5cb938388b7136c28b9d9abe6c95b0a611c5c8fb",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "bcbba77a9dfbb301e7902b582e47ec81d376e591bfddb10ff5400f243612ef5e",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "2fe139ddf85167e5f3d0ea9ca107b9e8c62042e0f93fe83a789aa09c6461f71b",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "cfe7a9e1b95677ea3bcd900665c06f7b1ca3bbfaca578ba6e8e9200eea258a67",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "aba2203591dc55a63320d61bca541d497a96971925f25685596afd2605ab60c7",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V018",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "4de6b405644fed4a6882e56270cf1ef3e0257f1f56ce9ee9f6293b8dcd477bb4",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V019",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "2475980cc6ad075e6cc5212ec134691ccd180d887ab579cc61010039e5eee143",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V020",
+      "pdf_page_1based": 20,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "d62124cce4574778e9ba151df44e7ebaf2f14831ab41041ec96014c4d9673e54",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V030",
+      "pdf_page_1based": 30,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "0d5218bd0d06bff1f772abd3e5e6f6d75f8a48b9d2b35a8a894ae62469ed790c",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V031",
+      "pdf_page_1based": 31,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "37ad22f811bf45f8c488d34e006cb5dd021f26048252f7b37b039bd075102fec",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P027-V032",
+      "pdf_page_1based": 32,
+      "source_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+      "render_dpi": 135,
+      "render_sha256": "4522c38758b323cacc5c8ba3c9cb312f90019e4397b23ac913ab63bec9ef4345",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

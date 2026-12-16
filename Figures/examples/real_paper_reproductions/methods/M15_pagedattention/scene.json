@@ -1,0 +1,652 @@
+{
+  "case_id": "M15",
+  "style": "handdrawn",
+  "canvas_mm": [
+    174,
+    101
+  ],
+  "nodes": [
+    {
+      "id": "req",
+      "center_mm": [
+        10,
+        9
+      ],
+      "size_mm": [
+        17,
+        12
+      ],
+      "label_tex": "Request\\\\A",
+      "kind": "document",
+      "color": "amber",
+      "fill": "ambersoft"
+    }
+  ],
+  "edges": [],
+  "texts": [
+    {
+      "position_mm": [
+        10,
+        9
+      ],
+      "text_tex": "Request\\\\A",
+      "role": "small",
+      "width_mm": 13.8
+    },
+    {
+      "position_mm": [
+        23,
+        6
+      ],
+      "text_tex": "Prompt: ``Four score and seven years ago our''",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        23,
+        12
+      ],
+      "text_tex": "Outputs: ``fathers'' $\\rightarrow$ ``brought'' $\\rightarrow\\cdots$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        34,
+        26
+      ],
+      "text_tex": "Logical KV pages",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        89,
+        21
+      ],
+      "text_tex": "Block table",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        148,
+        7
+      ],
+      "text_tex": "Physical KV pages\\\\GPU DRAM",
+      "role": "panel",
+      "width_mm": 48
+    },
+    {
+      "position_mm": [
+        16.925,
+        39.475
+      ],
+      "text_tex": "Four",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        12.950000000000001,
+        34.92
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        28.175,
+        39.475
+      ],
+      "text_tex": "score",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        24.2,
+        34.92
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        39.425,
+        39.475
+      ],
+      "text_tex": "and",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        35.449999999999996,
+        34.92
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        50.675,
+        39.475
+      ],
+      "text_tex": "seven",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        46.699999999999996,
+        34.92
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        6.5,
+        38
+      ],
+      "text_tex": "0",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        16.925,
+        51.475
+      ],
+      "text_tex": "years",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        12.950000000000001,
+        46.92
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        28.175,
+        51.475
+      ],
+      "text_tex": "ago",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        24.2,
+        46.92
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        39.425,
+        51.475
+      ],
+      "text_tex": "our",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        35.449999999999996,
+        46.92
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        50.675,
+        51.475
+      ],
+      "text_tex": "fathers",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        46.699999999999996,
+        46.92
+      ],
+      "text_tex": "2",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        6.5,
+        50
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        16.925,
+        63.475
+      ],
+      "text_tex": "brought",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        12.950000000000001,
+        58.92
+      ],
+      "text_tex": "3",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        6.5,
+        62
+      ],
+      "text_tex": "2",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        6.5,
+        74
+      ],
+      "text_tex": "3",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        81.5,
+        28.5
+      ],
+      "text_tex": "Physical\\\\block",
+      "role": "small",
+      "width_mm": 16
+    },
+    {
+      "position_mm": [
+        98.5,
+        28.5
+      ],
+      "text_tex": "Filled\\\\slots",
+      "role": "small",
+      "width_mm": 16
+    },
+    {
+      "position_mm": [
+        81.5,
+        38
+      ],
+      "text_tex": "7",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        98.5,
+        38
+      ],
+      "text_tex": "4",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        81.5,
+        50
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        98.5,
+        50
+      ],
+      "text_tex": "$3\\to4$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        81.5,
+        62
+      ],
+      "text_tex": "3",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        98.5,
+        62
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        81.5,
+        74
+      ],
+      "text_tex": "--",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        98.5,
+        74
+      ],
+      "text_tex": "--",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        120.7,
+        18.125
+      ],
+      "text_tex": "0",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        120.7,
+        26.675
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        131.425,
+        28.15
+      ],
+      "text_tex": "years",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        127.45,
+        24.47
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        142.675,
+        28.15
+      ],
+      "text_tex": "ago",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        138.70000000000002,
+        24.47
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        153.925,
+        28.15
+      ],
+      "text_tex": "our",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        149.95000000000002,
+        24.47
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        165.175,
+        28.15
+      ],
+      "text_tex": "fathers",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        161.20000000000002,
+        24.47
+      ],
+      "text_tex": "2",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        120.7,
+        35.225
+      ],
+      "text_tex": "2",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        120.7,
+        43.775000000000006
+      ],
+      "text_tex": "3",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        131.425,
+        45.25000000000001
+      ],
+      "text_tex": "brought",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        127.45,
+        41.57000000000001
+      ],
+      "text_tex": "3",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        120.7,
+        52.325
+      ],
+      "text_tex": "4",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        120.7,
+        60.875
+      ],
+      "text_tex": "5",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        120.7,
+        69.42500000000001
+      ],
+      "text_tex": "6",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        120.7,
+        77.97500000000001
+      ],
+      "text_tex": "7",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        131.425,
+        79.45
+      ],
+      "text_tex": "Four",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        127.45,
+        75.77000000000001
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        142.675,
+        79.45
+      ],
+      "text_tex": "score",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        138.70000000000002,
+        75.77000000000001
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        153.925,
+        79.45
+      ],
+      "text_tex": "and",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        149.95000000000002,
+        75.77000000000001
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        165.175,
+        79.45
+      ],
+      "text_tex": "seven",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        161.20000000000002,
+        75.77000000000001
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        120.7,
+        86.525
+      ],
+      "text_tex": "8",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        4,
+        87
+      ],
+      "text_tex": "1\\quad Prefill seven prompt tokens",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        4,
+        92.5
+      ],
+      "text_tex": "2\\quad Append ``fathers'' to the available slot",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        4,
+        98
+      ],
+      "text_tex": "3\\quad Allocate a page and write ``brought''",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        149,
+        96.5
+      ],
+      "text_tex": "4 tokens per page",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [],
+  "assets": [],
+  "model_port_marks": []
+}

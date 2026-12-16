@@ -1,0 +1,163 @@
+{
+  "review_date": "2026-12-08",
+  "purpose": "Three non-pure-ML primary-paper Fig.1 visual studies; observations separated from transferable design principles.",
+  "distribution": "No third-party PDF or page image copied into the handoff package; these local artifacts support provenance only.",
+  "cases": [
+    {
+      "id": "nonml_sherlock_2017",
+      "title": "Nucleic acid detection with CRISPR-Cas13a/C2c2",
+      "year": 2017,
+      "domain": "experimental molecular biology / nucleic acid detection",
+      "doi": "10.1126/science.aam9321",
+      "version": "Science published layout, 28 April 2017, coauthor Collins Lab official download; 5 article pages plus bibliographic attachment (6 PDF pages total)",
+      "source_page_url": "https://www.collinslab.mit.edu/publications-1",
+      "printed_page_label": "1 of 5",
+      "location": "lower portion of page; A and B at left, C and D at right",
+      "caption_summary": "A: detection mechanism; B: target sequence and crRNA correspondence; C/D: fluorescence evidence for RNA/DNA detection; caption defines n=4 technical replicates and mean ± SEM.",
+      "observation_notes": [
+        "Sequence schematic and mechanism drawings are illustrative; C/D are experimental fluorescence summaries.",
+        "C uses a broken y-axis and decreasing logarithmic concentration labels; these are observed encoding choices, not universal recommendations."
+      ],
+      "download": {
+        "requested_url": "https://www.collinslab.mit.edu/s/science_zhang.pdf",
+        "resolved_url": "https://static1.squarespace.com/static/5c264953620b850c9fb03732/t/5fcd8ffd1e1a4d7de1444c7b/1748444021649/science_zhang.pdf",
+        "status": "downloaded_original_full_pdf",
+        "bytes": 1056706,
+        "sha256": "3644f94b278951d1a6ec286afcac0fddd14f15c07a4e2b9e9e7c539ecf9efdc6",
+        "pdf_pages": 6,
+        "local_filename": "SHERLOCK_2017_CollinsLab_Science.pdf"
+      },
+      "figure": {
+        "number": "Fig. 1",
+        "pdf_page_1_based": 1,
+        "caption_page_1_based": 1
+      },
+      "page_render": {
+        "sha256": "dd48b01ea39dff15607aeea4230129a4d0c9a8ed68b8682eed3e987812db8f71",
+        "bytes": 1041516,
+        "render_dpi": 300,
+        "method": "PyMuPDF page.get_pixmap, full original PDF page, no generated redrawing",
+        "local_filename": "SHERLOCK_2017_CollinsLab_Science_fig1_pdfpage1_300dpi.png"
+      },
+      "actual_visual_review": {
+        "status": "viewed",
+        "image_opened_with": "tools.view_image and displayed to reviewing agent",
+        "full_page_image_actually_viewed": true,
+        "figure_actually_viewed": true,
+        "caption_actually_read": true,
+        "caption_read_from_original_pdf": true,
+        "web_screenshot_placeholder_used_as_visual_evidence": false,
+        "review_date": "2026-12-08"
+      },
+      "copied_into_handoff_package": false
+    },
+    {
+      "id": "nonml_ligo_gw150914_2016",
+      "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+      "year": 2016,
+      "domain": "experimental gravitational-wave physics",
+      "doi": "10.1103/PhysRevLett.116.061102",
+      "version": "PRL 116, 061102 (2016) journal layout hosted by official LIGO DCC document P150914-v14",
+      "source_page_url": "https://dcc.ligo.org/LIGO-P150914/public",
+      "printed_page_label": "061102-2",
+      "location": "large two-column four-row figure in lower/middle page; caption directly below",
+      "caption_summary": "H1 and L1 observations; visualization filters disclosed; H1 shift/inversion explicitly described; numerical-relativity waveform and two reconstructions with 90% credible regions; residuals and time-frequency data.",
+      "observation_notes": [
+        "Fig.1 is an evidence comparison, not an instrument block diagram; simplified detector schematic is Fig.3.",
+        "Filtered observation, model/reconstruction, residual and time-frequency transformations must not be conflated with untouched raw data or independent replicate counts."
+      ],
+      "download": {
+        "requested_url": "https://dcc.ligo.org/public/0122/P150914/014/LIGO-P150914_Detection_of_GW150914.pdf",
+        "resolved_url": "https://dcc.ligo.org/public/0122/P150914/014/LIGO-P150914_Detection_of_GW150914.pdf",
+        "status": "downloaded_original_full_pdf",
+        "bytes": 935476,
+        "sha256": "e5e864c23d015b69be17e5b5d51b5b462d2829353a867513414b6728f54589c4",
+        "pdf_pages": 16,
+        "local_filename": "LIGO_GW150914_2016_PRL.pdf"
+      },
+      "figure": {
+        "number": "Fig. 1",
+        "pdf_page_1_based": 2,
+        "caption_page_1_based": 2
+      },
+      "page_render": {
+        "sha256": "abda0d063fd327e95c19223773484e318df4c5135adb353b9febf1bb2294b7fd",
+        "bytes": 1428823,
+        "render_dpi": 300,
+        "method": "PyMuPDF page.get_pixmap, full original PDF page, no generated redrawing",
+        "local_filename": "LIGO_GW150914_2016_PRL_fig1_pdfpage2_300dpi.png"
+      },
+      "actual_visual_review": {
+        "status": "viewed",
+        "image_opened_with": "tools.view_image and displayed to reviewing agent",
+        "full_page_image_actually_viewed": true,
+        "figure_actually_viewed": true,
+        "caption_actually_read": true,
+        "caption_read_from_original_pdf": true,
+        "web_screenshot_placeholder_used_as_visual_evidence": false,
+        "review_date": "2026-12-08"
+      },
+      "copied_into_handoff_package": false
+    },
+    {
+      "id": "nonml_graphene_2004",
+      "title": "Electric Field Effect in Atomically Thin Carbon Films",
+      "year": 2004,
+      "domain": "experimental materials / graphene characterization and devices",
+      "doi": "10.1126/science.1102896",
+      "version": "Author arXiv cond-mat/0410550v1, submitted 2004-10-21; page numbering belongs to this 5-page preprint, not the Science journal layout",
+      "source_page_url": "https://arxiv.org/abs/cond-mat/0410550v1",
+      "printed_page_label": null,
+      "location": "left half of landscape PDF page 4; Fig.2 is separately present on right half and excluded from Fig.1 analysis",
+      "caption_summary": "A white-light photograph of multilayer flake; B edge AFM; C single-layer AFM with calibrated height/color interpretation; D SEM device image; E schematic view.",
+      "observation_notes": [
+        "A/B/E form top row and C/D bottom row within Fig.1.",
+        "Experimental optical/AFM/SEM images and device schematic are distinct evidence types; Fig.2 electrical plots are not described as Fig.1."
+      ],
+      "download": {
+        "requested_url": "https://arxiv.org/pdf/cond-mat/0410550v1",
+        "resolved_url": "https://arxiv.org/pdf/cond-mat/0410550v1",
+        "status": "downloaded_original_full_pdf",
+        "bytes": 330382,
+        "sha256": "eae1b7c8c60ca6ef036aff539b8ea91f21d3129ecae8ce70f3f89c44a95d69f7",
+        "pdf_pages": 5,
+        "local_filename": "Graphene_2004_arxiv_v1.pdf"
+      },
+      "figure": {
+        "number": "Fig. 1",
+        "pdf_page_1_based": 4,
+        "caption_page_1_based": 4
+      },
+      "page_render": {
+        "sha256": "8bd4978eee71f9eb3bd8eb4f8a56530498c393178260ff8585c30b60320d1e7b",
+        "bytes": 904218,
+        "render_dpi": 300,
+        "method": "PyMuPDF page.get_pixmap, full original PDF page, no generated redrawing",
+        "local_filename": "Graphene_2004_arxiv_v1_fig1_pdfpage4_300dpi.png"
+      },
+      "actual_visual_review": {
+        "status": "viewed",
+        "image_opened_with": "tools.view_image and displayed to reviewing agent",
+        "full_page_image_actually_viewed": true,
+        "figure_actually_viewed": true,
+        "caption_actually_read": true,
+        "caption_read_from_original_pdf": true,
+        "web_screenshot_placeholder_used_as_visual_evidence": false,
+        "review_date": "2026-12-08"
+      },
+      "copied_into_handoff_package": false
+    }
+  ],
+  "retrieval_attempts_not_used": [
+    {
+      "candidate": "SHERLOCK MIT DSpace author manuscript",
+      "url": "https://dspace.mit.edu/bitstreams/d4afa64a-5263-407d-93cf-97d9e0e0f456/download",
+      "result": "HTTP 429; not used as visual evidence"
+    },
+    {
+      "candidate": "SHERLOCK PMC PDF",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5526198/pdf/nihms873520.pdf",
+      "result": "challenge HTML rather than PDF; not used as visual evidence; original PDF subsequently obtained from coauthor laboratory official publication link"
+    }
+  ]
+}

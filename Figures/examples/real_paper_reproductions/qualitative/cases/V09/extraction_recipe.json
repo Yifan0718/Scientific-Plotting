@@ -1,0 +1,507 @@
+{
+  "source": {
+    "title": "VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models",
+    "authors": [
+      "Ajay Jain",
+      "Amber Xie",
+      "Pieter Abbeel"
+    ],
+    "year": 2023,
+    "venue": "CVPR 2023",
+    "url": "https://arxiv.org/pdf/2211.11319v1",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "297122a09d0d365f3a6abe6495467875261b42daa0203ac5661522ac0c07c39a",
+    "figure_bbox_pdf_pt": [
+      49,
+      153,
+      547,
+      397
+    ],
+    "examined_version": "arXiv:2211.11319v1, 21 November 2022, 13 PDF pages; formal venue CVPR 2023."
+  },
+  "assets": [
+    {
+      "id": "method0_prompt0",
+      "file": "method0_prompt0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          807,
+          334,
+          1319,
+          846
+        ]
+      }
+    },
+    {
+      "id": "method0_prompt1",
+      "file": "method0_prompt1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1327,
+          334,
+          1839,
+          846
+        ]
+      }
+    },
+    {
+      "id": "method0_prompt2",
+      "file": "method0_prompt2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1847,
+          334,
+          2359,
+          846
+        ]
+      }
+    },
+    {
+      "id": "method0_prompt3",
+      "file": "method0_prompt3.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2367,
+          334,
+          2879,
+          846
+        ]
+      }
+    },
+    {
+      "id": "method0_prompt4",
+      "file": "method0_prompt4.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2887,
+          334,
+          3399,
+          846
+        ]
+      }
+    },
+    {
+      "id": "method0_prompt5",
+      "file": "method0_prompt5.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3407,
+          334,
+          3919,
+          846
+        ]
+      }
+    },
+    {
+      "id": "method0_prompt6",
+      "file": "method0_prompt6.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3927,
+          334,
+          4439,
+          846
+        ]
+      }
+    },
+    {
+      "id": "method0_prompt7",
+      "file": "method0_prompt7.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          4447,
+          334,
+          4959,
+          846
+        ]
+      }
+    },
+    {
+      "id": "method1_prompt0",
+      "file": "method1_prompt0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          807,
+          854,
+          1319,
+          1366
+        ]
+      }
+    },
+    {
+      "id": "method1_prompt1",
+      "file": "method1_prompt1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1327,
+          854,
+          1839,
+          1366
+        ]
+      }
+    },
+    {
+      "id": "method1_prompt2",
+      "file": "method1_prompt2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1847,
+          854,
+          2359,
+          1366
+        ]
+      }
+    },
+    {
+      "id": "method1_prompt3",
+      "file": "method1_prompt3.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2367,
+          854,
+          2879,
+          1366
+        ]
+      }
+    },
+    {
+      "id": "method1_prompt4",
+      "file": "method1_prompt4.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2887,
+          854,
+          3399,
+          1366
+        ]
+      }
+    },
+    {
+      "id": "method1_prompt5",
+      "file": "method1_prompt5.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3407,
+          854,
+          3919,
+          1366
+        ]
+      }
+    },
+    {
+      "id": "method1_prompt6",
+      "file": "method1_prompt6.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3927,
+          854,
+          4439,
+          1366
+        ]
+      }
+    },
+    {
+      "id": "method1_prompt7",
+      "file": "method1_prompt7.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          4447,
+          854,
+          4959,
+          1366
+        ]
+      }
+    },
+    {
+      "id": "method2_prompt0",
+      "file": "method2_prompt0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          807,
+          1374,
+          1319,
+          1886
+        ]
+      }
+    },
+    {
+      "id": "method2_prompt1",
+      "file": "method2_prompt1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1327,
+          1374,
+          1839,
+          1886
+        ]
+      }
+    },
+    {
+      "id": "method2_prompt2",
+      "file": "method2_prompt2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1847,
+          1374,
+          2359,
+          1886
+        ]
+      }
+    },
+    {
+      "id": "method2_prompt3",
+      "file": "method2_prompt3.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2367,
+          1374,
+          2879,
+          1886
+        ]
+      }
+    },
+    {
+      "id": "method2_prompt4",
+      "file": "method2_prompt4.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2887,
+          1374,
+          3399,
+          1886
+        ]
+      }
+    },
+    {
+      "id": "method2_prompt5",
+      "file": "method2_prompt5.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3407,
+          1374,
+          3919,
+          1886
+        ]
+      }
+    },
+    {
+      "id": "method2_prompt6",
+      "file": "method2_prompt6.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3927,
+          1374,
+          4439,
+          1886
+        ]
+      }
+    },
+    {
+      "id": "method2_prompt7",
+      "file": "method2_prompt7.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          4447,
+          1374,
+          4959,
+          1886
+        ]
+      }
+    },
+    {
+      "id": "method3_prompt0",
+      "file": "method3_prompt0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          807,
+          1894,
+          1319,
+          2406
+        ]
+      }
+    },
+    {
+      "id": "method3_prompt1",
+      "file": "method3_prompt1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1327,
+          1894,
+          1839,
+          2406
+        ]
+      }
+    },
+    {
+      "id": "method3_prompt2",
+      "file": "method3_prompt2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1847,
+          1894,
+          2359,
+          2406
+        ]
+      }
+    },
+    {
+      "id": "method3_prompt3",
+      "file": "method3_prompt3.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2367,
+          1894,
+          2879,
+          2406
+        ]
+      }
+    },
+    {
+      "id": "method3_prompt4",
+      "file": "method3_prompt4.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2887,
+          1894,
+          3399,
+          2406
+        ]
+      }
+    },
+    {
+      "id": "method3_prompt5",
+      "file": "method3_prompt5.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3407,
+          1894,
+          3919,
+          2406
+        ]
+      }
+    },
+    {
+      "id": "method3_prompt6",
+      "file": "method3_prompt6.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3927,
+          1894,
+          4439,
+          2406
+        ]
+      }
+    },
+    {
+      "id": "method3_prompt7",
+      "file": "method3_prompt7.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          4447,
+          1894,
+          4959,
+          2406
+        ]
+      }
+    },
+    {
+      "id": "japanese_prompt",
+      "file": "japanese_prompt.png",
+      "kind": "author_prompt_text",
+      "native_text": "自転車",
+      "tex_pdf": "japanese_prompt.pdf",
+      "tex_source": "japanese_prompt.tex",
+      "font_metadata": "japanese_prompt_metadata.json",
+      "selector": {
+        "type": "native_text_from_exact_author_prompt",
+        "source_text": "自転車",
+        "source_pdf_sha256": "297122a09d0d365f3a6abe6495467875261b42daa0203ac5661522ac0c07c39a",
+        "source_pdf_page_1based": 1
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true,
+  "native_text_inputs": [
+    {
+      "asset_id": "japanese_prompt",
+      "exact_original_prompt": "自転車",
+      "original_next_line_gloss": "(bicycle)",
+      "tex_source": "assets/japanese_prompt.tex",
+      "native_pdf": "assets/japanese_prompt.pdf",
+      "browser_preview": "assets/japanese_prompt.png",
+      "metadata": "assets/japanese_prompt_metadata.json",
+      "source_identity": {
+        "type": "native_text_from_exact_author_prompt",
+        "source_text": "自転車",
+        "source_pdf_sha256": "297122a09d0d365f3a6abe6495467875261b42daa0203ac5661522ac0c07c39a",
+        "source_pdf_page_1based": 1
+      },
+      "scientific_output_pixels_generated": false
+    }
+  ]
+}

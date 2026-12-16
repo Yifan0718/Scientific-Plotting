@@ -1,0 +1,391 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:B20",
+    "source_url": "https://vcai.mpi-inf.mpg.de/projects/DragGAN/",
+    "pdf_url": "https://arxiv.org/pdf/2305.10973v2",
+    "version": "arXiv:2305.10973v2, 2024-07-17; formal publication SIGGRAPH 2023, version date is not venue year",
+    "pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f",
+    "pdf_bytes": 12073894,
+    "pdf_pages": 11
+  },
+  "paper_id": "P040",
+  "title": "Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold",
+  "reviewer": "reader-c36075",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P040-R001",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P040-R004",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P040-R004",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P040-R005",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P040-R006",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P040-R006",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P040-R007",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P040-R007",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P040-R007",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P040-R010",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P040-R010",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "actual_view_event": "P040-R011",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F13",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "actual_view_event": "P040-R011",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F14",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "actual_view_event": "P040-R011",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F15",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "actual_view_event": "P040-R011",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "F16",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "actual_view_event": "P040-R011",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P040-R007",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P040-R008",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P040-R008",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P040-R008",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f"
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work (generative models, deformation, tracking)",
+    "3 Method (interactive manipulation, motion, tracking, implementation)",
+    "4 Experiments (qualitative, quantitative, ablations, masks, extrapolation, limitations, social impacts)",
+    "5 Conclusion",
+    "Acknowledgments",
+    "References",
+    "Additional figures 10–16"
+  ],
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "supplement_check": {
+    "status": "IN_MAIN_DOCUMENT",
+    "evidence_urls": [
+      "https://vcai.mpi-inf.mpg.de/projects/DragGAN/",
+      "https://arxiv.org/pdf/2305.10973v2"
+    ],
+    "finding": "All 16 numbered figures and 4 tables included in selected 11-page PDF. Separate supplementary.pdf is a commented-out inactive template link (404); not an extant missing supplement. Main accelerated demonstration video reviewed by all-time-range storyboard; other website category videos explicitly unviewed."
+  },
+  "video_review": {
+    "url": "https://vcai.mpi-inf.mpg.de/projects/DragGAN/data/DragGAN.mp4",
+    "sha256": "ebf3b49191b49a0a630e6383819a445f76b74aa3e29e6cad4ce505d40db46388",
+    "duration_seconds": 62.7,
+    "actual_review_mode": "All 63 uniformly sampled frames (1 fps) shown in seven contact sheets; not continuous playback or every-frame claim",
+    "temporal_range_seconds": [
+      0,
+      62.7
+    ],
+    "audio_stream_present": false,
+    "actually_displayed_storyboards": [
+      {
+        "relative_path": "v15_work/full_paper_library/P040/video_storyboard/sheet_01.jpg",
+        "sha256": "7146f0436d46c8d736b981a924bba5caa3dbee54ddabfff8d4b513645727acbc"
+      },
+      {
+        "relative_path": "v15_work/full_paper_library/P040/video_storyboard/sheet_02.jpg",
+        "sha256": "9f16ddb97be43fb9393b85f9c65aa78265c13ed7561521992f8ceb2669c0afe5"
+      },
+      {
+        "relative_path": "v15_work/full_paper_library/P040/video_storyboard/sheet_03.jpg",
+        "sha256": "ca3231da3f06ff02b5ee318bae263971212c6d6251e4a4463db279f370af9562"
+      },
+      {
+        "relative_path": "v15_work/full_paper_library/P040/video_storyboard/sheet_04.jpg",
+        "sha256": "6853e0fe4446251ddb543fd0068fd62c6183357f1672e82867bc761b57a21b65"
+      },
+      {
+        "relative_path": "v15_work/full_paper_library/P040/video_storyboard/sheet_05.jpg",
+        "sha256": "6ba3e5530abc1c86d66d794e4764692c8649ea5e8506e36f93b1304eb8f62595"
+      },
+      {
+        "relative_path": "v15_work/full_paper_library/P040/video_storyboard/sheet_06.jpg",
+        "sha256": "8a516b7c842a0f05e000928a7573962bd6dbdeed67f3baec1b61c14ea3913f9e"
+      },
+      {
+        "relative_path": "v15_work/full_paper_library/P040/video_storyboard/sheet_07.jpg",
+        "sha256": "29c54e740a952dcdf4215893749476ebb57efa762bee8aae90e6404b07bf36e2"
+      }
+    ],
+    "unviewed_auxiliary_web_demos": [
+      "lion",
+      "cat",
+      "dog",
+      "horse",
+      "elephant",
+      "face",
+      "human",
+      "car",
+      "microscope",
+      "landscapes",
+      "real_image"
+    ]
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "Motion supervision stops gradient on unshifted feature patch; tracking keeps initial reference feature f0.",
+    "FID and time Table1 only one-point experiment; UserControllableLT faster but less accurate.",
+    "Main demo is accelerated: visual chronology cannot substantiate runtime."
+  ],
+  "confirmed_inventory": {
+    "total_items": 20,
+    "numbered_figures": 16,
+    "numbered_tables": 4,
+    "checked_against_full_text_and_pages": true
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "832e3e0c84ed7f47a88ce43101c9bac48694a117986a007e21777af55200c91d",
+  "visual_events": [
+    {
+      "event_id": "P040-R001",
+      "source_id": "main_paper",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f",
+      "render_dpi": 130,
+      "render_sha256": "1aee2146ff6e3143e163fefa95536c13d00eafdd8a6618b9d8eeab43d1ae998d",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P040-R004",
+      "source_id": "main_paper",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f",
+      "render_dpi": 130,
+      "render_sha256": "20da5f0a5997963c347ea52036e5045d0b1f09a62a4227348bffdbf3265b2d41",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P040-R005",
+      "source_id": "main_paper",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f",
+      "render_dpi": 130,
+      "render_sha256": "95c861085951a4e450fce4cedbce9f81f1bdb193a38baee26ecc7e8a2c41c596",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P040-R006",
+      "source_id": "main_paper",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f",
+      "render_dpi": 130,
+      "render_sha256": "c8d316f05e27a6a175eca03853d4b2bcbf6f8a495ce57fa8d9eb3c8b61d74f58",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P040-R007",
+      "source_id": "main_paper",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f",
+      "render_dpi": 130,
+      "render_sha256": "cbcfd024562901f8d65208318fff64a28d40afffd16d57611870111d4b19cbdd",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P040-R008",
+      "source_id": "main_paper",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f",
+      "render_dpi": 130,
+      "render_sha256": "711a64aed1979372d4dd9b4f87a63b9cd6b42a3cab133e3fe121fe95f3441a80",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P040-R010",
+      "source_id": "main_paper",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f",
+      "render_dpi": 130,
+      "render_sha256": "9af4fce11ff52df6419a4f909669015f3b757e54a193ce80f10b9d65488c1307",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P040-R011",
+      "source_id": "main_paper",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f",
+      "render_dpi": 130,
+      "render_sha256": "750f049fcfe941a6e89fc0337228254150ad0f8529b2ceba0cb024bf1e122812",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "reproduction_count_contribution": 0,
+  "path_base": "recovered_project_root"
+}

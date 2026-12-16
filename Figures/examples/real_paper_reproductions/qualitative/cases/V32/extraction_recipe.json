@@ -1,0 +1,127 @@
+{
+  "source": {
+    "title": "Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data",
+    "authors": [
+      "Lihe Yang",
+      "Bingyi Kang",
+      "Zilong Huang",
+      "Xiaogang Xu",
+      "Jiashi Feng",
+      "Hengshuang Zhao"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint arXiv:2401.10891v1",
+    "url": "https://arxiv.org/pdf/2401.10891v1",
+    "figure": "4",
+    "page_1based": 8,
+    "pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+    "figure_bbox_pdf_pt": [
+      309,
+      71.8,
+      545.8,
+      190.2
+    ],
+    "examined_version": "2401.10891v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "assets": [
+    {
+      "id": "input_roundabout",
+      "file": "input_roundabout.png",
+      "selector": {
+        "type": "native",
+        "index": 15
+      }
+    },
+    {
+      "id": "input_graffiti",
+      "file": "input_graffiti.png",
+      "selector": {
+        "type": "native",
+        "index": 12,
+        "crop_px": [
+          0,
+          181,
+          247,
+          333
+        ]
+      }
+    },
+    {
+      "id": "depth_round_0",
+      "file": "depth_round_0.png",
+      "selector": {
+        "type": "native",
+        "index": 16
+      }
+    },
+    {
+      "id": "depth_round_1",
+      "file": "depth_round_1.png",
+      "selector": {
+        "type": "native",
+        "index": 17
+      }
+    },
+    {
+      "id": "depth_wall_0",
+      "file": "depth_wall_0.png",
+      "selector": {
+        "type": "native",
+        "index": 13,
+        "crop_px": [
+          261,
+          181,
+          508,
+          333
+        ]
+      }
+    },
+    {
+      "id": "depth_wall_1",
+      "file": "depth_wall_1.png",
+      "selector": {
+        "type": "native",
+        "index": 14,
+        "crop_px": [
+          261,
+          0,
+          508,
+          152
+        ]
+      }
+    },
+    {
+      "id": "generated_0",
+      "file": "generated_0.png",
+      "selector": {
+        "type": "native",
+        "index": 19
+      }
+    },
+    {
+      "id": "generated_1",
+      "file": "generated_1.png",
+      "selector": {
+        "type": "native",
+        "index": 18
+      }
+    },
+    {
+      "id": "generated_2",
+      "file": "generated_2.png",
+      "selector": {
+        "type": "native",
+        "index": 20
+      }
+    },
+    {
+      "id": "generated_3",
+      "file": "generated_3.png",
+      "selector": {
+        "type": "native",
+        "index": 21
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

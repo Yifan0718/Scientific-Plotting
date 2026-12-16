@@ -1,0 +1,312 @@
+{
+  "id": "V16",
+  "title": "Stroke budget and scene detail",
+  "style": "stroke_budget_progression_strip",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders",
+    "authors": [
+      "Kevin Frans",
+      "L. B. Soros",
+      "Olaf Witkowski"
+    ],
+    "year": 2022,
+    "venue": "NeurIPS 2022",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf",
+    "figure": "7",
+    "page_1based": 7,
+    "pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+    "figure_bbox_pdf_pt": [
+      108,
+      219,
+      504,
+      293
+    ],
+    "examined_version": "Official NeurIPS 2022 conference PDF, 12 pages; arXiv began in 2021, while the cited publication year is 2022."
+  },
+  "scientific_brief": {
+    "question": "Which visual details emerge when a text-to-drawing system receives more strokes?",
+    "method_mechanism": "CLIPDraw optimizes a user-specified number of colored Bézier strokes.",
+    "source_result_interpretation": "All six Eiffel Tower outputs are retained at 16, 32, 64, 128, 256 and 512 strokes. More strokes add surroundings and tone as well as object detail.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Kevin Frans; L. B. Soros; Olaf Witkowski. CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders. NeurIPS 2022, 2022. Figure 7.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf"
+  },
+  "size_mm": [
+    180,
+    35
+  ],
+  "assets": [
+    {
+      "id": "tower_0",
+      "file": "tower_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          8,
+          8,
+          354,
+          355
+        ]
+      },
+      "meaning": "Eiffel Tower, 16 strokes",
+      "size_hint": [
+        346,
+        347
+      ],
+      "pixel_dimensions": [
+        346,
+        347
+      ],
+      "pixel_sha256": "4f5e51d168be7fe6aead9a187bc4851b45a1734ad39636f07d2abf7ff4b1bd94",
+      "png_sha256": "ad1477f8cc4802173cc6584d62ad0892c1642b99b37ba73c633319b86214c481"
+    },
+    {
+      "id": "tower_1",
+      "file": "tower_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          374,
+          8,
+          721,
+          355
+        ]
+      },
+      "meaning": "Eiffel Tower, 32 strokes",
+      "size_hint": [
+        347,
+        347
+      ],
+      "pixel_dimensions": [
+        347,
+        347
+      ],
+      "pixel_sha256": "c10f9337d81aa69e8101887a8e466150a75b1c4fe113f0e4920c379c476950ab",
+      "png_sha256": "945d6fb46ea6f1a1c3d4e046ea6865a34f5faffb40de9c0091328dd2e7027a31"
+    },
+    {
+      "id": "tower_2",
+      "file": "tower_2.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          740,
+          8,
+          1087,
+          355
+        ]
+      },
+      "meaning": "Eiffel Tower, 64 strokes",
+      "size_hint": [
+        347,
+        347
+      ],
+      "pixel_dimensions": [
+        347,
+        347
+      ],
+      "pixel_sha256": "c990656c5e093da8e6e8f3c3781ca79673507f570f94a9a8b6979499d0369922",
+      "png_sha256": "ca379c17feaf9637f2d699dc2cd38bd134abd0a31f96fabe315b110d335752b0"
+    },
+    {
+      "id": "tower_3",
+      "file": "tower_3.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          1106,
+          8,
+          1454,
+          355
+        ]
+      },
+      "meaning": "Eiffel Tower, 128 strokes",
+      "size_hint": [
+        348,
+        347
+      ],
+      "pixel_dimensions": [
+        348,
+        347
+      ],
+      "pixel_sha256": "dc103517c3145b8b419276dccb4236729b33d4520786b8b28633d92bf82168ac",
+      "png_sha256": "4b885c53b419a2c0687847d337f3c4ce24ce4c9e755ad23059ff384bb9550c15"
+    },
+    {
+      "id": "tower_4",
+      "file": "tower_4.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          1470,
+          8,
+          1822,
+          361
+        ]
+      },
+      "meaning": "Eiffel Tower, 256 strokes",
+      "size_hint": [
+        352,
+        353
+      ],
+      "pixel_dimensions": [
+        352,
+        353
+      ],
+      "pixel_sha256": "c7d757ead680cecec68febd9f6b0303c8e93e35d30e18e9309e239ea8c542301",
+      "png_sha256": "8a7df504c291caf4417dce6eeb6c3735bfea40e50000e700092753f8ba857ef1"
+    },
+    {
+      "id": "tower_5",
+      "file": "tower_5.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          1840,
+          8,
+          2187,
+          355
+        ]
+      },
+      "meaning": "Eiffel Tower, 512 strokes",
+      "size_hint": [
+        347,
+        347
+      ],
+      "pixel_dimensions": [
+        347,
+        347
+      ],
+      "pixel_sha256": "77382e9925ec7a7dd9b1a8fd588061f015938f94509c7d47580ba25ac9a67338",
+      "png_sha256": "2684eb5826832e2f3df96def840aed14da4052edef8b1915dcc02e52cad6b173"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "tower_0",
+      "x": 2.0,
+      "y": 1,
+      "w": 27,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 15.5,
+      "y": 29,
+      "s": "16 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "tower_1",
+      "x": 31.7,
+      "y": 1,
+      "w": 27,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 45.2,
+      "y": 29,
+      "s": "32 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "tower_2",
+      "x": 61.4,
+      "y": 1,
+      "w": 27,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 74.9,
+      "y": 29,
+      "s": "64 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "tower_3",
+      "x": 91.1,
+      "y": 1,
+      "w": 27,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 104.6,
+      "y": 29,
+      "s": "128 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "tower_4",
+      "x": 120.83824362606232,
+      "y": 1,
+      "w": 26.923512747875353,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 134.3,
+      "y": 29,
+      "s": "256 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "tower_5",
+      "x": 150.5,
+      "y": 1,
+      "w": 27,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 164.0,
+      "y": 29,
+      "s": "512 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "new29",
+  "reconstruction_notes": [
+    "Place the six unmodified outputs on one shared progression axis.",
+    "Move numeric budgets into independent TeX labels and avoid interpreting stroke count as an accuracy metric."
+  ]
+}

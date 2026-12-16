@@ -1,0 +1,230 @@
+{
+  "size_mm": [
+    180,
+    169
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 1.2,
+      "y": 1,
+      "text": "\"a teapot\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "palette_0_0",
+      "file": "assets/palette_0_0.png",
+      "x": 1.2,
+      "y": 6,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_0_1",
+      "file": "assets/palette_0_1.png",
+      "x": 37.0,
+      "y": 6,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_0_2",
+      "file": "assets/palette_0_2.png",
+      "x": 72.8,
+      "y": 6,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_0_3",
+      "file": "assets/palette_0_3.png",
+      "x": 108.6,
+      "y": 6,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_0_4",
+      "file": "assets/palette_0_4.png",
+      "x": 144.39999999999998,
+      "y": 6,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "text",
+      "x": 1.2,
+      "y": 43,
+      "text": "\"a knight holding a long sword\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "palette_1_0",
+      "file": "assets/palette_1_0.png",
+      "x": 1.2,
+      "y": 48,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_1_1",
+      "file": "assets/palette_1_1.png",
+      "x": 37.0,
+      "y": 48,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_1_2",
+      "file": "assets/palette_1_2.png",
+      "x": 72.8,
+      "y": 48,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_1_3",
+      "file": "assets/palette_1_3.png",
+      "x": 108.6,
+      "y": 48,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_1_4",
+      "file": "assets/palette_1_4.png",
+      "x": 144.39999999999998,
+      "y": 48,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "text",
+      "x": 1.2,
+      "y": 85,
+      "text": "\"a peacock\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "palette_2_0",
+      "file": "assets/palette_2_0.png",
+      "x": 1.2,
+      "y": 90,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_2_1",
+      "file": "assets/palette_2_1.png",
+      "x": 37.0,
+      "y": 90,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_2_2",
+      "file": "assets/palette_2_2.png",
+      "x": 72.8,
+      "y": 90,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_2_3",
+      "file": "assets/palette_2_3.png",
+      "x": 108.6,
+      "y": 90,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_2_4",
+      "file": "assets/palette_2_4.png",
+      "x": 144.39999999999998,
+      "y": 90,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "text",
+      "x": 1.2,
+      "y": 127,
+      "text": "\"a cat as 3D rendered in Unreal Engine\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "palette_3_0",
+      "file": "assets/palette_3_0.png",
+      "x": 1.2,
+      "y": 132,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_3_1",
+      "file": "assets/palette_3_1.png",
+      "x": 37.0,
+      "y": 132,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_3_2",
+      "file": "assets/palette_3_2.png",
+      "x": 72.8,
+      "y": 132,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_3_3",
+      "file": "assets/palette_3_3.png",
+      "x": 108.6,
+      "y": 132,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_3_4",
+      "file": "assets/palette_3_4.png",
+      "x": 144.39999999999998,
+      "y": 132,
+      "w": 34.4,
+      "h": 34.4
+    }
+  ]
+}

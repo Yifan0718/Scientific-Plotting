@@ -1,0 +1,3 @@
+Large batches supply more negative examples and substantially improve SimCLR at short training schedules. With randomly resampled batches, longer training reduces or removes the performance gap between batch sizes. The comparison uses linear learning-rate scaling. With LARS, square-root scaling improves small-batch performance on short schedules (\href{https://arxiv.org/pdf/2002.05709v3}{Table B.1}, p.~13). Together, batch size and training duration determine the negative examples available for contrastive learning and the speed of convergence.
+
+\textbf{Source.} A Simple Framework for Contrastive Learning of Visual Representations (2020), Figure 9, PDF page 7. \href{https://proceedings.mlr.press/v119/chen20j.html}{Primary paper}.

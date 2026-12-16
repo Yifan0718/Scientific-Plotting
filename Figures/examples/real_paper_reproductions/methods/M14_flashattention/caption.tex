@@ -1,0 +1,1 @@
+FlashAttention brings exact-attention tiles to fast GPU SRAM. Outer iterations load $K$ and $V$ blocks; inner iterations load $Q$ blocks and update output tiles before writing them to HBM. The memory hierarchy exposes the bandwidth and capacity tradeoff. Fusing the five attention stages reduces the illustrated GPT-2 attention runtime from 16.8 to 2.2 ms, a $7.6\times$ speedup.

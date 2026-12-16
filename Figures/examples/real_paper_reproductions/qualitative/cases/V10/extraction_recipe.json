@@ -1,0 +1,169 @@
+{
+  "source": {
+    "title": "SVGDreamer: Text Guided SVG Generation with Diffusion Model",
+    "authors": [
+      "Ximing Xing",
+      "Haitao Zhou",
+      "Chuang Wang",
+      "Jing Zhang",
+      "Dong Xu",
+      "Qian Yu"
+    ],
+    "year": 2024,
+    "venue": "CVPR 2024",
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xing_SVGDreamer_Text_Guided_SVG_Generation_with_Diffusion_Model_CVPR_2024_paper.pdf",
+    "figure": "6",
+    "page_1based": 8,
+    "pdf_sha256": "bfa49d46c167980db139fbdc8701d54defdc744df67982dc93d5747d38e473c0",
+    "figure_bbox_pdf_pt": [
+      49,
+      392,
+      287,
+      490
+    ],
+    "examined_version": "Official CVPR 2024 open-access proceedings PDF; selected Figure 6 is on PDF page 8."
+  },
+  "assets": [
+    {
+      "id": "decomp_0_0",
+      "file": "decomp_0_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          85.1,
+          392.4,
+          125.4,
+          432.5
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "decomp_0_1",
+      "file": "decomp_0_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          125.35,
+          392.4,
+          165.65,
+          432.5
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "decomp_0_2",
+      "file": "decomp_0_2.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          165.6,
+          392.4,
+          205.9,
+          432.5
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "decomp_0_3",
+      "file": "decomp_0_3.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          205.85,
+          392.4,
+          246.15,
+          432.5
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "decomp_0_4",
+      "file": "decomp_0_4.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          246.1,
+          392.4,
+          286.4,
+          432.5
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "decomp_1_0",
+      "file": "decomp_1_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          85.1,
+          441.6,
+          125.4,
+          481.70000000000005
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "decomp_1_1",
+      "file": "decomp_1_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          125.35,
+          441.6,
+          165.65,
+          481.70000000000005
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "decomp_1_2",
+      "file": "decomp_1_2.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          165.6,
+          441.6,
+          205.9,
+          481.70000000000005
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "decomp_1_3",
+      "file": "decomp_1_3.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          205.85,
+          441.6,
+          246.15,
+          481.70000000000005
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "decomp_1_4",
+      "file": "decomp_1_4.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          246.1,
+          441.6,
+          286.4,
+          481.70000000000005
+        ],
+        "scale": 4
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

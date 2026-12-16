@@ -1,0 +1,3 @@
+SimCLR applies its contrastive objective after projection but evaluates the 2,048-dimensional representation before the head. The nonlinear head improves linear evaluation by $3\%$ over a linear head and by more than $10\%$ over no projection. Performance with a projection head is similar across output dimensions. Even with nonlinear projection, the pre-projection representation $h$ also outperforms $z=g(h)$ by more than $10\%$.
+
+\textbf{Source.} A Simple Framework for Contrastive Learning of Visual Representations (2020), Figure 8, PDF page 6. \href{https://proceedings.mlr.press/v119/chen20j.html}{Primary paper}.

@@ -1,0 +1,48 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,126);
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.1}{9.315}\selectfont ] at (1,5.5) {Image 1};
+\node[anchor=north west,inner sep=0pt] at (25.0,1.0) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col0_row0.png}};
+\node[anchor=north west,inner sep=0pt] at (63.5,1.0) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col1_row0.png}};
+\node[anchor=north west,inner sep=0pt] at (102.0,1.0) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col2_row0.png}};
+\node[anchor=north west,inner sep=0pt] at (140.5,1.0) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col3_row0.png}};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.1}{9.315}\selectfont ] at (1,23.3) {Image 2};
+\node[anchor=north west,inner sep=0pt] at (25.0,18.8) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col0_row1.png}};
+\node[anchor=north west,inner sep=0pt] at (63.5,18.8) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col1_row1.png}};
+\node[anchor=north west,inner sep=0pt] at (102.0,18.8) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col2_row1.png}};
+\node[anchor=north west,inner sep=0pt] at (140.5,18.8) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col3_row1.png}};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.1}{9.315}\selectfont ] at (1,41.1) {GT flow};
+\node[anchor=north west,inner sep=0pt] at (25.0,36.6) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col0_row2.png}};
+\node[anchor=north west,inner sep=0pt] at (63.5,36.6) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col1_row2.png}};
+\node[anchor=north west,inner sep=0pt] at (102.0,36.6) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col2_row2.png}};
+\node[anchor=north west,inner sep=0pt] at (140.5,36.6) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col3_row2.png}};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.1}{9.315}\selectfont ] at (1,58.900000000000006) {Flow\\no propagation};
+\node[anchor=north west,inner sep=0pt] at (25.0,54.400000000000006) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col0_row3.png}};
+\node[anchor=north west,inner sep=0pt] at (63.5,54.400000000000006) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col1_row3.png}};
+\node[anchor=north west,inner sep=0pt] at (102.0,54.400000000000006) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col2_row3.png}};
+\node[anchor=north west,inner sep=0pt] at (140.5,54.400000000000006) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col3_row3.png}};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.1}{9.315}\selectfont \bfseries ] at (1,76.7) {Flow\\with propagation};
+\node[anchor=north west,inner sep=0pt] at (25.0,72.2) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col0_row4.png}};
+\node[anchor=north west,inner sep=0pt] at (63.5,72.2) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col1_row4.png}};
+\node[anchor=north west,inner sep=0pt] at (102.0,72.2) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col2_row4.png}};
+\node[anchor=north west,inner sep=0pt] at (140.5,72.2) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col3_row4.png}};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.1}{9.315}\selectfont ] at (1,94.5) {Error\\no propagation};
+\node[anchor=north west,inner sep=0pt] at (25.0,90.0) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col0_row5.png}};
+\node[anchor=north west,inner sep=0pt] at (63.5,90.0) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col1_row5.png}};
+\node[anchor=north west,inner sep=0pt] at (102.0,90.0) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col2_row5.png}};
+\node[anchor=north west,inner sep=0pt] at (140.5,90.0) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col3_row5.png}};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.1}{9.315}\selectfont ] at (1,112.30000000000001) {Error\\with propagation};
+\node[anchor=north west,inner sep=0pt] at (25.0,107.80000000000001) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col0_row6.png}};
+\node[anchor=north west,inner sep=0pt] at (63.5,107.80000000000001) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col1_row6.png}};
+\node[anchor=north west,inner sep=0pt] at (102.0,107.80000000000001) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col2_row6.png}};
+\node[anchor=north west,inner sep=0pt] at (140.5,107.80000000000001) {\includegraphics[width=37.5mm,height=17.1mm]{assets/col3_row6.png}};
+\end{tikzpicture}
+\end{document}

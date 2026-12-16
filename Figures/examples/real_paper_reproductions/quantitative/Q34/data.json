@@ -1,0 +1,118 @@
+{
+  "case_id": "Q34",
+  "rows": [
+    {
+      "batch_size": 64,
+      "mean_error_percent": 23.480012692281324,
+      "band_lower_percent": 23.480012692281324,
+      "band_upper_percent": 23.480012692281324
+    },
+    {
+      "batch_size": 128,
+      "mean_error_percent": 23.490033849538424,
+      "band_lower_percent": 23.25002950229881,
+      "band_upper_percent": 23.730032274108265
+    },
+    {
+      "batch_size": 256,
+      "mean_error_percent": 23.60001782723602,
+      "band_lower_percent": 23.360013479996404,
+      "band_upper_percent": 23.84001625180586
+    },
+    {
+      "batch_size": 512,
+      "mean_error_percent": 23.480012692281324,
+      "band_lower_percent": 23.300010912519056,
+      "band_upper_percent": 23.660014472043592
+    },
+    {
+      "batch_size": 1024,
+      "mean_error_percent": 23.530000025171347,
+      "band_lower_percent": 23.370028714583732,
+      "band_upper_percent": 23.690024639786927
+    },
+    {
+      "batch_size": 2048,
+      "mean_error_percent": 23.490033849538424,
+      "band_lower_percent": 23.27002443545482,
+      "band_upper_percent": 23.70999588226384
+    },
+    {
+      "batch_size": 4096,
+      "mean_error_percent": 23.559986502235585,
+      "band_lower_percent": 23.319988077665744,
+      "band_upper_percent": 23.7999908494752
+    },
+    {
+      "batch_size": 8192,
+      "mean_error_percent": 23.739988281997853,
+      "band_lower_percent": 23.559986502235585,
+      "band_upper_percent": 23.91999006176012
+    },
+    {
+      "batch_size": 16384,
+      "mean_error_percent": 24.79000063816767,
+      "band_lower_percent": 24.25000122155064,
+      "band_upper_percent": 25.33000597745447
+    },
+    {
+      "batch_size": 32768,
+      "mean_error_percent": 27.5500121340697,
+      "band_lower_percent": 26.990035552305983,
+      "band_upper_percent": 28.110047942531153
+    },
+    {
+      "batch_size": 65536,
+      "mean_error_percent": 33.96008209412574,
+      "band_lower_percent": 32.360043241412015,
+      "band_upper_percent": 35.560026184123075
+    }
+  ],
+  "xscale": "log2",
+  "ylim": [
+    20,
+    40
+  ],
+  "band_definition": "plus/minus two standard deviations across five independent training runs",
+  "per_run_statistic": "median top-1 validation error over final five epochs",
+  "batch_64_band_note": "The published band degenerates at the64endpoint; no independent numeric standard deviation is printed for that point.",
+  "cross_check": {
+    "source": "Figure3, PDFpage8, all ten comparison/baseline legend summaries",
+    "batch_sizes": [
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192,
+      16384,
+      32768,
+      65536
+    ],
+    "printed_means": [
+      23.49,
+      23.6,
+      23.48,
+      23.53,
+      23.49,
+      23.56,
+      23.74,
+      24.79,
+      27.55,
+      33.96
+    ],
+    "printed_standard_deviations": [
+      0.12,
+      0.12,
+      0.09,
+      0.08,
+      0.11,
+      0.12,
+      0.09,
+      0.27,
+      0.28,
+      0.8
+    ]
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.5-full-paper-analysis-multisource-1",
+  "paper_id": "P134",
+  "title": "Adam: A Method for Stochastic Optimization",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "reader-47653c",
+  "source": {
+    "source_id": "main",
+    "source_url": "https://arxiv.org/abs/1412.6980v9",
+    "pdf_url": "https://arxiv.org/pdf/1412.6980v9",
+    "version": "ICLR2015; fixed arXiv1412.6980v9 (2017-01-30)",
+    "pdf_sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+    "pdf_pages": 15
+  },
+  "sources": [
+    {
+      "source_id": "main",
+      "source_url": "https://arxiv.org/abs/1412.6980v9",
+      "pdf_url": "https://arxiv.org/pdf/1412.6980v9",
+      "version": "ICLR2015; fixed arXiv1412.6980v9 (2017-01-30)",
+      "pdf_sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+      "pdf_pages": 15
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "text_read_coverage": [
+    {
+      "source_id": "main",
+      "pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "method": "Complete fixed-version local PDF text actually displayed and read; truncated segments reopened separately."
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Algorithm and update",
+    "3 Initialization bias correction",
+    "4 Online-convex analysis",
+    "5 Related optimizers",
+    "6.1 Logistic regression",
+    "6.2 MLP",
+    "6.3 CNN",
+    "6.4 Bias-correction ablation",
+    "7.1 AdaMax",
+    "7.2 Temporal averaging",
+    "8 Conclusion",
+    "9 Acknowledgements",
+    "References",
+    "10.1 Convergence proof, definitions, lemmas and theorem"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 4,
+    "numbered_tables": 0,
+    "numbered_algorithms": 2,
+    "unnumbered_figures": 0,
+    "unnumbered_tables": 0,
+    "total_items": 6,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Figure 1",
+      "actual_view_event": "P134-adam2015_p6"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 2",
+      "actual_view_event": "P134-adam2015_p7"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 3",
+      "actual_view_event": "P134-adam2015_p7"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 4",
+      "actual_view_event": "P134-adam2015_p8"
+    },
+    {
+      "item_id": "Algorithm1",
+      "kind": "algorithm",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "analysis_heading": "Algorithm 1",
+      "actual_view_event": "P134-adam2015_p2"
+    },
+    {
+      "item_id": "Algorithm2",
+      "kind": "algorithm",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 9,
+      "analysis_heading": "Algorithm 2",
+      "actual_view_event": "P134-adam2015_p9"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P134-adam2015_p2",
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+      "render_dpi": 126,
+      "render_sha256": "64d2f3a79c124f21d8bba6620deef2f7fafa8c662b2cf8bd585431edbb7b58ed",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete figures and algorithms",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P134-adam2015_p6",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+      "render_dpi": 126,
+      "render_sha256": "a491927ec254d84f1ac83c626a3c72e12967b18cc0f5d809fd1d70f6f8382fb6",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete figures and algorithms",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P134-adam2015_p7",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+      "render_dpi": 126,
+      "render_sha256": "74d3183f6534325d698c6798b910722c4c970e9bf8d9218d41222e3fe6bb316a",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete figures and algorithms",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P134-adam2015_p8",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+      "render_dpi": 126,
+      "render_sha256": "487f81164b59a6fc6259d3db97393a22dc4b966e7c6fec3f26ebedf55bff230b",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete figures and algorithms",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P134-adam2015_p9",
+      "source_id": "main",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+      "render_dpi": 126,
+      "render_sha256": "d59bf698383195799d357701dff6a0d0bed24e45def4b47d23242ff8f4961ebf",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete figures and algorithms",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P134-adam2015_F3",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+      "render_dpi": 252,
+      "render_sha256": "f64365835cf538aa8428ef8654f906974f49eefb14a109d556e845215e415f91",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete Figure3 two-panel crop",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P134-adam2015_F4",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+      "render_dpi": 288,
+      "render_sha256": "33529def6cce7d44337afade2dc0a37125bb52901b99067d9fbeabc2b3d317bc",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete Figure4 twelve-panel crop",
+      "complete_display_success": true
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "56812e6aaeed26fb7e549ac185fa47ad6ad5103692a35590ed7a1c843d752920",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Diederik P. Kingma",
+      "Jimmy Lei Ba"
+    ],
+    "year": 2015,
+    "venue": "ICLR2015; fixed arXiv1412.6980v9 (2017-01-30)",
+    "arxiv": "1412.6980v9",
+    "primary_metadata_url": "https://arxiv.org/abs/1412.6980v9"
+  },
+  "source_specific_notes": [
+    "All15pages including the proof appendix read.",
+    "Concrete printed Lemma10.3 counterexample and prefactor discrepancies recorded; no universal convergence guarantee used inQ32."
+  ]
+}

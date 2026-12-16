@@ -1,0 +1,119 @@
+[
+  {
+    "id": "mae",
+    "pdf_page": 1,
+    "render_dpi": 144,
+    "path": "page_renders/mae_p1_144dpi.png",
+    "sha256": "affb395043d38ed49652157438362b30348a53e354b133d079c5a4a49e39cd26",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 1
+  },
+  {
+    "id": "mae",
+    "pdf_page": 2,
+    "render_dpi": 144,
+    "path": "page_renders/mae_p2_144dpi.png",
+    "sha256": "878ee03f86aaddb628a1304a3edc936c3e21d6291a56e2cb3b8c5b3b3d4e7974",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 2
+  },
+  {
+    "id": "ijepa",
+    "pdf_page": 1,
+    "render_dpi": 144,
+    "path": "page_renders/ijepa_p1_144dpi.png",
+    "sha256": "251b44dd69242177efaa722193b7e6e0c693af42f386c03b4b5e57259ed78cde",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 3
+  },
+  {
+    "id": "ijepa",
+    "pdf_page": 2,
+    "render_dpi": 144,
+    "path": "page_renders/ijepa_p2_144dpi.png",
+    "sha256": "37f649ff6e1d74e1d485c0c459b73aaa4c776075651b77a6a544304a090c6220",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 4
+  },
+  {
+    "id": "ijepa",
+    "pdf_page": 3,
+    "render_dpi": 144,
+    "path": "page_renders/ijepa_p3_144dpi.png",
+    "sha256": "c83b7ac9aca3a951ee2a956db0790c43f579d474bc202a185dcddc82e4e3e93c",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 5
+  },
+  {
+    "id": "byol",
+    "pdf_page": 1,
+    "render_dpi": 144,
+    "path": "page_renders/byol_p1_144dpi.png",
+    "sha256": "3027538779c0fd1ac74b4b1e56c217d33901774bf0bf62d6cd4cfe58038bf4a3",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 6
+  },
+  {
+    "id": "byol",
+    "pdf_page": 4,
+    "render_dpi": 144,
+    "path": "page_renders/byol_p4_144dpi.png",
+    "sha256": "5518808648e95a375b16fab7c4e4411184bca1cb51cd173bad7f54b5c40edc01",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 7
+  },
+  {
+    "id": "ddpm",
+    "pdf_page": 1,
+    "render_dpi": 144,
+    "path": "page_renders/ddpm_p1_144dpi.png",
+    "sha256": "7c8b639f3a8bed30644416b50def3948af9515babbe049b1ddb6104218b543b7",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 8
+  },
+  {
+    "id": "ddpm",
+    "pdf_page": 2,
+    "render_dpi": 144,
+    "path": "page_renders/ddpm_p2_144dpi.png",
+    "sha256": "6da4ef8285e72bf71464d3bcc30d508e6eb43d4172b9f42c5430f0ce1104e88c",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 9
+  },
+  {
+    "id": "ddpm",
+    "pdf_page": 4,
+    "render_dpi": 144,
+    "path": "page_renders/ddpm_p4_144dpi.png",
+    "sha256": "9f1a922e887605b5e3e31af4c5c97db46cff9de75663c0c4c50499677f6e38b6",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 10
+  },
+  {
+    "id": "react",
+    "pdf_page": 2,
+    "render_dpi": 144,
+    "path": "page_renders/react_p2_144dpi.png",
+    "sha256": "09775330d772c648340036875260859e9c6f33409b10aab08fa6d58700f70d0a",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 11
+  },
+  {
+    "id": "restormer",
+    "pdf_page": 1,
+    "render_dpi": 144,
+    "path": "page_renders/restormer_p1_144dpi.png",
+    "sha256": "734940c880e862d04e9262b3f55136d25410b87b81917369a6a3b131e5725be1",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 12
+  },
+  {
+    "id": "dit",
+    "pdf_page": 1,
+    "render_dpi": 144,
+    "path": "page_renders/dit_p1_144dpi.png",
+    "sha256": "2278201cb10e8e69e88f3583c310a9d403e2b9bde6b329df0464f56c17fd6684",
+    "actual_viewed": true,
+    "inspection_order_in_this_research": 13
+  }
+]

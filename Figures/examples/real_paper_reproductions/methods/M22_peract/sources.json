@@ -1,0 +1,303 @@
+{
+  "case_id": "M22",
+  "paper_title": "Perceiver-Actor: A Multi-Task Transformer for Robotic Manipulation",
+  "year": 2022,
+  "source_url": "https://arxiv.org/abs/2209.05451v1",
+  "pdf_url": "https://arxiv.org/pdf/2209.05451v1",
+  "pdf_sha256": "23a7d26e3401a0a20f3dc6db5a2176911aca4c45db76c8b6a2197314d4c259c7",
+  "version": "v1",
+  "original_figure": 2,
+  "pdf_page_1based": 4,
+  "original_crop_pdf_bp": [
+    45,
+    42,
+    567,
+    175
+  ],
+  "source_kind": "original_figure",
+  "original_width_mm": 184.14999999999998,
+  "attribution": "Scientific reconstruction of Perceiver-Actor: A Multi-Task Transformer for Robotic Manipulation, original Fig. 2; no new experimental run is represented.",
+  "reference_render_engine": "Poppler pdftoppm 216 dpi; full crop (MuPDF reports source ColorSpace syntax warning)",
+  "source_assets": [
+    {
+      "path": "assets/voxel_input.jpeg",
+      "pdf_xref": 512,
+      "pdf_page_1based": 4,
+      "dimensions_px": [
+        345,
+        293
+      ],
+      "sha256": "46a653fa5af807490afe01b51aaf891ad795a131c41bb3fe8bc9fbaf70029ee3",
+      "extraction": "PyMuPDF Document.extract_image; embedded image bytes, no crop, no recoloring, no generative operation",
+      "placements_pdf_bp": [
+        [
+          47.53099822998047,
+          52.019065856933594,
+          170.515380859375,
+          156.4666748046875
+        ]
+      ]
+    },
+    {
+      "path": "assets/voxel_output.jpeg",
+      "pdf_xref": 511,
+      "pdf_page_1based": 4,
+      "dimensions_px": [
+        281,
+        291
+      ],
+      "sha256": "7c4c707ac8970a61c163d4a3aa389b5bbde11097ed9f0135aeaf9cf641447417",
+      "extraction": "PyMuPDF Document.extract_image; embedded image bytes, no crop, no recoloring, no generative operation",
+      "placements_pdf_bp": [
+        [
+          396.40338134765625,
+          56.307518005371094,
+          493.9066467285156,
+          157.28065490722656
+        ]
+      ]
+    },
+    {
+      "path": "assets/rotation_bins.jpeg",
+      "pdf_xref": 507,
+      "pdf_page_1based": 4,
+      "dimensions_px": [
+        101,
+        96
+      ],
+      "sha256": "fe169f798f9619672a138442bdaa4c258479adbdae92aa42d59bbe17bbc64848",
+      "extraction": "PyMuPDF Document.extract_image; embedded image bytes, no crop, no recoloring, no generative operation",
+      "placements_pdf_bp": [
+        [
+          516.9688110351562,
+          99.5836181640625,
+          538.168701171875,
+          119.7716064453125
+        ],
+        [
+          517.4207153320312,
+          100.00201416015625,
+          538.62060546875,
+          120.19000244140625
+        ]
+      ]
+    },
+    {
+      "path": "assets/patch_1.jpeg",
+      "pdf_xref": 508,
+      "pdf_page_1based": 4,
+      "dimensions_px": [
+        61,
+        70
+      ],
+      "sha256": "f8327c4ef442e7b311985484a573d1a679559ddae9d62820c431ca5b525f15a4",
+      "extraction": "PyMuPDF Document.extract_image; embedded image bytes, no crop, no recoloring, no generative operation",
+      "placements_pdf_bp": [
+        [
+          309.6448059082031,
+          140.0790252685547,
+          322.4507141113281,
+          154.7019805908203
+        ],
+        [
+          309.6448059082031,
+          48.07695770263672,
+          322.4507141113281,
+          62.699913024902344
+        ]
+      ]
+    },
+    {
+      "path": "assets/patch_2.jpeg",
+      "pdf_xref": 509,
+      "pdf_page_1based": 4,
+      "dimensions_px": [
+        61,
+        70
+      ],
+      "sha256": "6ad2d6192bc0bd5fb86a5f3b5f459be8a442efd18ff5d6e8e15b4bcdd33c2825",
+      "extraction": "PyMuPDF Document.extract_image; embedded image bytes, no crop, no recoloring, no generative operation",
+      "placements_pdf_bp": [
+        [
+          338.2585144042969,
+          140.0790252685547,
+          351.1611328125,
+          154.7019805908203
+        ],
+        [
+          338.2585144042969,
+          48.07695770263672,
+          351.1611328125,
+          62.699913024902344
+        ]
+      ]
+    },
+    {
+      "path": "assets/patch_3.jpeg",
+      "pdf_xref": 510,
+      "pdf_page_1based": 4,
+      "dimensions_px": [
+        61,
+        70
+      ],
+      "sha256": "04791e85ae9dc7aca25d6e3ca57c1dcb7fe7a0b910a0de54f5f436fc4057ed7e",
+      "extraction": "PyMuPDF Document.extract_image; embedded image bytes, no crop, no recoloring, no generative operation",
+      "placements_pdf_bp": [
+        [
+          366.07012939453125,
+          140.01446533203125,
+          378.9192810058594,
+          154.63742065429688
+        ],
+        [
+          366.07012939453125,
+          48.07695770263672,
+          378.9192810058594,
+          62.699913024902344
+        ]
+      ]
+    },
+    {
+      "path": "assets/patch_4.jpeg",
+      "pdf_xref": 513,
+      "pdf_page_1based": 4,
+      "dimensions_px": [
+        62,
+        70
+      ],
+      "sha256": "4f0a5a6fc4882f8b552c06d5aa4ae8648427f9c57f52af3ca8efc15292e1de55",
+      "extraction": "PyMuPDF Document.extract_image; embedded image bytes, no crop, no recoloring, no generative operation",
+      "placements_pdf_bp": [
+        [
+          255.85037231445312,
+          140.0790252685547,
+          268.80963134765625,
+          154.7019805908203
+        ],
+        [
+          255.85037231445312,
+          48.07695770263672,
+          268.80963134765625,
+          62.699913024902344
+        ]
+      ]
+    },
+    {
+      "path": "assets/patch_5.jpeg",
+      "pdf_xref": 514,
+      "pdf_page_1based": 4,
+      "dimensions_px": [
+        60,
+        70
+      ],
+      "sha256": "fcbd6d0976c7d9874966b6f9f6a361016dd6d31f0da159c1f93feb67f6210b4a",
+      "extraction": "PyMuPDF Document.extract_image; embedded image bytes, no crop, no recoloring, no generative operation",
+      "placements_pdf_bp": [
+        [
+          282.88916015625,
+          140.0790252685547,
+          295.5652770996094,
+          154.7019805908203
+        ],
+        [
+          282.88916015625,
+          48.07695770263672,
+          295.5652770996094,
+          62.699913024902344
+        ]
+      ]
+    },
+    {
+      "path": "assets/patch_output_1.png",
+      "pdf_page_1based": 4,
+      "crop_pdf_bp": [
+        255.85,
+        48.077,
+        268.81,
+        62.7
+      ],
+      "sha256": "25d79617a9aee53304156417969fded6b2bcef136fc8281226414acc9039f57d",
+      "extraction": "Poppler 216 dpi crop of complete original decoded patch, preserving source vector color overlays"
+    },
+    {
+      "path": "assets/patch_output_2.png",
+      "pdf_page_1based": 4,
+      "crop_pdf_bp": [
+        282.889,
+        48.077,
+        295.565,
+        62.7
+      ],
+      "sha256": "36e912e435820a841d7316b192de53c9a30d40f523b5f959aac34560e155f6da",
+      "extraction": "Poppler 216 dpi crop of complete original decoded patch, preserving source vector color overlays"
+    },
+    {
+      "path": "assets/patch_output_3.png",
+      "pdf_page_1based": 4,
+      "crop_pdf_bp": [
+        309.645,
+        48.077,
+        322.451,
+        62.7
+      ],
+      "sha256": "5d44648f175e3017f9b5972aad7ca3e5d4ddb576b8f37f8ade1200aeda6e12a2",
+      "extraction": "Poppler 216 dpi crop of complete original decoded patch, preserving source vector color overlays"
+    },
+    {
+      "path": "assets/patch_output_4.png",
+      "pdf_page_1based": 4,
+      "crop_pdf_bp": [
+        338.259,
+        48.077,
+        351.161,
+        62.7
+      ],
+      "sha256": "6f76610b9133024e09b5e973f01f6b28f36492e1115cb71a7b2fb95de0fc6c45",
+      "extraction": "Poppler 216 dpi crop of complete original decoded patch, preserving source vector color overlays"
+    },
+    {
+      "path": "assets/patch_output_5.png",
+      "pdf_page_1based": 4,
+      "crop_pdf_bp": [
+        366.07,
+        48.012,
+        378.919,
+        62.636
+      ],
+      "sha256": "fb5a10072b76198e9c7e115b57b419b170b1009c209b5b4259002c869eefa157",
+      "extraction": "Poppler 216 dpi crop of complete original decoded patch, preserving source vector color overlays"
+    },
+    {
+      "vector_annotation": "next-best-voxel circle",
+      "pdf_page_1based": 4,
+      "pdf_drawing_index": 89,
+      "rect_pdf_bp": [
+        463.0240783691406,
+        94.86732482910156,
+        474.26080322265625,
+        106.10316467285156
+      ],
+      "original_image_rect_pdf_bp": [
+        396.40338134765625,
+        56.307518005371094,
+        493.9066467285156,
+        157.28065490722656
+      ],
+      "redraw_center_mm": [
+        151.747,
+        18.188
+      ],
+      "redraw_radius_mm": 1.6135,
+      "extraction": "Original dashed circle transferred through exact image-box coordinate normalization"
+    }
+  ],
+  "authors": [
+    "Mohit Shridhar",
+    "Lucas Manuelli",
+    "Dieter Fox"
+  ],
+  "style": "scientific 3D-object architecture with original voxel assets",
+  "method_reading": "Figure 2, page 4; Sections 3.1–3.3, pages 4–5",
+  "original_reference_sha256": "7ee6447d2e151d2628fdff200a5c18d97bd4f17c847aaf92ec53a5423671408e",
+  "license_status": "Primary paper attribution and exact source identity retained; no third-party full PDF redistributed."
+}

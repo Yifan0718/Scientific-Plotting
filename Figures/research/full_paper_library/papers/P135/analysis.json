@@ -1,0 +1,642 @@
+{
+  "schema_version": "1.5-full-paper-analysis-multisource-1",
+  "paper_id": "P135",
+  "title": "Scaling Laws for Neural Language Models",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "reader-47653c",
+  "source": {
+    "source_id": "main",
+    "source_url": "https://arxiv.org/abs/2001.08361v1",
+    "pdf_url": "https://arxiv.org/pdf/2001.08361v1",
+    "version": "arXiv:2001.08361v1 (2020-01-23)",
+    "pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+    "pdf_pages": 30
+  },
+  "sources": [
+    {
+      "source_id": "main",
+      "source_url": "https://arxiv.org/abs/2001.08361v1",
+      "pdf_url": "https://arxiv.org/pdf/2001.08361v1",
+      "version": "arXiv:2001.08361v1 (2020-01-23)",
+      "pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "pdf_pages": 30
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "text_read_coverage": [
+    {
+      "source_id": "main",
+      "pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "method": "Complete fixed-version local PDF text actually displayed and read; truncated segments reopened separately."
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction and summary laws",
+    "2 Background, compute accounting, training and datasets",
+    "3 Model-shape, size, LSTM and generalization results",
+    "4 Infinite-data limit and overfitting",
+    "5 Batch adjustment, learning curves and early stopping",
+    "6 Optimal compute allocation, predictions and contradictions",
+    "7 Related work",
+    "8 Discussion",
+    "Acknowledgements",
+    "Appendix A summary tables",
+    "Appendix B compute-efficient frontier derivations",
+    "Appendix C limitations",
+    "Appendix D.1–D.8 supplemental experiments",
+    "References"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 24,
+    "numbered_tables": 6,
+    "numbered_algorithms": 0,
+    "unnumbered_figures": 0,
+    "unnumbered_tables": 0,
+    "total_items": 30,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "analysis_heading": "Figure 1",
+      "actual_view_event": "P135-scaling2020_p3"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Figure 2",
+      "actual_view_event": "P135-scaling2020_p4"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Figure 3",
+      "actual_view_event": "P135-scaling2020_p4"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "analysis_heading": "Figure 4",
+      "actual_view_event": "P135-scaling2020_p5"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Table 1",
+      "actual_view_event": "P135-scaling2020_p7"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 5",
+      "actual_view_event": "P135-scaling2020_p8"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 6",
+      "actual_view_event": "P135-scaling2020_p8"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 9,
+      "analysis_heading": "Figure 7",
+      "actual_view_event": "P135-scaling2020_p9"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 10,
+      "analysis_heading": "Figure 8",
+      "actual_view_event": "P135-scaling2020_p10"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 11,
+      "analysis_heading": "Figure 9",
+      "actual_view_event": "P135-scaling2020_p11"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 11,
+      "analysis_heading": "Table 2",
+      "actual_view_event": "P135-scaling2020_p11"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 12,
+      "analysis_heading": "Figure 10",
+      "actual_view_event": "P135-scaling2020_p12"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 14,
+      "analysis_heading": "Figure 11",
+      "actual_view_event": "P135-scaling2020_p14"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 14,
+      "analysis_heading": "Table 3",
+      "actual_view_event": "P135-scaling2020_p14"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 15,
+      "analysis_heading": "Figure 12",
+      "actual_view_event": "P135-scaling2020_p15"
+    },
+    {
+      "item_id": "F13",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 15,
+      "analysis_heading": "Figure 13",
+      "actual_view_event": "P135-scaling2020_p15"
+    },
+    {
+      "item_id": "F14",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 16,
+      "analysis_heading": "Figure 14",
+      "actual_view_event": "P135-scaling2020_p16"
+    },
+    {
+      "item_id": "F15",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 17,
+      "analysis_heading": "Figure 15",
+      "actual_view_event": "P135-scaling2020_p17"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 20,
+      "analysis_heading": "Table 4",
+      "actual_view_event": "P135-scaling2020_p20"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 20,
+      "analysis_heading": "Table 5",
+      "actual_view_event": "P135-scaling2020_p20"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 20,
+      "analysis_heading": "Table 6",
+      "actual_view_event": "P135-scaling2020_p20"
+    },
+    {
+      "item_id": "F16",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 23,
+      "analysis_heading": "Figure 16",
+      "actual_view_event": "P135-scaling2020_p23"
+    },
+    {
+      "item_id": "F17",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 24,
+      "analysis_heading": "Figure 17",
+      "actual_view_event": "P135-scaling2020_p24"
+    },
+    {
+      "item_id": "F18",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 24,
+      "analysis_heading": "Figure 18",
+      "actual_view_event": "P135-scaling2020_p24"
+    },
+    {
+      "item_id": "F19",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 24,
+      "analysis_heading": "Figure 19",
+      "actual_view_event": "P135-scaling2020_p24"
+    },
+    {
+      "item_id": "F20",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 25,
+      "analysis_heading": "Figure 20",
+      "actual_view_event": "P135-scaling2020_p25"
+    },
+    {
+      "item_id": "F21",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 25,
+      "analysis_heading": "Figure 21",
+      "actual_view_event": "P135-scaling2020_p25"
+    },
+    {
+      "item_id": "F22",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 26,
+      "analysis_heading": "Figure 22",
+      "actual_view_event": "P135-scaling2020_p26"
+    },
+    {
+      "item_id": "F23",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 26,
+      "analysis_heading": "Figure 23",
+      "actual_view_event": "P135-scaling2020_p26"
+    },
+    {
+      "item_id": "F24",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 27,
+      "analysis_heading": "Figure 24",
+      "actual_view_event": "P135-scaling2020_p27"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P135-scaling2020_p3",
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "b31855c344cd6f23698616193454b6812d5af592593bca0a631dcc107b73df7e",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p4",
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "2b4d96efc4eadbdc657300cc652f6dfe6fccd4d2a26ec7c48a6097a141b1f1be",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p5",
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "0a3af177333e1fcc06f4bf0a59e2d19aa90c83426e94b79fb14fc7615c739426",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p7",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "bf9d138d6b38b4296d0c649b29c14fc6211ad8517e67154f0764bc3ba14e8f54",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p8",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "465f60cf3af60e7691da0da16ed49f18a2214f2804d3da99788b14cac5889c7c",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p9",
+      "source_id": "main",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "1b90bf195e752932ae822dd7ef61ae74ce09d15e6c04ef7d2edf6c0b461691e0",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p10",
+      "source_id": "main",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "65f81c253883c74f305dea37a87bbbc8b83ee799f7eb1007b2d1c83123d42347",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p11",
+      "source_id": "main",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "71f54b146c81c84b04c2fc5375a59559562af30cc6dd81e9a1fc5b1596340c0b",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p12",
+      "source_id": "main",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "9d90438b20b04614c376fd683ea13a90b406ffdad04ed839ac3965ea8ca4c441",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p14",
+      "source_id": "main",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "b6ebd4916bb7da71763f754a57727f65b6b21d0b8f2640b094c92c60b81e0be6",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p15",
+      "source_id": "main",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "2582466621aee663af8dbc4a20d73cf0f711c69983baa8df1593b80776c254ac",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p16",
+      "source_id": "main",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "cf18959d9656a149b7fa8264a5a6f203fe9abc296778717de92e8016b4a7f6a0",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p17",
+      "source_id": "main",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "3cf12e006a81fe71caec8030eac4d81763a26c0ab53cbf92271e06427ae72e7e",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p20",
+      "source_id": "main",
+      "pdf_page_1based": 20,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "f37652e7e59a8f2acbcb335040354629efda65a2a80909aee1a1fd727fa4169d",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p23",
+      "source_id": "main",
+      "pdf_page_1based": 23,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "7f97b603cfceffdfdc3c9e94d5be6097bca3d7c492b3eb9af0b4868149ed0668",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p24",
+      "source_id": "main",
+      "pdf_page_1based": 24,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "0f90ae272d37f9925173d1c4371cf2d2e70925ae008303f85f5f5bafe249d50d",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p25",
+      "source_id": "main",
+      "pdf_page_1based": 25,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "cec0d361ec1bd3b98f0a734c983249ab2e17be0e0427c53f94e26d77b9225405",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p26",
+      "source_id": "main",
+      "pdf_page_1based": 26,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "2627072c0bc0c19ceabdf5d46d01bd28e7e27fbf1e1326fc85c28371ceafb08f",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_p27",
+      "source_id": "main",
+      "pdf_page_1based": 27,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 126,
+      "render_sha256": "f90e376b42ea13907fc88f3f22a8747741ce7c6bd4071e1512958bbd550444f5",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; all numbered figures and tables shown completely",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P135-scaling2020_F13",
+      "source_id": "main",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "render_dpi": 288,
+      "render_sha256": "49c9f68fcd821883f408fb789f4a70dbd452f54a8368db8d36b831316c01edb8",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete Figure 13 enlarged crop",
+      "complete_display_success": true
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "ae5068129782a15b33358cf9f78eacfea5293e3002804be07ca0760896ab711e",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Jared Kaplan",
+      "Sam McCandlish",
+      "Tom Henighan",
+      "Tom B. Brown",
+      "Benjamin Chess",
+      "Rewon Child",
+      "Scott Gray",
+      "Alec Radford",
+      "Jeffrey Wu",
+      "Dario Amodei"
+    ],
+    "year": 2020,
+    "venue": "arXiv:2001.08361v1 (2020-01-23)",
+    "arxiv": "2001.08361v1",
+    "doi": "10.48550/arXiv.2001.08361",
+    "primary_metadata_url": "https://arxiv.org/abs/2001.08361v1"
+  },
+  "source_specific_notes": [
+    "All 30 actual PDF pages read, not only the 19-page main-text metadata.",
+    "All 24 figures and 6 tables displayed completely; failed/truncated earlier display attempts excluded.",
+    "Q33 uses complete Figure 13 and its own printed fit normalizations; mismatches with Table 5 are documented."
+  ]
+}

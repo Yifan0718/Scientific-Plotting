@@ -1,0 +1,225 @@
+{
+  "source": {
+    "title": "XMem: Long-Term Video Object Segmentation with an Atkinson-Shiffrin Memory Model",
+    "authors": [
+      "Ho Kei Cheng",
+      "Alexander G. Schwing"
+    ],
+    "year": 2022,
+    "venue": "ECCV 2022",
+    "url": "https://arxiv.org/pdf/2207.07115v2",
+    "figure": "S5",
+    "page_1based": 22,
+    "pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+    "figure_bbox_pdf_pt": [
+      138,
+      344,
+      470,
+      536
+    ],
+    "examined_version": "arXiv:2207.07115v2, 2022-07-18; accepted ECCV 2022 per author/arXiv record"
+  },
+  "assets": [
+    {
+      "id": "vos_0_0",
+      "file": "vos_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 25
+      }
+    },
+    {
+      "id": "vos_0_1",
+      "file": "vos_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 26
+      }
+    },
+    {
+      "id": "vos_0_2",
+      "file": "vos_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 27
+      }
+    },
+    {
+      "id": "vos_0_3",
+      "file": "vos_0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 28
+      }
+    },
+    {
+      "id": "vos_0_4",
+      "file": "vos_0_4.png",
+      "selector": {
+        "type": "native",
+        "index": 29
+      }
+    },
+    {
+      "id": "vos_1_0",
+      "file": "vos_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 30
+      }
+    },
+    {
+      "id": "vos_1_1",
+      "file": "vos_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 31
+      }
+    },
+    {
+      "id": "vos_1_2",
+      "file": "vos_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 32
+      }
+    },
+    {
+      "id": "vos_1_3",
+      "file": "vos_1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 33
+      }
+    },
+    {
+      "id": "vos_1_4",
+      "file": "vos_1_4.png",
+      "selector": {
+        "type": "native",
+        "index": 34
+      }
+    },
+    {
+      "id": "vos_2_0",
+      "file": "vos_2_0.png",
+      "selector": {
+        "type": "native",
+        "index": 35
+      }
+    },
+    {
+      "id": "vos_2_1",
+      "file": "vos_2_1.png",
+      "selector": {
+        "type": "native",
+        "index": 36
+      }
+    },
+    {
+      "id": "vos_2_2",
+      "file": "vos_2_2.png",
+      "selector": {
+        "type": "native",
+        "index": 37
+      }
+    },
+    {
+      "id": "vos_2_3",
+      "file": "vos_2_3.png",
+      "selector": {
+        "type": "native",
+        "index": 38
+      }
+    },
+    {
+      "id": "vos_2_4",
+      "file": "vos_2_4.png",
+      "selector": {
+        "type": "native",
+        "index": 39
+      }
+    },
+    {
+      "id": "vos_3_0",
+      "file": "vos_3_0.png",
+      "selector": {
+        "type": "native",
+        "index": 40
+      }
+    },
+    {
+      "id": "vos_3_1",
+      "file": "vos_3_1.png",
+      "selector": {
+        "type": "native",
+        "index": 41
+      }
+    },
+    {
+      "id": "vos_3_2",
+      "file": "vos_3_2.png",
+      "selector": {
+        "type": "native",
+        "index": 42
+      }
+    },
+    {
+      "id": "vos_3_3",
+      "file": "vos_3_3.png",
+      "selector": {
+        "type": "native",
+        "index": 43
+      }
+    },
+    {
+      "id": "vos_3_4",
+      "file": "vos_3_4.png",
+      "selector": {
+        "type": "native",
+        "index": 44
+      }
+    },
+    {
+      "id": "vos_4_0",
+      "file": "vos_4_0.png",
+      "selector": {
+        "type": "native",
+        "index": 45
+      }
+    },
+    {
+      "id": "vos_4_1",
+      "file": "vos_4_1.png",
+      "selector": {
+        "type": "native",
+        "index": 46
+      }
+    },
+    {
+      "id": "vos_4_2",
+      "file": "vos_4_2.png",
+      "selector": {
+        "type": "native",
+        "index": 47
+      }
+    },
+    {
+      "id": "vos_4_3",
+      "file": "vos_4_3.png",
+      "selector": {
+        "type": "native",
+        "index": 48
+      }
+    },
+    {
+      "id": "vos_4_4",
+      "file": "vos_4_4.png",
+      "selector": {
+        "type": "native",
+        "index": 49
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

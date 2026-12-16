@@ -1,0 +1,46 @@
+{
+  "case_id": "Q37",
+  "paper_title": "Decoupled Weight Decay Regularization",
+  "authors": [
+    "Ilya Loshchilov",
+    "Frank Hutter"
+  ],
+  "year": 2019,
+  "venue": "ICLR 2019; arXiv 1711.05101v3, 4 January 2019",
+  "source_url": "https://arxiv.org/abs/1711.05101v3",
+  "pdf_url": "https://arxiv.org/pdf/1711.05101v3",
+  "pdf_sha256": "9d5af48931e773d6983d167e15c06ef594475b751c1f263827f5ed3c7a00d0d8",
+  "version": "ICLR 2019; arXiv 1711.05101v3, 4 January 2019; exact fixed bytes identified by SHA256",
+  "original_figure": "SuppFigure 1",
+  "pdf_page_1based": 14,
+  "original_crop_pdf_bp": [
+    207,
+    89,
+    397,
+    236
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "Cosine learning-rate cycles with warm restarts",
+  "chart_type": "Complete four-cycle analytic learning-rate schedule",
+  "method_context": [
+    "Appendix B.2 Equation15 defines the cosine multiplier.",
+    "Appendix C and SuppFigure1 set T0=100 and Tmult=2.",
+    "The model parameters persist across restarts.",
+    "The multiplier eta is distinct from the base learning rate alpha."
+  ],
+  "original_full_figure_included": true,
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "All recovered scientific values and original graphical elements"
+    },
+    {
+      "path": "extraction.json",
+      "role": "Exact source vector commands, axis calibration and printed text evidence"
+    }
+  ],
+  "attribution": "Reconstruction of complete SuppFigure 1 in Decoupled Weight Decay Regularization. Scientific data and comparison belong to the original study; plotting source and TeX layout are newly authored.",
+  "full_read_library_record": "P139; see full paper and all figure/table analysis"
+}

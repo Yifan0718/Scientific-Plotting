@@ -1,0 +1,55 @@
+{
+  "case_id": "Q33",
+  "paper_title": "Scaling Laws for Neural Language Models",
+  "authors": [
+    "Jared Kaplan",
+    "Sam McCandlish",
+    "Tom Henighan",
+    "Tom B. Brown",
+    "Benjamin Chess",
+    "Rewon Child",
+    "Scott Gray",
+    "Alec Radford",
+    "Jeffrey Wu",
+    "Dario Amodei"
+  ],
+  "year": 2020,
+  "venue": "arXiv:2001.08361v1 (2020-01-23)",
+  "source_url": "https://arxiv.org/abs/2001.08361v1",
+  "pdf_url": "https://arxiv.org/pdf/2001.08361v1",
+  "pdf_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+  "version": "arXiv:2001.08361v1 (2020-01-23); exact fixed bytes identified by SHA256",
+  "original_figure": "Figure 13",
+  "pdf_page_1based": 15,
+  "original_crop_pdf_bp": [
+    198,
+    280,
+    416,
+    420
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "Language-model compute scaling before and after batch adjustment",
+  "chart_type": "Complete single-panel log-log frontier and fitted-law comparison",
+  "original_full_figure_included": true,
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "All recovered scientific values and original graphical elements"
+    },
+    {
+      "path": "extraction.json",
+      "role": "Exact source vector commands, axis calibration and printed text evidence"
+    }
+  ],
+  "attribution": "Reconstruction of complete Figure 13 in Scaling Laws for Neural Language Models. Scientific data and comparison belong to the original study; plotting source and TeX layout are newly authored.",
+  "full_read_library_record": "P135; see full paper and all figure/table analysis",
+  "method_context": [
+    "Sections 2.1\u20132.3 define non-embedding compute, tokenization and training.",
+    "Section 5.1 defines critical batch and the C_min adjustment.",
+    "Section 6.1 and Figure 13 compare raw fixed-batch and adjusted frontiers.",
+    "Appendix D.7 excludes one-layer models from the fitted trend.",
+    "Table 5 has different normalizations than the Figure 13 legend; the selected figure is preserved."
+  ]
+}

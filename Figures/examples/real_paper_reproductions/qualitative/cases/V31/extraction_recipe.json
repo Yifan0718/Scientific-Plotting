@@ -1,0 +1,233 @@
+{
+  "source": {
+    "title": "VGGT: Visual Geometry Grounded Transformer",
+    "authors": [
+      "Jianyuan Wang",
+      "Minghao Chen",
+      "Nikita Karaev",
+      "Andrea Vedaldi",
+      "Christian Rupprecht",
+      "David Novotny"
+    ],
+    "year": 2025,
+    "venue": "arXiv preprint arXiv:2503.11651v1",
+    "url": "https://arxiv.org/pdf/2503.11651v1",
+    "figure": "3",
+    "page_1based": 4,
+    "pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+    "figure_bbox_pdf_pt": [
+      58.5,
+      72,
+      553.5,
+      324.4
+    ],
+    "examined_version": "2503.11651v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "assets": [
+    {
+      "id": "cloud_0_0",
+      "file": "cloud_0_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          162.03,
+          84.44,
+          353.82,
+          158.69
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            326,
+            84.0,
+            354,
+            98.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cloud_0_1",
+      "file": "cloud_0_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          359.99,
+          84.44,
+          551.78,
+          158.69
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            526,
+            84.0,
+            552,
+            98.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cloud_1_0",
+      "file": "cloud_1_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          162.03,
+          165.55,
+          353.82,
+          240.14
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            326,
+            165.0,
+            354,
+            179.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cloud_1_1",
+      "file": "cloud_1_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          359.99,
+          165.55,
+          551.78,
+          240.14
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            526,
+            165.0,
+            552,
+            179.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cloud_2_0",
+      "file": "cloud_2_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          162.03,
+          247.0,
+          353.82,
+          321.25
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            326,
+            247.3,
+            354,
+            261.3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cloud_2_1",
+      "file": "cloud_2_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          359.65,
+          247.0,
+          551.43,
+          321.59
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            526,
+            247.3,
+            552,
+            261.3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "input_painting",
+      "file": "input_painting.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "input_pair_0",
+      "file": "input_pair_0.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      }
+    },
+    {
+      "id": "input_pair_1",
+      "file": "input_pair_1.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      }
+    },
+    {
+      "id": "input_32_0_0",
+      "file": "input_32_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      }
+    },
+    {
+      "id": "input_32_0_1",
+      "file": "input_32_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      }
+    },
+    {
+      "id": "input_32_0_2",
+      "file": "input_32_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 12
+      }
+    },
+    {
+      "id": "input_32_1_0",
+      "file": "input_32_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      }
+    },
+    {
+      "id": "input_32_1_1",
+      "file": "input_32_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 14
+      }
+    },
+    {
+      "id": "input_32_1_2",
+      "file": "input_32_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 15
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

@@ -1,0 +1,685 @@
+{
+  "source_pdf_sha256": "d9fe5ce2a636158013afe76442a514f3caa4028af720e8b264977f7b9a34c76d",
+  "source_page_1based": 1,
+  "generated_utc": "2026-12-08T18:32:30.542166+00:00",
+  "assets": [
+    {
+      "asset_id": "photo_0",
+      "file": "assets/photo_0.png",
+      "meaning": "Scene input 1",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "extraction": {
+        "pdf_image_index": 2,
+        "xref": 520,
+        "source_bbox_pdf_pt": [
+          57.461524963378906,
+          220.8512420654297,
+          116.35317993164062,
+          279.7428894042969
+        ],
+        "native_dimensions": [
+          1600,
+          1600
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "c35f1da78d8edb4b9a1da1e4a68536dbe0f2e3da3f759969261c4b2747d8b6d9",
+      "asset_pixel_sha256": "c35f1da78d8edb4b9a1da1e4a68536dbe0f2e3da3f759969261c4b2747d8b6d9",
+      "asset_file_sha256": "0c3b83c22556665587db6297514f099f1135776d6d27e5736a5dc136eabdc9e9",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "sketch_0",
+      "file": "assets/sketch_0.png",
+      "meaning": "Corresponding selected scene sketch 1",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 512,
+        "source_bbox_pdf_pt": [
+          58.2998161315918,
+          287.7068786621094,
+          115.51486206054688,
+          344.99176025390625
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "ddd4cc7b296e52f74ea20bc27cef2f57d64279725261339cc2e7dee3ac640365",
+      "asset_pixel_sha256": "ddd4cc7b296e52f74ea20bc27cef2f57d64279725261339cc2e7dee3ac640365",
+      "asset_file_sha256": "740798b59f6e7a67186de0858ea962ca641223be173d1d56b6dca37494c72722",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "photo_1",
+      "file": "assets/photo_1.png",
+      "meaning": "Scene input 2",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "extraction": {
+        "pdf_image_index": 8,
+        "xref": 526,
+        "source_bbox_pdf_pt": [
+          121.17349243164062,
+          221.8292236328125,
+          178.45840454101562,
+          279.1141357421875
+        ],
+        "native_dimensions": [
+          500,
+          500
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "ede40d2edd8cfc9229fe96c1c0ede4f04626aeb195fe25e23a60863957b0c40b",
+      "asset_pixel_sha256": "ede40d2edd8cfc9229fe96c1c0ede4f04626aeb195fe25e23a60863957b0c40b",
+      "asset_file_sha256": "a566f29a3afed7a6c4d98978059b8f58c7cbf6d1a22b920a75abcf3d2d3f3bf7",
+      "dimensions": [
+        500,
+        500
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "sketch_1",
+      "file": "assets/sketch_1.png",
+      "meaning": "Corresponding selected scene sketch 2",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "extraction": {
+        "pdf_image_index": 7,
+        "xref": 525,
+        "source_bbox_pdf_pt": [
+          121.03379821777344,
+          287.6370544433594,
+          178.31866455078125,
+          344.9917907714844
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "935dacf55638abaeaa9bf0b1b92950ff43deaf79083dc707ffe870faec4d9eab",
+      "asset_pixel_sha256": "935dacf55638abaeaa9bf0b1b92950ff43deaf79083dc707ffe870faec4d9eab",
+      "asset_file_sha256": "999c6d62d9bdcf2a8d02fdf3543975ae6b021c62a35a594c4bdf1248306bc614",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "photo_2",
+      "file": "assets/photo_2.png",
+      "meaning": "Scene input 3",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "extraction": {
+        "pdf_image_index": 9,
+        "xref": 502,
+        "source_bbox_pdf_pt": [
+          183.2787322998047,
+          221.8292236328125,
+          240.5636444091797,
+          279.1141357421875
+        ],
+        "native_dimensions": [
+          500,
+          500
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "949937cd0299a4d22d35bc503776acef8816a5403726d4cb38a3b6ed9d330ee3",
+      "asset_pixel_sha256": "949937cd0299a4d22d35bc503776acef8816a5403726d4cb38a3b6ed9d330ee3",
+      "asset_file_sha256": "2b1165285e53530d1470d3b6a62ed010a48444dcf889591106b52282307fab5b",
+      "dimensions": [
+        500,
+        500
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "sketch_2",
+      "file": "assets/sketch_2.png",
+      "meaning": "Corresponding selected scene sketch 3",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "extraction": {
+        "pdf_image_index": 11,
+        "xref": 503,
+        "source_bbox_pdf_pt": [
+          183.2787322998047,
+          287.2877197265625,
+          240.5635986328125,
+          344.5726318359375
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "f47b3c475c815cf8aa1f266030772a302cd5d855b9a05695fb7695ac28ff5b99",
+      "asset_pixel_sha256": "f47b3c475c815cf8aa1f266030772a302cd5d855b9a05695fb7695ac28ff5b99",
+      "asset_file_sha256": "d85dd72cf57101d866ac8a591c62e9d9525009976d0f176041c4052b9d6e1886",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "photo_3",
+      "file": "assets/photo_3.png",
+      "meaning": "Scene input 4",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "extraction": {
+        "pdf_image_index": 5,
+        "xref": 523,
+        "source_bbox_pdf_pt": [
+          245.3140869140625,
+          221.82923889160156,
+          302.5989990234375,
+          279.0442810058594
+        ],
+        "native_dimensions": [
+          500,
+          500
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "27d51eab20333a92ffbd58f917d7cf9b03a058f17702cd3b3aa022a29d7a7490",
+      "asset_pixel_sha256": "27d51eab20333a92ffbd58f917d7cf9b03a058f17702cd3b3aa022a29d7a7490",
+      "asset_file_sha256": "e73d20f95f0e78a2adf8d0ef693c2b0bcc4794d6135c25a9a43405f6fe561fa1",
+      "dimensions": [
+        500,
+        500
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "sketch_3",
+      "file": "assets/sketch_3.png",
+      "meaning": "Corresponding selected scene sketch 4",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "extraction": {
+        "pdf_image_index": 4,
+        "xref": 522,
+        "source_bbox_pdf_pt": [
+          245.3140869140625,
+          287.2178649902344,
+          302.5989990234375,
+          344.5027770996094
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "04f6800065b194742c5fa732601d295d6412f598a0745d3edae688d239fedcaa",
+      "asset_pixel_sha256": "04f6800065b194742c5fa732601d295d6412f598a0745d3edae688d239fedcaa",
+      "asset_file_sha256": "c228b4b6b98d83bf12a6ae679ef114d75cf74b036bcb8fdcc8de0549678f8453",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "photo_4",
+      "file": "assets/photo_4.png",
+      "meaning": "Scene input 5",
+      "selector": {
+        "type": "native",
+        "index": 31
+      },
+      "extraction": {
+        "pdf_image_index": 31,
+        "xref": 517,
+        "source_bbox_pdf_pt": [
+          307.0700378417969,
+          221.8990936279297,
+          364.3549499511719,
+          279.1141357421875
+        ],
+        "native_dimensions": [
+          500,
+          500
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "98ff731a6fde4e60d83480086c9e6c3667f2b7bfb76827d3e0f5f01ade01bfff",
+      "asset_pixel_sha256": "98ff731a6fde4e60d83480086c9e6c3667f2b7bfb76827d3e0f5f01ade01bfff",
+      "asset_file_sha256": "aafa7e644f35e7235230d498f6056419e7dd447578ba2560667b21d9b73b1bd6",
+      "dimensions": [
+        500,
+        500
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "sketch_4",
+      "file": "assets/sketch_4.png",
+      "meaning": "Corresponding selected scene sketch 5",
+      "selector": {
+        "type": "native",
+        "index": 34
+      },
+      "extraction": {
+        "pdf_image_index": 34,
+        "xref": 511,
+        "source_bbox_pdf_pt": [
+          307.0700378417969,
+          287.2877197265625,
+          364.35491943359375,
+          344.5726318359375
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "fd8f8980598bf397fbd00a96101e565decd68e8e5b180ec25969178638b7175c",
+      "asset_pixel_sha256": "fd8f8980598bf397fbd00a96101e565decd68e8e5b180ec25969178638b7175c",
+      "asset_file_sha256": "a8e050a7f4ab9328c5cb0d3f60c277c09a0d747a536e88363e279494b58d5800",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "matrix_0_0",
+      "file": "assets/matrix_0_0.png",
+      "meaning": "House matrix row 1, column 1",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "extraction": {
+        "pdf_image_index": 13,
+        "xref": 505,
+        "source_bbox_pdf_pt": [
+          406.6899108886719,
+          218.89511108398438,
+          446.719482421875,
+          258.9246826171875
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "93b681add30e1e8fef131a91c0e231e9d2f0ae20a054285dad1d6806f6c17eb9",
+      "asset_pixel_sha256": "93b681add30e1e8fef131a91c0e231e9d2f0ae20a054285dad1d6806f6c17eb9",
+      "asset_file_sha256": "ed4353d2c93be3389bbca6f66dbd9c146f171584fd78d1dd1794e8806a5fa3fb",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "matrix_0_1",
+      "file": "assets/matrix_0_1.png",
+      "meaning": "House matrix row 1, column 2",
+      "selector": {
+        "type": "native",
+        "index": 19
+      },
+      "extraction": {
+        "pdf_image_index": 19,
+        "xref": 508,
+        "source_bbox_pdf_pt": [
+          450.4919128417969,
+          218.89511108398438,
+          490.521484375,
+          258.9246826171875
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "ccfb32ce6c894008a89fc78fefc3db5a2b7ede4b5d0d5ef2fd1d3b10de8d4161",
+      "asset_pixel_sha256": "ccfb32ce6c894008a89fc78fefc3db5a2b7ede4b5d0d5ef2fd1d3b10de8d4161",
+      "asset_file_sha256": "f3f8de866580a29e40ec8ac57d3011e83dcfbbed6c1112415e8b5816e1bba7a8",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "matrix_0_2",
+      "file": "assets/matrix_0_2.png",
+      "meaning": "House matrix row 1, column 3",
+      "selector": {
+        "type": "native",
+        "index": 26
+      },
+      "extraction": {
+        "pdf_image_index": 26,
+        "xref": 514,
+        "source_bbox_pdf_pt": [
+          494.0841369628906,
+          218.89511108398438,
+          534.1137084960938,
+          258.9246826171875
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "9795b3d26e84639fa2b17a9871aff330fa5fa7675a8726165f2330c69b49127d",
+      "asset_pixel_sha256": "9795b3d26e84639fa2b17a9871aff330fa5fa7675a8726165f2330c69b49127d",
+      "asset_file_sha256": "f791a96fdae2749cae0f09881abdbcfdf9e6b8ce366db1357d49873855f4542e",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "matrix_1_0",
+      "file": "assets/matrix_1_0.png",
+      "meaning": "House matrix row 2, column 1",
+      "selector": {
+        "type": "native",
+        "index": 15
+      },
+      "extraction": {
+        "pdf_image_index": 15,
+        "xref": 506,
+        "source_bbox_pdf_pt": [
+          406.6899108886719,
+          262.487548828125,
+          446.719482421875,
+          302.5171203613281
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "2e77953aea888f65191116492d4ba17a1dfb8d56cb42289edf2949aa6913162c",
+      "asset_pixel_sha256": "2e77953aea888f65191116492d4ba17a1dfb8d56cb42289edf2949aa6913162c",
+      "asset_file_sha256": "42e25ee3f0a268c0a842224dca0af96325154c61ed0ea024099ab22cbcb5e047",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "matrix_1_1",
+      "file": "assets/matrix_1_1.png",
+      "meaning": "House matrix row 2, column 2",
+      "selector": {
+        "type": "native",
+        "index": 22
+      },
+      "extraction": {
+        "pdf_image_index": 22,
+        "xref": 511,
+        "source_bbox_pdf_pt": [
+          450.4919128417969,
+          262.487548828125,
+          490.521484375,
+          302.5171203613281
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "fd8f8980598bf397fbd00a96101e565decd68e8e5b180ec25969178638b7175c",
+      "asset_pixel_sha256": "fd8f8980598bf397fbd00a96101e565decd68e8e5b180ec25969178638b7175c",
+      "asset_file_sha256": "a8e050a7f4ab9328c5cb0d3f60c277c09a0d747a536e88363e279494b58d5800",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "matrix_1_2",
+      "file": "assets/matrix_1_2.png",
+      "meaning": "House matrix row 2, column 3",
+      "selector": {
+        "type": "native",
+        "index": 28
+      },
+      "extraction": {
+        "pdf_image_index": 28,
+        "xref": 515,
+        "source_bbox_pdf_pt": [
+          494.0841369628906,
+          262.487548828125,
+          534.1137084960938,
+          302.5171203613281
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "c0079e0b6926065d5bbf4a4f25caece0e7a7660179338d40735cf9c8bb6670fc",
+      "asset_pixel_sha256": "c0079e0b6926065d5bbf4a4f25caece0e7a7660179338d40735cf9c8bb6670fc",
+      "asset_file_sha256": "817590e948f762368791b32959643d564178e6d50bae0a363776b161c3a2161a",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "matrix_2_0",
+      "file": "assets/matrix_2_0.png",
+      "meaning": "House matrix row 3, column 1",
+      "selector": {
+        "type": "native",
+        "index": 17
+      },
+      "extraction": {
+        "pdf_image_index": 17,
+        "xref": 507,
+        "source_bbox_pdf_pt": [
+          406.6899108886719,
+          306.0799560546875,
+          446.719482421875,
+          346.1095275878906
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "982194f082815a572b65da2d6dc7df66ddf01115bbbd392e72201cdc9b7a384e",
+      "asset_pixel_sha256": "982194f082815a572b65da2d6dc7df66ddf01115bbbd392e72201cdc9b7a384e",
+      "asset_file_sha256": "4ebdb302380c35dcc574114b6ca0762145a5bcdc7fd601c97c34046a2d819611",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "matrix_2_1",
+      "file": "assets/matrix_2_1.png",
+      "meaning": "House matrix row 3, column 2",
+      "selector": {
+        "type": "native",
+        "index": 24
+      },
+      "extraction": {
+        "pdf_image_index": 24,
+        "xref": 513,
+        "source_bbox_pdf_pt": [
+          450.4919128417969,
+          306.0799560546875,
+          490.521484375,
+          346.1095275878906
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "cb2f5231ed44355c2831d095d743fb15dfa0d5f23da4260abdf25973edff106b",
+      "asset_pixel_sha256": "cb2f5231ed44355c2831d095d743fb15dfa0d5f23da4260abdf25973edff106b",
+      "asset_file_sha256": "9965efcb0142972d656d0c07eb9013daadb0f3db388c23d41d0d57e67c98f85c",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "matrix_2_2",
+      "file": "assets/matrix_2_2.png",
+      "meaning": "House matrix row 3, column 3",
+      "selector": {
+        "type": "native",
+        "index": 30
+      },
+      "extraction": {
+        "pdf_image_index": 30,
+        "xref": 516,
+        "source_bbox_pdf_pt": [
+          494.0841369628906,
+          306.0799560546875,
+          534.1137084960938,
+          346.1095275878906
+        ],
+        "native_dimensions": [
+          448,
+          448
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "350a3a401a1bee9406cad7b57a177ea0a1b7e8ed16e315eb7b48a57a3a34ebfd",
+      "asset_pixel_sha256": "350a3a401a1bee9406cad7b57a177ea0a1b7e8ed16e315eb7b48a57a3a34ebfd",
+      "asset_file_sha256": "10e71e87f401273a2df9b926565597112846cd0dd73a3c47c9e57527f0a132c3",
+      "dimensions": [
+        448,
+        448
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "68e447dc5b08c9730ebc56b165c41a9e9349d90c35ff37ad155b2b80b00377b0",
+    "bbox_pdf_pt": [
+      55.0,
+      201.0,
+      539.0,
+      353.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  }
+}

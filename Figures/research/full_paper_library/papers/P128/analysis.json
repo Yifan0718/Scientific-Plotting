@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "addition:swin",
+    "source_url": "https://arxiv.org/abs/2103.14030v2",
+    "pdf_url": "https://arxiv.org/pdf/2103.14030v2",
+    "version": "2103.14030v2",
+    "pdf_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+    "pdf_bytes": 1360315,
+    "pdf_pages": 14
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 4,
+    "numbered_tables": 10,
+    "total_items": 14,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P128",
+  "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+  "reviewer": "root",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3.1 Overall Architecture",
+    "3.2 Shifted Window Self-Attention",
+    "3.3 Architecture Variants",
+    "4.1 ImageNet",
+    "4.2 COCO",
+    "4.3 ADE20K",
+    "4.4 Ablation",
+    "5 Conclusion",
+    "Acknowledgement",
+    "A1 Detailed Architectures",
+    "A2 Detailed Experimental Settings",
+    "A3 More Experiments",
+    "References"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "层级尺度本身构成首图焦点",
+      "actual_view_event": "P128-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "analysis_heading": "连续两层的窗口边界变化",
+      "actual_view_event": "P128-V002"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "总体四阶段与相邻块的分工",
+      "actual_view_event": "P128-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "循环平移、掩码与逆变换",
+      "actual_view_event": "P128-V005"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "训练数据条件分开呈现",
+      "actual_view_event": "P128-V006"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "框架、骨干与最终系统三个比较层级",
+      "actual_view_event": "P128-V007"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "分割结果中的任务方法与骨干分列",
+      "actual_view_event": "P128-V007"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "窗口移位和位置项的机制消融",
+      "actual_view_event": "P128-V008"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "单阶段延迟与全模型吞吐量",
+      "actual_view_event": "P128-V008"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "与速度表配套的准确性比较",
+      "actual_view_event": "P128-V009"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "架构规格与首图职责互补",
+      "actual_view_event": "P128-V010"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "分辨率扫描的质量–速度对照",
+      "actual_view_event": "P128-V010"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "优化器成对检查",
+      "actual_view_event": "P128-V010"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "将设计原则迁移到MLP架构",
+      "actual_view_event": "P128-V011"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Ze Liu",
+      "Yutong Lin",
+      "Yue Cao",
+      "Han Hu",
+      "Yixuan Wei",
+      "Zheng Zhang",
+      "Stephen Lin",
+      "Baining Guo"
+    ],
+    "venue": "ICCV 2021",
+    "year": 2021
+  },
+  "bibliographic_crosscheck": {
+    "author_repository": "https://github.com/microsoft/Swin-Transformer",
+    "verified": "Official repository identifies the same title and ICCV 2021 work."
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "b4084cdd2e31111e37e106ef6d831600c7f51f2b73b88d8cd6954bd38429ecec",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P128-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+      "render_dpi": 135,
+      "render_sha256": "99ce1865b901d9a25055774ea5af010fa9f486246d577b4795222947f62fc295",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P128-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+      "render_dpi": 135,
+      "render_sha256": "330018afdac56f354fba707d96bb1fc14d5a273330d3ab4b40476efc2bdd009a",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P128-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+      "render_dpi": 135,
+      "render_sha256": "64cae8028f7f75c837f323c0ba280f6a6fae8cfe35a96529f35643adcb8fd581",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P128-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+      "render_dpi": 135,
+      "render_sha256": "0e45bbeaa78ed31a21f3f56c1864165e2eb50c4aa9294a10bc1b56b6a6d55e10",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P128-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+      "render_dpi": 135,
+      "render_sha256": "f67836fadd00b5a892264b85cea7b05970e3c71765601e489c540fb29e05e6a5",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P128-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+      "render_dpi": 135,
+      "render_sha256": "947daa12644d0132c1173e8d87c29190cb0f7260b15f7206a61683c61844994c",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P128-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+      "render_dpi": 135,
+      "render_sha256": "dcfb751ca11a6dec081d48338700b8e1ab7fb17f4316cca2bf235ab3d9cf79f6",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P128-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+      "render_dpi": 135,
+      "render_sha256": "0c1213165c68fc75b25cf0a15deb1088d9071f03e1b1354fe6b6e21c09f5d5f6",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P128-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+      "render_dpi": 135,
+      "render_sha256": "08f5be71a0b0bf7a1605dd0ed385cbb376d559ce27aaa26e54e3c3c91b10a10c",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P128-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+      "render_dpi": 135,
+      "render_sha256": "72ee831f3b6b73b61b82e4adca649d5c00a68216f66d772abab6bb69cd12a02f",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

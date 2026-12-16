@@ -1,0 +1,28 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,60);
+\node[anchor=north west,inner sep=0pt] at (1.0,6.0) {\includegraphics[width=35mm,height=26.25mm]{assets/estimate_0_0.png}};
+\node[anchor=north west,inner sep=0pt] at (36.8,6.0) {\includegraphics[width=35mm,height=26.25mm]{assets/estimate_0_1.png}};
+\node[anchor=north west,inner sep=0pt] at (72.6,6.0) {\includegraphics[width=35mm,height=26.25mm]{assets/estimate_0_2.png}};
+\node[anchor=north west,inner sep=0pt] at (108.39999999999999,6.0) {\includegraphics[width=35mm,height=26.25mm]{assets/estimate_0_3.png}};
+\node[anchor=north west,inner sep=0pt] at (144.2,6.0) {\includegraphics[width=35mm,height=26.25mm]{assets/estimate_0_4.png}};
+\node[anchor=north west,inner sep=0pt] at (1.0,32.6) {\includegraphics[width=35mm,height=26.25mm]{assets/estimate_1_0.png}};
+\node[anchor=north west,inner sep=0pt] at (36.8,32.6) {\includegraphics[width=35mm,height=26.25mm]{assets/estimate_1_1.png}};
+\node[anchor=north west,inner sep=0pt] at (72.6,32.6) {\includegraphics[width=35mm,height=26.25mm]{assets/estimate_1_2.png}};
+\node[anchor=north west,inner sep=0pt] at (108.39999999999999,32.6) {\includegraphics[width=35mm,height=26.25mm]{assets/estimate_1_3.png}};
+\node[anchor=north west,inner sep=0pt] at (144.2,32.6) {\includegraphics[width=35mm,height=26.25mm]{assets/estimate_1_4.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.4}{9.66}\selectfont ] at (18.5,0.8) {Keyframe};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.4}{9.66}\selectfont ] at (54.3,0.8) {Depth};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.4}{9.66}\selectfont ] at (90.1,0.8) {Optical flow};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.4}{9.66}\selectfont ] at (125.89999999999999,0.8) {X-confidence};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.4}{9.66}\selectfont ] at (161.7,0.8) {Y-confidence};
+\end{tikzpicture}
+\end{document}

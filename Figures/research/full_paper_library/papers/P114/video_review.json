@@ -1,0 +1,235 @@
+{
+  "method": "actual frame index every90 at30000/1001 fps plus final frame seek",
+  "duration_seconds": 136.302833,
+  "samples": [
+    {
+      "file": "exact_001.png",
+      "sample_seconds": 0.0
+    },
+    {
+      "file": "exact_002.png",
+      "sample_seconds": 3.003
+    },
+    {
+      "file": "exact_003.png",
+      "sample_seconds": 6.006
+    },
+    {
+      "file": "exact_004.png",
+      "sample_seconds": 9.009
+    },
+    {
+      "file": "exact_005.png",
+      "sample_seconds": 12.012
+    },
+    {
+      "file": "exact_006.png",
+      "sample_seconds": 15.015
+    },
+    {
+      "file": "exact_007.png",
+      "sample_seconds": 18.018
+    },
+    {
+      "file": "exact_008.png",
+      "sample_seconds": 21.021
+    },
+    {
+      "file": "exact_009.png",
+      "sample_seconds": 24.024
+    },
+    {
+      "file": "exact_010.png",
+      "sample_seconds": 27.027
+    },
+    {
+      "file": "exact_011.png",
+      "sample_seconds": 30.03
+    },
+    {
+      "file": "exact_012.png",
+      "sample_seconds": 33.033
+    },
+    {
+      "file": "exact_013.png",
+      "sample_seconds": 36.036
+    },
+    {
+      "file": "exact_014.png",
+      "sample_seconds": 39.039
+    },
+    {
+      "file": "exact_015.png",
+      "sample_seconds": 42.042
+    },
+    {
+      "file": "exact_016.png",
+      "sample_seconds": 45.045
+    },
+    {
+      "file": "exact_017.png",
+      "sample_seconds": 48.048
+    },
+    {
+      "file": "exact_018.png",
+      "sample_seconds": 51.051
+    },
+    {
+      "file": "exact_019.png",
+      "sample_seconds": 54.054
+    },
+    {
+      "file": "exact_020.png",
+      "sample_seconds": 57.057
+    },
+    {
+      "file": "exact_021.png",
+      "sample_seconds": 60.06
+    },
+    {
+      "file": "exact_022.png",
+      "sample_seconds": 63.063
+    },
+    {
+      "file": "exact_023.png",
+      "sample_seconds": 66.066
+    },
+    {
+      "file": "exact_024.png",
+      "sample_seconds": 69.069
+    },
+    {
+      "file": "exact_025.png",
+      "sample_seconds": 72.072
+    },
+    {
+      "file": "exact_026.png",
+      "sample_seconds": 75.075
+    },
+    {
+      "file": "exact_027.png",
+      "sample_seconds": 78.078
+    },
+    {
+      "file": "exact_028.png",
+      "sample_seconds": 81.081
+    },
+    {
+      "file": "exact_029.png",
+      "sample_seconds": 84.084
+    },
+    {
+      "file": "exact_030.png",
+      "sample_seconds": 87.087
+    },
+    {
+      "file": "exact_031.png",
+      "sample_seconds": 90.09
+    },
+    {
+      "file": "exact_032.png",
+      "sample_seconds": 93.093
+    },
+    {
+      "file": "exact_033.png",
+      "sample_seconds": 96.096
+    },
+    {
+      "file": "exact_034.png",
+      "sample_seconds": 99.099
+    },
+    {
+      "file": "exact_035.png",
+      "sample_seconds": 102.102
+    },
+    {
+      "file": "exact_036.png",
+      "sample_seconds": 105.105
+    },
+    {
+      "file": "exact_037.png",
+      "sample_seconds": 108.108
+    },
+    {
+      "file": "exact_038.png",
+      "sample_seconds": 111.111
+    },
+    {
+      "file": "exact_039.png",
+      "sample_seconds": 114.114
+    },
+    {
+      "file": "exact_040.png",
+      "sample_seconds": 117.117
+    },
+    {
+      "file": "exact_041.png",
+      "sample_seconds": 120.12
+    },
+    {
+      "file": "exact_042.png",
+      "sample_seconds": 123.123
+    },
+    {
+      "file": "exact_043.png",
+      "sample_seconds": 126.126
+    },
+    {
+      "file": "exact_044.png",
+      "sample_seconds": 129.129
+    },
+    {
+      "file": "exact_045.png",
+      "sample_seconds": 132.132
+    },
+    {
+      "file": "exact_046.png",
+      "sample_seconds": 135.135
+    },
+    {
+      "file": "exact_final.png",
+      "sample_seconds": 136.26
+    }
+  ],
+  "audio_reviewed": false,
+  "continuous_playback_claimed": false,
+  "source_url": "https://yael-vinker.github.io/sketch-agent/static/SketchAgent.mp4",
+  "source_sha256": "3148dfe2e128c9943c100b538c19ca76bf6aa2e6280b0c5a32e23b7f8a5378c3",
+  "actual_display_confirmed_by": "reader-bc0300",
+  "storyboards": [
+    {
+      "path": "v15_work/full_paper_library/P114/supplement/video_sheet_01.jpg",
+      "sha256": "2d29959a822cb8021c1cc48fcc74da3bc65f30fb82c40201113fa338eaa77a2f"
+    },
+    {
+      "path": "v15_work/full_paper_library/P114/supplement/video_sheet_02.jpg",
+      "sha256": "a4bb42b254f7b9219e365168e647288247141399fd1f98012b1fbd9b3ca3c013"
+    },
+    {
+      "path": "v15_work/full_paper_library/P114/supplement/video_sheet_03.jpg",
+      "sha256": "8212217d111074a7ef22f858175e566a3f7366b1dff6c775b483484de63941a1"
+    },
+    {
+      "path": "v15_work/full_paper_library/P114/supplement/video_sheet_04.jpg",
+      "sha256": "1fe3a14755ef78df2aa332f46ddb65882ad6f9b6246f322322a88974494cf87d"
+    },
+    {
+      "path": "v15_work/full_paper_library/P114/supplement/video_sheet_05.jpg",
+      "sha256": "313eed3f75788f654c7d2cfdbcce392796086673bd15252b1649e4d51fa51d56"
+    },
+    {
+      "path": "v15_work/full_paper_library/P114/supplement/video_sheet_06.jpg",
+      "sha256": "054142652f0ca136d37a2ea7721639dcdb5e657c93f294c87bfb4b6beb2bb357"
+    },
+    {
+      "path": "v15_work/full_paper_library/P114/supplement/video_sheet_07.jpg",
+      "sha256": "e77fe59d22164b9be4cc1e36cb7363f5fbba6ffb06c1d20b47b5164a00a88105"
+    },
+    {
+      "path": "v15_work/full_paper_library/P114/supplement/video_sheet_08.jpg",
+      "sha256": "d589e5bc109bb974b04a5f5e43c444915a714915238acaeff4fe289e449b6824"
+    }
+  ],
+  "path_base": "recovered_project_root",
+  "notes": "All47 samples actually viewed; no continuous/audio review claim."
+}

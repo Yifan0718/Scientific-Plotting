@@ -1,0 +1,85 @@
+{
+  "size_mm": [
+    180,
+    104
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "image",
+      "asset": "match_pair_0",
+      "file": "assets/match_pair_0.png",
+      "x": 1,
+      "y": 6,
+      "w": 58,
+      "h": 38.26
+    },
+    {
+      "type": "text",
+      "x": 30,
+      "y": 1,
+      "text": "Viewpoint change",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "match_pair_1",
+      "file": "assets/match_pair_1.png",
+      "x": 61,
+      "y": 6,
+      "w": 58,
+      "h": 38.26
+    },
+    {
+      "type": "text",
+      "x": 90,
+      "y": 1,
+      "text": "Viewpoint change",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "match_pair_2",
+      "file": "assets/match_pair_2.png",
+      "x": 121,
+      "y": 6,
+      "w": 58,
+      "h": 38.26
+    },
+    {
+      "type": "text",
+      "x": 150,
+      "y": 1,
+      "text": "Failure case",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "close_match_0",
+      "file": "assets/close_match_0.png",
+      "x": 1,
+      "y": 45.5,
+      "w": 88,
+      "h": 58.06
+    },
+    {
+      "type": "image",
+      "asset": "close_match_1",
+      "file": "assets/close_match_1.png",
+      "x": 91,
+      "y": 45.5,
+      "w": 88,
+      "h": 58.06
+    }
+  ]
+}

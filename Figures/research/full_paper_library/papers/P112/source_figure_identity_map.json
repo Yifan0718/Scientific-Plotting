@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.5-source-figure-identity-map-1",
+  "paper_id": "P112",
+  "basis": "Actual entire-page visual comparison of the SHA-pinned v2 source against the already fully read v4 primary. Architecture and auxiliary input examples are explicitly renumbered, not linked by bare figure number. This adds no whole-paper reading or reproduction count.",
+  "analysis_sha256": "0de10ab69adf3870d8ea65c919eaab079519c902d88fff64f8e8f75a4610bfe5",
+  "reviewer": "audit_paper_library",
+  "source_figure_mappings": [
+    {
+      "source_id": "arxiv_v2_reproduction_source",
+      "source_pdf_sha256": "05bfce2dca8b9e27a4519d62c04b8976a46cd3d68d520da98c64aa0f3b23e186",
+      "source_label": "F5",
+      "source_figure_number": "5",
+      "pdf_page_1based": 4,
+      "canonical_item_id": "F2",
+      "canonical_item_ids": [
+        "F2"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P112-IDENTITY-M24-SOURCE",
+      "primary_actual_view_event": "P112-IDENTITY-M24-PRIMARY-F2",
+      "canonical_pdf_page_1based": 3,
+      "identity_relation": "Renumbered complete architecture schematic: the two directional encoder rows, concatenated h, μ/σ with sampled noise and product/sum, latent z with tanh initial state, every-step conditional decoder and GMM/softmax/sample heads are visibly the same. v4 Figure 5 is instead conditional cats/pigs and MUST NOT be linked by number.",
+      "case_ids": [
+        "M24"
+      ],
+      "role": "complete architecture figure reproduced by M24"
+    },
+    {
+      "source_id": "arxiv_v2_reproduction_source",
+      "source_pdf_sha256": "05bfce2dca8b9e27a4519d62c04b8976a46cd3d68d520da98c64aa0f3b23e186",
+      "source_label": "F4",
+      "source_figure_number": "4",
+      "pdf_page_1based": 4,
+      "canonical_item_id": "SuppF2",
+      "canonical_item_ids": [
+        "SuppF2"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P112-IDENTITY-M24-SOURCE",
+      "primary_actual_view_event": "P112-IDENTITY-M24-PRIMARY-SuppF2",
+      "canonical_pdf_page_1based": 10,
+      "identity_relation": "Renumbered/relocated input-representation example: the 5-column delta-x/delta-y/pen-state sequence and same colored turtle sketch moved from v2 Figure 4 to v4 Supplement Figure 2. Only the turtle is reused as an auxiliary input asset in M24.",
+      "case_ids": [
+        "M24"
+      ],
+      "role": "auxiliary input-stroke asset only; not a separate reproduced figure or case"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P112-IDENTITY-M24-SOURCE",
+      "source_pdf_sha256": "05bfce2dca8b9e27a4519d62c04b8976a46cd3d68d520da98c64aa0f3b23e186",
+      "pdf_page_1based": 4,
+      "rendered_image_path": "v15_work/engineering_preflight_104_20261209/q_review/identity/M24_source_p004.png",
+      "rendered_image_sha256": "e87af079041f14e9e85d7fdc80ec0170fec32bf604da7b5742fa16850918d845",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "actual_display_scope": "Entire v2 source page 4 displayed; original Figures 4 and 5 and their captions inspected.",
+      "reading_claim": "Figure-identity visual comparison only; does not assert a new whole-paper text reading."
+    },
+    {
+      "event_id": "P112-IDENTITY-M24-PRIMARY-F2",
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "pdf_page_1based": 3,
+      "rendered_image_path": "v15_work/engineering_preflight_104_20261209/q_review/identity/P112_primary_p003.png",
+      "rendered_image_sha256": "b93dd6d0a9d9b82af1baf8682cd9920242a3ff5b98a0a098f772566f69e16c80",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "actual_display_scope": "Entire v4 source page 3 displayed; architecture Figure 2, caption and mechanism text inspected.",
+      "reading_claim": "Figure-identity visual comparison only; does not assert a new whole-paper text reading."
+    },
+    {
+      "event_id": "P112-IDENTITY-M24-PRIMARY-SuppF2",
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "pdf_page_1based": 10,
+      "rendered_image_path": "v15_work/engineering_preflight_104_20261209/q_review/identity/P112_primary_p010.png",
+      "rendered_image_sha256": "9f2f03e78cc4cb13ee6e93917bf47abb8a7a0b173aae2095bda5361acbca0c43",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "actual_display_scope": "Entire v4 supplement page 1 / PDF10 displayed; Supplement Figure 2 input sequence and turtle with caption inspected.",
+      "reading_claim": "Figure-identity visual comparison only; does not assert a new whole-paper text reading."
+    }
+  ],
+  "public_paper_count_increment": 0,
+  "reproduction_count_increment": 0
+}

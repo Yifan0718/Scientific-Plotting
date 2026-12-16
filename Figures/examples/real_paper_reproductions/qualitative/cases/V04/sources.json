@@ -1,0 +1,192 @@
+{
+  "paper": {
+    "key": "real_v04",
+    "title": "Learning to Simplify: Fully Convolutional Networks for Rough Sketch Cleanup",
+    "authors": [
+      "Edgar Simo-Serra",
+      "Satoshi Iizuka",
+      "Kazuma Sasaki",
+      "Hiroshi Ishikawa"
+    ],
+    "year": 2016,
+    "venue": "ACM Transactions on Graphics 35(4), SIGGRAPH 2016",
+    "url": "https://esslab.jp/~ess/publications/SimoSerraSIGGRAPH2016.pdf"
+  },
+  "examined_version": "Author-hosted SIGGRAPH 2016 paper from ESSLab.",
+  "figure_number": "1",
+  "pdf_page_1based": 1,
+  "source_pdf_url": "https://esslab.jp/~ess/publications/SimoSerraSIGGRAPH2016.pdf",
+  "source_pdf_sha256": "1a91fdcc5732648f8bc714264aca9177db19fb62bae844420451f703d2d25025",
+  "original_figure_bbox_pdf_pt": [
+    54,
+    142,
+    559,
+    319
+  ],
+  "original_figure_complete": true,
+  "style": "rough_clean_paired_line_art",
+  "license": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Edgar Simo-Serra; Satoshi Iizuka; Kazuma Sasaki; Hiroshi Ishikawa. Learning to Simplify: Fully Convolutional Networks for Rough Sketch Cleanup. ACM Transactions on Graphics 35(4), SIGGRAPH 2016, 2016. Figure 1.",
+    "license_scope": "The inspected author PDF states personal/classroom copying conditions. Individual artwork rights are not assumed to be licensed by the method code.",
+    "source_url": "https://esslab.jp/~ess/publications/SimoSerraSIGGRAPH2016.pdf"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "street_input",
+      "file": "assets/street_input.png",
+      "meaning": "Rough street-scene sketch",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 32,
+        "source_bbox_pdf_pt": [
+          54.42688751220703,
+          142.91583251953125,
+          191.82525634765625,
+          318.5193786621094
+        ],
+        "native_dimensions": [
+          784,
+          1002
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "6f69a5b30790d4fec58f038ce048306692da4b80f2d095ce36a7476aa140c576",
+      "asset_pixel_sha256": "6f69a5b30790d4fec58f038ce048306692da4b80f2d095ce36a7476aa140c576",
+      "asset_file_sha256": "a94ddc57fbf5d12273036699f2258598eb4ef2ff54a715a5758c47494d03e658",
+      "dimensions": [
+        784,
+        1002
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "street_clean",
+      "file": "assets/street_clean.png",
+      "meaning": "Published cleaned/vectorized street sketch",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          195.5,
+          142.8,
+          334,
+          318.7
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          195.5,
+          142.8,
+          334.0,
+          318.7
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "202e3b14b8b933c7d8b80e972b1a0c165e66cdcfca5b5d10bc9ccd0543fc969f",
+      "asset_pixel_sha256": "202e3b14b8b933c7d8b80e972b1a0c165e66cdcfca5b5d10bc9ccd0543fc969f",
+      "asset_file_sha256": "e95a64df43c84201f4a389e21649f077b172763bf5a8bdcbe3b5bcc4f811e8a5",
+      "dimensions": [
+        554,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "horse_input",
+      "file": "assets/horse_input.png",
+      "meaning": "Rough girl-and-horse sketch",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 33,
+        "source_bbox_pdf_pt": [
+          340.19281005859375,
+          142.91770935058594,
+          447.58001708984375,
+          318.5210876464844
+        ],
+        "native_dimensions": [
+          806,
+          1318
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "3333a3d35842ceb25545c7bfcd65ff01c4a4b4f90401c2e39c5885ceeeed3002",
+      "asset_pixel_sha256": "3333a3d35842ceb25545c7bfcd65ff01c4a4b4f90401c2e39c5885ceeeed3002",
+      "asset_file_sha256": "da88858f55e6d9c3e8f4c3e5069f34b66c0945a29918d4d3e91f5f106013c391",
+      "dimensions": [
+        806,
+        1318
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "horse_clean",
+      "file": "assets/horse_clean.png",
+      "meaning": "Published cleaned/vectorized girl-and-horse sketch",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          451,
+          142.8,
+          559,
+          318.7
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          451.0,
+          142.8,
+          559.0,
+          318.7
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "162736b8aaa3562839398764a1a5684256117255bc2b8493f4f788d5b58ed009",
+      "asset_pixel_sha256": "162736b8aaa3562839398764a1a5684256117255bc2b8493f4f788d5b58ed009",
+      "asset_file_sha256": "c400332f55317b55662ed1820e351962b6fc21216f4833f0593ff062f1b8a34b",
+      "dimensions": [
+        432,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "441e24724fc037d2a651202433dad358b4b09a2c6bc09946efd720b39bccad13",
+    "bbox_pdf_pt": [
+      54.0,
+      142.0,
+      559.0,
+      319.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "native_author_prompt_text_assets": [],
+  "reconstruction_notes": [
+    "Separate two complete examples into clearly labeled input/output pairs.",
+    "Restore balanced whitespace without altering the drawing strokes."
+  ]
+}

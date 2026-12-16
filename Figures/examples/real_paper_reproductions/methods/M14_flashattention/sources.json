@@ -1,0 +1,32 @@
+{
+  "case_id": "M14",
+  "paper_title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+  "year": 2022,
+  "source_url": "https://arxiv.org/abs/2205.14135v1",
+  "pdf_url": "https://arxiv.org/pdf/2205.14135v1",
+  "pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+  "version": "v1",
+  "original_figure": 1,
+  "pdf_page_1based": 2,
+  "original_crop_pdf_bp": [
+    71,
+    64,
+    541,
+    231
+  ],
+  "source_kind": "original_figure",
+  "original_width_mm": 165.80555555555554,
+  "attribution": "Scientific reconstruction of FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness, original Fig. 1; no new experimental run is represented.",
+  "authors": [
+    "Tri Dao",
+    "Daniel Y. Fu",
+    "Stefano Ermon",
+    "Atri Rudra",
+    "Christopher Ré"
+  ],
+  "style": "scientific geometry with exact quantitative panel",
+  "source_assets": [],
+  "method_reading": "Figure 1 and introduction, page 2; hardware and execution model, page 3; tiling algorithm, Section 3",
+  "original_reference_sha256": "d21dd8a0dd24d8047d24163c802d756df451b008ebd48dd5298994d3e0a6928b",
+  "license_status": "Primary paper attribution and exact source identity retained; no third-party full PDF redistributed."
+}

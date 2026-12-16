@@ -1,0 +1,198 @@
+{
+  "size_mm": [
+    180,
+    77
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 1,
+      "y": 14.0,
+      "text": "PIPs",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "track_0_0",
+      "file": "assets/track_0_0.png",
+      "x": 20,
+      "y": 5.0,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_0_1",
+      "file": "assets/track_0_1.png",
+      "x": 60,
+      "y": 5.0,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_0_2",
+      "file": "assets/track_0_2.png",
+      "x": 100,
+      "y": 5.0,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_0_3",
+      "file": "assets/track_0_3.png",
+      "x": 140,
+      "y": 5.0,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 37.4,
+      "text": "RAFT",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "track_1_0",
+      "file": "assets/track_1_0.png",
+      "x": 20,
+      "y": 28.4,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_1_1",
+      "file": "assets/track_1_1.png",
+      "x": 60,
+      "y": 28.4,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_1_2",
+      "file": "assets/track_1_2.png",
+      "x": 100,
+      "y": 28.4,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_1_3",
+      "file": "assets/track_1_3.png",
+      "x": 140,
+      "y": 28.4,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 60.8,
+      "text": "CoTracker",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "track_2_0",
+      "file": "assets/track_2_0.png",
+      "x": 20,
+      "y": 51.8,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_2_1",
+      "file": "assets/track_2_1.png",
+      "x": 60,
+      "y": 51.8,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_2_2",
+      "file": "assets/track_2_2.png",
+      "x": 100,
+      "y": 51.8,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "image",
+      "asset": "track_2_3",
+      "file": "assets/track_2_3.png",
+      "x": 140,
+      "y": 51.8,
+      "w": 39,
+      "h": 21.92
+    },
+    {
+      "type": "text",
+      "x": 39.5,
+      "y": 0.5,
+      "text": "1",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 79.5,
+      "y": 0.5,
+      "text": "2",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 119.5,
+      "y": 0.5,
+      "text": "3",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 159.5,
+      "y": 0.5,
+      "text": "4",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 0.8,
+      "text": "Shown frame",
+      "size": 7.8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

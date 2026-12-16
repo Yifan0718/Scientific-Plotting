@@ -1,0 +1,59 @@
+[
+  {
+    "name": "memory_reader",
+    "path": "assets/memory_reader.png",
+    "source_file": "archive/generated_images/exec-d2825024-e9f3-42ef-a073-6bed9020c865.png",
+    "sha256": "bfdb501194f1377c3798e468f88e8dccfc8a37da3da6a8834f6fae6cf7c0bae2",
+    "size_px": [
+      1536,
+      1024
+    ],
+    "alpha_threshold_for_visible_bbox": 128,
+    "visible_bbox_px": [
+      141,
+      74,
+      1383,
+      945
+    ],
+    "source": "imagegen built-in; exact request retained",
+    "alterations": "none; original RGBA bytes copied"
+  },
+  {
+    "name": "draft_writer",
+    "path": "assets/draft_writer.png",
+    "source_file": "archive/generated_images/exec-3148b28a-fa12-423a-a855-bb940e8cb1e4.png",
+    "sha256": "0d65a00aecd4fb2893dee6e1de2800726a4585c522335dd7fe0b10c9f9a1833a",
+    "size_px": [
+      1536,
+      1024
+    ],
+    "alpha_threshold_for_visible_bbox": 128,
+    "visible_bbox_px": [
+      127,
+      23,
+      1424,
+      1007
+    ],
+    "source": "imagegen built-in; exact request retained",
+    "alterations": "none; original RGBA bytes copied"
+  },
+  {
+    "name": "evidence_checker",
+    "path": "assets/evidence_checker.png",
+    "source_file": "archive/generated_images/exec-ac8ed5e5-a664-46c5-96c9-f395e4e99d46.png",
+    "sha256": "f0f9b10ab1d44dba55fd3e7572c5d066c75c2dfcb6922e89e2f5f52953613cf8",
+    "size_px": [
+      1312,
+      1199
+    ],
+    "alpha_threshold_for_visible_bbox": 128,
+    "visible_bbox_px": [
+      52,
+      64,
+      1260,
+      1127
+    ],
+    "source": "imagegen built-in; exact request retained",
+    "alterations": "none; original RGBA bytes copied"
+  }
+]

@@ -1,0 +1,7 @@
+Batch normalization incorporates normalization into the network's differentiable computation. For a mini-batch $\mathcal B$, it computes
+\[
+\widehat{x}_i=\frac{x_i-\mu_{\mathcal B}}{\sqrt{\sigma^2_{\mathcal B}+\epsilon}},\qquad y_i=\gamma\widehat{x}_i+\beta,
+\]
+where $\gamma$ and $\beta$ are learned. The gradient includes the dependence of the batch mean and variance on the activations. At inference, fixed population statistics replace mini-batch statistics. In this MNIST experiment, BN trains the network faster and achieves higher test accuracy. The more stable input distribution to the selected sigmoid illustrates the reduced internal covariate shift described by the authors.
+
+\textbf{Source.} Ioffe and Szegedy, \emph{Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift}, ICML 2015, Figure 1. \href{https://proceedings.mlr.press/v37/ioffe15.html}{Primary paper}.

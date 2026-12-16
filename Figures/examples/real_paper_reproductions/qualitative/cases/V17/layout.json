@@ -1,0 +1,134 @@
+{
+  "size_mm": [
+    180,
+    141
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 52,
+      "y": 1,
+      "text": "7k iterations",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 137,
+      "y": 1,
+      "text": "30k iterations",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "view_0",
+      "file": "assets/view_0.png",
+      "x": 15,
+      "y": 7,
+      "w": 75,
+      "h": 45.862552594670404
+    },
+    {
+      "type": "image",
+      "asset": "background_0",
+      "file": "assets/background_0.png",
+      "x": 30,
+      "y": 55,
+      "w": 45,
+      "h": 34.76394849785408
+    },
+    {
+      "type": "rect",
+      "x": 65.49088359046283,
+      "y": 7,
+      "w": 24.509116409537167,
+      "h": 18.93408134642356,
+      "color": "#316B8E",
+      "width": 0.28,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "view_2",
+      "file": "assets/view_2.png",
+      "x": 15,
+      "y": 93,
+      "w": 75,
+      "h": 45.6781914893617
+    },
+    {
+      "type": "image",
+      "asset": "view_1",
+      "file": "assets/view_1.png",
+      "x": 99,
+      "y": 7,
+      "w": 75,
+      "h": 45.862552594670404
+    },
+    {
+      "type": "image",
+      "asset": "background_1",
+      "file": "assets/background_1.png",
+      "x": 114,
+      "y": 55,
+      "w": 45,
+      "h": 34.76394849785408
+    },
+    {
+      "type": "rect",
+      "x": 149.49088359046283,
+      "y": 7,
+      "w": 24.509116409537167,
+      "h": 18.93408134642356,
+      "color": "#316B8E",
+      "width": 0.28,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "view_3",
+      "file": "assets/view_3.png",
+      "x": 99,
+      "y": 93,
+      "w": 75,
+      "h": 45.6781914893617
+    },
+    {
+      "type": "text",
+      "x": 2,
+      "y": 28,
+      "text": "Train",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 2,
+      "y": 68,
+      "text": "Detail",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 2,
+      "y": 115,
+      "text": "Garden",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

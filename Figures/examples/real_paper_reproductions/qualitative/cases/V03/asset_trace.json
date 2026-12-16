@@ -1,0 +1,324 @@
+{
+  "source_pdf_sha256": "06845fa14dc65cc429b2725bf033e41e88ea4be7a16eb7b5a2f8366bc6efa631",
+  "source_page_1based": 5,
+  "generated_utc": "2026-12-10T08:20:07.063089+00:00",
+  "assets": [
+    {
+      "asset_id": "light_0",
+      "file": "assets/light_0.png",
+      "meaning": "Diffuse",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 32,
+        "source_bbox_pdf_pt": [
+          92.27999877929688,
+          64.70922088623047,
+          255.67430114746094,
+          192.35992431640625
+        ],
+        "native_dimensions": [
+          681,
+          532
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "source_pdf_colorspace": "Indexed(255,CalRGB)",
+        "decoded_source_colorspace": "CalRGB",
+        "output_colorspace": "sRGB",
+        "conversion": "fitz.Pixmap(fitz.csRGB, fitz.Pixmap(doc, xref))"
+      },
+      "decoded_source_pixel_sha256": "7f9b09e21959525357b6589b7af802628f128b49ac4577b25eb1b683e0361466",
+      "asset_pixel_sha256": "88ce28744d763b505116072d10a028a41724fa82e6f0457cb8fc0d25ea24ab27",
+      "asset_file_sha256": "5889608ddded89ce214985b8052015c4e80ddd7e4441894d58fc96cc5939b76b",
+      "dimensions": [
+        681,
+        532
+      ],
+      "pixel_identity_verified": false,
+      "pixel_edits": "Source-defined CalRGB to sRGB conversion only; preserve all pixels at native dimensions. No manual edits.",
+      "pixel_identity_scope": "Raw CalRGB channel codes compared with sRGB codes; a different encoding is required to preserve displayed color.",
+      "calibrated_source_pixel_sha256": "88ce28744d763b505116072d10a028a41724fa82e6f0457cb8fc0d25ea24ab27",
+      "display_pixel_identity_verified": true
+    },
+    {
+      "asset_id": "light_1",
+      "file": "assets/light_1.png",
+      "meaning": "Edges and highlights",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 34,
+        "source_bbox_pdf_pt": [
+          92.27999877929688,
+          272.7892150878906,
+          255.67430114746094,
+          400.4399108886719
+        ],
+        "native_dimensions": [
+          681,
+          532
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "source_pdf_colorspace": "CalRGB",
+        "decoded_source_colorspace": "CalRGB",
+        "output_colorspace": "sRGB",
+        "conversion": "fitz.Pixmap(fitz.csRGB, fitz.Pixmap(doc, xref))"
+      },
+      "decoded_source_pixel_sha256": "16f075df0376ca742f53b31dbebaa10e8488b3fe761d5655f5020964c9f08782",
+      "asset_pixel_sha256": "610be7d9ae6ecaeaa95f9905037b4a46a81d2e4d8c223d70adf4b40890165b1c",
+      "asset_file_sha256": "4f5bd07ab4fa755d859609d9a706261e10283c7468654eee89d66b235d3828d7",
+      "dimensions": [
+        681,
+        532
+      ],
+      "pixel_identity_verified": false,
+      "pixel_edits": "Source-defined CalRGB to sRGB conversion only; preserve all pixels at native dimensions. No manual edits.",
+      "pixel_identity_scope": "Raw CalRGB channel codes compared with sRGB codes; a different encoding is required to preserve displayed color.",
+      "calibrated_source_pixel_sha256": "610be7d9ae6ecaeaa95f9905037b4a46a81d2e4d8c223d70adf4b40890165b1c",
+      "display_pixel_identity_verified": true
+    },
+    {
+      "asset_id": "light_2",
+      "file": "assets/light_2.png",
+      "meaning": "Phong with edges",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "extraction": {
+        "pdf_image_index": 2,
+        "xref": 35,
+        "source_bbox_pdf_pt": [
+          92.27999877929688,
+          510.74920654296875,
+          255.67430114746094,
+          638.39990234375
+        ],
+        "native_dimensions": [
+          681,
+          532
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "source_pdf_colorspace": "Indexed(255,CalRGB)",
+        "decoded_source_colorspace": "CalRGB",
+        "output_colorspace": "sRGB",
+        "conversion": "fitz.Pixmap(fitz.csRGB, fitz.Pixmap(doc, xref))"
+      },
+      "decoded_source_pixel_sha256": "be8c68523762ed2f92ac340a26957e56048b63ed36722932724b03ab48009747",
+      "asset_pixel_sha256": "226a0871c1972b23ff17507d5a9a20c8509bba29465deef7c07a314010107aa0",
+      "asset_file_sha256": "78ab5eae0eaed080b1677a68cc67d37660ba7fc89f171f6bb2c416ea45081892",
+      "dimensions": [
+        681,
+        532
+      ],
+      "pixel_identity_verified": false,
+      "pixel_edits": "Source-defined CalRGB to sRGB conversion only; preserve all pixels at native dimensions. No manual edits.",
+      "pixel_identity_scope": "Raw CalRGB channel codes compared with sRGB codes; a different encoding is required to preserve displayed color.",
+      "calibrated_source_pixel_sha256": "226a0871c1972b23ff17507d5a9a20c8509bba29465deef7c07a314010107aa0",
+      "display_pixel_identity_verified": true
+    },
+    {
+      "asset_id": "light_3",
+      "file": "assets/light_3.png",
+      "meaning": "Nearly constant luminance",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "extraction": {
+        "pdf_image_index": 3,
+        "xref": 37,
+        "source_bbox_pdf_pt": [
+          356.2799987792969,
+          64.82921600341797,
+          519.67431640625,
+          192.47991943359375
+        ],
+        "native_dimensions": [
+          681,
+          532
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "source_pdf_colorspace": "CalRGB",
+        "decoded_source_colorspace": "CalRGB",
+        "output_colorspace": "sRGB",
+        "conversion": "fitz.Pixmap(fitz.csRGB, fitz.Pixmap(doc, xref))"
+      },
+      "decoded_source_pixel_sha256": "65d7933329aa5fec0dfc6731edf3564d32c3bbb8c95bcee1aa0ff494337ff02f",
+      "asset_pixel_sha256": "376bbf84188695972dad2a5f0d08ebd074830a3b5ef6d1d5ea0e28c23d95120b",
+      "asset_file_sha256": "2c0d9c9c0a6a19404ee38ece7070bf98b17b850a0f2604f0c391d3ef684a2b47",
+      "dimensions": [
+        681,
+        532
+      ],
+      "pixel_identity_verified": false,
+      "pixel_edits": "Source-defined CalRGB to sRGB conversion only; preserve all pixels at native dimensions. No manual edits.",
+      "pixel_identity_scope": "Raw CalRGB channel codes compared with sRGB codes; a different encoding is required to preserve displayed color.",
+      "calibrated_source_pixel_sha256": "376bbf84188695972dad2a5f0d08ebd074830a3b5ef6d1d5ea0e28c23d95120b",
+      "display_pixel_identity_verified": true
+    },
+    {
+      "asset_id": "light_4",
+      "file": "assets/light_4.png",
+      "meaning": "Luminance and hue",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "extraction": {
+        "pdf_image_index": 4,
+        "xref": 38,
+        "source_bbox_pdf_pt": [
+          356.2799987792969,
+          273.18792724609375,
+          519.7866821289062,
+          400.9200439453125
+        ],
+        "native_dimensions": [
+          681,
+          532
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "source_pdf_colorspace": "CalRGB",
+        "decoded_source_colorspace": "CalRGB",
+        "output_colorspace": "sRGB",
+        "conversion": "fitz.Pixmap(fitz.csRGB, fitz.Pixmap(doc, xref))"
+      },
+      "decoded_source_pixel_sha256": "cde50939063d7d0b5f6e92021107010e7c1ab20db82886b4299081632f3f536b",
+      "asset_pixel_sha256": "4649557818a91ab33fbcfb75ec850b76fc148f1f115bc27d14f728925633ceb1",
+      "asset_file_sha256": "a4e0fcb3806b55b583f6351e44f1bd290854249007f459a1eb33a93b6e66b42b",
+      "dimensions": [
+        681,
+        532
+      ],
+      "pixel_identity_verified": false,
+      "pixel_edits": "Source-defined CalRGB to sRGB conversion only; preserve all pixels at native dimensions. No manual edits.",
+      "pixel_identity_scope": "Raw CalRGB channel codes compared with sRGB codes; a different encoding is required to preserve displayed color.",
+      "calibrated_source_pixel_sha256": "4649557818a91ab33fbcfb75ec850b76fc148f1f115bc27d14f728925633ceb1",
+      "display_pixel_identity_verified": true
+    },
+    {
+      "asset_id": "light_5",
+      "file": "assets/light_5.png",
+      "meaning": "Alternative tone parameters",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "extraction": {
+        "pdf_image_index": 5,
+        "xref": 39,
+        "source_bbox_pdf_pt": [
+          356.2799987792969,
+          511.50787353515625,
+          519.7866821289062,
+          639.239990234375
+        ],
+        "native_dimensions": [
+          681,
+          532
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "source_pdf_colorspace": "CalRGB",
+        "decoded_source_colorspace": "CalRGB",
+        "output_colorspace": "sRGB",
+        "conversion": "fitz.Pixmap(fitz.csRGB, fitz.Pixmap(doc, xref))"
+      },
+      "decoded_source_pixel_sha256": "c6b43fa08c2ff223c75a7f7ee155bf131bf7ef97788800527a9f3de571c5ace7",
+      "asset_pixel_sha256": "c4a04807eb35a2505d08ce3f9eddd66dfdb9c66e7fb577dfe8ef09a049ec1d40",
+      "asset_file_sha256": "131fa051104facb86b3cea3ed7c681b292eb340acb5564c2c22c2e98fec9babc",
+      "dimensions": [
+        681,
+        532
+      ],
+      "pixel_identity_verified": false,
+      "pixel_edits": "Source-defined CalRGB to sRGB conversion only; preserve all pixels at native dimensions. No manual edits.",
+      "pixel_identity_scope": "Raw CalRGB channel codes compared with sRGB codes; a different encoding is required to preserve displayed color.",
+      "calibrated_source_pixel_sha256": "c4a04807eb35a2505d08ce3f9eddd66dfdb9c66e7fb577dfe8ef09a049ec1d40",
+      "display_pixel_identity_verified": true
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "9e03a8133e8dd7c47be88e2c3467a70e785030486f0b7f80c2a921a6330e647f",
+    "bbox_pdf_pt": [
+      90.0,
+      63.0,
+      522.0,
+      641.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [
+      [
+        90,
+        194,
+        522,
+        271
+      ],
+      [
+        90,
+        402,
+        522,
+        509
+      ]
+    ],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  },
+  "color_management": {
+    "source": "Original XObject samples; first expand Indexed palettes where present. The PDF declares CalRGB, not unmanaged RGB.",
+    "source_calibration": {
+      "gamma": [
+        1.8,
+        1.8,
+        1.8
+      ],
+      "white_point": [
+        0.951,
+        1,
+        1.089
+      ],
+      "matrix": [
+        0.45,
+        0.245,
+        0.025,
+        0.316,
+        0.672,
+        0.141,
+        0.185,
+        0.083,
+        0.923
+      ]
+    },
+    "software": {
+      "PyMuPDF": "1.26.6",
+      "MuPDF": "1.26.11"
+    },
+    "destination": "MuPDF default RGB display space (fitz.csRGB, sRGB). 8 bits/channel; lossless RGB PNG at native image size.",
+    "procedure": [
+      "Check SHA-256 of the original PDF. Open page 5 and verify the six image object numbers and native dimensions.",
+      "Use the original image object: src = fitz.Pixmap(doc, xref). Keep the CalRGB color space on this pixmap.",
+      "Convert once using the embedded calibration: display = fitz.Pixmap(fitz.csRGB, src). Do not reinterpret src.samples as DeviceRGB.",
+      "Save display.tobytes(\"png\") unchanged. Reopen as RGB; compare row-major sample bytes with display.samples."
+    ],
+    "verification": "SHA-256 of unpacked row-major RGB bytes (8 bits/channel, no size header). Raw CalRGB codes and calibrated RGB codes differ by design. Pixel identity of the packaged image is checked against the color-managed decode of the source.",
+    "processing_scope": "Color-space conversion only. No resize, interpolation, compositing, artistic adjustment, new pixels drawn, or simulation."
+  }
+}

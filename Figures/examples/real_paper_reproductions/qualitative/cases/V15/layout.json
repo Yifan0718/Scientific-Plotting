@@ -1,0 +1,124 @@
+{
+  "size_mm": [
+    180,
+    42
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "image",
+      "asset": "cat_style_0",
+      "file": "assets/cat_style_0.png",
+      "x": 1.5,
+      "y": 1.0,
+      "w": 27.5,
+      "h": 27.5
+    },
+    {
+      "type": "text",
+      "x": 15.25,
+      "y": 29.5,
+      "text": "\"A drawing\nof a cat\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cat_style_1",
+      "file": "assets/cat_style_1.png",
+      "x": 31.4,
+      "y": 1.0396253602305467,
+      "w": 27.5,
+      "h": 27.420749279538907
+    },
+    {
+      "type": "text",
+      "x": 45.15,
+      "y": 29.5,
+      "text": "\"A realistic\nphotograph\nof a cat\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cat_style_2",
+      "file": "assets/cat_style_2.png",
+      "x": 61.3,
+      "y": 1.0396253602305467,
+      "w": 27.5,
+      "h": 27.420749279538907
+    },
+    {
+      "type": "text",
+      "x": 75.05,
+      "y": 29.5,
+      "text": "\"A cat as 3D\nrendered in\nUnreal Engine\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cat_style_3",
+      "file": "assets/cat_style_3.png",
+      "x": 91.19999999999999,
+      "y": 1.0,
+      "w": 27.5,
+      "h": 27.5
+    },
+    {
+      "type": "text",
+      "x": 104.94999999999999,
+      "y": 29.5,
+      "text": "\"A Japanese\nwoodblock print\nof one cat\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cat_style_4",
+      "file": "assets/cat_style_4.png",
+      "x": 121.1,
+      "y": 1.0,
+      "w": 27.5,
+      "h": 27.5
+    },
+    {
+      "type": "text",
+      "x": 134.85,
+      "y": 29.5,
+      "text": "\"A watercolor\npainting of a cat\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cat_style_5",
+      "file": "assets/cat_style_5.png",
+      "x": 151.0,
+      "y": 1.0396253602305467,
+      "w": 27.5,
+      "h": 27.420749279538907
+    },
+    {
+      "type": "text",
+      "x": 164.75,
+      "y": 29.5,
+      "text": "\"A 3D wireframe\nmodel of a cat\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

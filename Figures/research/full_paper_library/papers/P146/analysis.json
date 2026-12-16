@@ -1,0 +1,372 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V30",
+    "source_url": "https://arxiv.org/abs/2406.09756v1",
+    "pdf_url": "https://arxiv.org/pdf/2406.09756v1",
+    "version": "2406.09756v1",
+    "pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+    "pdf_bytes": 19833828,
+    "pdf_pages": 21
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 12,
+    "numbered_tables": 6,
+    "total_items": 18,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P146",
+  "title": "Grounding Image Matching in 3D with MASt3R",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related works",
+    "3.1 DUSt3R framework, metric predictions",
+    "3.2 Descriptor head and matching loss",
+    "3.3 Fast reciprocal matching and theoretical guarantees",
+    "3.4 Coarse-to-fine windows and coordinate mapping",
+    "4.1 Training and correspondence sampling",
+    "4.2 Map-free ablation and test",
+    "4.3 Relative pose",
+    "4.4 Visual localization",
+    "4.5 MVS",
+    "5 Conclusion",
+    "Appendix A Additional qualitative results",
+    "Appendix B.1 Convergence proof, assumptions and bound",
+    "Appendix B.2 Basin sampling performance",
+    "Appendix C Coarse-to-fine ablations",
+    "Appendix D Training settings",
+    "References 1–122"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "真实对应和局部放大构成首图主叙事",
+      "actual_view_event": "P146-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "新增路径的单色视觉锚点",
+      "actual_view_event": "P146-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "算法、收敛、收益三联图",
+      "actual_view_event": "P146-V006"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "五组对应关系、两组实物局部放大",
+      "actual_view_event": "P146-V009"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "八个真实物体的纹理与几何双列",
+      "actual_view_event": "P146-V011"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "同一画廊中的尺度与视角变化",
+      "actual_view_event": "P146-V012"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "室内大跨度匹配的六组阵列",
+      "actual_view_event": "P146-V012"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "白天与夜晚的按列语义",
+      "actual_view_event": "P146-V013"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "由状态转移解释收敛 basin",
+      "actual_view_event": "P146-V014"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "同场景密度、对应和姿态误差联合证据",
+      "actual_view_event": "P146-V015"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "离散 basin 着色与放大",
+      "actual_view_event": "P146-V016"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "两种指标复核抽样机制",
+      "actual_view_event": "P146-V017"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "损失和匹配方式的受控对照",
+      "actual_view_event": "P146-V008"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "强收益有明确基线与单位",
+      "actual_view_event": "P146-V008"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "同编号下两个任务的分组",
+      "actual_view_event": "P146-V010"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "检索数量与场景条件",
+      "actual_view_event": "P146-V010"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "coarse-to-fine 的任务内配对",
+      "actual_view_event": "P146-V017"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "训练详情放在 TeX 表",
+      "actual_view_event": "P146-V017"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Vincent Leroy",
+      "Yohann Cabon",
+      "Jerome Revaud"
+    ],
+    "venue": "ECCV 2024",
+    "year": 2024,
+    "arxiv_version": "2406.09756v1"
+  },
+  "bibliographic_crosscheck": {
+    "official_code": "https://github.com/naver/mast3r",
+    "version_page": "https://arxiv.org/abs/2406.09756v1",
+    "tool_references": [
+      "turn606078511view0",
+      "turn606078511view1"
+    ]
+  },
+  "source_code_crosscheck": {
+    "url": "https://raw.githubusercontent.com/naver/mast3r/main/mast3r/losses.py",
+    "sha256": "9ac0fe9e7110002f11ffa728d6300a380813fe21c3ebef6cff948f7804777ec5",
+    "actually_read_scopes": [
+      "get_similarities",
+      "MatchingCriterion",
+      "InfoNCE loss all/proper/dual and temperature"
+    ],
+    "finding": "Printed v1 equation 11 and current code use different sign/temperature forms; selected Fig4 reproduction is unaffected, no incompatible formula imported into diagram."
+  },
+  "reading_completed_utc": "2026-12-08T20:11:44.271316+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "f502ba7833b38012143a8af3b224ade016e5f0bf997099309c8098bbaf4904c4",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P146-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "96071a41b8fd5dad8cd09ca8472bab5ab5a848305b0099927eadb304345d7a13",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "39849ac85dbfe747d45058aff0cb9b69c381d2990085c9c2c2618f5bf7639bed",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "ef34c4601434b097538ee67ae7243e16465d63fc25b21ceb2afdfdba9032d6cc",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "12267c2cdfec87a9e1cf1656bcd55d2d542d06e1f53a82f96cc79e22e7b5310b",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "2cf9c5a17350284fc72ebde4144d7a6bedba2168b94d22772e952790a0fce99a",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "2cdb2c589da57dadb58570d625f5270c0643c8abc71f4f181167da470d68f9ab",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "251a22efb0f9326315ed7a73d75ece5843c85cedefcb4d66911e4b7a0fe5db40",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "730d27de7437747967a678eeabc0a278a6bf547272c896571f2830c581e7f7ce",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "7c010ef96e2916045ff84e9e8a7d03d6a8e81d35ebf3e05e9e26b780a0c4c316",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "0dfe1ce38d9ce83a882e787e1cb8982076ce7fd08cd8b8bb1aad04d857f08948",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "713450c464f132564d9ed7b86276c7d423f570e4304814e16c45f32b9a083b2e",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "321a8bf81de726f7116e53b675fc9f3bd429e7e0c5f9ae36a18dc3981640716d",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "4572df99aab6dc8b790f762927c2fdca678f5b323b43e9ac06692c0142d6051f",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P146-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+      "render_dpi": 135,
+      "render_sha256": "a3c83ba8c53abd13b666c7d79085facb05ece3fea42ec94682daaa6a9f31bb0d",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "case_id": "M02",
+  "slug": "vit",
+  "version": "2010.11929v2",
+  "paper_title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+  "source_url": "https://arxiv.org/abs/2010.11929v2",
+  "pdf_url": "https://arxiv.org/pdf/2010.11929v2",
+  "original_figure": 1,
+  "pdf_sha256": "8ce7b83971a14508ca711a27c875c9b6914c4f6767cf3150fb1ca6c07aa056d6",
+  "bytes": 3743814,
+  "pages": 22,
+  "acquired_utc": "2026-12-08T17:04:06.917856+00:00",
+  "authors": "Dosovitskiy et al.",
+  "year": 2021,
+  "pdf_page_1based": 3,
+  "original_crop_pdf_bp": [
+    145,
+    37,
+    478,
+    253
+  ],
+  "source_kind": "original_figure",
+  "style": "standard",
+  "original_reference_sha256": "5421f569d639190a9aae46516a80b5a971b6b4291a2c6680eb659e3471339177",
+  "attribution": "Reconstruction study of Dosovitskiy et al. (2021), Figure 1; source figure excerpt retained for comparison.",
+  "source_assets": [
+    {
+      "path": "assets/source_xref_309.png",
+      "source_pdf_xref": 309,
+      "sha256": "98cdc80ed2bb4381c6c47f8c2f3283c8e2daacd5fea729c247af4bb4b155c5cd",
+      "width_px": 347,
+      "height_px": 341,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_310.png",
+      "source_pdf_xref": 310,
+      "sha256": "6476b8c011d6ed9198fedd3aea6ed802177ee7aa002fe5016dec07f5720c6e4e",
+      "width_px": 1411,
+      "height_px": 150,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    }
+  ]
+}

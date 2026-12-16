@@ -1,0 +1,94 @@
+\begingroup%
+\definecolor{SFWMink}{HTML}{233841}%
+\definecolor{SFWMmuted}{HTML}{63747C}%
+\definecolor{SFWMrule}{HTML}{CBD4D7}%
+\definecolor{SFWMpaper}{HTML}{FBF8F0}%
+\definecolor{SFWMteal}{HTML}{176C74}%
+\definecolor{SFWMtealsoft}{HTML}{E4F0EF}%
+\definecolor{SFWMblue}{HTML}{3E6996}%
+\definecolor{SFWMbluesoft}{HTML}{E9F0F8}%
+\definecolor{SFWMamber}{HTML}{AB6A13}%
+\definecolor{SFWMambersoft}{HTML}{FAE9C8}%
+\definecolor{SFWMrose}{HTML}{A34F64}%
+\definecolor{SFWMrosesoft}{HTML}{F5E7EC}%
+\definecolor{SFWMviolet}{HTML}{765590}%
+\definecolor{SFWMvioletsoft}{HTML}{EFE8F4}%
+\definecolor{SFWMwhite}{HTML}{FFFFFF}%
+\definecolor{SFWMgraysoft}{HTML}{F2F4F5}%
+\begin{tikzpicture}[x=1mm,y=-1mm,font=\FigLabelFont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (174,86);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (0,3) {Return-conditioned causal sequence modeling};
+\begin{scope}[shift={(17,50)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft] (0,0) ellipse (6.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont},text width=10.8mm] at (17,50) {$\widehat R_{t-1}$};
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,fill=SFWMbluesoft] (7,34) rectangle (27,39);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (17,45) -- (17,39);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (17,34) -- (17,31);
+\begin{scope}[shift={(42,50)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft] (0,0) ellipse (6.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont},text width=10.8mm] at (42,50) {$s_{t-1}$};
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,fill=SFWMtealsoft] (32,34) rectangle (52,39);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (42,45) -- (42,39);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (42,34) -- (42,31);
+\begin{scope}[shift={(67,50)}]
+\draw[draw=SFWMamber,line width=0.6pt,line join=round,line cap=round,fill=SFWMambersoft] (0,0) ellipse (6.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont},text width=10.8mm] at (67,50) {$a_{t-1}$};
+\draw[draw=SFWMamber,line width=0.65pt,line join=round,line cap=round,fill=SFWMambersoft] (57,34) rectangle (77,39);
+\draw[draw=SFWMamber,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (67,45) -- (67,39);
+\draw[draw=SFWMamber,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (67,34) -- (67,31);
+\begin{scope}[shift={(103,50)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft] (0,0) ellipse (6.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont},text width=10.8mm] at (103,50) {$\widehat R_t$};
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,fill=SFWMbluesoft] (93,34) rectangle (113,39);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (103,45) -- (103,39);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (103,34) -- (103,31);
+\begin{scope}[shift={(128,50)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft] (0,0) ellipse (6.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont},text width=10.8mm] at (128,50) {$s_t$};
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,fill=SFWMtealsoft] (118,34) rectangle (138,39);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (128,45) -- (128,39);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (128,34) -- (128,31);
+\begin{scope}[shift={(153,50)}]
+\draw[draw=SFWMamber,line width=0.6pt,line join=round,line cap=round,fill=SFWMambersoft] (0,0) ellipse (6.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont},text width=10.8mm] at (153,50) {$a_t$};
+\draw[draw=SFWMamber,line width=0.65pt,line join=round,line cap=round,fill=SFWMambersoft] (143,34) rectangle (163,39);
+\draw[draw=SFWMamber,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (153,45) -- (153,39);
+\draw[draw=SFWMamber,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (153,34) -- (153,31);
+\begin{scope}[shift={(85,25)}]
+\draw[draw=SFWMblue,line width=0.85pt,line join=round,line cap=round,fill=SFWMbluesoft,rounded corners=.65mm] (-81.5,-6.0) rectangle (81.5,6.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont\bfseries},text width=159.8mm] at (85,25) {Causal transformer};
+\draw[draw=SFWMamber,line width=0.65pt,line join=round,line cap=round,fill=SFWMambersoft] (32,12) rectangle (52,16);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (42,19) -- (42,16);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (42,12) -- (42,9);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont}] at (42,7) {$a_{t-1}$};
+\draw[draw=SFWMamber,line width=0.65pt,line join=round,line cap=round,fill=SFWMambersoft] (118,12) rectangle (138,16);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (128,19) -- (128,16);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (128,12) -- (128,9);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont}] at (128,7) {$a_t$};
+\node[anchor=east,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (170,14) {linear decoder};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=30mm] at (85,44.5) {Modality embeddings\\+ timestep};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont}] at (3.5,50) {$\cdots$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont}] at (170,50) {$\cdots$};
+\begin{scope}[shift={(103,69)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft,rounded corners=.65mm] (-9.0,-8.5) rectangle (9.0,8.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=14.8mm] at (103,69) {21};
+\node[inner sep=0pt] at (128,69) {\includegraphics[width=24mm,height=18mm,keepaspectratio]{\detokenize{assets/atari_frame.jpeg}}};
+\draw[draw=SFWMmuted,line width=0.65pt,line join=round,line cap=round] (149,61) -- (157,61) -- (157,66) -- (162,66) -- (162,74) -- (157,74) -- (157,79) -- (149,79) -- (149,74) -- (144,74) -- (144,66) -- (149,66) -- (149,61);
+\draw[draw=SFWMamber,line width=0.55pt,line join=round,line cap=round,fill=SFWMamber] (149,74) rectangle (157,79);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (103,60) -- (103,55);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (128,60) -- (128,55);
+\draw[draw=SFWMamber,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (153,60) -- (153,55);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (103,83) {return};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (128,83) {state};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (153,83) {action};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMmuted,font={\FigSmallFont},text width=58mm] at (33,68) {Past returns, states,\\and actions};
+\end{tikzpicture}%
+\endgroup%

@@ -1,0 +1,904 @@
+{
+  "case_id": "M17",
+  "style": "handdrawn",
+  "canvas_mm": [
+    174,
+    66
+  ],
+  "nodes": [
+    {
+      "id": "0_r",
+      "center_mm": [
+        29,
+        30.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "0_a",
+      "center_mm": [
+        23,
+        21.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "0_b",
+      "center_mm": [
+        34,
+        24.200000000000003
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "0_c",
+      "center_mm": [
+        38,
+        36.2
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "0_d",
+      "center_mm": [
+        25,
+        39.4
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "0_e",
+      "center_mm": [
+        20,
+        30.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "0_f",
+      "center_mm": [
+        14,
+        13.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "0_g",
+      "center_mm": [
+        34,
+        13.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "0_h",
+      "center_mm": [
+        45,
+        18.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "0_i",
+      "center_mm": [
+        50,
+        30.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "0_j",
+      "center_mm": [
+        46,
+        41.800000000000004
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "0_k",
+      "center_mm": [
+        36,
+        49.800000000000004
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "0_m",
+      "center_mm": [
+        17,
+        51.400000000000006
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "0_l",
+      "center_mm": [
+        9,
+        27.400000000000002
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "0_n",
+      "center_mm": [
+        7,
+        41.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "1_r",
+      "center_mm": [
+        87,
+        30.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "1_a",
+      "center_mm": [
+        81,
+        21.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "1_b",
+      "center_mm": [
+        92,
+        24.200000000000003
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "1_c",
+      "center_mm": [
+        96,
+        36.2
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "1_d",
+      "center_mm": [
+        83,
+        39.4
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "1_e",
+      "center_mm": [
+        78,
+        30.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "1_f",
+      "center_mm": [
+        72,
+        13.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "1_g",
+      "center_mm": [
+        92,
+        13.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "1_h",
+      "center_mm": [
+        103,
+        18.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "1_i",
+      "center_mm": [
+        108,
+        30.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "1_j",
+      "center_mm": [
+        104,
+        41.800000000000004
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "1_k",
+      "center_mm": [
+        94,
+        49.800000000000004
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "1_m",
+      "center_mm": [
+        75,
+        51.400000000000006
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "1_l",
+      "center_mm": [
+        67,
+        27.400000000000002
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "1_n",
+      "center_mm": [
+        65,
+        41.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "2_r",
+      "center_mm": [
+        145,
+        30.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "2_a",
+      "center_mm": [
+        139,
+        21.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_b",
+      "center_mm": [
+        150,
+        24.200000000000003
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_c",
+      "center_mm": [
+        154,
+        36.2
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_d",
+      "center_mm": [
+        141,
+        39.4
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_e",
+      "center_mm": [
+        136,
+        30.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_f",
+      "center_mm": [
+        130,
+        13.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_g",
+      "center_mm": [
+        150,
+        13.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_h",
+      "center_mm": [
+        161,
+        18.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_i",
+      "center_mm": [
+        166,
+        30.6
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_j",
+      "center_mm": [
+        162,
+        41.800000000000004
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_k",
+      "center_mm": [
+        152,
+        49.800000000000004
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_m",
+      "center_mm": [
+        133,
+        51.400000000000006
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_l",
+      "center_mm": [
+        125,
+        27.400000000000002
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "2_n",
+      "center_mm": [
+        123,
+        41.0
+      ],
+      "size_mm": [
+        3.4,
+        3.4
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "z",
+      "center_mm": [
+        145,
+        30.6
+      ],
+      "size_mm": [
+        7,
+        6
+      ],
+      "label_tex": "$z_v$",
+      "kind": "document",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "ctx0",
+      "center_mm": [
+        166,
+        10
+      ],
+      "size_mm": [
+        1,
+        1
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "ctx1",
+      "center_mm": [
+        171,
+        9
+      ],
+      "size_mm": [
+        1,
+        1
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "ctx2",
+      "center_mm": [
+        169,
+        13
+      ],
+      "size_mm": [
+        1,
+        1
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "ctx3",
+      "center_mm": [
+        166,
+        15
+      ],
+      "size_mm": [
+        1,
+        1
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "ctx4",
+      "center_mm": [
+        172,
+        15
+      ],
+      "size_mm": [
+        1,
+        1
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "label",
+      "center_mm": [
+        166,
+        48
+      ],
+      "size_mm": [
+        14,
+        7
+      ],
+      "label_tex": "label",
+      "kind": "box",
+      "color": "ink",
+      "fill": "white"
+    }
+  ],
+  "edges": [],
+  "texts": [
+    {
+      "position_mm": [
+        28,
+        3
+      ],
+      "text_tex": "1  Sample neighborhood",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        29,
+        46.8
+      ],
+      "text_tex": "$k=1$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        42,
+        55.4
+      ],
+      "text_tex": "$k=2$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        86,
+        3
+      ],
+      "text_tex": "2  Aggregate features",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        144,
+        3
+      ],
+      "text_tex": "3  Predict",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        27,
+        62
+      ],
+      "text_tex": "Sample two hops around the target",
+      "role": "small",
+      "width_mm": 54
+    },
+    {
+      "position_mm": [
+        74,
+        59
+      ],
+      "text_tex": "aggregator$_2$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        74,
+        64
+      ],
+      "text_tex": "aggregator$_1$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        145,
+        30.6
+      ],
+      "text_tex": "$z_v$",
+      "role": "label",
+      "width_mm": 3.8
+    },
+    {
+      "position_mm": [
+        168,
+        4
+      ],
+      "text_tex": "context",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        166,
+        48
+      ],
+      "text_tex": "label",
+      "role": "label",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        146,
+        61
+      ],
+      "text_tex": "Embedding supports graph context\nand node labels",
+      "role": "small",
+      "width_mm": 55
+    }
+  ],
+  "groups": [],
+  "assets": [],
+  "model_port_marks": []
+}

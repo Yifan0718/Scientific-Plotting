@@ -1,0 +1,878 @@
+{
+  "id": "V25",
+  "title": "Recovering objects after long occlusion",
+  "style": "long_video_multimethod_mask_matrix",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "XMem: Long-Term Video Object Segmentation with an Atkinson-Shiffrin Memory Model",
+    "authors": [
+      "Ho Kei Cheng",
+      "Alexander G. Schwing"
+    ],
+    "year": 2022,
+    "venue": "ECCV 2022",
+    "url": "https://arxiv.org/pdf/2207.07115v2",
+    "figure": "S5",
+    "page_1based": 22,
+    "pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+    "figure_bbox_pdf_pt": [
+      138,
+      344,
+      470,
+      536
+    ],
+    "examined_version": "arXiv:2207.07115v2, 2022-07-18; accepted ECCV 2022 per author/arXiv record"
+  },
+  "scientific_brief": {
+    "question": "Which memory design retains object identity when two cans disappear and later reappear?",
+    "method_mechanism": "XMem combines sensory, working and long-term memory to preserve context across long videos.",
+    "source_result_interpretation": "The source cans comparison includes JOINT, AFB-URR, STCN and XMem at frames 0, 680, 1062, 1793 and 3980. After complete towel occlusion following frame 1793, the cans reappear about 2000 frames later. JOINT loses Coca-Cola while retaining Dr. Pepper with the first reference frame; AFB-URR confuses the identities and then loses both because of eager compression; STCN is less accurate during changes because of infrequent memory insertion. XMem is the most accurate overall. The change in color tone comes from camera auto white balance.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Ho Kei Cheng; Alexander G. Schwing. XMem: Long-Term Video Object Segmentation with an Atkinson-Shiffrin Memory Model. ECCV 2022, 2022. Figure S5.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://arxiv.org/pdf/2207.07115v2"
+  },
+  "size_mm": [
+    180,
+    108
+  ],
+  "assets": [
+    {
+      "id": "vos_0_0",
+      "file": "vos_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 25
+      },
+      "meaning": "Video, source frame 0",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "070115ead584bfd32d1f30a7f7ecd5b760d32c309e9d7f954bd03310269f29b9",
+      "png_sha256": "e0e13795b5d1ec22e6232f2f6b37f5ab93246406bcee4c8e110d9e6a133c627c"
+    },
+    {
+      "id": "vos_0_1",
+      "file": "vos_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 26
+      },
+      "meaning": "Video, source frame 680",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "2e5e048fe1ad9e2cc4c9515abc1a0024063fe6b9d4ded969d5ab8c97734ca226",
+      "png_sha256": "28c617f2319760bfda1fd7ce654956881e569818be20bdc880d5bd327095493b"
+    },
+    {
+      "id": "vos_0_2",
+      "file": "vos_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 27
+      },
+      "meaning": "Video, source frame 1062",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "0aa36431bf435e0220ae48c255c16600de185cda2f6a9f4d40a44dd06d8c1e60",
+      "png_sha256": "3547b8fccea7dcc0024ec3006c52b200420189c4a845a1a2a47b0faaa5ed6913"
+    },
+    {
+      "id": "vos_0_3",
+      "file": "vos_0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 28
+      },
+      "meaning": "Video, source frame 1793",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "fc0c4b90ffa350ce7cb29b925562fbc1893636a5b0c815289c2d835867e596b7",
+      "png_sha256": "8ee9b5d4add100a9981d8cdef9b284a7c5e09c20274cb8cc26dc7092e81a7d1e"
+    },
+    {
+      "id": "vos_0_4",
+      "file": "vos_0_4.png",
+      "selector": {
+        "type": "native",
+        "index": 29
+      },
+      "meaning": "Video, source frame 3980",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "3ecb1fc61af4c8edadb3f36b56197fdd8dd8880d56631a7d467feeaf0dd1ea23",
+      "png_sha256": "59dc638e16cefc9a7c17e9761e468798637c224a24bc835ba5d41c5ecd2a4073"
+    },
+    {
+      "id": "vos_1_0",
+      "file": "vos_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 30
+      },
+      "meaning": "JOINT, source frame 0",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "c641cdfa32aaad86ccd02908b70af05fd0ab36a2d735b94d02562257fb322e47",
+      "png_sha256": "55ad652ef4bbf16c2e49bbe058bcb29a26a0ee110d919acba7e4c31d5bbf87bd"
+    },
+    {
+      "id": "vos_1_1",
+      "file": "vos_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 31
+      },
+      "meaning": "JOINT, source frame 680",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "f3f5f478e5f80a144cdbe4d9bd4ab21a653f3d06fc26fb580d8feaaefdd96e03",
+      "png_sha256": "eeb8e4515e1de9ffc577ed375bde4095ac501678511ed8acc064ed3fb2219015"
+    },
+    {
+      "id": "vos_1_2",
+      "file": "vos_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 32
+      },
+      "meaning": "JOINT, source frame 1062",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "539aa83698d01e49eb3094682f86f8a643dc313cc73e51b6516dffd744302f8c",
+      "png_sha256": "30067f15d00371a7edc18d98dd04eb73bc5000fcc1d94487ea7a0d55f436113c"
+    },
+    {
+      "id": "vos_1_3",
+      "file": "vos_1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 33
+      },
+      "meaning": "JOINT, source frame 1793",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "9151021b9151fa84d0661f4f7aadd14912a6203604b3cdb4ed009aea7d1bbeae",
+      "png_sha256": "015db4e6a8d60c6ef2db39f191091821a28a399dc8ec29e06a9f6cfb6eac2c3d"
+    },
+    {
+      "id": "vos_1_4",
+      "file": "vos_1_4.png",
+      "selector": {
+        "type": "native",
+        "index": 34
+      },
+      "meaning": "JOINT, source frame 3980",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "c0a09cc4d6daf3e725a0da12dd939d816f74753d763af72d42f8a9461739a79e",
+      "png_sha256": "8dfc66fc3a82c09de318bdc36bba7d9f59d7298d02e019934ef9443d2958b552"
+    },
+    {
+      "id": "vos_2_0",
+      "file": "vos_2_0.png",
+      "selector": {
+        "type": "native",
+        "index": 35
+      },
+      "meaning": "AFB-URR, source frame 0",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "c641cdfa32aaad86ccd02908b70af05fd0ab36a2d735b94d02562257fb322e47",
+      "png_sha256": "55ad652ef4bbf16c2e49bbe058bcb29a26a0ee110d919acba7e4c31d5bbf87bd"
+    },
+    {
+      "id": "vos_2_1",
+      "file": "vos_2_1.png",
+      "selector": {
+        "type": "native",
+        "index": 36
+      },
+      "meaning": "AFB-URR, source frame 680",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "aaae10168a21f08a3256616ba18633d767c7af0aebb9a2f547ee14596c0921bc",
+      "png_sha256": "b33df32e6b8635c92bcc0edeff60de572df8ec70eaca0a00499a5247c7fb3bb1"
+    },
+    {
+      "id": "vos_2_2",
+      "file": "vos_2_2.png",
+      "selector": {
+        "type": "native",
+        "index": 37
+      },
+      "meaning": "AFB-URR, source frame 1062",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "8a8f3d5531488005a2f177e37fc969495e19e165b26bf5d0b8d9bb272b8caa84",
+      "png_sha256": "ebad9cecb1ce5864eae7c3252f6c84ce5ece688dc7958eef73b805fc6622b253"
+    },
+    {
+      "id": "vos_2_3",
+      "file": "vos_2_3.png",
+      "selector": {
+        "type": "native",
+        "index": 38
+      },
+      "meaning": "AFB-URR, source frame 1793",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "68efeaf86ea88608be660d318d77d5a1d5fa744517071b7db8e74d9aa3ff6365",
+      "png_sha256": "c64c261bcafa3c4b5fcd6bb741e02c4064fd6d9954d367d7d9d501ac5985a771"
+    },
+    {
+      "id": "vos_2_4",
+      "file": "vos_2_4.png",
+      "selector": {
+        "type": "native",
+        "index": 39
+      },
+      "meaning": "AFB-URR, source frame 3980",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "45c6ab206449de61a6c96231b046dc63651af5122d04d09c7d641abe6285e215",
+      "png_sha256": "7acf382e78fa61952777e4d11fbfe7dbe3ef6cefc64a92b563e742561cdfcec0"
+    },
+    {
+      "id": "vos_3_0",
+      "file": "vos_3_0.png",
+      "selector": {
+        "type": "native",
+        "index": 40
+      },
+      "meaning": "STCN, source frame 0",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "c641cdfa32aaad86ccd02908b70af05fd0ab36a2d735b94d02562257fb322e47",
+      "png_sha256": "55ad652ef4bbf16c2e49bbe058bcb29a26a0ee110d919acba7e4c31d5bbf87bd"
+    },
+    {
+      "id": "vos_3_1",
+      "file": "vos_3_1.png",
+      "selector": {
+        "type": "native",
+        "index": 41
+      },
+      "meaning": "STCN, source frame 680",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "a7db1c83305201de703ec6da85e1c6bc13c87597855ce3f037c20014ed505713",
+      "png_sha256": "1e6ff2c3339f9453e1e0c27dd7850f7851d3af8514859dd72643b2e2bc05f6d8"
+    },
+    {
+      "id": "vos_3_2",
+      "file": "vos_3_2.png",
+      "selector": {
+        "type": "native",
+        "index": 42
+      },
+      "meaning": "STCN, source frame 1062",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "0f196ad4830e7c3aa531587167c8b945f4e960cf901a21fe67c73d75fd699786",
+      "png_sha256": "b865b0407fefbad61c4a619e7f86949357a34641d6f60fe34c8f5307344b193c"
+    },
+    {
+      "id": "vos_3_3",
+      "file": "vos_3_3.png",
+      "selector": {
+        "type": "native",
+        "index": 43
+      },
+      "meaning": "STCN, source frame 1793",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "68afc09b96a845e730a0a4572a45dc22daf97e608e1972ee584c42f7ae37090b",
+      "png_sha256": "f63739e2cd491f5fcbe454df3f93d3f78f1f1c7f7469a83463e4f06692f6a516"
+    },
+    {
+      "id": "vos_3_4",
+      "file": "vos_3_4.png",
+      "selector": {
+        "type": "native",
+        "index": 44
+      },
+      "meaning": "STCN, source frame 3980",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "780f1f900e6a83cf38dbae702fec831ca67ef05c3bbf9efa8c01c3bb550aca39",
+      "png_sha256": "64edd4f0bbc2ee4ab57da19a795858a2d0173d2c560c13d130675cf3810b3ba3"
+    },
+    {
+      "id": "vos_4_0",
+      "file": "vos_4_0.png",
+      "selector": {
+        "type": "native",
+        "index": 45
+      },
+      "meaning": "XMem, source frame 0",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "c641cdfa32aaad86ccd02908b70af05fd0ab36a2d735b94d02562257fb322e47",
+      "png_sha256": "55ad652ef4bbf16c2e49bbe058bcb29a26a0ee110d919acba7e4c31d5bbf87bd"
+    },
+    {
+      "id": "vos_4_1",
+      "file": "vos_4_1.png",
+      "selector": {
+        "type": "native",
+        "index": 46
+      },
+      "meaning": "XMem, source frame 680",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "53deae57a87f53bd0f4c33a53f330e22be4759c1edf0279f51ca4656d07b9924",
+      "png_sha256": "aef4f61a38b769ce92365bd81e109e946c87e0a702407f84236529142f7decd0"
+    },
+    {
+      "id": "vos_4_2",
+      "file": "vos_4_2.png",
+      "selector": {
+        "type": "native",
+        "index": 47
+      },
+      "meaning": "XMem, source frame 1062",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "24527e2c89bc3e04daa0ae70cc9401b038f61d52905f5d082a09b02c91549f59",
+      "png_sha256": "4410ed9068cdacf78b8a6b8d4c6e8ee3c23ba05c237f2537697862e4db804fe3"
+    },
+    {
+      "id": "vos_4_3",
+      "file": "vos_4_3.png",
+      "selector": {
+        "type": "native",
+        "index": 48
+      },
+      "meaning": "XMem, source frame 1793",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "45a2c0a1328e137af6c0bf6c4a8c8f7f3fa373255deed1ebf03319d916823c07",
+      "png_sha256": "e5ff5039b3c361db842991868a8817cee33ad32a9947aad1d77c0586fec515df"
+    },
+    {
+      "id": "vos_4_4",
+      "file": "vos_4_4.png",
+      "selector": {
+        "type": "native",
+        "index": 49
+      },
+      "meaning": "XMem, source frame 3980",
+      "size_hint": [
+        853,
+        480
+      ],
+      "pixel_dimensions": [
+        853,
+        480
+      ],
+      "pixel_sha256": "b45b4e04b6cfb25bdb12780da2b8fb8301dd3ecc73773d79589fdd68a9a46f90",
+      "png_sha256": "d42bac97fbc5eb6619a78fddd4b14a0871dba0b1653887c93e9130a9e0b69e3c"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 1,
+      "y": 1,
+      "s": "Frame",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 33.8,
+      "y": 1,
+      "s": "0 (input)",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 65.8,
+      "y": 1,
+      "s": "680",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 97.8,
+      "y": 1,
+      "s": "1062",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 129.8,
+      "y": 1,
+      "s": "1793",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 161.8,
+      "y": 1,
+      "s": "3980",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 13.0,
+      "s": "Video",
+      "size": 8.2,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "vos_0_0",
+      "x": 18,
+      "y": 7.0,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_0_1",
+      "x": 50,
+      "y": 7.0,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_0_2",
+      "x": 82,
+      "y": 7.0,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_0_3",
+      "x": 114,
+      "y": 7.0,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_0_4",
+      "x": 146,
+      "y": 7.0,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 31.8,
+      "s": "JOINT",
+      "size": 8.2,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "vos_1_0",
+      "x": 18,
+      "y": 25.8,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_1_1",
+      "x": 50,
+      "y": 25.8,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_1_2",
+      "x": 82,
+      "y": 25.8,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_1_3",
+      "x": 114,
+      "y": 25.8,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_1_4",
+      "x": 146,
+      "y": 25.8,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 50.6,
+      "s": "AFB-URR",
+      "size": 8.2,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "vos_2_0",
+      "x": 18,
+      "y": 44.6,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_2_1",
+      "x": 50,
+      "y": 44.6,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_2_2",
+      "x": 82,
+      "y": 44.6,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_2_3",
+      "x": 114,
+      "y": 44.6,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_2_4",
+      "x": 146,
+      "y": 44.6,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 69.4,
+      "s": "STCN",
+      "size": 8.2,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "vos_3_0",
+      "x": 18,
+      "y": 63.400000000000006,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_3_1",
+      "x": 50,
+      "y": 63.400000000000006,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_3_2",
+      "x": 82,
+      "y": 63.400000000000006,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_3_3",
+      "x": 114,
+      "y": 63.400000000000006,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_3_4",
+      "x": 146,
+      "y": 63.400000000000006,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 88.2,
+      "s": "XMem",
+      "size": 8.2,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "vos_4_0",
+      "x": 18,
+      "y": 82.2,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_4_1",
+      "x": 50,
+      "y": 82.2,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_4_2",
+      "x": 82,
+      "y": 82.2,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_4_3",
+      "x": 114,
+      "y": 82.2,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "image",
+      "asset": "vos_4_4",
+      "x": 146,
+      "y": 82.2,
+      "w": 31.6,
+      "h": 17.781946072684644
+    },
+    {
+      "type": "rect",
+      "x": 18,
+      "y": 102.5,
+      "w": 3,
+      "h": 3,
+      "color": "#800000",
+      "width": 0.1,
+      "fill": "#800000"
+    },
+    {
+      "type": "text",
+      "x": 23,
+      "y": 102,
+      "s": "Dr. Pepper can",
+      "size": 8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "rect",
+      "x": 93,
+      "y": 102.5,
+      "w": 3,
+      "h": 3,
+      "color": "#008000",
+      "width": 0.1,
+      "fill": "#008000"
+    },
+    {
+      "type": "text",
+      "x": 98,
+      "y": 102,
+      "s": "Coca-Cola can",
+      "size": 8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "oldxmem",
+  "reconstruction_notes": [
+    "Keep all 25 source panels and rebuild the time/method matrix.",
+    "Add a small color key for the two can identities, using the source mask palette."
+  ]
+}

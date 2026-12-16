@@ -1,0 +1,1273 @@
+{
+  "case_id": "M01",
+  "style": "standard",
+  "canvas_mm": [
+    174,
+    130
+  ],
+  "nodes": [
+    {
+      "id": "source",
+      "center_mm": [
+        45,
+        124
+      ],
+      "size_mm": [
+        43,
+        7
+      ],
+      "label_tex": "Input tokens",
+      "kind": "document",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "embedx",
+      "center_mm": [
+        45,
+        113
+      ],
+      "size_mm": [
+        39,
+        9
+      ],
+      "label_tex": "Input embedding",
+      "kind": "box",
+      "color": "ink",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "addx",
+      "center_mm": [
+        45,
+        102
+      ],
+      "size_mm": [
+        5,
+        5
+      ],
+      "label_tex": "$+$",
+      "kind": "sum",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "posx",
+      "center_mm": [
+        9,
+        102
+      ],
+      "size_mm": [
+        14,
+        12
+      ],
+      "label_tex": "Position",
+      "kind": "document",
+      "color": "muted",
+      "fill": "white"
+    },
+    {
+      "id": "encattn",
+      "center_mm": [
+        45,
+        90
+      ],
+      "size_mm": [
+        35,
+        12
+      ],
+      "label_tex": "Multi-head\\\\self-attention",
+      "kind": "box",
+      "color": "ink",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "encnorm1",
+      "center_mm": [
+        45,
+        78
+      ],
+      "size_mm": [
+        35,
+        7
+      ],
+      "label_tex": "Add \\& Norm",
+      "kind": "box",
+      "color": "ink",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "encff",
+      "center_mm": [
+        45,
+        64
+      ],
+      "size_mm": [
+        35,
+        10
+      ],
+      "label_tex": "Feed forward",
+      "kind": "box",
+      "color": "ink",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "encnorm2",
+      "center_mm": [
+        45,
+        52
+      ],
+      "size_mm": [
+        35,
+        7
+      ],
+      "label_tex": "Add \\& Norm",
+      "kind": "box",
+      "color": "ink",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "memory",
+      "center_mm": [
+        45,
+        29
+      ],
+      "size_mm": [
+        39,
+        12
+      ],
+      "label_tex": "Encoder outputs",
+      "kind": "stack",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "target",
+      "center_mm": [
+        126,
+        124
+      ],
+      "size_mm": [
+        45,
+        7
+      ],
+      "label_tex": "Outputs shifted right",
+      "kind": "document",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "embedy",
+      "center_mm": [
+        126,
+        113
+      ],
+      "size_mm": [
+        39,
+        9
+      ],
+      "label_tex": "Output embedding",
+      "kind": "box",
+      "color": "ink",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "addy",
+      "center_mm": [
+        126,
+        103
+      ],
+      "size_mm": [
+        5,
+        5
+      ],
+      "label_tex": "$+$",
+      "kind": "sum",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "posy",
+      "center_mm": [
+        166,
+        103
+      ],
+      "size_mm": [
+        14,
+        12
+      ],
+      "label_tex": "Position",
+      "kind": "document",
+      "color": "muted",
+      "fill": "white"
+    },
+    {
+      "id": "decattn1",
+      "center_mm": [
+        126,
+        92
+      ],
+      "size_mm": [
+        37,
+        11
+      ],
+      "label_tex": "Masked multi-head\\\\self-attention",
+      "kind": "box",
+      "color": "ink",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "decnorm1",
+      "center_mm": [
+        126,
+        81
+      ],
+      "size_mm": [
+        37,
+        7
+      ],
+      "label_tex": "Add \\& Norm",
+      "kind": "box",
+      "color": "ink",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "cross",
+      "center_mm": [
+        126,
+        69
+      ],
+      "size_mm": [
+        37,
+        11
+      ],
+      "label_tex": "Multi-head\\\\cross-attention",
+      "kind": "box",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "decnorm2",
+      "center_mm": [
+        126,
+        58
+      ],
+      "size_mm": [
+        37,
+        7
+      ],
+      "label_tex": "Add \\& Norm",
+      "kind": "box",
+      "color": "ink",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "decff",
+      "center_mm": [
+        126,
+        46.5
+      ],
+      "size_mm": [
+        37,
+        10
+      ],
+      "label_tex": "Feed forward",
+      "kind": "box",
+      "color": "ink",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "decnorm3",
+      "center_mm": [
+        126,
+        35.5
+      ],
+      "size_mm": [
+        37,
+        7
+      ],
+      "label_tex": "Add \\& Norm",
+      "kind": "box",
+      "color": "ink",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "linear",
+      "center_mm": [
+        126,
+        25
+      ],
+      "size_mm": [
+        32,
+        8
+      ],
+      "label_tex": "Linear",
+      "kind": "box",
+      "color": "ink",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "softmax",
+      "center_mm": [
+        126,
+        14
+      ],
+      "size_mm": [
+        32,
+        8
+      ],
+      "label_tex": "Softmax",
+      "kind": "box",
+      "color": "ink",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "probabilities",
+      "center_mm": [
+        126,
+        4
+      ],
+      "size_mm": [
+        32,
+        5
+      ],
+      "kind": "output_label",
+      "label_tex": "Output probabilities"
+    },
+    {
+      "id": "enc_skip_attn",
+      "center_mm": [
+        45,
+        98
+      ],
+      "size_mm": [
+        0,
+        0
+      ],
+      "kind": "data_junction",
+      "label_tex": "",
+      "from_node": "addx"
+    },
+    {
+      "id": "enc_skip_ff",
+      "center_mm": [
+        45,
+        72
+      ],
+      "size_mm": [
+        0,
+        0
+      ],
+      "kind": "data_junction",
+      "label_tex": "",
+      "from_node": "encnorm1"
+    },
+    {
+      "id": "dec_skip_attn",
+      "center_mm": [
+        126,
+        99.5
+      ],
+      "size_mm": [
+        0,
+        0
+      ],
+      "kind": "data_junction",
+      "label_tex": "",
+      "from_node": "addy"
+    },
+    {
+      "id": "dec_skip_cross",
+      "center_mm": [
+        126,
+        76.5
+      ],
+      "size_mm": [
+        0,
+        0
+      ],
+      "kind": "data_junction",
+      "label_tex": "",
+      "from_node": "decnorm1"
+    },
+    {
+      "id": "dec_skip_ff",
+      "center_mm": [
+        126,
+        53.5
+      ],
+      "size_mm": [
+        0,
+        0
+      ],
+      "kind": "data_junction",
+      "label_tex": "",
+      "from_node": "decnorm2"
+    }
+  ],
+  "edges": [
+    {
+      "source": "source",
+      "target": "embedx",
+      "points_mm": [
+        [
+          45,
+          120.5
+        ],
+        [
+          45,
+          117.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "embedx",
+      "target": "addx",
+      "points_mm": [
+        [
+          45,
+          108.5
+        ],
+        [
+          45,
+          104.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "addx",
+      "target": "encattn",
+      "points_mm": [
+        [
+          45,
+          99.5
+        ],
+        [
+          45,
+          96.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "encattn",
+      "target": "encnorm1",
+      "points_mm": [
+        [
+          45,
+          84.0
+        ],
+        [
+          45,
+          81.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "encnorm1",
+      "target": "encff",
+      "points_mm": [
+        [
+          45,
+          74.5
+        ],
+        [
+          45,
+          69.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "encff",
+      "target": "encnorm2",
+      "points_mm": [
+        [
+          45,
+          59.0
+        ],
+        [
+          45,
+          55.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "encnorm2",
+      "target": "memory",
+      "points_mm": [
+        [
+          45,
+          48.5
+        ],
+        [
+          45,
+          35.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "target",
+      "target": "embedy",
+      "points_mm": [
+        [
+          126,
+          120.5
+        ],
+        [
+          126,
+          117.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "embedy",
+      "target": "addy",
+      "points_mm": [
+        [
+          126,
+          108.5
+        ],
+        [
+          126,
+          105.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "addy",
+      "target": "decattn1",
+      "points_mm": [
+        [
+          126,
+          100.5
+        ],
+        [
+          126,
+          97.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "decattn1",
+      "target": "decnorm1",
+      "points_mm": [
+        [
+          126,
+          86.5
+        ],
+        [
+          126,
+          84.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "decnorm1",
+      "target": "cross",
+      "points_mm": [
+        [
+          126,
+          77.5
+        ],
+        [
+          126,
+          74.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "cross",
+      "target": "decnorm2",
+      "points_mm": [
+        [
+          126,
+          63.5
+        ],
+        [
+          126,
+          61.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "decnorm2",
+      "target": "decff",
+      "points_mm": [
+        [
+          126,
+          54.5
+        ],
+        [
+          126,
+          51.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "decff",
+      "target": "decnorm3",
+      "points_mm": [
+        [
+          126,
+          41.5
+        ],
+        [
+          126,
+          39.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "decnorm3",
+      "target": "linear",
+      "points_mm": [
+        [
+          126,
+          32.0
+        ],
+        [
+          126,
+          29.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "linear",
+      "target": "softmax",
+      "points_mm": [
+        [
+          126,
+          21.0
+        ],
+        [
+          126,
+          18.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "softmax",
+      "target": "probabilities",
+      "points_mm": [
+        [
+          126,
+          10.0
+        ],
+        [
+          126,
+          6.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "posx",
+      "target": "addx",
+      "points_mm": [
+        [
+          16.0,
+          102
+        ],
+        [
+          42.5,
+          102
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "posy",
+      "target": "addy",
+      "points_mm": [
+        [
+          159.0,
+          103
+        ],
+        [
+          128.5,
+          103
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "e",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "enc_skip_attn",
+      "target": "encnorm1",
+      "points_mm": [
+        [
+          45.0,
+          98
+        ],
+        [
+          23,
+          98
+        ],
+        [
+          23,
+          78
+        ],
+        [
+          27.5,
+          78
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "w",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "enc_skip_ff",
+      "target": "encnorm2",
+      "points_mm": [
+        [
+          45.0,
+          72
+        ],
+        [
+          23,
+          72
+        ],
+        [
+          23,
+          52
+        ],
+        [
+          27.5,
+          52
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "w",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "dec_skip_attn",
+      "target": "decnorm1",
+      "points_mm": [
+        [
+          126.0,
+          99.5
+        ],
+        [
+          150,
+          99.5
+        ],
+        [
+          150,
+          81
+        ],
+        [
+          144.5,
+          81
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "e",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "dec_skip_cross",
+      "target": "decnorm2",
+      "points_mm": [
+        [
+          126.0,
+          76.5
+        ],
+        [
+          150,
+          76.5
+        ],
+        [
+          150,
+          58
+        ],
+        [
+          144.5,
+          58
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "e",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "dec_skip_ff",
+      "target": "decnorm3",
+      "points_mm": [
+        [
+          126.0,
+          53.5
+        ],
+        [
+          150,
+          53.5
+        ],
+        [
+          150,
+          35.5
+        ],
+        [
+          144.5,
+          35.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "e",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "memory",
+      "target": "cross",
+      "points_mm": [
+        [
+          64.5,
+          29
+        ],
+        [
+          83,
+          29
+        ],
+        [
+          83,
+          67
+        ],
+        [
+          107.5,
+          67
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "memory",
+      "target": "cross",
+      "points_mm": [
+        [
+          64.5,
+          29
+        ],
+        [
+          87,
+          29
+        ],
+        [
+          87,
+          71
+        ],
+        [
+          107.5,
+          71
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        9,
+        71
+      ],
+      "text_tex": "$N\\times$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        164,
+        67
+      ],
+      "text_tex": "$N\\times$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        45,
+        10
+      ],
+      "text_tex": "Encoder",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        94.5,
+        29
+      ],
+      "text_tex": "Decoder",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        45,
+        124
+      ],
+      "text_tex": "Input tokens",
+      "role": "label",
+      "width_mm": 39.8
+    },
+    {
+      "position_mm": [
+        45,
+        113
+      ],
+      "text_tex": "Input embedding",
+      "role": "label",
+      "width_mm": 35.8
+    },
+    {
+      "position_mm": [
+        45,
+        102
+      ],
+      "text_tex": "$+$",
+      "role": "label",
+      "width_mm": 3.8
+    },
+    {
+      "position_mm": [
+        9,
+        102
+      ],
+      "text_tex": "Position",
+      "role": "small",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        45,
+        90
+      ],
+      "text_tex": "Multi-head\\\\self-attention",
+      "role": "label",
+      "width_mm": 31.8
+    },
+    {
+      "position_mm": [
+        45,
+        78
+      ],
+      "text_tex": "Add \\& Norm",
+      "role": "label",
+      "width_mm": 31.8
+    },
+    {
+      "position_mm": [
+        45,
+        64
+      ],
+      "text_tex": "Feed forward",
+      "role": "label",
+      "width_mm": 31.8
+    },
+    {
+      "position_mm": [
+        45,
+        52
+      ],
+      "text_tex": "Add \\& Norm",
+      "role": "label",
+      "width_mm": 31.8
+    },
+    {
+      "position_mm": [
+        45,
+        29
+      ],
+      "text_tex": "Encoder outputs",
+      "role": "label",
+      "width_mm": 35.8
+    },
+    {
+      "position_mm": [
+        126,
+        124
+      ],
+      "text_tex": "Outputs shifted right",
+      "role": "small",
+      "width_mm": 41.8
+    },
+    {
+      "position_mm": [
+        126,
+        113
+      ],
+      "text_tex": "Output embedding",
+      "role": "label",
+      "width_mm": 35.8
+    },
+    {
+      "position_mm": [
+        126,
+        103
+      ],
+      "text_tex": "$+$",
+      "role": "label",
+      "width_mm": 3.8
+    },
+    {
+      "position_mm": [
+        166,
+        103
+      ],
+      "text_tex": "Position",
+      "role": "small",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        126,
+        92
+      ],
+      "text_tex": "Masked multi-head\\\\self-attention",
+      "role": "small",
+      "width_mm": 33.8
+    },
+    {
+      "position_mm": [
+        126,
+        81
+      ],
+      "text_tex": "Add \\& Norm",
+      "role": "label",
+      "width_mm": 33.8
+    },
+    {
+      "position_mm": [
+        126,
+        69
+      ],
+      "text_tex": "Multi-head\\\\cross-attention",
+      "role": "small",
+      "width_mm": 33.8
+    },
+    {
+      "position_mm": [
+        126,
+        58
+      ],
+      "text_tex": "Add \\& Norm",
+      "role": "label",
+      "width_mm": 33.8
+    },
+    {
+      "position_mm": [
+        126,
+        46.5
+      ],
+      "text_tex": "Feed forward",
+      "role": "label",
+      "width_mm": 33.8
+    },
+    {
+      "position_mm": [
+        126,
+        35.5
+      ],
+      "text_tex": "Add \\& Norm",
+      "role": "label",
+      "width_mm": 33.8
+    },
+    {
+      "position_mm": [
+        126,
+        25
+      ],
+      "text_tex": "Linear",
+      "role": "label",
+      "width_mm": 28.8
+    },
+    {
+      "position_mm": [
+        126,
+        14
+      ],
+      "text_tex": "Softmax",
+      "role": "label",
+      "width_mm": 28.8
+    },
+    {
+      "position_mm": [
+        126,
+        4
+      ],
+      "text_tex": "Output probabilities",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        91,
+        64
+      ],
+      "text_tex": "$K,V$",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [
+    {
+      "box_mm": [
+        19,
+        45,
+        53,
+        53
+      ],
+      "label_tex": ""
+    },
+    {
+      "box_mm": [
+        98,
+        31,
+        56,
+        69
+      ],
+      "label_tex": ""
+    }
+  ],
+  "assets": [],
+  "model_port_marks": []
+}

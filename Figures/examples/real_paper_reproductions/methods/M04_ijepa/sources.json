@@ -1,0 +1,46 @@
+{
+  "case_id": "M04",
+  "slug": "ijepa",
+  "version": "2301.08243v3",
+  "paper_title": "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
+  "source_url": "https://arxiv.org/abs/2301.08243v3",
+  "pdf_url": "https://arxiv.org/pdf/2301.08243v3",
+  "original_figure": 3,
+  "pdf_sha256": "eddbdc093eb4d48662bcf4fbd1c6735ccd606205cc9070977ce317d68aff3941",
+  "bytes": 3571832,
+  "pages": 17,
+  "acquired_utc": "2026-12-08T17:04:06.543631+00:00",
+  "authors": "Assran et al.",
+  "year": 2023,
+  "pdf_page_1based": 3,
+  "original_crop_pdf_bp": [
+    307,
+    73,
+    546,
+    303
+  ],
+  "source_kind": "original_figure",
+  "style": "handdrawn",
+  "original_reference_sha256": "59d7bb884bf7b0fb5ee0872aff92bed989157dc6a47191a37f98bc103f5a6f8f",
+  "attribution": "Reconstruction study of Assran et al. (2023), Figure 3; source figure excerpt retained for comparison.",
+  "source_assets": [
+    {
+      "path": "assets/source_xref_280.png",
+      "source_pdf_xref": 280,
+      "sha256": "6bfda1692b704424e2eb4ca63b79e119cae1fb00811078d30c47166ce79e88c0",
+      "width_px": 666,
+      "height_px": 666,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_288.png",
+      "source_pdf_xref": 288,
+      "sha256": "fd3c3d747be6182554f371025085589a694f191b1374dafa043a04a1794664b1",
+      "width_px": 658,
+      "height_px": 658,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "id": "V21",
+  "title": "Language-conditioned manipulation tasks",
+  "style": "simulation_and_real_robot_task_gallery",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "Perceiver-Actor: A Multi-Task Transformer for Robotic Manipulation",
+    "authors": [
+      "Mohit Shridhar",
+      "Lucas Manuelli",
+      "Dieter Fox"
+    ],
+    "year": 2022,
+    "venue": "arXiv preprint arXiv:2209.05451",
+    "url": "https://arxiv.org/pdf/2209.05451v1",
+    "figure": "1",
+    "page_1based": 2,
+    "pdf_sha256": "23a7d26e3401a0a20f3dc6db5a2176911aca4c45db76c8b6a2197314d4c259c7",
+    "figure_bbox_pdf_pt": [
+      69,
+      35,
+      545,
+      347
+    ],
+    "examined_version": "arXiv:2209.05451v1"
+  },
+  "scientific_brief": {
+    "question": "What range of 6-DoF manipulation tasks do PerAct's language-conditioned multi-task agents address in RLBench and on a Franka Panda?",
+    "method_mechanism": "PerAct represents observations and actions with 3D voxels and uses a language-conditioned Perceiver model to ground goals in 6-DoF actions.",
+    "source_result_interpretation": "PerAct is a language-conditioned multi-task agent for 6-DoF manipulation. The figure shows 10 of 18 RLBench tasks and 5 of 7 Franka Panda tasks; the real-world multi-task agent uses just 53 demonstrations. The full source instructions preserve object identity, color, number, target location and tool conditions for all 15 images.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels.",
+    "original_task_identity_paraphrases": [
+      "open the middle drawer",
+      "slide the block to pink target",
+      "put the moon in the shape sorter",
+      "stack 2 purple blocks",
+      "place the wine bottle on the middle of the rack",
+      "screw in the gray lightbulb",
+      "turn the right tap",
+      "sweep dirt to the short dustpan",
+      "take the steak off the grill",
+      "use the stick to drag the cube onto the rose target",
+      "put the tomatoes in the top bin",
+      "put the tape in the top drawer",
+      "hit the green ball with the stick",
+      "place the blue whiteboard marker in the mug",
+      "sweep the beans into the gray dustpan"
+    ],
+    "source_language_instructions": [
+      "open the middle drawer",
+      "slide the block to pink target",
+      "put the moon in the shape sorter",
+      "stack 2 purple blocks",
+      "place the wine bottle on the middle of the rack",
+      "screw in the gray lightbulb",
+      "turn the right tap",
+      "sweep dirt to the short dustpan",
+      "take the steak off the grill",
+      "use the stick to drag the cube onto the rose target",
+      "put the tomatoes in the top bin",
+      "put the tape in the top drawer",
+      "hit the green ball with the stick",
+      "place the blue whiteboard marker in the mug",
+      "sweep the beans into the gray dustpan"
+    ],
+    "task_identity_record_semantics": "The legacy original_task_identity_paraphrases field contains exact source instructions, identical to source_language_instructions; no abbreviated task labels are used."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Mohit Shridhar; Lucas Manuelli; Dieter Fox. Perceiver-Actor: A Multi-Task Transformer for Robotic Manipulation. arXiv preprint (the inspected v1, not a claim about final proceedings typography), 2022. Figure 1.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://arxiv.org/pdf/2209.05451v1"
+  },
+  "size_mm": [
+    180,
+    120
+  ],
+  "assets": [
+    {
+      "id": "task_0",
+      "file": "task_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "meaning": "(a) open the middle drawer",
+      "size_hint": [
+        569,
+        456
+      ],
+      "pixel_dimensions": [
+        569,
+        456
+      ],
+      "pixel_sha256": "7336fa149a48d6a85d4d60a63c1b19bc372b7622db776f5e1db725474e16e27a",
+      "png_sha256": "0511906043f449f3ca6e6cfb1ebe0d21320afdce29e123e0f3bef2297de033e0"
+    },
+    {
+      "id": "task_1",
+      "file": "task_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "(b) slide the block to pink target",
+      "size_hint": [
+        581,
+        456
+      ],
+      "pixel_dimensions": [
+        581,
+        456
+      ],
+      "pixel_sha256": "77baa758adee229ffae7537e556da52ebf1c9b8f66d8eaf39656c738e08c75d4",
+      "png_sha256": "4af2cefda360d583e0ae646f6e9f4887bea2a7d0fcf94d2a4e3d5fd1b1be9859"
+    },
+    {
+      "id": "task_2",
+      "file": "task_2.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "(c) put the moon in the shape sorter",
+      "size_hint": [
+        584,
+        468
+      ],
+      "pixel_dimensions": [
+        584,
+        468
+      ],
+      "pixel_sha256": "f7ba5e1995091277fef202a66decd7886f606201e6dcc4e8e41e57cb6f1a07c1",
+      "png_sha256": "348e6eebc531acd3690c3a3a87589db2e29985f744b57e9e9e3aed0fd0d31b74"
+    },
+    {
+      "id": "task_3",
+      "file": "task_3.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "meaning": "(d) stack 2 purple blocks",
+      "size_hint": [
+        589,
+        461
+      ],
+      "pixel_dimensions": [
+        589,
+        461
+      ],
+      "pixel_sha256": "72977cb1f5db0fb7b6921df0b42bd06c255233581c422aa94624467ab93185eb",
+      "png_sha256": "2eb936ba50be041b6d463613fe4e40a8382b6899fe472fc279892dc2b38a76c9"
+    },
+    {
+      "id": "task_4",
+      "file": "task_4.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "meaning": "(e) place the wine bottle on the middle of the rack",
+      "size_hint": [
+        589,
+        467
+      ],
+      "pixel_dimensions": [
+        589,
+        467
+      ],
+      "pixel_sha256": "a29678fdd1b4fb876b18e9883e3160c2d72590ae880853a974fbc2971333ad0a",
+      "png_sha256": "551fcb93ccc005090fc86babc40b2596cfd3d4251c017fdbb011d4b7ca914cb1"
+    },
+    {
+      "id": "task_5",
+      "file": "task_5.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "(f) screw in the gray lightbulb",
+      "size_hint": [
+        582,
+        465
+      ],
+      "pixel_dimensions": [
+        582,
+        465
+      ],
+      "pixel_sha256": "e496f26a289abfdecda46d2e53b8f747fb1aa7f92bceaea21224be4ff61781a8",
+      "png_sha256": "00df04a8502ca9f51223b7f5b10715df7bc81bbcdff10161ebac26c65d11d4fc"
+    },
+    {
+      "id": "task_6",
+      "file": "task_6.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "(g) turn the right tap",
+      "size_hint": [
+        582,
+        429
+      ],
+      "pixel_dimensions": [
+        582,
+        429
+      ],
+      "pixel_sha256": "79fad706dda1254915cb398edd21a2478830fc8147a939c40ce3c2f7495ec14c",
+      "png_sha256": "a08ac666742695c46b32bee83909e98717aab476feb8ec035639b897f7efbef5"
+    },
+    {
+      "id": "task_7",
+      "file": "task_7.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "meaning": "(h) sweep dirt to the short dustpan",
+      "size_hint": [
+        592,
+        475
+      ],
+      "pixel_dimensions": [
+        592,
+        475
+      ],
+      "pixel_sha256": "d2192267a1d23c287189cefda36feb57c798eaadebcd6160a1b58472a304eff1",
+      "png_sha256": "f70c6c3f469f86c5848ffb8aae44cb8fdcfe1f5d340edad7b0faa6f62cfd543e"
+    },
+    {
+      "id": "task_8",
+      "file": "task_8.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "meaning": "(i) take the steak off the grill",
+      "size_hint": [
+        589,
+        465
+      ],
+      "pixel_dimensions": [
+        589,
+        465
+      ],
+      "pixel_sha256": "71843db9dbd359bb39cb20f932418b09c6aea3af37d961a3470f4fc73a5d0065",
+      "png_sha256": "c73480cb8f73bb343dc8ed1f4d7e7e1c7eb7de37007e4e88ee13c8891f11df85"
+    },
+    {
+      "id": "task_9",
+      "file": "task_9.png",
+      "selector": {
+        "type": "native",
+        "index": 14
+      },
+      "meaning": "(j) use the stick to drag the cube onto the rose target",
+      "size_hint": [
+        590,
+        440
+      ],
+      "pixel_dimensions": [
+        590,
+        440
+      ],
+      "pixel_sha256": "a5157f90c592fec5565520b0e772f902ca57566ddf5ec7bc38564f8ae4787bff",
+      "png_sha256": "923a78b3662f87c8f7e2037c9b0ed174f90ddca11a4b051d7ea5f25c956efa78"
+    },
+    {
+      "id": "task_10",
+      "file": "task_10.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "meaning": "(k) put the tomatoes in the top bin",
+      "size_hint": [
+        455,
+        385
+      ],
+      "pixel_dimensions": [
+        455,
+        385
+      ],
+      "pixel_sha256": "6e04ad2a937735c1b3b4e42e9a369769b2232d741f775e8d7230f6aac3a5aeaa",
+      "png_sha256": "b71afdc458483608f7e1bc06fec9c21efe6c43cc638964a5c950281aec7a83a1"
+    },
+    {
+      "id": "task_11",
+      "file": "task_11.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "meaning": "(l) put the tape in the top drawer",
+      "size_hint": [
+        473,
+        384
+      ],
+      "pixel_dimensions": [
+        473,
+        384
+      ],
+      "pixel_sha256": "4bbd3d9597adf3f6ac5e3df5978661b23884556e5061a02004beb7666851d826",
+      "png_sha256": "73350b60e4f743301bda91af1f037834205b16a172d06429cd7c6bf5c8d36ee5"
+    },
+    {
+      "id": "task_12",
+      "file": "task_12.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "meaning": "(m) hit the green ball with the stick",
+      "size_hint": [
+        473,
+        384
+      ],
+      "pixel_dimensions": [
+        473,
+        384
+      ],
+      "pixel_sha256": "8ebe3fac7456296f411c5e2e0839a6705664d451710dae64d985799f89d29ad9",
+      "png_sha256": "06c54e4d3b46f289dbbef6a6d602ae7a84e582af3822d935adceb55afe719cb1"
+    },
+    {
+      "id": "task_13",
+      "file": "task_13.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "meaning": "(n) place the blue whiteboard marker in the mug",
+      "size_hint": [
+        473,
+        384
+      ],
+      "pixel_dimensions": [
+        473,
+        384
+      ],
+      "pixel_sha256": "f1cc662088748b35e6845d3d0f15be77fcec991120bbad0a98f4605a355631cb",
+      "png_sha256": "5c2e3230fe891cf505793441c32fc30747e82f517cf8f73188476cb974c4583c"
+    },
+    {
+      "id": "task_14",
+      "file": "task_14.png",
+      "selector": {
+        "type": "native",
+        "index": 12
+      },
+      "meaning": "(o) sweep the beans into the gray dustpan",
+      "size_hint": [
+        470,
+        384
+      ],
+      "pixel_dimensions": [
+        470,
+        384
+      ],
+      "pixel_sha256": "a508364c2237dc53be46c351c012466c95192aeca4b11ea04f5f0e46adcb13cd",
+      "png_sha256": "c474f0816d38bb6940a4b587c8c6accd2988b031c5d9ff84238388e0919521f2"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 3,
+      "y": 1,
+      "s": "Simulation tasks",
+      "size": 9.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_0",
+      "x": 3.402412280701755,
+      "y": 9.0,
+      "w": 31.19517543859649,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 19.0,
+      "y": 34.5,
+      "s": "(a) open the middle\ndrawer",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_1",
+      "x": 38.373464912280696,
+      "y": 9.0,
+      "w": 31.853070175438596,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 54.3,
+      "y": 34.5,
+      "s": "(b) slide the block\nto pink target",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_2",
+      "x": 74.00170940170939,
+      "y": 9.0,
+      "w": 31.196581196581196,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 89.6,
+      "y": 34.5,
+      "s": "(c) put the moon in\nthe shape sorter",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_3",
+      "x": 108.929284164859,
+      "y": 9.0,
+      "w": 31.941431670281997,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 124.89999999999999,
+      "y": 34.5,
+      "s": "(d) stack 2 purple blocks",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_4",
+      "x": 144.43447537473233,
+      "y": 9.0,
+      "w": 31.531049250535332,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 160.2,
+      "y": 34.5,
+      "s": "(e) place the wine bottle\non the middle of the rack",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_5",
+      "x": 3.35483870967742,
+      "y": 42.0,
+      "w": 31.29032258064516,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 19.0,
+      "y": 67.5,
+      "s": "(f) screw in the\ngray lightbulb",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_6",
+      "x": 38.3,
+      "y": 42.70618556701031,
+      "w": 32.0,
+      "h": 23.58762886597938
+    },
+    {
+      "type": "text",
+      "x": 54.3,
+      "y": 67.5,
+      "s": "(g) turn the right tap",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_7",
+      "x": 74.02105263157894,
+      "y": 42.0,
+      "w": 31.157894736842103,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 89.6,
+      "y": 67.5,
+      "s": "(h) sweep dirt\nto the short dustpan",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_8",
+      "x": 109.06666666666666,
+      "y": 42.0,
+      "w": 31.666666666666668,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 124.89999999999999,
+      "y": 67.5,
+      "s": "(i) take the steak\noff the grill",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_9",
+      "x": 144.2,
+      "y": 42.567796610169495,
+      "w": 32.0,
+      "h": 23.864406779661017
+    },
+    {
+      "type": "text",
+      "x": 160.2,
+      "y": 67.5,
+      "s": "(j) use the stick to drag\nthe cube onto the rose target",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 3,
+      "y": 76,
+      "s": "Real-robot tasks",
+      "size": 9.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_10",
+      "x": 4.227272727272728,
+      "y": 83.0,
+      "w": 29.545454545454543,
+      "h": 24.999999999999996
+    },
+    {
+      "type": "text",
+      "x": 19.0,
+      "y": 108.5,
+      "s": "(k) put the tomatoes\nin the top bin",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_11",
+      "x": 38.902864583333326,
+      "y": 83.0,
+      "w": 30.794270833333336,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 54.3,
+      "y": 108.5,
+      "s": "(l) put the tape\nin the top drawer",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_12",
+      "x": 74.20286458333332,
+      "y": 83.0,
+      "w": 30.794270833333336,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 89.6,
+      "y": 108.5,
+      "s": "(m) hit the green ball\nwith the stick",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_13",
+      "x": 109.50286458333332,
+      "y": 83.0,
+      "w": 30.794270833333336,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 124.89999999999999,
+      "y": 108.5,
+      "s": "(n) place the blue\nwhiteboard marker\nin the mug",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_14",
+      "x": 144.90052083333333,
+      "y": 83.0,
+      "w": 30.598958333333336,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 160.2,
+      "y": 108.5,
+      "s": "(o) sweep the beans into\nthe gray dustpan",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "oldperact",
+  "reconstruction_notes": [
+    "Retain all 15 original task images and the original a–o correspondence, grouped into simulation and real-robot sections.",
+    "Show each original language instruction, including object, color, number, location and tool conditions, as native TeX text directly beneath its corresponding image.",
+    "Use multiline instruction labels and a 2 mm larger canvas to preserve the scientific conditions without shrinking image panels."
+  ]
+}

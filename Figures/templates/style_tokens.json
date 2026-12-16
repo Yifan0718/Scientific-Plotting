@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "status": "ILLUSTRATIVE_STARTING_POINT_NOT_PUBLICATION_STANDARD",
+  "note": "All sizes and colors are initial settings; replace with the target template and validate the final physical size.",
+  "canvas": {
+    "width_mm": 180,
+    "height_mm": 100,
+    "background": "#FFFFFF"
+  },
+  "typography": {
+    "label_font": "DejaVu Sans",
+    "math_source": "editable_equation_source",
+    "label_pt": 8.5,
+    "panel_pt": 10,
+    "caption_follows_manuscript": true
+  },
+  "colors": {
+    "foreground": "#27343B",
+    "secondary": "#626C72",
+    "grid": "#DDE2E6",
+    "method_a": "#0072B2",
+    "method_b": "#D55E00",
+    "context": "#9AA3A8",
+    "sequential_cmap": "viridis",
+    "diverging_cmap": "RdBu_r"
+  },
+  "lines": {
+    "main_pt": 1.2,
+    "secondary_pt": 0.8,
+    "axes_pt": 0.6
+  },
+  "markers": {
+    "method_a": "o",
+    "method_b": "s"
+  },
+  "legend": {
+    "use_semantic_order": true,
+    "avoid_data_occlusion": true,
+    "direct_labels_when_clear": true
+  },
+  "export": {
+    "keep_editable_text": true,
+    "embed_images": true,
+    "preview_dpi": 300,
+    "verify_target_raster_requirement": true
+  },
+  "hand_drawn": {
+    "enabled": false,
+    "exact_data_geometry": true,
+    "semantic_object_map": {}
+  },
+  "style_family": null,
+  "placement_profiles": {},
+  "minimal_line": {
+    "recognition_features": {},
+    "stroke_roles": {},
+    "precision_invariants": []
+  },
+  "publication_text": {
+    "voice": "affirmative_specific",
+    "manuscript_claims_source": null,
+    "essential_definitions_location": null,
+    "engineering_notes_location": "project_QA_records"
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "id": "V38",
+  "title": "Depth, flow and confidence for dense bundle adjustment",
+  "style": "slam_depth_flow_confidence_matrix",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V38",
+  "source": {
+    "title": "DROID-SLAM: Deep Visual SLAM for Monocular, Stereo, and RGB-D Cameras",
+    "authors": [
+      "Zachary Teed",
+      "Jia Deng"
+    ],
+    "year": 2021,
+    "venue": "arXiv preprint arXiv:2108.10869v1",
+    "url": "https://arxiv.org/pdf/2108.10869v1",
+    "figure": "5",
+    "page_1based": 10,
+    "pdf_sha256": "e036cf5c57d5a1267de7f6d3230fe1e8224001ce74bdecd4b97869e1df7832d5",
+    "figure_bbox_pdf_pt": [
+      108,
+      70.6,
+      504,
+      195.8
+    ],
+    "examined_version": "2108.10869v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How are depth, correspondence and coordinate-wise confidence represented before dense bundle adjustment?",
+    "method_mechanism": "DROID-SLAM recurrently predicts flow corrections and positive x/y confidence weights, then uses a differentiable dense bundle-adjustment layer to update camera poses and per-pixel inverse depth jointly.",
+    "source_result_interpretation": "The two examples from the TartanAir validation split show keyframe RGB, depth, optical flow and separate x/y confidence visualizations. These weights enter the geometric residual; no numeric colour scale or calibrated confidence probability is stated for this figure.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels."
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Zachary Teed; Jia Deng. DROID-SLAM: Deep Visual SLAM for Monocular, Stereo, and RGB-D Cameras. 2108.10869v1. Figure 5.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2108.10869v1"
+  },
+  "size_mm": [
+    180,
+    60
+  ],
+  "assets": [
+    {
+      "id": "estimate_0_0",
+      "file": "estimate_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "meaning": "Validation example 1, keyframe RGB",
+      "size_hint": [
+        640,
+        480
+      ],
+      "pixel_dimensions": [
+        640,
+        480
+      ],
+      "pixel_sha256": "c269c29f0a7ef9b5d136e163ad6a542efb09cebc54f4ed8e1bb652bea11a041a",
+      "png_sha256": "3d031888ff59a7803c0d0e3d4c69c2f5171a7e16e7d9a44a00c5f573429ad96d"
+    },
+    {
+      "id": "estimate_0_1",
+      "file": "estimate_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "Validation example 1, depth",
+      "size_hint": [
+        640,
+        480
+      ],
+      "pixel_dimensions": [
+        640,
+        480
+      ],
+      "pixel_sha256": "5ef1021faf36dd268b9c76b802ca9b081dbfa5bb0d7c05f3e40ed4f064b5afa9",
+      "png_sha256": "08575b2c4c276695319342c7650cd114274e354da182a4d3a6fc8d2bb7189d20"
+    },
+    {
+      "id": "estimate_0_2",
+      "file": "estimate_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "Validation example 1, optical flow",
+      "size_hint": [
+        640,
+        480
+      ],
+      "pixel_dimensions": [
+        640,
+        480
+      ],
+      "pixel_sha256": "66e5250db6fd929460b60ec7c45efb30d57b7b10a21a2a6b098ee73d68a53454",
+      "png_sha256": "ef7f10b3bd2b4c4269ad080b373ef2777a5e3e0e6bc2b8d02517f23a1a8cd75e"
+    },
+    {
+      "id": "estimate_0_3",
+      "file": "estimate_0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Validation example 1, x confidence weight",
+      "size_hint": [
+        640,
+        480
+      ],
+      "pixel_dimensions": [
+        640,
+        480
+      ],
+      "pixel_sha256": "6cd4d6375a78024fb3db6c31794a5814a5a32694df68ed8136c4f38111600f4f",
+      "png_sha256": "59c4254daf3ac045fae2af14bdcd93d79ff73b217649787ba709091de8a61ecf"
+    },
+    {
+      "id": "estimate_0_4",
+      "file": "estimate_0_4.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "Validation example 1, y confidence weight",
+      "size_hint": [
+        640,
+        480
+      ],
+      "pixel_dimensions": [
+        640,
+        480
+      ],
+      "pixel_sha256": "64c45a3bd3f91525416debbd184786a469be9f01d37a768cbec0bbab409ba42f",
+      "png_sha256": "9a54e2ded099925c671bd5f4d7a246dc1dcac1f1a087fc8ff79e311b3a0d9834"
+    },
+    {
+      "id": "estimate_1_0",
+      "file": "estimate_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "meaning": "Validation example 2, keyframe RGB",
+      "size_hint": [
+        640,
+        480
+      ],
+      "pixel_dimensions": [
+        640,
+        480
+      ],
+      "pixel_sha256": "8628187e591afa7b9acaa8a5f782c808438ddcee57a70ef367bc9fed7f3fc3c0",
+      "png_sha256": "f8d3407bd26bb80c50dddd1a801d62b0fafaf0fc1415acadf4ec50613436b995"
+    },
+    {
+      "id": "estimate_1_1",
+      "file": "estimate_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "meaning": "Validation example 2, depth",
+      "size_hint": [
+        640,
+        480
+      ],
+      "pixel_dimensions": [
+        640,
+        480
+      ],
+      "pixel_sha256": "882fc694a6ba4d43c2e20146d1e70b68d2205b886f4a4ad66fcc45391b6297a7",
+      "png_sha256": "352c8c9d0182e3c5c603d7cad5a5362d02aa6eab79a954fc8e09071b17af1276"
+    },
+    {
+      "id": "estimate_1_2",
+      "file": "estimate_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "meaning": "Validation example 2, optical flow",
+      "size_hint": [
+        640,
+        480
+      ],
+      "pixel_dimensions": [
+        640,
+        480
+      ],
+      "pixel_sha256": "2d00378c9a138929e8257a50c8deddb3a620af08da8d0bf588bc97c32941b95f",
+      "png_sha256": "694333ab6ccb299b267dc38cad2635fc5e8445ab057aa6b74df3fc68064d8596"
+    },
+    {
+      "id": "estimate_1_3",
+      "file": "estimate_1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "meaning": "Validation example 2, x confidence weight",
+      "size_hint": [
+        640,
+        480
+      ],
+      "pixel_dimensions": [
+        640,
+        480
+      ],
+      "pixel_sha256": "6204f224444492954a1ba2033c04299ab76a02faeef42dab8354d49374338e6a",
+      "png_sha256": "2701b0d8995b28278c3af0ec8bb01e147280e8100c5d3c2e9aa2f2fca266501f"
+    },
+    {
+      "id": "estimate_1_4",
+      "file": "estimate_1_4.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "meaning": "Validation example 2, y confidence weight",
+      "size_hint": [
+        640,
+        480
+      ],
+      "pixel_dimensions": [
+        640,
+        480
+      ],
+      "pixel_sha256": "1e9243181658fe45ffa5c297d73b0ffc84f8a34d2bf14b95d6265bfc3b1dfd98",
+      "png_sha256": "90ab7631586475f09517ec172be74a8f0eeb8f9e7ef9e7a299ded4ff34835e31"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "estimate_0_0",
+      "x": 1.0,
+      "y": 6.0,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_0_1",
+      "x": 36.8,
+      "y": 6.0,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_0_2",
+      "x": 72.6,
+      "y": 6.0,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_0_3",
+      "x": 108.39999999999999,
+      "y": 6.0,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_0_4",
+      "x": 144.2,
+      "y": 6.0,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_1_0",
+      "x": 1.0,
+      "y": 32.6,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_1_1",
+      "x": 36.8,
+      "y": 32.6,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_1_2",
+      "x": 72.6,
+      "y": 32.6,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_1_3",
+      "x": 108.39999999999999,
+      "y": 32.6,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_1_4",
+      "x": 144.2,
+      "y": 32.6,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "text",
+      "x": 18.5,
+      "y": 0.8,
+      "s": "Keyframe",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 54.3,
+      "y": 0.8,
+      "s": "Depth",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 90.1,
+      "y": 0.8,
+      "s": "Optical flow",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 125.89999999999999,
+      "y": 0.8,
+      "s": "X-confidence",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 161.7,
+      "y": 0.8,
+      "s": "Y-confidence",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "reconstruction_notes": [
+    "Preserve the original compact two-row, five-column structure.",
+    "Use exact TeX column labels and narrow consistent gutters.",
+    "Keep the two confidence components separate and avoid an invented numerical heatmap legend."
+  ]
+}

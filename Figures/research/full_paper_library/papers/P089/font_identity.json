@@ -1,0 +1,246 @@
+{
+  "1": [
+    {
+      "font": "Helvetica",
+      "size_bp": 10.0,
+      "spans": 14
+    },
+    {
+      "font": "LiberationSans",
+      "size_bp": 8.0,
+      "spans": 11
+    },
+    {
+      "font": "Helvetica-Oblique",
+      "size_bp": 10.0,
+      "spans": 10
+    },
+    {
+      "font": "Helvetica-Bold",
+      "size_bp": 8.0,
+      "spans": 2
+    },
+    {
+      "font": "Times-Bold",
+      "size_bp": 14.0,
+      "spans": 1
+    },
+    {
+      "font": "Helvetica",
+      "size_bp": 8.0,
+      "spans": 1
+    }
+  ],
+  "4": [
+    {
+      "font": "CharisSIL",
+      "size_bp": 7.97,
+      "spans": 1027
+    },
+    {
+      "font": "CharisSIL",
+      "size_bp": 6.376,
+      "spans": 15
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 6.376,
+      "spans": 11
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 7.97,
+      "spans": 8
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 7.97,
+      "spans": 4
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 6.376,
+      "spans": 2
+    }
+  ],
+  "5": [
+    {
+      "font": "CharisSIL",
+      "size_bp": 7.97,
+      "spans": 413
+    },
+    {
+      "font": "CharisSIL",
+      "size_bp": 6.376,
+      "spans": 60
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 6.376,
+      "spans": 11
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 6.376,
+      "spans": 6
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 7.97,
+      "spans": 3
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 7.97,
+      "spans": 2
+    }
+  ],
+  "6": [
+    {
+      "font": "CharisSIL",
+      "size_bp": 7.97,
+      "spans": 653
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 7.97,
+      "spans": 13
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 6.376,
+      "spans": 11
+    },
+    {
+      "font": "CharisSIL",
+      "size_bp": 6.376,
+      "spans": 10
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 7.97,
+      "spans": 6
+    },
+    {
+      "font": "u-charis-symbol",
+      "size_bp": 7.97,
+      "spans": 3
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 6.376,
+      "spans": 2
+    },
+    {
+      "font": "STIXMath-Regular",
+      "size_bp": 7.97,
+      "spans": 2
+    }
+  ],
+  "7": [
+    {
+      "font": "CharisSIL",
+      "size_bp": 7.97,
+      "spans": 780
+    },
+    {
+      "font": "CharisSIL",
+      "size_bp": 6.376,
+      "spans": 172
+    },
+    {
+      "font": "STIXMath-Regular",
+      "size_bp": 7.97,
+      "spans": 12
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 6.376,
+      "spans": 11
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 7.97,
+      "spans": 8
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 6.376,
+      "spans": 4
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 7.97,
+      "spans": 4
+    }
+  ],
+  "8": [
+    {
+      "font": "CharisSIL",
+      "size_bp": 7.97,
+      "spans": 895
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 7.97,
+      "spans": 83
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 7.97,
+      "spans": 30
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 6.376,
+      "spans": 11
+    },
+    {
+      "font": "CharisSIL",
+      "size_bp": 6.376,
+      "spans": 8
+    },
+    {
+      "font": "STIXMath-Regular",
+      "size_bp": 7.97,
+      "spans": 4
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 6.376,
+      "spans": 2
+    }
+  ],
+  "9": [
+    {
+      "font": "CharisSIL",
+      "size_bp": 7.97,
+      "spans": 455
+    },
+    {
+      "font": "CharisSIL",
+      "size_bp": 6.376,
+      "spans": 52
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 7.97,
+      "spans": 37
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 6.376,
+      "spans": 11
+    },
+    {
+      "font": "CharisSIL-Italic",
+      "size_bp": 7.97,
+      "spans": 5
+    },
+    {
+      "font": "CharisSIL-Bold",
+      "size_bp": 6.376,
+      "spans": 4
+    }
+  ]
+}

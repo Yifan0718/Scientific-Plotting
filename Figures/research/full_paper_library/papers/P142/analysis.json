@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.5-full-paper-analysis-multisource-1",
+  "paper_id": "P142",
+  "title": "Densely Connected Convolutional Networks",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "reader-50f78e",
+  "source": {
+    "source_id": "main",
+    "source_url": "https://openaccess.thecvf.com/content_cvpr_2017/html/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.pdf",
+    "version": "CVPR 2017 proceedings, pages 4700–4708",
+    "pdf_sha256": "94d6252e5508eb047be64bbc7bd095a46064d0b51fc73206d9591578477aaee1",
+    "pdf_pages": 9
+  },
+  "sources": [
+    {
+      "source_id": "main",
+      "source_url": "https://openaccess.thecvf.com/content_cvpr_2017/html/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.pdf",
+      "version": "CVPR 2017 proceedings, pages 4700–4708",
+      "pdf_sha256": "94d6252e5508eb047be64bbc7bd095a46064d0b51fc73206d9591578477aaee1",
+      "pdf_pages": 9
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "text_read_coverage": [
+    {
+      "source_id": "main",
+      "pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "method": "Complete fixed-version local PDF text actually displayed and read; truncated segments reopened separately."
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3 DenseNets and architectural variants",
+    "4 Experiments: datasets, training, CIFAR/SVHN, ImageNet",
+    "5 Discussion: compactness, supervision, stochastic connection and feature reuse",
+    "6 Conclusion",
+    "Acknowledgments",
+    "Complete references",
+    "Author implementation README and model table"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 5,
+    "numbered_tables": 3,
+    "numbered_algorithms": 0,
+    "unnumbered_figures": 0,
+    "unnumbered_tables": 0,
+    "total_items": 8,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure 1",
+      "actual_view_event": "P142-densenet2017_full_p01"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "analysis_heading": "Figure 2",
+      "actual_view_event": "P142-densenet2017_full_p03"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Table 1",
+      "actual_view_event": "P142-densenet2017_full_p04"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "analysis_heading": "Table 2",
+      "actual_view_event": "P142-densenet2017_full_p05"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Table 3",
+      "actual_view_event": "P142-densenet2017_full_p06"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Figure 3",
+      "actual_view_event": "P142-densenet2017_full_p06"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 4",
+      "actual_view_event": "P142-densenet2017_full_p07"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 5",
+      "actual_view_event": "P142-densenet2017_full_p08"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P142-densenet2017_full_p01",
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "94d6252e5508eb047be64bbc7bd095a46064d0b51fc73206d9591578477aaee1",
+      "render_dpi": 165,
+      "render_sha256": "d70e4bd30c0f2eea45e382c34f7de9fa074d3739509dd8a0eb94cfcec30a01eb",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; all numbered figures and tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P142-densenet2017_full_p03",
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "94d6252e5508eb047be64bbc7bd095a46064d0b51fc73206d9591578477aaee1",
+      "render_dpi": 165,
+      "render_sha256": "979358dd606126c42bf6dbe461e370faa177d235f1cb4de135e7a757041ec7ca",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; all numbered figures and tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P142-densenet2017_full_p04",
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "94d6252e5508eb047be64bbc7bd095a46064d0b51fc73206d9591578477aaee1",
+      "render_dpi": 165,
+      "render_sha256": "ddac6c9dd16d1dd418d2f8986ab6a483c1f2980d2414d88811432f536e15b510",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; all numbered figures and tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P142-densenet2017_full_p05",
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "94d6252e5508eb047be64bbc7bd095a46064d0b51fc73206d9591578477aaee1",
+      "render_dpi": 165,
+      "render_sha256": "697e5ffb3cc63586f96d69db33d35a6fe070ffe3e56d27db37b15488f2900f3e",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; all numbered figures and tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P142-densenet2017_full_p06",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "94d6252e5508eb047be64bbc7bd095a46064d0b51fc73206d9591578477aaee1",
+      "render_dpi": 165,
+      "render_sha256": "630cc9bb681195e3c40bcb01881633462aa0710e1b45816109bdd9701393363f",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; all numbered figures and tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P142-densenet2017_full_p07",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "94d6252e5508eb047be64bbc7bd095a46064d0b51fc73206d9591578477aaee1",
+      "render_dpi": 165,
+      "render_sha256": "eea8b2d5e84196f97323d01e9c1d1854a3f346f1dad5affcd49b9d991ba99140",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; all numbered figures and tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P142-densenet2017_full_p08",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "94d6252e5508eb047be64bbc7bd095a46064d0b51fc73206d9591578477aaee1",
+      "render_dpi": 165,
+      "render_sha256": "7f9b989729ff182a369421075f44bda359e54e8e933f2678cfb2b77e991dfbcd",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; all numbered figures and tables visible",
+      "complete_display_success": true
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "b2301f99a9335bb9cdf05307241c3e83820b86cee1fde66e2eb0dfdb06546a16",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Gao Huang",
+      "Zhuang Liu",
+      "Laurens van der Maaten",
+      "Kilian Q. Weinberger"
+    ],
+    "year": 2017,
+    "venue": "CVPR 2017 proceedings, pages 4700–4708",
+    "primary_metadata_url": "https://openaccess.thecvf.com/content_cvpr_2017/html/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.html"
+  },
+  "source_specific_notes": [
+    "All nine proceedings pages read; all five figures and three tables displayed and analyzed.",
+    "Publisher supplies no separate formal appendix. Later memory-efficient implementation report is a separate work.",
+    "Figure 3 versus Table 3 value discrepancy is resolved by pinning Q40 to original Figure 3 vector positions."
+  ]
+}

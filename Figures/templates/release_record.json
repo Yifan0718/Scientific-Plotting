@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "release_id": null,
+  "status": "UNREVIEWED",
+  "figure_ids": [],
+  "figure_versions": {},
+  "figure_panel_ids": {},
+  "figure_spec_files": {},
+  "spec_files": [],
+  "final_artifacts": [],
+  "quality_checks": [],
+  "data_validation": [],
+  "review_rounds": [],
+  "defects": [],
+  "rebuild": {
+    "figures": []
+  },
+  "packaging": {
+    "content_policy": "FROZEN_ARTIFACTS_ONLY",
+    "regenerate_during_packaging": false
+  },
+  "known_scope": null,
+  "note": "UNREVIEWED template; it must remain BLOCKED. See tools/README.md for per-figure/version review, data scope and defect linkage. Rebuild and freeze before final visual review; packaging must not regenerate reviewed artifacts. Technical validation is not scientific or visual certification."
+}

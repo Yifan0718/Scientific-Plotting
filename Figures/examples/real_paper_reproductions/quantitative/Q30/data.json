@@ -1,0 +1,632 @@
+{
+  "case_id": "Q30",
+  "points": [
+    {
+      "label": "ResNet-34",
+      "parameters_millions": 21.000005433630914,
+      "top1_percent": 73.30000174730478,
+      "family": "reference",
+      "source_path": 5
+    },
+    {
+      "label": "ResNet-50",
+      "parameters_millions": 25.500002716815455,
+      "top1_percent": 76.00000232973971,
+      "family": "reference",
+      "source_path": 6
+    },
+    {
+      "label": "ResNet-152",
+      "parameters_millions": 59.99999999999999,
+      "top1_percent": 77.80000116486985,
+      "family": "reference",
+      "source_path": 7
+    },
+    {
+      "label": "DenseNet-201",
+      "parameters_millions": 20.000013584077287,
+      "top1_percent": 77.4,
+      "family": "reference",
+      "source_path": 8
+    },
+    {
+      "label": "Inception-v2",
+      "parameters_millions": 11.200017387618928,
+      "top1_percent": 74.8,
+      "family": "reference",
+      "source_path": 9
+    },
+    {
+      "label": "Inception-ResNet-v2",
+      "parameters_millions": 55.800020647797474,
+      "top1_percent": 80.09999941756507,
+      "family": "reference",
+      "source_path": 10
+    },
+    {
+      "label": "NASNet-A",
+      "parameters_millions": 5.30001793098202,
+      "top1_percent": 74.0,
+      "family": "reference",
+      "source_path": 11
+    },
+    {
+      "label": null,
+      "parameters_millions": 10.900026624791483,
+      "top1_percent": 78.59999883513015,
+      "family": "reference",
+      "source_path": 12
+    },
+    {
+      "label": "NASNet-A",
+      "parameters_millions": 88.90001575752964,
+      "top1_percent": 82.69999825269522,
+      "family": "reference",
+      "source_path": 13
+    },
+    {
+      "label": "ResNeXt-101",
+      "parameters_millions": 83.60001141062492,
+      "top1_percent": 80.90000058243493,
+      "family": "reference",
+      "source_path": 14
+    },
+    {
+      "label": "Xception",
+      "parameters_millions": 22.80001793098202,
+      "top1_percent": 79.0,
+      "family": "reference",
+      "source_path": 15
+    },
+    {
+      "label": "AmoebaNet-A",
+      "parameters_millions": 86.70002010443437,
+      "top1_percent": 82.79999883513014,
+      "family": "reference",
+      "source_path": 16
+    },
+    {
+      "label": "AmoebaNet-C",
+      "parameters_millions": 155.00002716815456,
+      "top1_percent": 83.49999825269522,
+      "family": "reference",
+      "source_path": 17
+    },
+    {
+      "label": "SENet",
+      "parameters_millions": 145.80002064779745,
+      "top1_percent": 82.70000058243492,
+      "family": "reference",
+      "source_path": 18
+    },
+    {
+      "label": "EfficientNet-B0",
+      "parameters_millions": 5.30001793098202,
+      "top1_percent": 76.70000058243492,
+      "family": "EfficientNet",
+      "source_path": 19
+    },
+    {
+      "label": "EfficientNet-B1",
+      "parameters_millions": 7.800031515059308,
+      "top1_percent": 78.8,
+      "family": "EfficientNet",
+      "source_path": 20
+    },
+    {
+      "label": "EfficientNet-B2",
+      "parameters_millions": 9.200033688511674,
+      "top1_percent": 79.8,
+      "family": "EfficientNet",
+      "source_path": 21
+    },
+    {
+      "label": "EfficientNet-B3",
+      "parameters_millions": 12.200022821249842,
+      "top1_percent": 81.09999941756507,
+      "family": "EfficientNet",
+      "source_path": 22
+    },
+    {
+      "label": "EfficientNet-B4",
+      "parameters_millions": 19.200033688511674,
+      "top1_percent": 82.59999883513015,
+      "family": "EfficientNet",
+      "source_path": 23
+    },
+    {
+      "label": "EfficientNet-B5",
+      "parameters_millions": 30.400023907976024,
+      "top1_percent": 83.29999825269522,
+      "family": "EfficientNet",
+      "source_path": 24
+    },
+    {
+      "label": "EfficientNet-B6",
+      "parameters_millions": 43.10002227788675,
+      "top1_percent": 83.99999767026029,
+      "family": "EfficientNet",
+      "source_path": 25
+    },
+    {
+      "label": "EfficientNet-B7",
+      "parameters_millions": 66.40002934160694,
+      "top1_percent": 84.39999767026029,
+      "family": "EfficientNet",
+      "source_path": 26
+    }
+  ],
+  "guide_paths": [
+    {
+      "label": "gray dotted reference guide",
+      "xy": [
+        [
+          11.200017387618928,
+          74.8
+        ],
+        [
+          20.0,
+          77.40000116486985
+        ],
+        [
+          22.800004346904732,
+          79.00000116486986
+        ],
+        [
+          55.800020647797474,
+          80.09999941756507
+        ],
+        [
+          83.59999782654762,
+          80.89999941756507
+        ],
+        [
+          145.80002064779745,
+          82.70000058243492
+        ]
+      ],
+      "source_path": 43
+    },
+    {
+      "label": "blue dashed reference guide",
+      "xy": [
+        [
+          5.30001793098202,
+          74.0
+        ],
+        [
+          10.899999456636907,
+          78.60000116486985
+        ],
+        [
+          86.70002010443437,
+          82.79999883513014
+        ],
+        [
+          155.00002716815456,
+          83.49999941756508
+        ]
+      ],
+      "source_path": 44
+    },
+    {
+      "label": "EfficientNet family",
+      "xy": [
+        [
+          5.30001793098202,
+          76.70000058243492
+        ],
+        [
+          7.800004346904731,
+          78.8
+        ],
+        [
+          9.200006520357098,
+          79.8
+        ],
+        [
+          12.200022821249842,
+          81.10000058243493
+        ],
+        [
+          19.200006520357096,
+          82.6
+        ],
+        [
+          30.400023907976024,
+          83.29999941756508
+        ],
+        [
+          43.09999510973217,
+          84.0
+        ],
+        [
+          66.40000217345236,
+          84.4
+        ]
+      ],
+      "source_path": 45
+    }
+  ],
+  "direct_annotations": [
+    {
+      "text": "ResNet-34",
+      "xy": [
+        20.70001467080347,
+        73.22021748120191
+      ],
+      "source_word": [
+        349.38092041015625,
+        333.54742431640625,
+        376.93792724609375,
+        340.6980285644531,
+        "ResNet-34",
+        17,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "ResNet-50",
+      "xy": [
+        25.20001195398801,
+        75.92021806363684
+      ],
+      "source_word": [
+        354.4356994628906,
+        298.17974853515625,
+        381.9927062988281,
+        305.33038330078125,
+        "ResNet-50",
+        18,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "ResNet-152",
+      "xy": [
+        61.70002010443438,
+        78.17021544267966
+      ],
+      "source_word": [
+        395.43560791015625,
+        268.70672607421875,
+        426.1982727050781,
+        275.8573303222656,
+        "ResNet-152",
+        19,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "DenseNet-201",
+      "xy": [
+        19.700009237172555,
+        77.32021456902727
+      ],
+      "source_word": [
+        348.25762939453125,
+        279.84100341796875,
+        385.43157958984375,
+        286.9916076660156,
+        "DenseNet-201",
+        20,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Inception-v2",
+      "xy": [
+        10.899999456636907,
+        74.72021573389713
+      ],
+      "source_word": [
+        338.3727111816406,
+        313.89874267578125,
+        369.7765197753906,
+        321.0493469238281,
+        "Inception-v2",
+        21,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Inception-ResNet-v2",
+      "xy": [
+        55.50000271681545,
+        80.02021631633205
+      ],
+      "source_word": [
+        388.4712219238281,
+        244.4733123779297,
+        441.0207214355469,
+        251.62393188476562,
+        "Inception-ResNet-v2",
+        22,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "NASNet-A",
+      "xy": [
+        5.0,
+        73.92021573389712
+      ],
+      "source_word": [
+        331.7453308105469,
+        324.3780517578125,
+        358.3377685546875,
+        331.5286560058594,
+        "NASNet-A",
+        23,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "NASNet-A",
+      "xy": [
+        88.60002499470221,
+        82.62021631633206
+      ],
+      "source_word": [
+        425.6519775390625,
+        210.41555786132812,
+        452.2443542480469,
+        217.56617736816406,
+        "NASNet-A",
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "ResNeXt-101",
+      "xy": [
+        83.30000706372019,
+        80.82021631633205
+      ],
+      "source_word": [
+        419.69854736328125,
+        233.99400329589844,
+        454.3080139160156,
+        241.14462280273438,
+        "ResNeXt-101",
+        25,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Xception",
+      "xy": [
+        22.500013584077287,
+        78.92021456902728
+      ],
+      "source_word": [
+        351.40283203125,
+        258.88238525390625,
+        373.83660888671875,
+        266.0329895019531,
+        "Xception",
+        26,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "AmoebaNet-A",
+      "xy": [
+        81.40000217345236,
+        83.37021544267967
+      ],
+      "source_word": [
+        417.5643005371094,
+        200.59121704101562,
+        453.773681640625,
+        207.74183654785156,
+        "AmoebaNet-A",
+        27,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "AmoebaNet-C",
+      "xy": [
+        154.70003640532713,
+        83.42021631633206
+      ],
+      "source_word": [
+        499.901123046875,
+        199.93624877929688,
+        536.4281005859375,
+        207.0868682861328,
+        "AmoebaNet-C",
+        27,
+        1,
+        0
+      ]
+    },
+    {
+      "text": "SENet",
+      "xy": [
+        145.50002988497002,
+        82.62021631633206
+      ],
+      "source_word": [
+        489.56689453125,
+        210.41555786132812,
+        506.2304992675781,
+        217.56617736816406,
+        "SENet",
+        28,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "B0",
+      "xy": [
+        5.0,
+        76.62021631633206
+      ],
+      "source_word": [
+        331.7453308105469,
+        289.0103759765625,
+        338.79779052734375,
+        296.1609802246094,
+        "B0",
+        29,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "B3",
+      "xy": [
+        11.900004890267823,
+        81.02021631633205
+      ],
+      "source_word": [
+        339.4960021972656,
+        231.37417602539062,
+        346.5484313964844,
+        238.52479553222656,
+        "B3",
+        30,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "B4",
+      "xy": [
+        18.90001575752965,
+        82.52021689876699
+      ],
+      "source_word": [
+        347.3590087890625,
+        211.7254638671875,
+        354.41143798828125,
+        218.87608337402344,
+        "B4",
+        31,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "B5",
+      "xy": [
+        30.100005976994005,
+        83.2202151514622
+      ],
+      "source_word": [
+        359.9397888183594,
+        202.55609130859375,
+        366.9922180175781,
+        209.7067108154297,
+        "B5",
+        32,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "B6",
+      "xy": [
+        42.80000434690473,
+        83.92021573389712
+      ],
+      "source_word": [
+        374.20550537109375,
+        193.38668823242188,
+        381.2579650878906,
+        200.5373077392578,
+        "B6",
+        33,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "EfficientNet-B7",
+      "xy": [
+        67.80000434690473,
+        84.72021573389713
+      ],
+      "source_word": [
+        402.2876281738281,
+        182.90737915039062,
+        440.7380676269531,
+        190.05799865722656,
+        "Ef\ufb01cientNet-B7",
+        34,
+        0,
+        0
+      ]
+    }
+  ],
+  "comparison_table": [
+    [
+      "ResNet-152",
+      77.8,
+      60
+    ],
+    [
+      "EfficientNet-B1",
+      78.8,
+      7.8
+    ],
+    [
+      "ResNeXt-101",
+      80.9,
+      84
+    ],
+    [
+      "EfficientNet-B3",
+      81.1,
+      12
+    ],
+    [
+      "SENet",
+      82.7,
+      146
+    ],
+    [
+      "NASNet-A",
+      82.7,
+      89
+    ],
+    [
+      "EfficientNet-B4",
+      82.6,
+      19
+    ],
+    [
+      "GPipe",
+      84.3,
+      556
+    ],
+    [
+      "EfficientNet-B7",
+      84.4,
+      66
+    ]
+  ],
+  "not_plotted": [
+    "GPipe"
+  ],
+  "x_axis": "Number of parameters (millions)",
+  "y_axis": "ImageNet top-1 accuracy (%)",
+  "source_discrepancies": [
+    "The Figure 1 B0 marker is at 76.7%, whereas Table 2 reports 76.3%.",
+    "Figure 1 inset GPipe is 556M, whereas Table 2 prints 557M."
+  ]
+}

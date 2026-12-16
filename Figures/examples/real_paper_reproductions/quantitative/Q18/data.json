@@ -1,0 +1,45 @@
+{
+  "tools": [
+    "Row lookup",
+    "Column lookup",
+    "Table verbalizer",
+    "Knowledge retrieval",
+    "Program generator"
+  ],
+  "models": [
+    "ChatGPT",
+    "GPT-4"
+  ],
+  "called_percent": [
+    [
+      47,
+      4,
+      3,
+      16,
+      71
+    ],
+    [
+      26,
+      6,
+      7,
+      25,
+      72
+    ]
+  ],
+  "not_called_percent": [
+    [
+      53,
+      96,
+      97,
+      84,
+      29
+    ],
+    [
+      74,
+      94,
+      93,
+      75,
+      28
+    ]
+  ]
+}

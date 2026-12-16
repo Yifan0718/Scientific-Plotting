@@ -1,0 +1,314 @@
+[
+  {
+    "xref": 48,
+    "resource": "F14",
+    "pdf_basefont": "MJNQMS+CMSY10",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 46,
+    "resource": "F65",
+    "pdf_basefont": "XORMUP+NimbusRomNo9L-Medi",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 47,
+    "resource": "F66",
+    "pdf_basefont": "CCHXUK+NimbusRomNo9L-Regu",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 50,
+    "resource": "F69",
+    "pdf_basefont": "RRPAQA+NimbusRomNo9L-ReguItal",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 53,
+    "resource": "F72",
+    "pdf_basefont": "JQUDPS+NimbusMonL-Regu",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 664,
+    "resource": "arXivStAmP",
+    "pdf_basefont": "Times-Roman",
+    "type": "Type1",
+    "extension": "n/a",
+    "embedded_names": []
+  },
+  {
+    "xref": 57,
+    "resource": "F1",
+    "pdf_basefont": "Times-Roman",
+    "type": "Type1",
+    "extension": "n/a",
+    "embedded_names": []
+  },
+  {
+    "xref": 58,
+    "resource": "F2",
+    "pdf_basefont": "Helvetica",
+    "type": "Type1",
+    "extension": "n/a",
+    "embedded_names": []
+  },
+  {
+    "xref": 59,
+    "resource": "F3",
+    "pdf_basefont": "KGMNOB+TT93o00",
+    "type": "Type1",
+    "extension": "cff",
+    "embedded_names": []
+  },
+  {
+    "xref": 132,
+    "resource": "F75",
+    "pdf_basefont": "WMCLTX+CMBX10",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 131,
+    "resource": "F8",
+    "pdf_basefont": "LJXNUA+CMR10",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 135,
+    "resource": "F1",
+    "pdf_basefont": "LJDGFE+TT3Bo00",
+    "type": "Type1",
+    "extension": "cff",
+    "embedded_names": []
+  },
+  {
+    "xref": 136,
+    "resource": "F2",
+    "pdf_basefont": "LJDGFF+TT3Co00",
+    "type": "Type1",
+    "extension": "cff",
+    "embedded_names": []
+  },
+  {
+    "xref": 139,
+    "resource": "F3",
+    "pdf_basefont": "MJNQMS+CMSY10",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 142,
+    "resource": "F4",
+    "pdf_basefont": "LJXNUA+CMR10",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 145,
+    "resource": "F5",
+    "pdf_basefont": "WMCLTX+CMBX10",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 146,
+    "resource": "G1",
+    "pdf_basefont": "MinionPro-Regular-Identity-H",
+    "type": "Type0",
+    "extension": "cid",
+    "embedded_names": []
+  },
+  {
+    "xref": 230,
+    "resource": "F10",
+    "pdf_basefont": "HHEZNL+CMMI7",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 229,
+    "resource": "F11",
+    "pdf_basefont": "YYBXCM+CMMI10",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 231,
+    "resource": "F7",
+    "pdf_basefont": "JGKPJP+CMR7",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 269,
+    "resource": "F1",
+    "pdf_basefont": "OIBCLP+TT94o00",
+    "type": "Type1",
+    "extension": "cff",
+    "embedded_names": []
+  },
+  {
+    "xref": 270,
+    "resource": "F2",
+    "pdf_basefont": "OIBCMA+TT95o00",
+    "type": "Type1",
+    "extension": "cff",
+    "embedded_names": []
+  },
+  {
+    "xref": 301,
+    "resource": "F1",
+    "pdf_basefont": "JWRQMS+CMEX10",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 303,
+    "resource": "F29",
+    "pdf_basefont": "KIXWID+CMSY8",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 305,
+    "resource": "F1",
+    "pdf_basefont": "Times-Roman",
+    "type": "Type1",
+    "extension": "n/a",
+    "embedded_names": []
+  },
+  {
+    "xref": 306,
+    "resource": "F2",
+    "pdf_basefont": "Helvetica",
+    "type": "Type1",
+    "extension": "n/a",
+    "embedded_names": []
+  },
+  {
+    "xref": 307,
+    "resource": "F3",
+    "pdf_basefont": "MKDMEG+TT55o00",
+    "type": "Type1",
+    "extension": "cff",
+    "embedded_names": []
+  },
+  {
+    "xref": 350,
+    "resource": "F30",
+    "pdf_basefont": "QPLLIX+CMSY6",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 354,
+    "resource": "F89",
+    "pdf_basefont": "MJKLIV+CMSY9",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 353,
+    "resource": "F96",
+    "pdf_basefont": "TVTMCE+NimbusRomNo9L-MediItal",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 357,
+    "resource": "F1",
+    "pdf_basefont": "LDGLDH+TT3Do00",
+    "type": "Type1",
+    "extension": "cff",
+    "embedded_names": []
+  },
+  {
+    "xref": 358,
+    "resource": "F2",
+    "pdf_basefont": "LDGLDI+TT3Eo00",
+    "type": "Type1",
+    "extension": "cff",
+    "embedded_names": []
+  },
+  {
+    "xref": 413,
+    "resource": "F26",
+    "pdf_basefont": "HMPWZX+CMMI8",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 410,
+    "resource": "F88",
+    "pdf_basefont": "DAYBWG+CMMI9",
+    "type": "Type1",
+    "extension": "pfa",
+    "embedded_names": []
+  },
+  {
+    "xref": 452,
+    "resource": "F1",
+    "pdf_basefont": "Times-Roman",
+    "type": "Type1",
+    "extension": "n/a",
+    "embedded_names": []
+  },
+  {
+    "xref": 453,
+    "resource": "F2",
+    "pdf_basefont": "Helvetica",
+    "type": "Type1",
+    "extension": "n/a",
+    "embedded_names": []
+  },
+  {
+    "xref": 454,
+    "resource": "F3",
+    "pdf_basefont": "MHMEKG+TT4Co00",
+    "type": "Type1",
+    "extension": "cff",
+    "embedded_names": []
+  },
+  {
+    "xref": 464,
+    "resource": "F1",
+    "pdf_basefont": "Times-Roman",
+    "type": "Type1",
+    "extension": "n/a",
+    "embedded_names": []
+  },
+  {
+    "xref": 465,
+    "resource": "F2",
+    "pdf_basefont": "Helvetica",
+    "type": "Type1",
+    "extension": "n/a",
+    "embedded_names": []
+  }
+]

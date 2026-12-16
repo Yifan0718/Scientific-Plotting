@@ -1,0 +1,467 @@
+{
+  "size_mm": [
+    180,
+    73
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 22.5,
+      "y": 0.6,
+      "text": "Ground truth",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 11.5,
+      "y": 5,
+      "text": "Cookie",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cookie_0",
+      "file": "assets/cookie_0.png",
+      "x": 1,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "cookie_detail_0",
+      "file": "assets/cookie_detail_0.png",
+      "x": 1.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 1.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 33.5,
+      "y": 5,
+      "text": "Chicken",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "chicken_0",
+      "file": "assets/chicken_0.png",
+      "x": 23,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "chicken_detail_0",
+      "file": "assets/chicken_detail_0.png",
+      "x": 23.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 23.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "lemon_0",
+      "file": "assets/lemon_0.png",
+      "x": 1,
+      "y": 50,
+      "w": 43,
+      "h": 21.5
+    },
+    {
+      "type": "image",
+      "asset": "lemon_detail_0",
+      "file": "assets/lemon_detail_0.png",
+      "x": 1.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1
+    },
+    {
+      "type": "rect",
+      "x": 1.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 67.5,
+      "y": 0.6,
+      "text": "TiNeuVox",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 56.5,
+      "y": 5,
+      "text": "Cookie",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cookie_1",
+      "file": "assets/cookie_1.png",
+      "x": 46,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "cookie_detail_1",
+      "file": "assets/cookie_detail_1.png",
+      "x": 46.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 46.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 78.5,
+      "y": 5,
+      "text": "Chicken",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "chicken_1",
+      "file": "assets/chicken_1.png",
+      "x": 68,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "chicken_detail_1",
+      "file": "assets/chicken_detail_1.png",
+      "x": 68.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 68.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "lemon_1",
+      "file": "assets/lemon_1.png",
+      "x": 46,
+      "y": 50,
+      "w": 43,
+      "h": 21.5
+    },
+    {
+      "type": "image",
+      "asset": "lemon_detail_1",
+      "file": "assets/lemon_detail_1.png",
+      "x": 46.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1
+    },
+    {
+      "type": "rect",
+      "x": 46.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 112.5,
+      "y": 0.6,
+      "text": "3D-GS",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 101.5,
+      "y": 5,
+      "text": "Cookie",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cookie_2",
+      "file": "assets/cookie_2.png",
+      "x": 91,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "cookie_detail_2",
+      "file": "assets/cookie_detail_2.png",
+      "x": 91.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 91.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 123.5,
+      "y": 5,
+      "text": "Chicken",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "chicken_2",
+      "file": "assets/chicken_2.png",
+      "x": 113,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "chicken_detail_2",
+      "file": "assets/chicken_detail_2.png",
+      "x": 113.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 113.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "lemon_2",
+      "file": "assets/lemon_2.png",
+      "x": 91,
+      "y": 50,
+      "w": 43,
+      "h": 21.5
+    },
+    {
+      "type": "rect",
+      "x": 91.246778,
+      "y": 56.301722,
+      "w": 15.392387,
+      "h": 14.982038,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 157.5,
+      "y": 0.6,
+      "text": "4D-GS",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 146.5,
+      "y": 5,
+      "text": "Cookie",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cookie_3",
+      "file": "assets/cookie_3.png",
+      "x": 136,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "cookie_detail_3",
+      "file": "assets/cookie_detail_3.png",
+      "x": 136.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 136.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 168.5,
+      "y": 5,
+      "text": "Chicken",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "chicken_3",
+      "file": "assets/chicken_3.png",
+      "x": 158,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "chicken_detail_3",
+      "file": "assets/chicken_detail_3.png",
+      "x": 158.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 158.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "lemon_3",
+      "file": "assets/lemon_3.png",
+      "x": 136,
+      "y": 50,
+      "w": 43,
+      "h": 21.5
+    },
+    {
+      "type": "image",
+      "asset": "lemon_detail_3",
+      "file": "assets/lemon_detail_3.png",
+      "x": 136.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1
+    },
+    {
+      "type": "rect",
+      "x": 136.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 47.4,
+      "text": "Lemon",
+      "size": 7.6,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

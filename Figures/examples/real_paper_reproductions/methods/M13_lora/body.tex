@@ -1,0 +1,3 @@
+A dense weight is adapted through $\Delta W=BA$, with $A\in\mathbb R^{r\times d}$ and $B\in\mathbb R^{d\times r}$. The forward computation in Fig.~\ref{fig:reconstructed} is
+\begin{equation*}h=W_0x+BAx.\end{equation*}
+The factors contribute $2dr$ trainable parameters while $W_0$ retains the pretrained transformation. Their initialization makes $BA$ zero before adaptation. The training formulation scales the update by $1/r$. After training, the learned update can be merged into the dense weight, preserving the original inference computation.

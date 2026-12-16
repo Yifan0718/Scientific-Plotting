@@ -1,0 +1,458 @@
+{
+  "case_id": "M23",
+  "style": "standard",
+  "canvas_mm": [
+    174,
+    108
+  ],
+  "nodes": [
+    {
+      "id": "lang",
+      "center_mm": [
+        20,
+        21
+      ],
+      "size_mm": [
+        37,
+        7
+      ],
+      "label_tex": "Language encoder",
+      "kind": "box",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "p_task",
+      "center_mm": [
+        20,
+        36
+      ],
+      "size_mm": [
+        5,
+        5
+      ],
+      "label_tex": "$+$",
+      "kind": "sum",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "observation",
+      "center_mm": [
+        20,
+        61
+      ],
+      "size_mm": [
+        27,
+        27
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "cnn",
+      "center_mm": [
+        20,
+        80
+      ],
+      "size_mm": [
+        26,
+        7
+      ],
+      "label_tex": "CNN",
+      "kind": "trapezoid",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "p_obs",
+      "center_mm": [
+        20,
+        95
+      ],
+      "size_mm": [
+        5,
+        5
+      ],
+      "label_tex": "$+$",
+      "kind": "sum",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "pretrain",
+      "center_mm": [
+        110.5,
+        26.5
+      ],
+      "size_mm": [
+        124,
+        10
+      ],
+      "label_tex": "Octo transformer",
+      "kind": "box",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "headone",
+      "center_mm": [
+        113.5,
+        46
+      ],
+      "size_mm": [
+        26,
+        7
+      ],
+      "label_tex": "Action head",
+      "kind": "box",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "headtwo",
+      "center_mm": [
+        151.5,
+        46
+      ],
+      "size_mm": [
+        26,
+        7
+      ],
+      "label_tex": "Action head",
+      "kind": "box",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "newobs",
+      "center_mm": [
+        103,
+        60
+      ],
+      "size_mm": [
+        34,
+        7
+      ],
+      "label_tex": "New observation",
+      "kind": "box",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "newact",
+      "center_mm": [
+        145,
+        67
+      ],
+      "size_mm": [
+        39,
+        7
+      ],
+      "label_tex": "New action space",
+      "kind": "box",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "adapt",
+      "center_mm": [
+        110.5,
+        84.5
+      ],
+      "size_mm": [
+        124,
+        10
+      ],
+      "label_tex": "Octo transformer",
+      "kind": "box",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "newhead",
+      "center_mm": [
+        146,
+        103
+      ],
+      "size_mm": [
+        38,
+        7
+      ],
+      "label_tex": "New action head",
+      "kind": "box",
+      "color": "violet",
+      "fill": "violetsoft"
+    }
+  ],
+  "edges": [],
+  "texts": [
+    {
+      "position_mm": [
+        0,
+        3
+      ],
+      "text_tex": "Task and observation tokens",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        9,
+        10
+      ],
+      "text_tex": "Put the knife\\\\on the plate",
+      "role": "small",
+      "width_mm": 30
+    },
+    {
+      "position_mm": [
+        20,
+        21
+      ],
+      "text_tex": "Language encoder",
+      "role": "small",
+      "width_mm": 33.8
+    },
+    {
+      "position_mm": [
+        20,
+        36
+      ],
+      "text_tex": "$+$",
+      "role": "symbol",
+      "width_mm": 3.8
+    },
+    {
+      "position_mm": [
+        8,
+        36
+      ],
+      "text_tex": "$p$",
+      "role": "math",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        38.5,
+        42.5
+      ],
+      "text_tex": "$\\mathcal T_T$",
+      "role": "math",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        20,
+        80
+      ],
+      "text_tex": "CNN",
+      "role": "small",
+      "width_mm": 22.8
+    },
+    {
+      "position_mm": [
+        20,
+        95
+      ],
+      "text_tex": "$+$",
+      "role": "symbol",
+      "width_mm": 3.8
+    },
+    {
+      "position_mm": [
+        8,
+        95
+      ],
+      "text_tex": "$p$",
+      "role": "math",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        38.5,
+        101.5
+      ],
+      "text_tex": "$\\mathcal T_o$",
+      "role": "math",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        47,
+        4
+      ],
+      "text_tex": "Pre-training",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        60.5,
+        10
+      ],
+      "text_tex": "Task",
+      "role": "small",
+      "width_mm": 25
+    },
+    {
+      "position_mm": [
+        86.5,
+        10
+      ],
+      "text_tex": "Observation",
+      "role": "small",
+      "width_mm": 27
+    },
+    {
+      "position_mm": [
+        105.5,
+        10
+      ],
+      "text_tex": "Readout",
+      "role": "small",
+      "width_mm": 11
+    },
+    {
+      "position_mm": [
+        124.5,
+        10
+      ],
+      "text_tex": "Observation",
+      "role": "small",
+      "width_mm": 27
+    },
+    {
+      "position_mm": [
+        143.5,
+        10
+      ],
+      "text_tex": "Readout",
+      "role": "small",
+      "width_mm": 11
+    },
+    {
+      "position_mm": [
+        161.0,
+        10
+      ],
+      "text_tex": "Observation",
+      "role": "small",
+      "width_mm": 24
+    },
+    {
+      "position_mm": [
+        110.5,
+        26.5
+      ],
+      "text_tex": "Octo transformer",
+      "role": "label",
+      "width_mm": 120.8
+    },
+    {
+      "position_mm": [
+        113.5,
+        46
+      ],
+      "text_tex": "Action head",
+      "role": "small",
+      "width_mm": 22.8
+    },
+    {
+      "position_mm": [
+        132.5,
+        46
+      ],
+      "text_tex": "$a$",
+      "role": "math",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        151.5,
+        46
+      ],
+      "text_tex": "Action head",
+      "role": "small",
+      "width_mm": 22.8
+    },
+    {
+      "position_mm": [
+        170.5,
+        46
+      ],
+      "text_tex": "$a$",
+      "role": "math",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        47,
+        57
+      ],
+      "text_tex": "Finetuning",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        103,
+        60
+      ],
+      "text_tex": "New observation",
+      "role": "small",
+      "width_mm": 30.8
+    },
+    {
+      "position_mm": [
+        145,
+        67
+      ],
+      "text_tex": "New action space",
+      "role": "small",
+      "width_mm": 35.8
+    },
+    {
+      "position_mm": [
+        110.5,
+        84.5
+      ],
+      "text_tex": "Octo transformer",
+      "role": "label",
+      "width_mm": 120.8
+    },
+    {
+      "position_mm": [
+        146,
+        103
+      ],
+      "text_tex": "New action head",
+      "role": "small",
+      "width_mm": 34.8
+    },
+    {
+      "position_mm": [
+        172,
+        103
+      ],
+      "text_tex": "$a$",
+      "role": "math",
+      "width_mm": null
+    }
+  ],
+  "groups": [],
+  "assets": [
+    {
+      "path": "assets/robot_observation.png",
+      "center_mm": [
+        20,
+        61
+      ],
+      "max_size_mm": [
+        27,
+        27
+      ]
+    }
+  ],
+  "model_port_marks": []
+}

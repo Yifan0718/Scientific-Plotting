@@ -1,0 +1,290 @@
+{
+  "paper": {
+    "key": "real_v17",
+    "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+    "authors": [
+      "Bernhard Kerbl",
+      "Georgios Kopanas",
+      "Thomas Leimkühler",
+      "George Drettakis"
+    ],
+    "year": 2023,
+    "venue": "ACM Transactions on Graphics 42(4), SIGGRAPH 2023",
+    "url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf"
+  },
+  "examined_version": "Author-hosted low-size TOG 42(4) 2023 PDF (3d_gaussian_splatting_low.pdf); SHA256 pinned",
+  "figure_number": "6",
+  "pdf_page_1based": 8,
+  "source_pdf_url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf",
+  "source_pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+  "original_figure_bbox_pdf_pt": [
+    51.5,
+    188,
+    294.5,
+    337
+  ],
+  "original_figure_complete": true,
+  "style": "training_budget_photo_comparison",
+  "license": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Bernhard Kerbl; Georgios Kopanas; Thomas Leimkühler; George Drettakis. 3D Gaussian Splatting for Real-Time Radiance Field Rendering. ACM Transactions on Graphics 42(4), SIGGRAPH 2023, 2023. Figure 6.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "view_0",
+      "file": "assets/view_0.png",
+      "meaning": "Train 7k",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 358,
+        "source_bbox_pdf_pt": [
+          51.805999755859375,
+          188.302001953125,
+          172.05157470703125,
+          261.8322448730469
+        ],
+        "native_dimensions": [
+          713,
+          436
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "3cd16ef2e5014c5a14174ed952d0176b1bd40f4721d190c44eb5e842a033f9a2",
+      "asset_pixel_sha256": "3cd16ef2e5014c5a14174ed952d0176b1bd40f4721d190c44eb5e842a033f9a2",
+      "asset_file_sha256": "6ad957ed648d544da095fca72622f0c590b0fb0485e1f1744a5ea8f8348714d6",
+      "dimensions": [
+        713,
+        436
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "view_1",
+      "file": "assets/view_1.png",
+      "meaning": "Train 30k",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 357,
+        "source_bbox_pdf_pt": [
+          173.80831909179688,
+          188.302001953125,
+          294.05389404296875,
+          261.8322448730469
+        ],
+        "native_dimensions": [
+          713,
+          436
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "689e3870e1b6bca10d4ae1519541cf34a5652ceafb59e1bd4e7eb57e21d1017f",
+      "asset_pixel_sha256": "689e3870e1b6bca10d4ae1519541cf34a5652ceafb59e1bd4e7eb57e21d1017f",
+      "asset_file_sha256": "e5aae90700eb701f40beada2f0297e83f8502ff2c2488da771364d42ca8119e8",
+      "dimensions": [
+        713,
+        436
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "view_2",
+      "file": "assets/view_2.png",
+      "meaning": "Garden 7k",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "extraction": {
+        "pdf_image_index": 2,
+        "xref": 359,
+        "source_bbox_pdf_pt": [
+          51.805999755859375,
+          262.771484375,
+          172.0515899658203,
+          335.95599365234375
+        ],
+        "native_dimensions": [
+          752,
+          458
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "bab7960094511649f0d23767902460bb036f6d04666199cb95515afbc4ad9c2f",
+      "asset_pixel_sha256": "bab7960094511649f0d23767902460bb036f6d04666199cb95515afbc4ad9c2f",
+      "asset_file_sha256": "6e72384b9597443b192dc445c304524cf2a3e6654f1e655a9bc0bcc414206629",
+      "dimensions": [
+        752,
+        458
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "view_3",
+      "file": "assets/view_3.png",
+      "meaning": "Garden 30k",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "extraction": {
+        "pdf_image_index": 3,
+        "xref": 360,
+        "source_bbox_pdf_pt": [
+          173.80831909179688,
+          262.771484375,
+          294.05389404296875,
+          335.95599365234375
+        ],
+        "native_dimensions": [
+          752,
+          458
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "ec5ea077df88b153b2a058ce7684d52f3599cd5f0fcad1199da485e17596922d",
+      "asset_pixel_sha256": "ec5ea077df88b153b2a058ce7684d52f3599cd5f0fcad1199da485e17596922d",
+      "asset_file_sha256": "bf48437516d87004a69af3251d7ef32c076b2874e80252950fe6b0119b50945c",
+      "dimensions": [
+        752,
+        458
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "background_0",
+      "file": "assets/background_0.png",
+      "meaning": "Matched train background detail",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          480,
+          0,
+          713,
+          180
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 358,
+        "source_bbox_pdf_pt": [
+          51.805999755859375,
+          188.302001953125,
+          172.05157470703125,
+          261.8322448730469
+        ],
+        "native_dimensions": [
+          713,
+          436
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          480,
+          0,
+          713,
+          180
+        ]
+      },
+      "decoded_source_pixel_sha256": "3cd16ef2e5014c5a14174ed952d0176b1bd40f4721d190c44eb5e842a033f9a2",
+      "asset_pixel_sha256": "321a63c9bc9f9a628d3613c37888fbf552197af931d8cc9c0772d73189f73a79",
+      "asset_file_sha256": "e2a00f4a461f82493c169c12ab65ae02312533fa438189caaa2ba706b3bbf8f2",
+      "dimensions": [
+        233,
+        180
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "background_1",
+      "file": "assets/background_1.png",
+      "meaning": "Matched train background detail",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          480,
+          0,
+          713,
+          180
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 357,
+        "source_bbox_pdf_pt": [
+          173.80831909179688,
+          188.302001953125,
+          294.05389404296875,
+          261.8322448730469
+        ],
+        "native_dimensions": [
+          713,
+          436
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          480,
+          0,
+          713,
+          180
+        ]
+      },
+      "decoded_source_pixel_sha256": "689e3870e1b6bca10d4ae1519541cf34a5652ceafb59e1bd4e7eb57e21d1017f",
+      "asset_pixel_sha256": "5c30e1bb6192c9e9004cb1baf162689091de22937be6f2eedd3a0dbf8d80a8ad",
+      "asset_file_sha256": "db68758757e70c05d0f769e6de11d3b0e22e44b4a9575e680b69e8830c10faa7",
+      "dimensions": [
+        233,
+        180
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "e6d980a2bbe94c2634c70161e611e2030773630ab07bdc8062496000df970d06",
+    "bbox_pdf_pt": [
+      51.5,
+      188.0,
+      294.5,
+      337.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "native_author_prompt_text_assets": [],
+  "reconstruction_notes": [
+    "Separate scene identity from shared iteration headers.",
+    "Add a matched train-background crop from both published images, retaining all four full outputs."
+  ]
+}

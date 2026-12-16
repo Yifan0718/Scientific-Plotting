@@ -1,0 +1,311 @@
+{
+  "id": "V03",
+  "title": "Technical illumination choices",
+  "style": "technical_lighting_six_conditions",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "A Non-Photorealistic Lighting Model For Automatic Technical Illustration",
+    "authors": [
+      "Amy Gooch",
+      "Bruce Gooch",
+      "Peter Shirley",
+      "Elaine Cohen"
+    ],
+    "year": 1998,
+    "venue": "SIGGRAPH 1998",
+    "url": "https://users.cs.northwestern.edu/~ago820/SIG98/gooch98.pdf",
+    "figure": "3–8 (complete six-figure comparison)",
+    "page_1based": 5,
+    "pdf_sha256": "06845fa14dc65cc429b2725bf033e41e88ea4be7a16eb7b5a2f8366bc6efa631",
+    "figure_bbox_pdf_pt": [
+      90,
+      63,
+      522,
+      641
+    ],
+    "examined_version": "Author-hosted SIGGRAPH 1998 six-page PDF at Northwestern."
+  },
+  "scientific_brief": {
+    "question": "How can tone preserve shape while leaving contrast for edges and highlights?",
+    "method_mechanism": "Gooch-style technical illumination combines a luminance shift and a cool/warm hue shift, leaving visibility for contour lines and highlights.",
+    "source_result_interpretation": "The original six renderings show where pure diffuse, edge-only and Phong views lose detail, and how tone settings expose the small mechanical claws.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Amy Gooch; Bruce Gooch; Peter Shirley; Elaine Cohen. A Non-Photorealistic Lighting Model For Automatic Technical Illustration. SIGGRAPH 1998, 1998. Figure 3–8 (complete six-figure comparison).",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://users.cs.northwestern.edu/~ago820/SIG98/gooch98.pdf"
+  },
+  "size_mm": [
+    180,
+    110
+  ],
+  "assets": [
+    {
+      "id": "light_0",
+      "file": "light_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "meaning": "Diffuse",
+      "size_hint": [
+        681,
+        532
+      ],
+      "pixel_dimensions": [
+        681,
+        532
+      ],
+      "pixel_sha256": "88ce28744d763b505116072d10a028a41724fa82e6f0457cb8fc0d25ea24ab27",
+      "png_sha256": "5889608ddded89ce214985b8052015c4e80ddd7e4441894d58fc96cc5939b76b"
+    },
+    {
+      "id": "light_1",
+      "file": "light_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "Edges and highlights",
+      "size_hint": [
+        681,
+        532
+      ],
+      "pixel_dimensions": [
+        681,
+        532
+      ],
+      "pixel_sha256": "610be7d9ae6ecaeaa95f9905037b4a46a81d2e4d8c223d70adf4b40890165b1c",
+      "png_sha256": "4f5bd07ab4fa755d859609d9a706261e10283c7468654eee89d66b235d3828d7"
+    },
+    {
+      "id": "light_2",
+      "file": "light_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Phong with edges",
+      "size_hint": [
+        681,
+        532
+      ],
+      "pixel_dimensions": [
+        681,
+        532
+      ],
+      "pixel_sha256": "226a0871c1972b23ff17507d5a9a20c8509bba29465deef7c07a314010107aa0",
+      "png_sha256": "78ab5eae0eaed080b1677a68cc67d37660ba7fc89f171f6bb2c416ea45081892"
+    },
+    {
+      "id": "light_3",
+      "file": "light_3.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "Nearly constant luminance",
+      "size_hint": [
+        681,
+        532
+      ],
+      "pixel_dimensions": [
+        681,
+        532
+      ],
+      "pixel_sha256": "376bbf84188695972dad2a5f0d08ebd074830a3b5ef6d1d5ea0e28c23d95120b",
+      "png_sha256": "2c0d9c9c0a6a19404ee38ece7070bf98b17b850a0f2604f0c391d3ef684a2b47"
+    },
+    {
+      "id": "light_4",
+      "file": "light_4.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "Luminance and hue",
+      "size_hint": [
+        681,
+        532
+      ],
+      "pixel_dimensions": [
+        681,
+        532
+      ],
+      "pixel_sha256": "4649557818a91ab33fbcfb75ec850b76fc148f1f115bc27d14f728925633ceb1",
+      "png_sha256": "a4e0fcb3806b55b583f6351e44f1bd290854249007f459a1eb33a93b6e66b42b"
+    },
+    {
+      "id": "light_5",
+      "file": "light_5.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "meaning": "Alternative tone parameters",
+      "size_hint": [
+        681,
+        532
+      ],
+      "pixel_dimensions": [
+        681,
+        532
+      ],
+      "pixel_sha256": "c4a04807eb35a2505d08ce3f9eddd66dfdb9c66e7fb577dfe8ef09a049ec1d40",
+      "png_sha256": "131fa051104facb86b3cea3ed7c681b292eb340acb5564c2c22c2e98fec9babc"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 4,
+      "y": 1,
+      "s": "Shading baselines",
+      "size": 9.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 4,
+      "y": 55,
+      "s": "Technical tone models",
+      "size": 9.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_0",
+      "x": 5.258458646616543,
+      "y": 8.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 31.5,
+      "y": 50,
+      "s": "Diffuse",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_1",
+      "x": 63.258458646616546,
+      "y": 8.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 89.5,
+      "y": 50,
+      "s": "Edges + highlights",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_2",
+      "x": 121.25845864661655,
+      "y": 8.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 147.5,
+      "y": 50,
+      "s": "Phong + edges",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_3",
+      "x": 5.258458646616543,
+      "y": 62.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 31.5,
+      "y": 104,
+      "s": "Approx. constant luminance",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_4",
+      "x": 63.258458646616546,
+      "y": 62.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 89.5,
+      "y": 104,
+      "s": "Luminance + hue",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_5",
+      "x": 121.25845864661655,
+      "y": 62.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 147.5,
+      "y": 104,
+      "s": "Retuned luminance + hue",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "new08",
+  "reference_exclude_boxes_pdf_pt": [
+    [
+      90,
+      194,
+      522,
+      271
+    ],
+    [
+      90,
+      402,
+      522,
+      509
+    ]
+  ],
+  "reconstruction_notes": [
+    "Reorganize the six complete source renderings into baseline and tone-model rows.",
+    "Create shared group headings and a common object display size."
+  ]
+}

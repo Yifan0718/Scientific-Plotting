@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A22",
+    "source_url": "https://escholarship.org/uc/item/00b9v2qk",
+    "pdf_url": "https://cogtoolslab.github.io/pdf/mukherjee_cogsci_2019.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "4e05b59a39d32a16aedb2bc6b8c152179ae0335d742896e240a43801a5480e79",
+    "pdf_bytes": 3171694,
+    "pdf_pages": 7
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 5,
+    "numbered_tables": 1,
+    "total_items": 6,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P083",
+  "title": "Communicating semantic part information in drawings",
+  "reviewer": "reader-857500",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "section_coverage": [
+    "Full introduction methods annotation and preprocessing",
+    "All results including null permutations and part features",
+    "Complete discussion acknowledgments and references"
+  ],
+  "text_read_method": "All 7 pages text fully read; all 5 figures and 1 table displayed.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P083-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P083-V002"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P083-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P083-V003"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P083-V004"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P083-V005"
+    }
+  ],
+  "core_150_eligible": true,
+  "supplement_check": {
+    "official_landing_page": "https://repositories.cdlib.org/uc/item/00b9v2qk",
+    "author_materials": "https://github.com/cogtoolslab/semantic_parts",
+    "finding": "No separate formal supplement cited or linked; official repository contains analysis/experiments/results."
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "ae3104d35263259c6a2c33e6a56be45fa95343162d4876fbc0e528d5f2916775",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P083-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "4e05b59a39d32a16aedb2bc6b8c152179ae0335d742896e240a43801a5480e79",
+      "render_dpi": 135,
+      "render_sha256": "109a558c1dff3222bd97d3ee89af68390ede69926c776fab84d864eb3eab35b4",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P083-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "4e05b59a39d32a16aedb2bc6b8c152179ae0335d742896e240a43801a5480e79",
+      "render_dpi": 135,
+      "render_sha256": "f9ba5fe13cc872d642033d66a2fd0716c6149755b29689f24543e7f174d471c5",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P083-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "4e05b59a39d32a16aedb2bc6b8c152179ae0335d742896e240a43801a5480e79",
+      "render_dpi": 135,
+      "render_sha256": "eedfda4c972cb0f277f157ed580726c61bdba6d71de2bafa6c63de8404e97b6f",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P083-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "4e05b59a39d32a16aedb2bc6b8c152179ae0335d742896e240a43801a5480e79",
+      "render_dpi": 135,
+      "render_sha256": "28574ad9dddca4fdb81202b8faf17f3dbb2640680f4c8059fd1b7cbb05438368",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P083-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "4e05b59a39d32a16aedb2bc6b8c152179ae0335d742896e240a43801a5480e79",
+      "render_dpi": 135,
+      "render_sha256": "48b64fe1f32d375aee9be188c454d712d7f20a22938abd9fdc52a788202a39e2",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

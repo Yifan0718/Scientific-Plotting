@@ -1,0 +1,537 @@
+{
+  "case_id": "M20",
+  "style": "scientific",
+  "canvas_mm": [
+    174,
+    60
+  ],
+  "nodes": [
+    {
+      "id": "frame0",
+      "center_mm": [
+        12.8,
+        22.6
+      ],
+      "size_mm": [
+        23,
+        17
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "mask0",
+      "center_mm": [
+        112.8,
+        22.6
+      ],
+      "size_mm": [
+        25,
+        18.5
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "frame1",
+      "center_mm": [
+        14.2,
+        24.4
+      ],
+      "size_mm": [
+        23,
+        17
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "mask1",
+      "center_mm": [
+        114.2,
+        24.4
+      ],
+      "size_mm": [
+        25,
+        18.5
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "frame2",
+      "center_mm": [
+        15.6,
+        26.2
+      ],
+      "size_mm": [
+        23,
+        17
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "mask2",
+      "center_mm": [
+        115.6,
+        26.2
+      ],
+      "size_mm": [
+        25,
+        18.5
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "frame3",
+      "center_mm": [
+        17,
+        28
+      ],
+      "size_mm": [
+        23,
+        17
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "mask3",
+      "center_mm": [
+        117,
+        28
+      ],
+      "size_mm": [
+        25,
+        18.5
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "imageenc",
+      "center_mm": [
+        40,
+        28
+      ],
+      "size_mm": [
+        18,
+        25
+      ],
+      "label_tex": "Image\\\\encoder",
+      "kind": "trapezoid",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "mematt",
+      "center_mm": [
+        66,
+        28
+      ],
+      "size_mm": [
+        22,
+        20
+      ],
+      "label_tex": "Memory\\\\attention",
+      "kind": "box",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "decoder",
+      "center_mm": [
+        89.5,
+        28
+      ],
+      "size_mm": [
+        17,
+        14
+      ],
+      "label_tex": "Mask\\\\decoder",
+      "kind": "box",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "memenc",
+      "center_mm": [
+        143,
+        28
+      ],
+      "size_mm": [
+        18,
+        25
+      ],
+      "label_tex": "Memory\\\\encoder",
+      "kind": "trapezoid",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "bank",
+      "center_mm": [
+        164,
+        28
+      ],
+      "size_mm": [
+        15,
+        18
+      ],
+      "label_tex": "Memory\\\\bank",
+      "kind": "stack",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "prompt",
+      "center_mm": [
+        89.5,
+        43
+      ],
+      "size_mm": [
+        40,
+        8
+      ],
+      "label_tex": "Prompt encoder",
+      "kind": "box",
+      "color": "violet",
+      "fill": "violetsoft"
+    }
+  ],
+  "edges": [
+    {
+      "source": "frame3",
+      "target": "imageenc",
+      "points_mm": [
+        [
+          28.5,
+          28
+        ],
+        [
+          31.0,
+          28
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "imageenc",
+      "target": "mematt",
+      "points_mm": [
+        [
+          49.0,
+          28
+        ],
+        [
+          55.0,
+          28
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "mematt",
+      "target": "decoder",
+      "points_mm": [
+        [
+          77.0,
+          28
+        ],
+        [
+          81.0,
+          28
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "decoder",
+      "target": "mask3",
+      "points_mm": [
+        [
+          98.0,
+          28
+        ],
+        [
+          104.5,
+          28
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "mask3",
+      "target": "memenc",
+      "points_mm": [
+        [
+          129.5,
+          28
+        ],
+        [
+          134.0,
+          28
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "memenc",
+      "target": "bank",
+      "points_mm": [
+        [
+          152.0,
+          28
+        ],
+        [
+          156.5,
+          28
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        17,
+        43
+      ],
+      "text_tex": "frame $t$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        117,
+        43
+      ],
+      "text_tex": "mask $t$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        40,
+        28
+      ],
+      "text_tex": "Image\\\\encoder",
+      "role": "small",
+      "width_mm": 14.8
+    },
+    {
+      "position_mm": [
+        66,
+        28
+      ],
+      "text_tex": "Memory\\\\attention",
+      "role": "small",
+      "width_mm": 18.8
+    },
+    {
+      "position_mm": [
+        89.5,
+        28
+      ],
+      "text_tex": "Mask\\\\decoder",
+      "role": "small",
+      "width_mm": 13.8
+    },
+    {
+      "position_mm": [
+        143,
+        28
+      ],
+      "text_tex": "Memory\\\\encoder",
+      "role": "small",
+      "width_mm": 14.8
+    },
+    {
+      "position_mm": [
+        164,
+        28
+      ],
+      "text_tex": "Memory\\\\bank",
+      "role": "small",
+      "width_mm": 11.8
+    },
+    {
+      "position_mm": [
+        115,
+        3
+      ],
+      "text_tex": "memories from prior frames",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        89.5,
+        43
+      ],
+      "text_tex": "Prompt encoder",
+      "role": "small",
+      "width_mm": 36.8
+    },
+    {
+      "position_mm": [
+        75.5,
+        55
+      ],
+      "text_tex": "mask",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        89.5,
+        55
+      ],
+      "text_tex": "points",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        103.5,
+        55
+      ],
+      "text_tex": "box",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        1,
+        53
+      ],
+      "text_tex": "time",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [],
+  "assets": [
+    {
+      "path": "assets/frame.jpeg",
+      "center_mm": [
+        12.8,
+        22.6
+      ],
+      "max_size_mm": [
+        23,
+        17
+      ]
+    },
+    {
+      "path": "assets/mask_overlay.jpeg",
+      "center_mm": [
+        112.8,
+        22.6
+      ],
+      "max_size_mm": [
+        25,
+        18.5
+      ]
+    },
+    {
+      "path": "assets/frame.jpeg",
+      "center_mm": [
+        14.2,
+        24.4
+      ],
+      "max_size_mm": [
+        23,
+        17
+      ]
+    },
+    {
+      "path": "assets/mask_overlay.jpeg",
+      "center_mm": [
+        114.2,
+        24.4
+      ],
+      "max_size_mm": [
+        25,
+        18.5
+      ]
+    },
+    {
+      "path": "assets/frame.jpeg",
+      "center_mm": [
+        15.6,
+        26.2
+      ],
+      "max_size_mm": [
+        23,
+        17
+      ]
+    },
+    {
+      "path": "assets/mask_overlay.jpeg",
+      "center_mm": [
+        115.6,
+        26.2
+      ],
+      "max_size_mm": [
+        25,
+        18.5
+      ]
+    },
+    {
+      "path": "assets/frame.jpeg",
+      "center_mm": [
+        17,
+        28
+      ],
+      "max_size_mm": [
+        23,
+        17
+      ]
+    },
+    {
+      "path": "assets/mask_overlay.jpeg",
+      "center_mm": [
+        117,
+        28
+      ],
+      "max_size_mm": [
+        25,
+        18.5
+      ]
+    }
+  ],
+  "model_port_marks": []
+}

@@ -1,0 +1,67 @@
+\begingroup%
+\definecolor{SFWMink}{HTML}{233841}%
+\definecolor{SFWMmuted}{HTML}{63747C}%
+\definecolor{SFWMrule}{HTML}{CBD4D7}%
+\definecolor{SFWMpaper}{HTML}{FBF8F0}%
+\definecolor{SFWMteal}{HTML}{176C74}%
+\definecolor{SFWMtealsoft}{HTML}{E4F0EF}%
+\definecolor{SFWMblue}{HTML}{3E6996}%
+\definecolor{SFWMbluesoft}{HTML}{E9F0F8}%
+\definecolor{SFWMamber}{HTML}{AB6A13}%
+\definecolor{SFWMambersoft}{HTML}{FAE9C8}%
+\definecolor{SFWMrose}{HTML}{A34F64}%
+\definecolor{SFWMrosesoft}{HTML}{F5E7EC}%
+\definecolor{SFWMviolet}{HTML}{765590}%
+\definecolor{SFWMvioletsoft}{HTML}{EFE8F4}%
+\definecolor{SFWMwhite}{HTML}{FFFFFF}%
+\definecolor{SFWMgraysoft}{HTML}{F2F4F5}%
+\begin{tikzpicture}[x=1mm,y=-1mm,font=\FigLabelFont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (83,56);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (13,3) {(a) Before};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (54,3) {(b) ControlNet};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (13,22) {$x$};
+\begin{scope}[shift={(13,31)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-12.0,-4.75) rectangle (12.0,4.75);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=20.8mm] at (13,31) {Neural\\network block};
+\draw[draw=SFWMink,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (13,24.5) -- (13,26.25);
+\draw[draw=SFWMink,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (13,35.75) -- (13,43);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (13,46) {$y$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (39,12) {$x$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (68,8) {$c$};
+\begin{scope}[shift={(68,14.5)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-13.0,-2.25) rectangle (13.0,2.25);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=22.8mm] at (68,14.5) {Zero conv.};
+\begin{scope}[shift={(68,22)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (2.0 and 2.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=2.8mm] at (68,22) {$+$};
+\begin{scope}[shift={(39,31)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-11.5,-4.75) rectangle (11.5,4.75);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=19.8mm] at (39,31) {Neural block\\frozen};
+\begin{scope}[shift={(68,31)}]
+\draw[draw=SFWMink,line width=0.85pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-13.0,-4.75) rectangle (13.0,4.75);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont\bfseries},text width=22.8mm] at (68,31) {Trainable\\copy};
+\begin{scope}[shift={(68,41)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-13.0,-2.25) rectangle (13.0,2.25);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=22.8mm] at (68,41) {Zero conv.};
+\begin{scope}[shift={(39,47)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (2.0 and 2.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=2.8mm] at (39,47) {$+$};
+\draw[draw=SFWMink,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (68,10) -- (68,12.25);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (68,16.75) -- (68,20);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (68,24) -- (68,26.25);
+\draw[draw=SFWMink,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (39,14.5) -- (39,26.25);
+\draw[draw=SFWMink,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (39,17.5) -- (51,17.5) -- (51,22) -- (66,22);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (68,35.75) -- (68,38.75);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (39,35.75) -- (39,45);
+\draw[draw=SFWMink,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (68,43.25) -- (68,47) -- (41,47);
+\draw[draw=SFWMink,line width=0.55pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (39,49) -- (39,51.5);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (39,54) {$y_c$};
+\end{tikzpicture}%
+\endgroup%

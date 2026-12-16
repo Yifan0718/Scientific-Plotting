@@ -1,0 +1,146 @@
+{
+  "source": {
+    "title": "Perceiver-Actor: A Multi-Task Transformer for Robotic Manipulation",
+    "authors": [
+      "Mohit Shridhar",
+      "Lucas Manuelli",
+      "Dieter Fox"
+    ],
+    "year": 2022,
+    "venue": "arXiv preprint arXiv:2209.05451",
+    "url": "https://arxiv.org/pdf/2209.05451v1",
+    "figure": "1",
+    "page_1based": 2,
+    "pdf_sha256": "23a7d26e3401a0a20f3dc6db5a2176911aca4c45db76c8b6a2197314d4c259c7",
+    "figure_bbox_pdf_pt": [
+      69,
+      35,
+      545,
+      347
+    ],
+    "examined_version": "arXiv:2209.05451v1"
+  },
+  "assets": [
+    {
+      "id": "task_0",
+      "file": "task_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    },
+    {
+      "id": "task_1",
+      "file": "task_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "task_2",
+      "file": "task_2.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      }
+    },
+    {
+      "id": "task_3",
+      "file": "task_3.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      }
+    },
+    {
+      "id": "task_4",
+      "file": "task_4.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      }
+    },
+    {
+      "id": "task_5",
+      "file": "task_5.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "task_6",
+      "file": "task_6.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      }
+    },
+    {
+      "id": "task_7",
+      "file": "task_7.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      }
+    },
+    {
+      "id": "task_8",
+      "file": "task_8.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      }
+    },
+    {
+      "id": "task_9",
+      "file": "task_9.png",
+      "selector": {
+        "type": "native",
+        "index": 14
+      }
+    },
+    {
+      "id": "task_10",
+      "file": "task_10.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      }
+    },
+    {
+      "id": "task_11",
+      "file": "task_11.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      }
+    },
+    {
+      "id": "task_12",
+      "file": "task_12.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      }
+    },
+    {
+      "id": "task_13",
+      "file": "task_13.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      }
+    },
+    {
+      "id": "task_14",
+      "file": "task_14.png",
+      "selector": {
+        "type": "native",
+        "index": 12
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

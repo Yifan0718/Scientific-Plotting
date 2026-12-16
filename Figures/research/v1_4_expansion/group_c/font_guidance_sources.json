@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "title": "fontspec (official CTAN)",
+      "url": "https://ctan.org/pkg/fontspec"
+    },
+    {
+      "title": "unicode-math (official CTAN)",
+      "url": "https://ctan.org/pkg/unicode-math"
+    },
+    {
+      "title": "Matplotlib PGF backend documentation",
+      "url": "https://matplotlib.org/stable/users/explain/text/pgf.html"
+    },
+    {
+      "title": "PyMuPDF Appendix 3: coordinates",
+      "url": "https://pymupdf.readthedocs.io/en/latest/app3.html"
+    },
+    {
+      "title": "PyMuPDF TextPage span fields and flags",
+      "url": "https://pymupdf.readthedocs.io/en/latest/textpage.html"
+    },
+    {
+      "title": "LaTeX2e reference manual, CTAN-hosted, units of length (manual is unofficial)",
+      "url": "https://tug.ctan.org/info/latex2e-help-texinfo/latex2e.html#Units-of-length"
+    }
+  ],
+  "accessed": "2026-12-08"
+}

@@ -1,0 +1,513 @@
+{
+  "id": "V06",
+  "title": "Layer-wise vectorization progression",
+  "style": "coarse_to_fine_path_budget_matrix",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "Towards Layer-wise Image Vectorization",
+    "authors": [
+      "Xu Ma",
+      "Yuqian Zhou",
+      "Xingqian Xu",
+      "Bin Sun",
+      "Valerii Filev",
+      "Nikita Orlov",
+      "Yun Fu",
+      "Humphrey Shi"
+    ],
+    "year": 2022,
+    "venue": "CVPR 2022",
+    "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Ma_Towards_Layer-Wise_Image_Vectorization_CVPR_2022_paper.pdf",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "3adf90d18e5ecc6134e3561ab6b5559fd5b416c39d3c58edeb1234fa745ae047",
+    "figure_bbox_pdf_pt": [
+      54,
+      204,
+      542,
+      430
+    ],
+    "examined_version": "Official CVPR 2022 open-access proceedings PDF."
+  },
+  "scientific_brief": {
+    "question": "How does adding vector paths refine an illustration and an architectural photograph?",
+    "method_mechanism": "LIVE optimizes vector layers in a coarse-to-fine sequence, progressively allocating paths to image content.",
+    "source_result_interpretation": "The complete figure contrasts two image types and distinct path budgets; large shapes appear before finer details.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Xu Ma; Yuqian Zhou; Xingqian Xu; Bin Sun; Valerii Filev; Nikita Orlov; Yun Fu; Humphrey Shi. Towards Layer-wise Image Vectorization. CVPR 2022, 2022. Figure 1.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Ma_Towards_Layer-Wise_Image_Vectorization_CVPR_2022_paper.pdf"
+  },
+  "size_mm": [
+    180,
+    92
+  ],
+  "assets": [
+    {
+      "id": "row0_0",
+      "file": "row0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "meaning": "Illustration",
+      "size_hint": [
+        313,
+        313
+      ],
+      "pixel_dimensions": [
+        313,
+        313
+      ],
+      "pixel_sha256": "09799e084a3a9d05b6000f39eaf75c11ebb274b89d555c21b26d6b3b38666a12",
+      "png_sha256": "d159c365fc07a1c04c825137d04255e80be97e4a2b730aa63166bb70d37bc2f7"
+    },
+    {
+      "id": "row0_1",
+      "file": "row0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "meaning": "Illustration",
+      "size_hint": [
+        406,
+        407
+      ],
+      "pixel_dimensions": [
+        406,
+        407
+      ],
+      "pixel_sha256": "8855b1a5130129a3afe53874cbf507871a742cc4e7348f18e78cabc4125d32ba",
+      "png_sha256": "25facc7e5817f163131ed1ef92d548af7731d88d8710c3e17cc802f844334a5d"
+    },
+    {
+      "id": "row0_2",
+      "file": "row0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "meaning": "Illustration",
+      "size_hint": [
+        407,
+        407
+      ],
+      "pixel_dimensions": [
+        407,
+        407
+      ],
+      "pixel_sha256": "3b6d1b90df9531bbc99a329dfa2302636005dac39b339575ed5b43e0b08c4f4a",
+      "png_sha256": "0bc06ea65a41943d98158cb5f49704cb97377d0bc1a876cf6a70b329d5bbf45c"
+    },
+    {
+      "id": "row0_3",
+      "file": "row0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "meaning": "Illustration",
+      "size_hint": [
+        406,
+        407
+      ],
+      "pixel_dimensions": [
+        406,
+        407
+      ],
+      "pixel_sha256": "6692816f073e3536775690ded3751021a63dbcb17c2c9040a4905f2a7637003f",
+      "png_sha256": "b137093d4080b0d973bdacc57e4ac42d75f385314bdeed8c4808865fa56deb0b"
+    },
+    {
+      "id": "row0_4",
+      "file": "row0_4.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "meaning": "Illustration",
+      "size_hint": [
+        407,
+        407
+      ],
+      "pixel_dimensions": [
+        407,
+        407
+      ],
+      "pixel_sha256": "aa2c5dec0e5366b5654118e7e20db4b317e485436c3dfa8017e04ed2ac5d0b86",
+      "png_sha256": "eddc39ac21204ae2835520e18d117fb43feb0101fe24b5a1fd4c9a67b0178ff8"
+    },
+    {
+      "id": "row0_5",
+      "file": "row0_5.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "meaning": "Illustration",
+      "size_hint": [
+        407,
+        407
+      ],
+      "pixel_dimensions": [
+        407,
+        407
+      ],
+      "pixel_sha256": "352f8f3fe526eca1ed12348481b364351fe56c4ec853ccb1f17e20dd4afaaa39",
+      "png_sha256": "7abf68985249c5000d235e72b63137a9adc840132256df32d7f8f6ac6e21336d"
+    },
+    {
+      "id": "row1_0",
+      "file": "row1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "meaning": "Architecture photo",
+      "size_hint": [
+        341,
+        512
+      ],
+      "pixel_dimensions": [
+        341,
+        512
+      ],
+      "pixel_sha256": "1af862e523da0a672451517bcd0fb38742e90b872f7c63f0be1a91540d8d0504",
+      "png_sha256": "9f69ccbd5141c15d83346856aa096ae4ffe0bdbfd6259a7c3d60ade582d3dd5f"
+    },
+    {
+      "id": "row1_1",
+      "file": "row1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "Architecture photo",
+      "size_hint": [
+        407,
+        612
+      ],
+      "pixel_dimensions": [
+        407,
+        612
+      ],
+      "pixel_sha256": "3e1b5c8fa64bf89d7a8debbbda25ab4c9b380796710af86fdb3dbb726eab62b0",
+      "png_sha256": "c19eee686b42bbeef169c579129ff41b36c2ff2909eca04d764a0c7fd30a536b"
+    },
+    {
+      "id": "row1_2",
+      "file": "row1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Architecture photo",
+      "size_hint": [
+        407,
+        612
+      ],
+      "pixel_dimensions": [
+        407,
+        612
+      ],
+      "pixel_sha256": "e3b25c37c360f75fab5dbccfa5e4e33ba626743e8520c4786f0c04db90b3af65",
+      "png_sha256": "bc4648c720980b0f1622ed3f4a6d65ca5876b2e5151bbfed7733c766e0ffb33d"
+    },
+    {
+      "id": "row1_3",
+      "file": "row1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "Architecture photo",
+      "size_hint": [
+        406,
+        612
+      ],
+      "pixel_dimensions": [
+        406,
+        612
+      ],
+      "pixel_sha256": "66ee490ce8894be4e6a793cc4842a235796576ef7fcc48e37e20d4dd2c1bdf59",
+      "png_sha256": "7efd77fe0216be9d2b0ed729d78b170ce23ebef5aa5319bcab1958f1e6c82a8b"
+    },
+    {
+      "id": "row1_4",
+      "file": "row1_4.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "Architecture photo",
+      "size_hint": [
+        407,
+        612
+      ],
+      "pixel_dimensions": [
+        407,
+        612
+      ],
+      "pixel_sha256": "6e859385164f56ef828a7b3febe3797d7621093483c604b0262d577c052deffe",
+      "png_sha256": "8f6e03010074bb0debc836dface83a6cc07d0e8646603fbcfef69a873633b2fb"
+    },
+    {
+      "id": "row1_5",
+      "file": "row1_5.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "meaning": "Architecture photo",
+      "size_hint": [
+        407,
+        612
+      ],
+      "pixel_dimensions": [
+        407,
+        612
+      ],
+      "pixel_sha256": "58ab700ace0fa05b220f8183a485bede02c4a47f43bd86f47ed9c9023957d6ec",
+      "png_sha256": "9ccf60507930e753717c107a3380e619c2103e33c64a1ddfb4c26ccc2136993d"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 15.3,
+      "y": 1,
+      "s": "Input",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row0_0",
+      "x": 1.3,
+      "y": 6,
+      "w": 28,
+      "h": 28.0
+    },
+    {
+      "type": "text",
+      "x": 45.0,
+      "y": 1,
+      "s": "N = 8",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row0_1",
+      "x": 31.0,
+      "y": 6,
+      "w": 28,
+      "h": 28.06896551724138
+    },
+    {
+      "type": "text",
+      "x": 74.7,
+      "y": 1,
+      "s": "N = 16",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row0_2",
+      "x": 60.699999999999996,
+      "y": 6,
+      "w": 28,
+      "h": 28.0
+    },
+    {
+      "type": "text",
+      "x": 104.39999999999999,
+      "y": 1,
+      "s": "N = 32",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row0_3",
+      "x": 90.39999999999999,
+      "y": 6,
+      "w": 28,
+      "h": 28.06896551724138
+    },
+    {
+      "type": "text",
+      "x": 134.1,
+      "y": 1,
+      "s": "N = 64",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row0_4",
+      "x": 120.1,
+      "y": 6,
+      "w": 28,
+      "h": 28.0
+    },
+    {
+      "type": "text",
+      "x": 163.8,
+      "y": 1,
+      "s": "N = 128",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row0_5",
+      "x": 149.8,
+      "y": 6,
+      "w": 28,
+      "h": 28.0
+    },
+    {
+      "type": "text",
+      "x": 15.3,
+      "y": 38,
+      "s": "Input",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row1_0",
+      "x": 1.3,
+      "y": 43,
+      "w": 28,
+      "h": 42.04105571847507
+    },
+    {
+      "type": "text",
+      "x": 45.0,
+      "y": 38,
+      "s": "N = 32",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row1_1",
+      "x": 31.0,
+      "y": 43,
+      "w": 28,
+      "h": 42.103194103194106
+    },
+    {
+      "type": "text",
+      "x": 74.7,
+      "y": 38,
+      "s": "N = 64",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row1_2",
+      "x": 60.699999999999996,
+      "y": 43,
+      "w": 28,
+      "h": 42.103194103194106
+    },
+    {
+      "type": "text",
+      "x": 104.39999999999999,
+      "y": 38,
+      "s": "N = 128",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row1_3",
+      "x": 90.39999999999999,
+      "y": 43,
+      "w": 28,
+      "h": 42.206896551724135
+    },
+    {
+      "type": "text",
+      "x": 134.1,
+      "y": 38,
+      "s": "N = 256",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row1_4",
+      "x": 120.1,
+      "y": 43,
+      "w": 28,
+      "h": 42.103194103194106
+    },
+    {
+      "type": "text",
+      "x": 163.8,
+      "y": 38,
+      "s": "N = 512",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "row1_5",
+      "x": 149.8,
+      "y": 43,
+      "w": 28,
+      "h": 42.103194103194106
+    },
+    {
+      "type": "text",
+      "x": 90,
+      "y": 87,
+      "s": "LIVE: layer-wise image vectorization (left to right)",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "new13",
+  "reconstruction_notes": [
+    "Retain input plus all five reconstruction stages for both source images.",
+    "Move path counts into aligned column headers per row, exposing the different budgets without cramped in-image text."
+  ]
+}

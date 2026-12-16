@@ -1,0 +1,812 @@
+{
+  "schema_version": 1,
+  "task": "community styles and sizes supplement",
+  "reader": "reviewer-paper_fig1_survey",
+  "access_date": "2026-12-08",
+  "status": "complete_for_reported_claims",
+  "report_file": "archive/research/community_styles_sizes_survey.md",
+  "report_sha256": "09f8acf8af2ac7da3c3c8b91ece47cff4a90b741ea03638f255ac43ed1b0fe2f",
+  "communities": [
+    {
+      "community_id": "C01",
+      "community": "科学漫画作者",
+      "source_type": "original_practitioner_article",
+      "access_date": "2026-12-08",
+      "actually_read": true,
+      "read_scope": [
+        "Rules 1–4",
+        "Rules 6–9",
+        "原图 Fig.4、Fig.6"
+      ],
+      "web_reference_ids": [
+        "turn336903978view0"
+      ],
+      "source_snapshots": [
+        {
+          "key": "comics",
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005845",
+          "resolved_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005845",
+          "status": "downloaded",
+          "mime": "text/html;charset=UTF-8",
+          "file": "archive/research/community_sources/comics.html",
+          "sha256": "3f359b3e695589408846bd99b97801fee9b7c381bee409de9c5701f1f1df2041",
+          "bytes": 138525,
+          "text_file": "archive/research/community_sources/comics.txt"
+        }
+      ],
+      "visual_evidence_indices": [
+        1,
+        2
+      ]
+    },
+    {
+      "community_id": "C02",
+      "community": "PGF/TikZ",
+      "source_type": "official_manual_author_experience",
+      "access_date": "2026-12-08",
+      "actually_read": true,
+      "read_scope": [
+        "§7.1–7.5",
+        "§7.6 与图形编码有关的段落",
+        "§7.7 与其网格对比图"
+      ],
+      "web_reference_ids": [
+        "turn175995134view0",
+        "turn823358458view1"
+      ],
+      "source_snapshots": [
+        {
+          "key": "tikz",
+          "url": "https://tikz.dev/guidelines",
+          "resolved_url": "https://tikz.dev/guidelines",
+          "status": "downloaded",
+          "mime": "text/html",
+          "file": "archive/research/community_sources/tikz.html",
+          "sha256": "8c924abb4375cfeb38a58952270b87687ec284458760347e2664a08e896dacbf",
+          "bytes": 53389,
+          "text_file": "archive/research/community_sources/tikz.txt"
+        }
+      ],
+      "visual_evidence_indices": [
+        5
+      ]
+    },
+    {
+      "community_id": "C03",
+      "community": "draw.io",
+      "source_type": "official_tool_documentation",
+      "access_date": "2026-12-08",
+      "actually_read": true,
+      "read_scope": [
+        "Rough/Comic全部正文",
+        "Jiggle、填充间距、单/多重描线",
+        "Comic类图、Rough gitflow原图"
+      ],
+      "web_reference_ids": [
+        "turn585734856view0"
+      ],
+      "source_snapshots": [
+        {
+          "key": "drawio_rough",
+          "url": "https://www.drawio.com/docs/manual/styles/rough-style/",
+          "resolved_url": "https://www.drawio.com/docs/manual/styles/rough-style/",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/drawio_rough.html",
+          "sha256": "2bab2b490bb832d239590fee0506fe1f3574d307ff044ae331b9313cd3086d3e",
+          "bytes": 44265,
+          "text_file": "archive/research/community_sources/drawio_rough.txt"
+        }
+      ],
+      "visual_evidence_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "community_id": "C04",
+      "community": "Graphviz",
+      "source_type": "official_tool_documentation",
+      "access_date": "2026-12-08",
+      "actually_read": true,
+      "read_scope": [
+        "splines 属性及 ortho 端口/标签限制",
+        "Clusters说明和完整.gv源码",
+        "Clusters官方SVG"
+      ],
+      "web_reference_ids": [
+        "turn853340929view0",
+        "turn853340929view1",
+        "turn303974073view0"
+      ],
+      "source_snapshots": [
+        {
+          "key": "graphviz_splines",
+          "url": "https://graphviz.org/docs/attrs/splines/",
+          "resolved_url": "https://graphviz.org/docs/attrs/splines/",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/graphviz_splines.html",
+          "sha256": "e7c45368bafda078140b703e820f5e24efe8a8b33484f440926da684c4b6f217",
+          "bytes": 100885,
+          "text_file": "archive/research/community_sources/graphviz_splines.txt"
+        },
+        {
+          "key": "graphviz_cluster",
+          "url": "https://graphviz.org/Gallery/directed/cluster.html",
+          "resolved_url": "https://graphviz.org/Gallery/directed/cluster.html",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/graphviz_cluster.html",
+          "sha256": "8c943d6ef4716eb77e3f8c9c849de664b093a755aa618ac308de18d826c24484",
+          "bytes": 32178,
+          "text_file": "archive/research/community_sources/graphviz_cluster.txt"
+        }
+      ],
+      "visual_evidence_indices": [
+        6
+      ]
+    },
+    {
+      "community_id": "C05",
+      "community": "Inkscape",
+      "source_type": "community_official_documentation",
+      "access_date": "2026-12-08",
+      "actually_read": true,
+      "read_scope": [
+        "PDF export全文",
+        "Flowing Text into a Frame全文",
+        "未作图片外观主张"
+      ],
+      "web_reference_ids": [
+        "turn853340929view2",
+        "turn129646749view3"
+      ],
+      "source_snapshots": [
+        {
+          "key": "inkscape_pdf",
+          "url": "https://inkscape-manuals.readthedocs.io/en/1.3/export-pdf.html",
+          "resolved_url": "https://inkscape-manuals.readthedocs.io/en/1.3/export-pdf.html",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/inkscape_pdf.html",
+          "sha256": "becf47c8bd615ca7ab53f3062b3c91569aaecd363645a0fe8995174365488f9f",
+          "bytes": 17819,
+          "text_file": "archive/research/community_sources/inkscape_pdf.txt"
+        },
+        {
+          "key": "inkscape_flow",
+          "url": "https://inkscape-manuals.readthedocs.io/en/latest/flowing-text-into-frame.html",
+          "resolved_url": "https://inkscape-manuals.readthedocs.io/en/latest/flowing-text-into-frame.html",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/inkscape_flow.html",
+          "sha256": "f9b40734df6b261fea8978f02e87afa117a8a69429c5a7e5b5728a26b1b75f29",
+          "bytes": 17111,
+          "text_file": "archive/research/community_sources/inkscape_flow.txt"
+        }
+      ],
+      "visual_evidence_indices": []
+    },
+    {
+      "community_id": "C06",
+      "community": "Bioicons",
+      "source_type": "official_project_asset_guidance",
+      "access_date": "2026-12-08",
+      "actually_read": true,
+      "read_scope": [
+        "README导入、编辑、Credits与许可说明",
+        "submission格式和许可说明",
+        "未替未选择的单图作许可判定"
+      ],
+      "web_reference_ids": [
+        "turn129646749view1",
+        "turn129646749view2"
+      ],
+      "source_snapshots": [
+        {
+          "key": "bioicons",
+          "url": "https://github.com/duerrsimon/bioicons",
+          "resolved_url": "https://github.com/duerrsimon/bioicons",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/bioicons.html",
+          "sha256": "fc1cad47d347602b20017a02bd0513da7cfc9b14880ddebc242f1c59c558a8cc",
+          "bytes": 267243,
+          "text_file": "archive/research/community_sources/bioicons.txt"
+        },
+        {
+          "key": "bioicons_submit",
+          "url": "https://bioicons.com/submit/",
+          "resolved_url": "https://bioicons.com/submit/",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/bioicons_submit.html",
+          "sha256": "54e51438d7935be2d2cf808501e4228c748425473367a3cb29480dbc91b8f565",
+          "bytes": 47467,
+          "text_file": "archive/research/community_sources/bioicons_submit.txt"
+        }
+      ],
+      "visual_evidence_indices": []
+    },
+    {
+      "community_id": "C07",
+      "community": "QUAREP-LiMi WG12",
+      "source_type": "scientific_community_checklist_and_course",
+      "access_date": "2026-12-08",
+      "actually_read": true,
+      "read_scope": [
+        "Intro与分级范围",
+        "Image annotation全文",
+        "Image colors and channels全文（web）",
+        "Unit 2裁剪/旋转/比例尺段",
+        "Unit 3矢量标注、ROI、图注、处理段",
+        "Unit 3最终四面板原图"
+      ],
+      "web_reference_ids": [
+        "turn298143869view0",
+        "turn624020784view0",
+        "turn624020784view1",
+        "turn624020784view2",
+        "turn387004132view0"
+      ],
+      "source_snapshots": [
+        {
+          "key": "quarep_intro",
+          "url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/intro.html",
+          "resolved_url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/intro.html",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/quarep_intro.html",
+          "sha256": "72416cee4a9bd9b6955804fed6c54edbfcd2fc615d4d69ad7e41bde8faab177e",
+          "bytes": 26005,
+          "text_file": "archive/research/community_sources/quarep_intro.txt"
+        },
+        {
+          "key": "quarep_annotation",
+          "url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/image_publishing/3_image_annotation.html",
+          "resolved_url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/image_publishing/3_image_annotation.html",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/quarep_annotation.html",
+          "sha256": "dcae1bfa71fef4868af403aa790c6641bf098727fe12163a2cfbd455e2308764",
+          "bytes": 30510,
+          "text_file": "archive/research/community_sources/quarep_annotation.txt"
+        },
+        {
+          "key": "quarep_unit2",
+          "url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/fiji_course/unit-2_format.html",
+          "resolved_url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/fiji_course/unit-2_format.html",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/quarep_unit2.html",
+          "sha256": "a30db895eb6a1ff77bc23d85e3ebfbff378aa4c6ad65690b4042b4f97bb72181",
+          "bytes": 92180,
+          "text_file": "archive/research/community_sources/quarep_unit2.txt"
+        },
+        {
+          "key": "quarep_unit3",
+          "url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/fiji_course/unit-3_figure_prep.html",
+          "resolved_url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/fiji_course/unit-3_figure_prep.html",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/quarep_unit3.html",
+          "sha256": "9e723ce9c74cf909d3cd9c880908c6193c986be495cf648f8911251ee32e39ea",
+          "bytes": 120775,
+          "text_file": "archive/research/community_sources/quarep_unit3.txt"
+        },
+        {
+          "key": "quarep_colors_channels_web",
+          "url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/image_publishing/2_image_colors_channels.html",
+          "status": "web_text_read",
+          "sha256": null,
+          "note": "Successful web-tool retrieval; local wrong-path attempt was excluded."
+        }
+      ],
+      "visual_evidence_indices": [
+        8
+      ]
+    },
+    {
+      "community_id": "C08",
+      "community": "IUPAC",
+      "source_type": "disciplinary_recommendations_official_html",
+      "access_date": "2026-12-08",
+      "actually_read": true,
+      "read_scope": [
+        "引言与官方HTML等同发表版声明",
+        "GR-0.3–0.6",
+        "GR-1.2–1.4",
+        "GR-1.3三图与GR-0.6前两图"
+      ],
+      "web_reference_ids": [
+        "turn163085930view0"
+      ],
+      "source_snapshots": [
+        {
+          "key": "iupac_qmul",
+          "url": "https://iupac.qmul.ac.uk/drawing/drawing.html",
+          "resolved_url": "https://iupac.qmul.ac.uk/drawing/drawing.html",
+          "status": "downloaded",
+          "mime": "text/html; charset=UTF-8",
+          "file": "archive/research/community_sources/iupac_qmul.html",
+          "sha256": "32d2c2d694059e78b6b6a3ed8c274770377e73058d11c174951e7b4e1ce4f71e",
+          "bytes": 347564,
+          "text_file": "archive/research/community_sources/iupac_qmul.txt"
+        }
+      ],
+      "visual_evidence_indices": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "community_id": "C09",
+      "community": "IUCr",
+      "source_type": "publisher_specific_artwork_guidance",
+      "access_date": "2026-12-08",
+      "actually_read": true,
+      "read_scope": [
+        "Artwork guide格式、线宽/分辨率、尺寸",
+        "复合图、字体、颜色、裁剪",
+        "化学scheme、ellipsoid、packing专项规定",
+        "只读文本，没有看成功其图片示例"
+      ],
+      "web_reference_ids": [
+        "turn774623929view0"
+      ],
+      "source_snapshots": [
+        {
+          "key": "iucr_artwork_web",
+          "url": "https://journals.iucr.org/services/help/artwork/guide.html",
+          "status": "web_text_read",
+          "sha256": null,
+          "note": "Web-tool full text available; local download returned403 and illustration image retrieval failed."
+        }
+      ],
+      "visual_evidence_indices": []
+    },
+    {
+      "community_id": "C10",
+      "community": "SBGN",
+      "source_type": "disciplinary_visual_language_standard",
+      "access_date": "2026-12-08",
+      "actually_read": true,
+      "read_scope": [
+        "三种语言定义",
+        "规范页与参考卡版本差异",
+        "PD L1 V2.1摘要与语言定义",
+        "Fig.2.1及图注",
+        "§2.8.3–2.8.4",
+        "第4章相关布局段落",
+        "PDF第10/42/64页实际300dpi渲染"
+      ],
+      "web_reference_ids": [
+        "turn866603409view0",
+        "turn303974073view1",
+        "turn303974073view2",
+        "turn243049564view0"
+      ],
+      "source_snapshots": [
+        {
+          "key": "sbgn_home",
+          "url": "https://sbgn.github.io/",
+          "resolved_url": "https://sbgn.github.io/",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/sbgn_home.html",
+          "sha256": "823f7a850c5ae195af34bf7e6d5807e4fc19f44a7cab747b3f95f976cf89f0f7",
+          "bytes": 10478,
+          "text_file": "archive/research/community_sources/sbgn_home.txt"
+        },
+        {
+          "key": "sbgn_specs",
+          "url": "https://sbgn.github.io/specifications",
+          "resolved_url": "https://sbgn.github.io/specifications",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/sbgn_specs.html",
+          "sha256": "546f3ba3983767bb3ff83f3bcbd1be699e8f1576215010f872e598d70e4301ba",
+          "bytes": 7098,
+          "text_file": "archive/research/community_sources/sbgn_specs.txt"
+        },
+        {
+          "key": "sbgn_cards",
+          "url": "https://sbgn.github.io/referencecards",
+          "resolved_url": "https://sbgn.github.io/referencecards",
+          "status": "downloaded",
+          "mime": "text/html; charset=utf-8",
+          "file": "archive/research/community_sources/sbgn_cards.html",
+          "sha256": "8cd0e7467729b685ce22f349d85673a90659cdf03c8f2f3a66e9f274ef3da051",
+          "bytes": 9575,
+          "text_file": "archive/research/community_sources/sbgn_cards.txt"
+        },
+        {
+          "url": "https://sbgn.github.io/downloads/specifications/pd_level1_version2_1.pdf",
+          "resolved_url": "https://sbgn.github.io/downloads/specifications/pd_level1_version2_1.pdf",
+          "status": "downloaded",
+          "mime": "application/pdf",
+          "file": "archive/research/community_sources/sbgn_pd_v2_1.pdf",
+          "sha256": "4bed6a6a5d81d01c8e8a6388b4b987d41672b5ce0f33400998d4ccfb2311e6d3",
+          "bytes": 3798924
+        }
+      ],
+      "visual_evidence_indices": [
+        14,
+        15,
+        16
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "file": "archive/research/community_sources/comics_fig1.png",
+      "url": "https://journals.plos.org/ploscompbiol/article/figure/image?size=large&id=10.1371/journal.pcbi.1005845.g001",
+      "resolved_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pcbi.1005845/1/pcbi.1005845.g001.PNG_L?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261207T184115Z&X-Amz-SignedHeaders=host&X-Amz-Credential=8260ac00150bac2a2b0d76db61250012%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=86400&X-Amz-Signature=b0692d3627aee8a6f98eebc74f151b54da00556aa75f3dd8ca4f678814269b38",
+      "source_key": "comics",
+      "context": "Figure 1",
+      "mime": "image/png",
+      "sha256": "de4349b25f1f42ebed9de21fb47afa6f1bb49c25a0e010dbf417893898390184",
+      "bytes": 39426,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": false,
+      "community_id": "C01",
+      "included_in_handoff_package": false,
+      "exclusion_reason": "Downloaded but not opened visually; no visual observation derived."
+    },
+    {
+      "file": "archive/research/community_sources/comics_fig4.png",
+      "url": "https://journals.plos.org/ploscompbiol/article/figure/image?size=large&id=10.1371/journal.pcbi.1005845.g004",
+      "resolved_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pcbi.1005845/1/pcbi.1005845.g004.PNG_L?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261207T184115Z&X-Amz-SignedHeaders=host&X-Amz-Credential=8260ac00150bac2a2b0d76db61250012%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=86400&X-Amz-Signature=476493189d83f3588a0310a242af3cf8baa87309c43cd672a8cd7a92c471ef7e",
+      "source_key": "comics",
+      "context": "Figure 4",
+      "mime": "image/png",
+      "sha256": "d229630d6877e4b76558c7df04c5fbe2fe60abd901353fa2bbd5e74fcc6ef5d8",
+      "bytes": 69940,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C01",
+      "included_in_handoff_package": false,
+      "render_method": "Original downloaded PNG, no resampling",
+      "viewed_file": "archive/research/community_sources/comics_fig4.png",
+      "viewed_file_sha256": "d229630d6877e4b76558c7df04c5fbe2fe60abd901353fa2bbd5e74fcc6ef5d8",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "小圆/大圆的命名、表情和肢体建立角色；手绘来自主体与交互，不只是字体；近似尺度带幽默语境，不作为方法论文计量范式。"
+    },
+    {
+      "file": "archive/research/community_sources/comics_fig6.png",
+      "url": "https://journals.plos.org/ploscompbiol/article/figure/image?size=large&id=10.1371/journal.pcbi.1005845.g006",
+      "resolved_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pcbi.1005845/1/pcbi.1005845.g006.PNG_L?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261207T072949Z&X-Amz-SignedHeaders=host&X-Amz-Credential=8260ac00150bac2a2b0d76db61250012%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=86400&X-Amz-Signature=329d4008749b26a7c5f1eb981728178686e37a005ebbe816306700b82d6b22ac",
+      "source_key": "comics",
+      "context": "Figure 6",
+      "mime": "image/png",
+      "sha256": "75d961cf14a74bd6c37913af87e2f9c9f9a9121cf5c5879eff5f96c2c5a6f7af",
+      "bytes": 113549,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C01",
+      "included_in_handoff_package": false,
+      "render_method": "Original downloaded PNG, no resampling",
+      "viewed_file": "archive/research/community_sources/comics_fig6.png",
+      "viewed_file_sha256": "75d961cf14a74bd6c37913af87e2f9c9f9a9121cf5c5879eff5f96c2c5a6f7af",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "延续相同角色并添加对话，实现故事/交互；对象与标签身份保持连续。"
+    },
+    {
+      "file": "archive/research/community_sources/drawio_comic.png",
+      "url": "https://www.drawio.com/img/blog/shape-properties-sketch-style-comic.png",
+      "resolved_url": "https://www.drawio.com/img/blog/shape-properties-sketch-style-comic.png",
+      "source_key": "drawio_rough",
+      "context": "Comic style properties example",
+      "mime": "image/png",
+      "sha256": "4737ab6e1fbece36c752fa8051fc283fe707d4019471fd2ced9b7c854493210d",
+      "bytes": 445892,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C03",
+      "included_in_handoff_package": false,
+      "render_method": "Original downloaded PNG, no resampling",
+      "viewed_file": "archive/research/community_sources/drawio_comic.png",
+      "viewed_file_sha256": "4737ab6e1fbece36c752fa8051fc283fe707d4019471fd2ced9b7c854493210d",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "Person/Address/Student/Professor类图保持框、属性分区、关系箭头，轻度非规则边与手写字；属于结构草图而非物件叙事卡通。"
+    },
+    {
+      "file": "archive/research/community_sources/drawio_rough.png",
+      "url": "https://www.drawio.com/img/blog/rough-gitflow-example.png",
+      "resolved_url": "https://www.drawio.com/img/blog/rough-gitflow-example.png",
+      "source_key": "drawio_rough",
+      "context": "Rough gitflow example",
+      "mime": "image/png",
+      "sha256": "9b9581ad1a05ab4260269799581149392a22d530eabe5f1b16fc4c849b1dbe33",
+      "bytes": 111273,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C03",
+      "included_in_handoff_package": false,
+      "render_method": "Original downloaded PNG, no resampling",
+      "viewed_file": "archive/research/community_sources/drawio_rough.png",
+      "viewed_file_sha256": "9b9581ad1a05ab4260269799581149392a22d530eabe5f1b16fc4c849b1dbe33",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "Gitflow分支图保持节点和连接；边、填充排线和图例采用粗糙化效果；是工具能力例图。"
+    },
+    {
+      "file": "archive/research/community_sources/tikz_attention.svg",
+      "url": "https://tikz.dev/pgfmanual-images/image-139.svg",
+      "resolved_url": "https://tikz.dev/pgfmanual-images/image-139.svg",
+      "source_key": "tikz",
+      "context": "Section 7.7 contrast comparison",
+      "mime": "image/svg+xml",
+      "sha256": "0a05749a895f514179013d3f60b48e0513aabea4101291bc807952017a5d5603",
+      "bytes": 1262,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C02",
+      "included_in_handoff_package": false,
+      "render_method": "Inkscape CLI 300 dpi",
+      "viewed_file": "archive/research/community_sources/tikz_attention_300dpi.png",
+      "viewed_file_sha256": "1cb637ff8bc749939e319c69cb54917fc91dab3ac956e1361da142cf10dc3c8d",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "同样大小的两块网格，一块浅灰且稀疏、一块黑色且密集，显示辅助线视觉竞争。"
+    },
+    {
+      "file": "archive/research/community_sources/graphviz_cluster.svg",
+      "url": "https://graphviz.org/Gallery/directed/cluster.svg",
+      "resolved_url": "https://graphviz.org/Gallery/directed/cluster.svg",
+      "source_key": "graphviz_cluster",
+      "context": "Official clusters gallery example",
+      "mime": "image/svg+xml",
+      "sha256": "fd3b29b01781033fc1af5f7ba29dbdb8fa5f6b3b380ab947499808f137c042d2",
+      "bytes": 8029,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C04",
+      "included_in_handoff_package": false,
+      "render_method": "Inkscape CLI 300 dpi",
+      "viewed_file": "archive/research/community_sources/graphviz_cluster_300dpi.png",
+      "viewed_file_sha256": "01d361e0ed5c3780357aa1ce40dc26a04d7a863ed2e14cb0f8fb90953bc96156",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "两纵向容器分别灰底/蓝框，各四节点，共享start/end；跨容器边交叉、左组回路可见；入口线靠近/穿越标题区域，官方gallery仍需质量精修。"
+    },
+    {
+      "file": "archive/research/community_sources/quarep_before.png",
+      "url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/_images/scale_bar3.png",
+      "resolved_url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/_images/scale_bar3.png",
+      "source_key": "quarep_unit3",
+      "context": "Figure 58 overview and crop",
+      "mime": "image/png",
+      "sha256": "4e020292892c26a72c417aaa09b55a74afb55542d7397edb640d22ab76d09d6f",
+      "bytes": 664811,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": false,
+      "community_id": "C07",
+      "included_in_handoff_package": false,
+      "exclusion_reason": "Downloaded but not opened visually; no visual observation derived."
+    },
+    {
+      "file": "archive/research/community_sources/quarep_final.png",
+      "url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/_images/annotated_panel.png",
+      "resolved_url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/_images/annotated_panel.png",
+      "source_key": "quarep_unit3",
+      "context": "Figure 75 and final annotated panel",
+      "mime": "image/png",
+      "sha256": "ea9a5540aae24cf665f66d78b2bf0719e96cf0899f43752ee103e9d664395248",
+      "bytes": 1253181,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C07",
+      "included_in_handoff_package": false,
+      "render_method": "Original downloaded PNG, no resampling",
+      "viewed_file": "archive/research/community_sources/quarep_final.png",
+      "viewed_file_sha256": "ea9a5540aae24cf665f66d78b2bf0719e96cf0899f43752ee103e9d664395248",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "DMSO/Nocodazole全视野分别配b/d局部放大；白色ROI框、通道名、比例尺和白箭头承担科学解码，原始细胞形态保持栅格证据。"
+    },
+    {
+      "file": "archive/research/community_sources/iupac_bond_preferred.gif",
+      "url": "https://iupac.qmul.ac.uk/drawing/GRgif/GR13a.gif",
+      "resolved_url": "https://iupac.qmul.ac.uk/drawing/GRgif/GR13a.gif",
+      "source_key": "iupac_qmul",
+      "context": "GR-1.3 preferred bond patterns",
+      "mime": "image/gif",
+      "sha256": "f9431582da26cfbcff996a365634d38b290ad2b3d1019324c87f9b02c5921daa",
+      "bytes": 1891,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C08",
+      "included_in_handoff_package": false,
+      "render_method": "Pillow GIF→PNG, no resampling, original pixel dimensions",
+      "viewed_file": "archive/research/community_sources/iupac_bond_preferred.png",
+      "viewed_file_sha256": "d64ed67e9cce569e2d40e6076d02204626b2e5567292342c08218404f613628e",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "F方向分段键可辨、OH方向波浪键清楚。"
+    },
+    {
+      "file": "archive/research/community_sources/iupac_bond_not_acceptable_b.gif",
+      "url": "https://iupac.qmul.ac.uk/drawing/GRgif/GR13b.gif",
+      "resolved_url": "https://iupac.qmul.ac.uk/drawing/GRgif/GR13b.gif",
+      "source_key": "iupac_qmul",
+      "context": "GR-1.3 unacceptable bond patterns example b",
+      "mime": "image/gif",
+      "sha256": "a322d0158c05fb4ca09a5e2329eed6e570c9d3717c80cee0c1debf7be4f3f904",
+      "bytes": 1966,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C08",
+      "included_in_handoff_package": false,
+      "render_method": "Pillow GIF→PNG, no resampling, original pixel dimensions",
+      "viewed_file": "archive/research/community_sources/iupac_bond_not_acceptable_b.png",
+      "viewed_file_sha256": "6b8c2b35080ef17d8df96f0c02c6d8cd72cfaaf9558048542f07437624473312",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "分段过密视觉粘合，波形过细；属于规范标注为不接受的样式。"
+    },
+    {
+      "file": "archive/research/community_sources/iupac_bond_not_acceptable_c.gif",
+      "url": "https://iupac.qmul.ac.uk/drawing/GRgif/GR13c.gif",
+      "resolved_url": "https://iupac.qmul.ac.uk/drawing/GRgif/GR13c.gif",
+      "source_key": "iupac_qmul",
+      "context": "GR-1.3 unacceptable bond patterns example c",
+      "mime": "image/gif",
+      "sha256": "e7ebca8fd57537f735d373e78ffb590e1035755da29ea1936403362eeae813b3",
+      "bytes": 1912,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C08",
+      "included_in_handoff_package": false,
+      "render_method": "Pillow GIF→PNG, no resampling, original pixel dimensions",
+      "viewed_file": "archive/research/community_sources/iupac_bond_not_acceptable_c.png",
+      "viewed_file_sha256": "d8cfaa3fbfd107c2335a143e9033a59b7969a7c840c67320aeabd973f491e699",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "分段与波形过疏；属于规范标注为不接受的样式。"
+    },
+    {
+      "file": "archive/research/community_sources/iupac_resize_a.gif",
+      "url": "https://iupac.qmul.ac.uk/drawing/GRgif/GR06a.gif",
+      "resolved_url": "https://iupac.qmul.ac.uk/drawing/GRgif/GR06a.gif",
+      "source_key": "iupac_qmul",
+      "context": "GR-0.6 first size example",
+      "mime": "image/gif",
+      "sha256": "8ad5460265970ee20793a1016adb054277de937d633c670faebc657ab28ad51e",
+      "bytes": 8323,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C08",
+      "included_in_handoff_package": false,
+      "render_method": "Pillow GIF→PNG, no resampling, original pixel dimensions",
+      "viewed_file": "archive/research/community_sources/iupac_resize_a.png",
+      "viewed_file_sha256": "f88b78dd7d3767b86ec534f15a7e7a22b79c0332381d06c8b802eb5985bae4eb",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "长稠合环结构与N标签的第一尺寸示例；未推断刊登物理宽度。"
+    },
+    {
+      "file": "archive/research/community_sources/iupac_resize_b.gif",
+      "url": "https://iupac.qmul.ac.uk/drawing/GRgif/GR06b.gif",
+      "resolved_url": "https://iupac.qmul.ac.uk/drawing/GRgif/GR06b.gif",
+      "source_key": "iupac_qmul",
+      "context": "GR-0.6 second size example",
+      "mime": "image/gif",
+      "sha256": "260d78cbfccdafe82384ead7cba83cd6e714cf8f4174ebfcfce3e9ec847ddfcf",
+      "bytes": 12075,
+      "access_date": "2026-12-08",
+      "status": "downloaded",
+      "actually_viewed": true,
+      "community_id": "C08",
+      "included_in_handoff_package": false,
+      "render_method": "Pillow GIF→PNG, no resampling, original pixel dimensions",
+      "viewed_file": "archive/research/community_sources/iupac_resize_b.png",
+      "viewed_file_sha256": "cac483166e399499c19d54935b53e075b16e3bbfef336a10614887e2f63406c5",
+      "view_method": "tools.view_image; actual image emitted and visually inspected",
+      "observed": "长稠合环结构与N标签的第二尺寸示例；未推断刊登物理宽度。"
+    },
+    {
+      "file": "archive/research/community_sources/sbgn_pd_v2_1_page10_300dpi.png",
+      "pdf_page_1_based": 10,
+      "printed_page": 4,
+      "sha256": "87bda11a9975065c8e4484c2a8bc51d13b7c6c9cebb49c156b1ae2ffc18f538d",
+      "render": "PyMuPDF dpi=300",
+      "actually_viewed": true,
+      "community_id": "C10",
+      "source_key": "sbgn_specs",
+      "url": "https://sbgn.github.io/downloads/specifications/pd_level1_version2_1.pdf",
+      "pdf_sha256": "4bed6a6a5d81d01c8e8a6388b4b987d41672b5ce0f33400998d4ccfb2311e6d3",
+      "included_in_handoff_package": false,
+      "view_method": "tools.view_image; actual 300 dpi full-page image emitted and visually inspected",
+      "figures": [
+        "2.1"
+      ],
+      "observed": "MAPK级联的矩形大分子池、圆形简单化合物、方形过程、P/2P状态与底部克隆标记可分别辨识。"
+    },
+    {
+      "file": "archive/research/community_sources/sbgn_pd_v2_1_page42_300dpi.png",
+      "pdf_page_1_based": 42,
+      "printed_page": 36,
+      "sha256": "2ac1578f2b84a3b4c36f7af2dd257f5f0620dc62b84cde0ad8f09fdd656e4bd9",
+      "render": "PyMuPDF dpi=300",
+      "actually_viewed": true,
+      "community_id": "C10",
+      "source_key": "sbgn_specs",
+      "url": "https://sbgn.github.io/downloads/specifications/pd_level1_version2_1.pdf",
+      "pdf_sha256": "4bed6a6a5d81d01c8e8a6388b4b987d41672b5ce0f33400998d4ccfb2311e6d3",
+      "included_in_handoff_package": false,
+      "view_method": "tools.view_image; actual 300 dpi full-page image emitted and visually inspected",
+      "figures": [
+        "2.45",
+        "2.46"
+      ],
+      "observed": "催化的空心圆端与抑制的垂直横杠端明确不同，端点对象类型由正文指定。"
+    },
+    {
+      "file": "archive/research/community_sources/sbgn_pd_v2_1_page64_300dpi.png",
+      "pdf_page_1_based": 64,
+      "printed_page": 58,
+      "sha256": "74af4dc0bd42a13ba57a61929d4af238e7f03d6cfdedaa8e5ab7c4ed4d5b7ae7",
+      "render": "PyMuPDF dpi=300",
+      "actually_viewed": true,
+      "community_id": "C10",
+      "source_key": "sbgn_specs",
+      "url": "https://sbgn.github.io/downloads/specifications/pd_level1_version2_1.pdf",
+      "pdf_sha256": "4bed6a6a5d81d01c8e8a6388b4b987d41672b5ce0f33400998d4ccfb2311e6d3",
+      "included_in_handoff_package": false,
+      "view_method": "tools.view_image; actual 300 dpi full-page image emitted and visually inspected",
+      "figures": [
+        "4.4",
+        "4.5",
+        "4.6"
+      ],
+      "observed": "图例对比边贴节点边界、边相贴/重叠与节点倾斜；分别给出正确/错误布局，属于SBGN要求。"
+    }
+  ],
+  "excluded_failed_downloads": [
+    {
+      "url": "https://journals.iucr.org/services/help/artwork/guide.html",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden",
+      "actually_read": false,
+      "reason": "Not used as an unread primary source; any replacement is recorded separately."
+    },
+    {
+      "url": "https://publications.iupac.org/pac/pdf/2008/pdf/8002x0277.pdf",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden",
+      "actually_read": false,
+      "reason": "Not used as an unread primary source; any replacement is recorded separately."
+    },
+    {
+      "url": "https://mcmanuslab.ucsf.edu/sites/mcmanuslab.ucsf.edu/files/event/file-attachments/design-tips-scientists-guide.pdf",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden",
+      "actually_read": false,
+      "reason": "Not used as an unread primary source; any replacement is recorded separately."
+    },
+    {
+      "url": "https://quarep-limi.github.io/WG12_checklists_for_image_publishing/image_publishing/2_image_colors.html",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found",
+      "actually_read": false,
+      "reason": "Not used as an unread primary source; any replacement is recorded separately."
+    }
+  ],
+  "scope_notes": [
+    "No third-party source images copied into the user handoff package.",
+    "Official examples are evidence of guidance/tool behavior, not automatic quality certification.",
+    "No complete compliance review of all 88 pages of SBGN claimed.",
+    "No specific unselected Bioicons asset license is inferred from platform code license.",
+    "No optional expansion pending; inaccessible optional PDFs excluded or replaced with official readable equivalent."
+  ]
+}

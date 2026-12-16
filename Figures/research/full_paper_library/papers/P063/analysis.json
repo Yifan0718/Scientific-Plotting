@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A01",
+    "source_url": "https://doi.org/10.1145/3173574.3173612",
+    "pdf_url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/57948259/Bach2018designpatterns.pdf",
+    "version": "Edinburgh repository 的 peer-reviewed author manuscript，含封面，PDF p2 为正文第一页。",
+    "pdf_sha256": "38d6a368ae3a199d9223b9f6e1f5b8da398d935a64c5cf65376d761e830e9df7",
+    "pdf_bytes": 6424245,
+    "pdf_pages": 13
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 9,
+    "unnumbered_figures": 4,
+    "total_items": 13,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P063",
+  "title": "Design Patterns for Data Comics",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "section_coverage": [
+    "Repository cover and version",
+    "Abstract",
+    "Introduction",
+    "Background: genres, data comics, design patterns",
+    "Data comics use cases: Wannacry, O Keefe, USAid",
+    "Pattern design space: panels, content relations, layouts",
+    "Data-comic design patterns",
+    "Workshop: participants, data, procedure, all four evaluation questions and findings",
+    "Discussion: pattern collection, teaching, storytelling, process/tool support, genre boundaries",
+    "Conclusion",
+    "Acknowledgements",
+    "All references; no numbered appendix in this fixed PDF"
+  ],
+  "text_read_method": "Complete text of PDF pages 1-6 and 7-13 displayed in two untruncated tool outputs; figures inspected from complete rendered pages.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P063-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P063-V005"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P063-V006"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P063-V007"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P063-V008"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P063-V008"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P063-V008"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P063-V009"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P063-V009"
+    },
+    {
+      "item_id": "U1",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 9,
+      "description": "7-point data comics usefulness inline distribution",
+      "actual_view_event": "P063-V009"
+    },
+    {
+      "item_id": "U2",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 9,
+      "description": "10-point pattern usability inline distribution",
+      "actual_view_event": "P063-V009"
+    },
+    {
+      "item_id": "U3",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 10,
+      "description": "10-point pattern understandability inline distribution",
+      "actual_view_event": "P063-V010"
+    },
+    {
+      "item_id": "U4",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 10,
+      "description": "10-point story mapping inline distribution",
+      "actual_view_event": "P063-V010"
+    }
+  ],
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P063/pages/F2_300dpi.png",
+      "sha256": "a82ffd0b90ea3390fc0bd2083eed24c418d6d915b98454c7c8a7ba286116d38c",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P063/pages/F6_300dpi.png",
+      "sha256": "62ce98a052360b3f25ded8138f7b71c188fcc09793362e5cd3262425b325aa8c",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    }
+  ],
+  "verification_notes": [
+    "Confirmed Figures 1-9 manually; Figure 7 was missed by caption regex and restored.",
+    "Four inline quantitative rating distributions are included as unnumbered scientific figures.",
+    "No numbered tables or algorithms in the fixed PDF.",
+    "F2 and F6 were also displayed at 300 dpi for fine details.",
+    "The F6 caption mentions pattern-origin stars; the displayed artwork has no matching identifiable origin-star markers; the star within the Legend example has a different data-mark role.",
+    "42 named patterns and occupied design-space cells are distinct quantities.",
+    "Source DOI is authoritative; catalogue false arXiv digit extraction was reported to root for correction."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "1522bcbac530a86a2d83d9fa48da9c2340f2ff553e7b76544f0d8ac59dc8295c",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P063-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "38d6a368ae3a199d9223b9f6e1f5b8da398d935a64c5cf65376d761e830e9df7",
+      "render_dpi": 135,
+      "render_sha256": "d74b878c8a17f4d3f6452b80375d5135521a6bbca034a784fdac6f63672858ab",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P063-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "38d6a368ae3a199d9223b9f6e1f5b8da398d935a64c5cf65376d761e830e9df7",
+      "render_dpi": 135,
+      "render_sha256": "646ceaa2cd3284a461c610c1604d4d7388f39ebda6341a32bf6be51533f46e30",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P063-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "38d6a368ae3a199d9223b9f6e1f5b8da398d935a64c5cf65376d761e830e9df7",
+      "render_dpi": 135,
+      "render_sha256": "4d2a8597500a2071d5c84228f1c19c11507e06ed1fb49fc9c9ee92146fc52075",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P063-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "38d6a368ae3a199d9223b9f6e1f5b8da398d935a64c5cf65376d761e830e9df7",
+      "render_dpi": 135,
+      "render_sha256": "99e4b5ef733e114a66a334706f452868cf0b07998845f8c3ae629e937232f246",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P063-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "38d6a368ae3a199d9223b9f6e1f5b8da398d935a64c5cf65376d761e830e9df7",
+      "render_dpi": 135,
+      "render_sha256": "249a315c4d2e3e1e12dde6da83ef0df2e18aa597b4c0cd00c6367836ee7f178f",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P063-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "38d6a368ae3a199d9223b9f6e1f5b8da398d935a64c5cf65376d761e830e9df7",
+      "render_dpi": 135,
+      "render_sha256": "63625cb920660d06e0564f8a6498d136991fa5849e0cbbc2f45244c227b8f255",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P063-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "38d6a368ae3a199d9223b9f6e1f5b8da398d935a64c5cf65376d761e830e9df7",
+      "render_dpi": 135,
+      "render_sha256": "b1199e6044ac046baa39dcea99c089b97aa7385fc9155f4555ec85e6e9d5d555",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

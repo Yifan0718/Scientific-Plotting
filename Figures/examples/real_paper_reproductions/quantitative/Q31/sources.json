@@ -1,0 +1,47 @@
+{
+  "case_id": "Q31",
+  "paper_title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+  "authors": [
+    "Sergey Ioffe",
+    "Christian Szegedy"
+  ],
+  "year": 2015,
+  "venue": "ICML 2015; PMLR37:448\u2013456",
+  "source_url": "https://proceedings.mlr.press/v37/ioffe15.html",
+  "pdf_url": "https://proceedings.mlr.press/v37/ioffe15.pdf",
+  "pdf_sha256": "f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+  "version": "ICML 2015; PMLR37:448\u2013456; exact fixed bytes identified by SHA256",
+  "original_figure": "Figure 1",
+  "pdf_page_1based": 6,
+  "original_crop_pdf_bp": [
+    53,
+    64,
+    293,
+    133
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "Batch normalization: accuracy and activation distributions",
+  "chart_type": "complete three-panel training curve and activation-percentile trajectories",
+  "original_full_figure_included": true,
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "All recovered scientific values and original graphical elements"
+    },
+    {
+      "path": "extraction.json",
+      "role": "Exact source vector commands, axis calibration and printed text evidence"
+    }
+  ],
+  "attribution": "Reconstruction of complete Figure 1 in Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift. Scientific data and comparison belong to the original study; plotting source and TeX layout are newly authored.",
+  "full_read_library_record": "P133; see full paper and all figure/table analysis",
+  "method_context": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "V30",
+  "title": "3D-grounded matching under viewpoint changes",
+  "style": "image_correspondence_asymmetric_pairs",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V30",
+  "source": {
+    "title": "Grounding Image Matching in 3D with MASt3R",
+    "authors": [
+      "Vincent Leroy",
+      "Yohann Cabon",
+      "Jerome Revaud"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint arXiv:2406.09756v1",
+    "url": "https://arxiv.org/pdf/2406.09756v1",
+    "figure": "4",
+    "page_1based": 9,
+    "pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+    "figure_bbox_pdf_pt": [
+      58.4,
+      70.8,
+      537,
+      329
+    ],
+    "examined_version": "2406.09756v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "Can 3D-grounded local descriptors match wide-baseline and locally ambiguous image regions?",
+    "method_mechanism": "MASt3R augments DUSt3R with a dense local-feature head trained with a matching loss. A coarse-to-fine strategy and fast reciprocal-nearest-neighbour search retrieve pixel correspondences.",
+    "source_result_interpretation": "The first two top pairs show strong viewpoint changes; the third is explicitly a failure. The two larger lower pairs expose local matching details that are difficult for local-keypoint methods. Only the subset of correspondences plotted by the authors is visible.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels.",
+    "source_annotation_handling": "Correspondence lines, point identities and linked close-ups are scientific outputs rendered from the original PDF graphics, not regenerated matches. Independent TeX identifies each pair and the known failure."
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Vincent Leroy; Yohann Cabon; Jerome Revaud. Grounding Image Matching in 3D with MASt3R. 2406.09756v1. Figure 4.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2406.09756v1"
+  },
+  "size_mm": [
+    180,
+    104
+  ],
+  "assets": [
+    {
+      "id": "match_pair_0",
+      "file": "match_pair_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          58.41,
+          70.87,
+          214.05,
+          173.54
+        ],
+        "scale": 4
+      },
+      "meaning": "Wide-baseline playground matches",
+      "size_hint": [
+        623,
+        411
+      ],
+      "pixel_dimensions": [
+        624,
+        412
+      ],
+      "pixel_sha256": "f1219334981deaa25088ddd3c00ab97795a00acbf12674c51d9e631d35406e9c",
+      "png_sha256": "044cf61f59d76d43e95331d333e2108139aab9dd6a45c16c091ab290930e11a6"
+    },
+    {
+      "id": "match_pair_1",
+      "file": "match_pair_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          219.82,
+          70.87,
+          375.46,
+          173.54
+        ],
+        "scale": 4
+      },
+      "meaning": "Wide-baseline sculpture matches",
+      "size_hint": [
+        623,
+        411
+      ],
+      "pixel_dimensions": [
+        623,
+        412
+      ],
+      "pixel_sha256": "b434a5a9a7f135a1a2f99268ef1cb25d729639d8f04664fa4fc3df35c241c8b1",
+      "png_sha256": "8dd06b6844f8a2b4ef0fc9e4a6ba59c42149f51b441289551c7bb6eff86f2a05"
+    },
+    {
+      "id": "match_pair_2",
+      "file": "match_pair_2.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          381.24,
+          70.87,
+          536.88,
+          173.54
+        ],
+        "scale": 4
+      },
+      "meaning": "Published failure case",
+      "size_hint": [
+        623,
+        411
+      ],
+      "pixel_dimensions": [
+        624,
+        412
+      ],
+      "pixel_sha256": "a4367ebb289969f376d777a66d3d5f6d402ce4e0268ca5b7a99135ae7278eefe",
+      "png_sha256": "82fc42a774b98ac00bf43843248ad5986637446fefa12db518664e437fd5bcff"
+    },
+    {
+      "id": "close_match_0",
+      "file": "close_match_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          59.28,
+          174.53,
+          293.29,
+          328.92
+        ],
+        "scale": 4
+      },
+      "meaning": "Inscription matches on a boulder and original linked close-ups",
+      "size_hint": [
+        936,
+        618
+      ],
+      "pixel_dimensions": [
+        937,
+        618
+      ],
+      "pixel_sha256": "19fe19cc5375bec2866d37749c8ebf6a08730dcee2368741f8f7e9f99f616a1b",
+      "png_sha256": "8f88cf4cc21bd69a5c21541e7c9e51ade5ddb4291107196c461b7f6184938b46"
+    },
+    {
+      "id": "close_match_1",
+      "file": "close_match_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          301.98,
+          174.53,
+          536.0,
+          328.92
+        ],
+        "scale": 4
+      },
+      "meaning": "Shrine matches and original linked close-ups",
+      "size_hint": [
+        936,
+        618
+      ],
+      "pixel_dimensions": [
+        937,
+        618
+      ],
+      "pixel_sha256": "26190c53ab439088152e1992d6c8ab6c8586474bf3508014c63eda45ad4a3d0a",
+      "png_sha256": "d26c9ea0d066af862b0ef961fe1e9a19ff23bb6b5036c1ecb7f6bc6f1798b58b"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "match_pair_0",
+      "x": 1,
+      "y": 6,
+      "w": 58,
+      "h": 38.26
+    },
+    {
+      "type": "text",
+      "x": 30,
+      "y": 1,
+      "s": "Viewpoint change",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "match_pair_1",
+      "x": 61,
+      "y": 6,
+      "w": 58,
+      "h": 38.26
+    },
+    {
+      "type": "text",
+      "x": 90,
+      "y": 1,
+      "s": "Viewpoint change",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "match_pair_2",
+      "x": 121,
+      "y": 6,
+      "w": 58,
+      "h": 38.26
+    },
+    {
+      "type": "text",
+      "x": 150,
+      "y": 1,
+      "s": "Failure case",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "close_match_0",
+      "x": 1,
+      "y": 45.5,
+      "w": 88,
+      "h": 58.06
+    },
+    {
+      "type": "image",
+      "asset": "close_match_1",
+      "x": 91,
+      "y": 45.5,
+      "w": 88,
+      "h": 58.06
+    }
+  ],
+  "reconstruction_notes": [
+    "Keep the original three small upper pairs and two large lower pairs.",
+    "Preserve correspondence lines and original close-up relationships inside each scientific output pair.",
+    "Add an explicit short failure label to the third pair and TeX group labels in narrow bands."
+  ]
+}

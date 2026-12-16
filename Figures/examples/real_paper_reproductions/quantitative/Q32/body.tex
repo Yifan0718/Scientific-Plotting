@@ -1,0 +1,7 @@
+Adam tracks exponential moving averages of gradients and their elementwise squares. With $m_0=v_0=0$, the corrected moments are $\widehat m_t=m_t/(1-\beta_1^t)$ and $\widehat v_t=v_t/(1-\beta_2^t)$, giving
+\[
+\theta_t=\theta_{t-1}-\alpha\frac{\widehat m_t}{\sqrt{\widehat v_t}+\epsilon}.
+\]
+The CIFAR-10 experiment uses three convolution-and-pooling stages followed by a 1,000-unit ReLU layer, whitened inputs and mini-batches of 128. Dropout is applied to the input and fully connected layers in the indicated runs. Adam and AdaGrad initially reduce cost rapidly, but Adam and Nesterov SGD eventually converge considerably faster than AdaGrad in this CNN experiment. Adam improves marginally over momentum SGD while adapting the learning-rate scale across layers automatically, instead of requiring the manual choices used for SGD.
+
+\textbf{Source.} Kingma and Ba, \emph{Adam: A Method for Stochastic Optimization}, ICLR 2015, fixed arXiv v9, Figure 3. \href{https://arxiv.org/abs/1412.6980v9}{Primary paper}.

@@ -1,0 +1,16 @@
+{
+  "asset_url": "https://lmb.informatik.uni-freiburg.de/people/ronneber/u-net/u-net-teaser.mp4",
+  "duration_seconds": 303.92941,
+  "asset_bytes": 70837988,
+  "asset_sha256": "4191028c8203f0c9d7cd44091cc2d003682c48cb9a7f7073e8e213d3e55b3376",
+  "inspection": "Actually displayed complete 3x7 contact sheet with 20 decoded samples at 15-second cadence and one blank tile. Audio and all intervening frames not reviewed.",
+  "contact_sha256": "2def5a47d5b8b999a330e69743b7170a5ab73923d88b5e926bb2e36d578a6e57",
+  "observations": [
+    "Author presentation distinguishes valid 3x3 convolution, pooling, up-convolution and copy/crop.",
+    "Input and manual labels receive the same elastic deformation.",
+    "Per-pixel loss weight is not prediction error.",
+    "EM and two light-microscopy result segments are present.",
+    "PhC-U373 92% vs 83%; DIC-HeLa 77.6% vs 46.0% are rounded presentation figures; paper Table2 stays authoritative for exact values."
+  ],
+  "adds_paper_or_reproduction_count": 0
+}

@@ -1,0 +1,303 @@
+{
+  "source_pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+  "source_page_1based": 7,
+  "generated_utc": "2026-12-08T18:29:00.885390+00:00",
+  "assets": [
+    {
+      "asset_id": "tower_0",
+      "file": "assets/tower_0.png",
+      "meaning": "Eiffel Tower, 16 strokes",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          8,
+          8,
+          354,
+          355
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 136,
+        "source_bbox_pdf_pt": [
+          108.0,
+          219.77099609375,
+          504.0137023925781,
+          292.9200134277344
+        ],
+        "native_dimensions": [
+          2198,
+          406
+        ],
+        "soft_mask_xref": 143,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          8,
+          8,
+          354,
+          355
+        ]
+      },
+      "decoded_source_pixel_sha256": "0734a601ec1ee1b886462113559b5859f33e72b0658d3b3614142067cd2395c7",
+      "asset_pixel_sha256": "4f5e51d168be7fe6aead9a187bc4851b45a1734ad39636f07d2abf7ff4b1bd94",
+      "asset_file_sha256": "ad1477f8cc4802173cc6584d62ad0892c1642b99b37ba73c633319b86214c481",
+      "dimensions": [
+        346,
+        347
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "tower_1",
+      "file": "assets/tower_1.png",
+      "meaning": "Eiffel Tower, 32 strokes",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          374,
+          8,
+          721,
+          355
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 136,
+        "source_bbox_pdf_pt": [
+          108.0,
+          219.77099609375,
+          504.0137023925781,
+          292.9200134277344
+        ],
+        "native_dimensions": [
+          2198,
+          406
+        ],
+        "soft_mask_xref": 143,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          374,
+          8,
+          721,
+          355
+        ]
+      },
+      "decoded_source_pixel_sha256": "0734a601ec1ee1b886462113559b5859f33e72b0658d3b3614142067cd2395c7",
+      "asset_pixel_sha256": "c10f9337d81aa69e8101887a8e466150a75b1c4fe113f0e4920c379c476950ab",
+      "asset_file_sha256": "945d6fb46ea6f1a1c3d4e046ea6865a34f5faffb40de9c0091328dd2e7027a31",
+      "dimensions": [
+        347,
+        347
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "tower_2",
+      "file": "assets/tower_2.png",
+      "meaning": "Eiffel Tower, 64 strokes",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          740,
+          8,
+          1087,
+          355
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 136,
+        "source_bbox_pdf_pt": [
+          108.0,
+          219.77099609375,
+          504.0137023925781,
+          292.9200134277344
+        ],
+        "native_dimensions": [
+          2198,
+          406
+        ],
+        "soft_mask_xref": 143,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          740,
+          8,
+          1087,
+          355
+        ]
+      },
+      "decoded_source_pixel_sha256": "0734a601ec1ee1b886462113559b5859f33e72b0658d3b3614142067cd2395c7",
+      "asset_pixel_sha256": "c990656c5e093da8e6e8f3c3781ca79673507f570f94a9a8b6979499d0369922",
+      "asset_file_sha256": "ca379c17feaf9637f2d699dc2cd38bd134abd0a31f96fabe315b110d335752b0",
+      "dimensions": [
+        347,
+        347
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "tower_3",
+      "file": "assets/tower_3.png",
+      "meaning": "Eiffel Tower, 128 strokes",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          1106,
+          8,
+          1454,
+          355
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 136,
+        "source_bbox_pdf_pt": [
+          108.0,
+          219.77099609375,
+          504.0137023925781,
+          292.9200134277344
+        ],
+        "native_dimensions": [
+          2198,
+          406
+        ],
+        "soft_mask_xref": 143,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1106,
+          8,
+          1454,
+          355
+        ]
+      },
+      "decoded_source_pixel_sha256": "0734a601ec1ee1b886462113559b5859f33e72b0658d3b3614142067cd2395c7",
+      "asset_pixel_sha256": "dc103517c3145b8b419276dccb4236729b33d4520786b8b28633d92bf82168ac",
+      "asset_file_sha256": "4b885c53b419a2c0687847d337f3c4ce24ce4c9e755ad23059ff384bb9550c15",
+      "dimensions": [
+        348,
+        347
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "tower_4",
+      "file": "assets/tower_4.png",
+      "meaning": "Eiffel Tower, 256 strokes",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          1470,
+          8,
+          1822,
+          361
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 136,
+        "source_bbox_pdf_pt": [
+          108.0,
+          219.77099609375,
+          504.0137023925781,
+          292.9200134277344
+        ],
+        "native_dimensions": [
+          2198,
+          406
+        ],
+        "soft_mask_xref": 143,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1470,
+          8,
+          1822,
+          361
+        ],
+        "complete_panel_boundary_note": "Includes original bottom frame and scientific pixels through source row 360; previous crop ended at row 354."
+      },
+      "decoded_source_pixel_sha256": "0734a601ec1ee1b886462113559b5859f33e72b0658d3b3614142067cd2395c7",
+      "asset_pixel_sha256": "c7d757ead680cecec68febd9f6b0303c8e93e35d30e18e9309e239ea8c542301",
+      "asset_file_sha256": "8a7df504c291caf4417dce6eeb6c3735bfea40e50000e700092753f8ba857ef1",
+      "dimensions": [
+        352,
+        353
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "tower_5",
+      "file": "assets/tower_5.png",
+      "meaning": "Eiffel Tower, 512 strokes",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          1840,
+          8,
+          2187,
+          355
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 136,
+        "source_bbox_pdf_pt": [
+          108.0,
+          219.77099609375,
+          504.0137023925781,
+          292.9200134277344
+        ],
+        "native_dimensions": [
+          2198,
+          406
+        ],
+        "soft_mask_xref": 143,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1840,
+          8,
+          2187,
+          355
+        ]
+      },
+      "decoded_source_pixel_sha256": "0734a601ec1ee1b886462113559b5859f33e72b0658d3b3614142067cd2395c7",
+      "asset_pixel_sha256": "77382e9925ec7a7dd9b1a8fd588061f015938f94509c7d47580ba25ac9a67338",
+      "asset_file_sha256": "2684eb5826832e2f3df96def840aed14da4052edef8b1915dcc02e52cad6b173",
+      "dimensions": [
+        347,
+        347
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "16f6e464e8c4ecd69973a31308772329e2c5962939eaf0b9c831d429097bd97b",
+    "bbox_pdf_pt": [
+      108.0,
+      219.0,
+      504.0,
+      293.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  }
+}

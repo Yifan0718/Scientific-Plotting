@@ -1,0 +1,162 @@
+{
+  "case_id": "Q40",
+  "dataset": "ImageNet validation",
+  "evaluation": "single-crop",
+  "panels": [
+    {
+      "x_axis": "Parameters (millions)",
+      "xlim": [
+        0,
+        80
+      ],
+      "ylim": [
+        21.5,
+        27.5
+      ],
+      "series": [
+        {
+          "family": "ResNet",
+          "points": [
+            {
+              "model": "ResNet-34",
+              "x": 21.79458315926812,
+              "top1_error_percent": 26.731481713711275
+            },
+            {
+              "model": "ResNet-50",
+              "x": 25.563446511733193,
+              "top1_error_percent": 24.010324145845633
+            },
+            {
+              "model": "ResNet-101",
+              "x": 44.58649308849647,
+              "top1_error_percent": 22.44183622768231
+            },
+            {
+              "model": "ResNet-152",
+              "x": 60.259461773222014,
+              "top1_error_percent": 22.16010001145583
+            }
+          ],
+          "source_path": 57
+        },
+        {
+          "family": "DenseNet-BC",
+          "points": [
+            {
+              "model": "DenseNet-121",
+              "x": 7.976062346556802,
+              "top1_error_percent": 25.034923005278493
+            },
+            {
+              "model": "DenseNet-169",
+              "x": 14.137476874193556,
+              "top1_error_percent": 23.63589329399938
+            },
+            {
+              "model": "DenseNet-201",
+              "x": 20.000164633104838,
+              "top1_error_percent": 22.542323541194566
+            },
+            {
+              "model": "DenseNet-161 (k=48)",
+              "x": 28.67416844847704,
+              "top1_error_percent": 22.203415261745448
+            }
+          ],
+          "source_path": 62
+        }
+      ],
+      "source_axis_frame_bp": [
+        268.2980041503906,
+        66.041015625,
+        386.9330139160156,
+        156.08197021484375
+      ]
+    },
+    {
+      "x_axis": "FLOPs (billions)",
+      "xlim": [
+        5,
+        25
+      ],
+      "ylim": [
+        21.5,
+        27.5
+      ],
+      "series": [
+        {
+          "family": "ResNet",
+          "points": [
+            {
+              "model": "ResNet-34",
+              "x": 7.333031763136118,
+              "top1_error_percent": 26.731481713711275
+            },
+            {
+              "model": "ResNet-50",
+              "x": 8.205294190430648,
+              "top1_error_percent": 24.010324145845633
+            },
+            {
+              "model": "ResNet-101",
+              "x": 15.647952336645975,
+              "top1_error_percent": 22.44183622768231
+            },
+            {
+              "model": "ResNet-152",
+              "x": 23.095667807351436,
+              "top1_error_percent": 22.16010001145583
+            }
+          ],
+          "source_path": 123
+        },
+        {
+          "family": "DenseNet-BC",
+          "points": [
+            {
+              "model": "DenseNet-121",
+              "x": 5.687821854587258,
+              "top1_error_percent": 25.034923005278493
+            },
+            {
+              "model": "DenseNet-169",
+              "x": 6.7448489760975825,
+              "top1_error_percent": 23.63589329399938
+            },
+            {
+              "model": "DenseNet-201",
+              "x": 8.61410916360959,
+              "top1_error_percent": 22.542323541194566
+            },
+            {
+              "model": "DenseNet-161 (k=48)",
+              "x": 15.498419135928073,
+              "top1_error_percent": 22.203415261745448
+            }
+          ],
+          "source_path": 128
+        }
+      ],
+      "source_axis_frame_bp": [
+        420.4950256347656,
+        66.041015625,
+        539.1300048828125,
+        156.08197021484375
+      ]
+    }
+  ],
+  "matched_comparison": {
+    "reference": "ResNet-101",
+    "highlighted": "DenseNet-201",
+    "parameter_reduction_fraction": 0.5514299679634374,
+    "error_difference_percentage_points": 0.10048731351225726
+  },
+  "source_table3_top1_errors": [
+    25.02,
+    23.8,
+    22.58,
+    22.33
+  ],
+  "source_discrepancy": "The complete Figure 3 vector positions differ from Table 3 for DenseNet-169 and DenseNet-161. Plot coordinates remain pinned to Figure 3; Table 3 values are not substituted. No claim of identical experimental checkpoints is made."
+}

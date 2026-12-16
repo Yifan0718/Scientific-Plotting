@@ -1,0 +1,401 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V32",
+    "source_url": "https://arxiv.org/abs/2401.10891v1",
+    "pdf_url": "https://arxiv.org/pdf/2401.10891v1",
+    "version": "2401.10891v1",
+    "pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+    "pdf_bytes": 9886227,
+    "pdf_pages": 18
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 10,
+    "numbered_tables": 13,
+    "total_items": 23,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P148",
+  "title": "Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3.1 Labeled images and affine-invariant loss",
+    "3.2 Unlabeled data, clean teacher and CutMix student",
+    "3.3 Semantic-assisted perception and frozen DINOv2",
+    "4.1 Implementation",
+    "4.2 Zero-shot relative depth",
+    "4.3 In-domain and zero-shot metric depth",
+    "4.4 Semantic segmentation fine-tuning",
+    "4.5 Ablations",
+    "4.6 Qualitative results and ControlNet",
+    "5 Conclusion",
+    "Supplement 6 More implementation details",
+    "Supplement 7 Ablations on tolerance and loss location",
+    "Supplement 8 Limitations and future works",
+    "Supplement 9 All six qualitative galleries",
+    "References 1–89"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "F1逐项科学与视觉分析",
+      "actual_view_event": "P148-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "F2逐项科学与视觉分析",
+      "actual_view_event": "P148-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "F3逐项科学与视觉分析",
+      "actual_view_event": "P148-V008"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "F4逐项科学与视觉分析",
+      "actual_view_event": "P148-V008"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "F5逐项科学与视觉分析",
+      "actual_view_event": "P148-V010"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "F6逐项科学与视觉分析",
+      "actual_view_event": "P148-V011"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "F7逐项科学与视觉分析",
+      "actual_view_event": "P148-V012"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "F8逐项科学与视觉分析",
+      "actual_view_event": "P148-V013"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "F9逐项科学与视觉分析",
+      "actual_view_event": "P148-V014"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "F10逐项科学与视觉分析",
+      "actual_view_event": "P148-V015"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "analysis_heading": "T1逐项科学与视觉分析",
+      "actual_view_event": "P148-V003"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "T2逐项科学与视觉分析",
+      "actual_view_event": "P148-V005"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "T3逐项科学与视觉分析",
+      "actual_view_event": "P148-V006"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "T4逐项科学与视觉分析",
+      "actual_view_event": "P148-V006"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T5逐项科学与视觉分析",
+      "actual_view_event": "P148-V007"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T6逐项科学与视觉分析",
+      "actual_view_event": "P148-V007"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T7逐项科学与视觉分析",
+      "actual_view_event": "P148-V007"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T8逐项科学与视觉分析",
+      "actual_view_event": "P148-V007"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T9逐项科学与视觉分析",
+      "actual_view_event": "P148-V008"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T10逐项科学与视觉分析",
+      "actual_view_event": "P148-V008"
+    },
+    {
+      "item_id": "T11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T11逐项科学与视觉分析",
+      "actual_view_event": "P148-V008"
+    },
+    {
+      "item_id": "T12",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "T12逐项科学与视觉分析",
+      "actual_view_event": "P148-V009"
+    },
+    {
+      "item_id": "T13",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "T13逐项科学与视觉分析",
+      "actual_view_event": "P148-V009"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Lihe Yang",
+      "Bingyi Kang",
+      "Zilong Huang",
+      "Xiaogang Xu",
+      "Jiashi Feng",
+      "Hengshuang Zhao"
+    ],
+    "venue": "CVPR 2024",
+    "year": 2024,
+    "arxiv_version": "2401.10891v1"
+  },
+  "bibliographic_crosscheck": {
+    "project": "https://depth-anything.github.io/",
+    "official_code": "https://github.com/LiheYoung/Depth-Anything",
+    "tool_references": [
+      "turn209234753view0",
+      "turn209234753view1"
+    ]
+  },
+  "reading_completed_utc": "2026-12-08T20:21:33.685283+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "9dc8bd2768b80bd522582a6fda29f31806ef074e9681a8cade2267f43d5f4ee9",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P148-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "02fb6f5161bae3e18970f61aa4cfb1f207db73e0b8f47df85ab0b02a2ec314c6",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "0be7ad4195c93ccb7f94022cb180231ee1377395f3098c75c18882a3cd536ec3",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "147dd1208a4c04c4aac2058535a3424d716d32f2973692c42772ecb43ca09653",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "fb8e7b479ef3e93d7d1dbc315d92e226681db13de9a12c6b40a108ab7d2d0398",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "415f29a3c0f5cc7f195bc88bd92d265d4137570ee5ba1de81773dd0902a663d4",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "712aead77952da639464d9e1c6955a1fe2e24df4faf5dc539006719449010e13",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "0174d250cf5353f513de2ed4b05a9f337d64672a645a974bbb2df38c6d6fefb8",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "75b09b72f7db71d939f92c8f8a4147bae36bd9e4cef50403ed9ad032a39604c4",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "2af015ad590094dffcbe73bd4fcf32f16520e66173709813f06176253d33771d",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "7e3f86056881435b8885c6419e6e9c4fbd5eff8006c0c1c7d09c29e37799bf83",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "bb64409fb967fca5167fdd83f26fe356cdace42b63407d8f9936332a8fbc3f47",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "adea15fb76a8b619341d56e57f4284bf1d25cfb04a1aaaebe0f0696ab9a5ded1",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "e0c3be2da0f1339e3708ee51272199c86cde4d7a2a3dafd325b9ffeb824fabba",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P148-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+      "render_dpi": 135,
+      "render_sha256": "dc0df9253d1acbffe2a01a148dca80de76e5cc99c6050d8f93ac88645d2d2c90",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

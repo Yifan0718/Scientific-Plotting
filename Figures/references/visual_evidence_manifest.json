@@ -1,0 +1,103 @@
+{
+  "note": "Fingerprints identify material inspected in this task; third-party PDFs/page images are not bundled. Official URLs and PDF pages are in paper_figures.md.",
+  "items": [
+    {
+      "name": "AlphaFold_2021_fig1_page.png",
+      "bytes": 433969,
+      "sha256": "130fedd801be5a447744ca3ee7acaa87876ae84c4cd63f15f8e7841d7e40b24f",
+      "kind": "PDF page render, visually inspected",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "CLIP_2021_fig1_page.png",
+      "bytes": 293771,
+      "sha256": "57e1241003f8bd31c1e604f1694802c0f7472ae245b9ff6945d349b81d47bbd4",
+      "kind": "PDF page render, visually inspected",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "GraphCast_2023_fig1_page.png",
+      "bytes": 550702,
+      "sha256": "5ff9676b8ee375d99a070412059c8f74c3917f548b185a4557c5ce298c38454f",
+      "kind": "PDF page render, visually inspected",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "NeRF_2020_fig1_page.png",
+      "bytes": 188686,
+      "sha256": "3957068ac24dcbfbe4c934c97e02be3e4761602be31a5a211a4a3f05c3fdb847",
+      "kind": "PDF page render, visually inspected",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "RAG_2020_fig1_page.png",
+      "bytes": 298596,
+      "sha256": "21316494d33726bdfb5e0a0c51a38d382cc010441a2230436544056434fd4c65",
+      "kind": "PDF page render, visually inspected",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "ReAct_2023_fig1_page.png",
+      "bytes": 278068,
+      "sha256": "d60c10686e7d804ddeae3a992d7c8ffa324b0a3b789164fce5ca64a985a01d7c",
+      "kind": "PDF page render, visually inspected",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "SAM_2023_fig1_page.png",
+      "bytes": 318924,
+      "sha256": "5457b9480de0ae01797f0bde666635adf857324fea5fcccd57afe3d04efb69ed",
+      "kind": "PDF page render, visually inspected",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "Transformer_2017_fig1_page.png",
+      "bytes": 155747,
+      "sha256": "afb8e242fd55fe10242106c19df891abf0c053bcd5fa6e330b94ad0e6728a55c",
+      "kind": "PDF page render, visually inspected",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "latentevolve.pdf",
+      "bytes": 5889721,
+      "sha256": "588e64f10ec1d6f7ce721e38c0ec64a1d3667dc1ef1b8068cb23a277de7afb2a",
+      "kind": "Primary PDF or actual inspected page render",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "latentevolve_page2.png",
+      "bytes": 340143,
+      "sha256": "f5c4473bacedab23703b43564bdeb47d4c9c7d29fda5fd79e1cd4dcd765601ca",
+      "kind": "Primary PDF or actual inspected page render",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "diffusion_policy.pdf",
+      "bytes": 5663630,
+      "sha256": "b728f18bb3e2d88f88ca04ba6c0487faa4d69c05c69a359a690520cf3ad6d26a",
+      "kind": "Primary PDF or actual inspected page render",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "diffusion_policy_page1.png",
+      "bytes": 398270,
+      "sha256": "998df112ad639b521a3bf1d04d7af0963a434c1be4f5f21f847216e5d672f6c2",
+      "kind": "Primary PDF or actual inspected page render",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "memoryvla.pdf",
+      "bytes": 12302530,
+      "sha256": "1c88607622513c100573579b0cb2443d61a66165e0db6fe775f0a8de544504df",
+      "kind": "Primary PDF or actual inspected page render",
+      "distributed_in_bundle": false
+    },
+    {
+      "name": "memoryvla_page2.png",
+      "bytes": 426577,
+      "sha256": "ffdc1718ddb9c7ed5aedf7c6968264859a12b02754178ee0983e6fdae72c2232",
+      "kind": "Primary PDF or actual inspected page render",
+      "distributed_in_bundle": false
+    }
+  ]
+}

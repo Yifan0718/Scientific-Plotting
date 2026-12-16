@@ -1,0 +1,197 @@
+{
+  "paper": {
+    "key": "real_v36",
+    "title": "Dynamic 3D Gaussians: Tracking by Persistent Dynamic View Synthesis",
+    "authors": [
+      "Jonathon Luiten",
+      "Georgios Kopanas",
+      "Bastian Leibe",
+      "Deva Ramanan"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint arXiv:2308.09713v1",
+    "url": "https://arxiv.org/pdf/2308.09713v1"
+  },
+  "examined_version": "2308.09713v1; fixed PDF bytes, SHA-256 pinned",
+  "figure_number": "3",
+  "pdf_page_1based": 4,
+  "source_pdf_url": "https://arxiv.org/pdf/2308.09713v1",
+  "source_pdf_sha256": "54eb0093cf68b92812d038a17c57e38b002a23f680d43aa15419c2520c251571",
+  "original_figure_bbox_pdf_pt": [
+    308.86,
+    72,
+    545.11,
+    209.63
+  ],
+  "original_figure_complete": true,
+  "style": "dynamic_3d_orientation_triptych",
+  "license": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Jonathon Luiten; Georgios Kopanas; Bastian Leibe; Deva Ramanan. Dynamic 3D Gaussians: Tracking by Persistent Dynamic View Synthesis. 2308.09713v1. Figure 3.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2308.09713v1"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "orientation_0",
+      "file": "assets/orientation_0.png",
+      "meaning": "First-frame left-facing vectors",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          0,
+          0,
+          313,
+          547
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 176,
+        "source_bbox_pdf_pt": [
+          308.86199951171875,
+          71.99824523925781,
+          545.1050415039062,
+          209.61798095703125
+        ],
+        "native_dimensions": [
+          939,
+          547
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          0,
+          0,
+          313,
+          547
+        ]
+      },
+      "decoded_source_pixel_sha256": "fa27035b954611ab485415fc9af89f66dc48b53fab2bfbdaaaa9db7989765727",
+      "asset_pixel_sha256": "9cf5bd5af8023c60d2b001d5b610b40ac7cfdf370aa99e96e88fa6c564730b64",
+      "asset_file_sha256": "01da21643e38a088558cb083160806ff6621e0790ed1a73278a59a997ba097d2",
+      "dimensions": [
+        313,
+        547
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "orientation_1",
+      "file": "assets/orientation_1.png",
+      "meaning": "Later orientation state 1",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          313,
+          0,
+          626,
+          547
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 176,
+        "source_bbox_pdf_pt": [
+          308.86199951171875,
+          71.99824523925781,
+          545.1050415039062,
+          209.61798095703125
+        ],
+        "native_dimensions": [
+          939,
+          547
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          313,
+          0,
+          626,
+          547
+        ]
+      },
+      "decoded_source_pixel_sha256": "fa27035b954611ab485415fc9af89f66dc48b53fab2bfbdaaaa9db7989765727",
+      "asset_pixel_sha256": "998a8af0f4e8392f0b3dd05e5fabf1395abd80f917e181898254c8ee0714d67f",
+      "asset_file_sha256": "4c154d7f4d2fbe487471e828dbd5ff374c41ac0d1d4ba28403aff5739114b893",
+      "dimensions": [
+        313,
+        547
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "orientation_2",
+      "file": "assets/orientation_2.png",
+      "meaning": "Later orientation state 2",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          626,
+          0,
+          939,
+          547
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 176,
+        "source_bbox_pdf_pt": [
+          308.86199951171875,
+          71.99824523925781,
+          545.1050415039062,
+          209.61798095703125
+        ],
+        "native_dimensions": [
+          939,
+          547
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          626,
+          0,
+          939,
+          547
+        ]
+      },
+      "decoded_source_pixel_sha256": "fa27035b954611ab485415fc9af89f66dc48b53fab2bfbdaaaa9db7989765727",
+      "asset_pixel_sha256": "c4e43733a89ca74cedf2921f8524f38870105ec52b5f0e3ef834f84318c5a77d",
+      "asset_file_sha256": "900dfb9f2faccb180966c4373479014e22a516b436b68898e15540219e772809",
+      "dimensions": [
+        313,
+        547
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "6c29fc08ce139379bed67751b6789de450b1f9a746cd1c74d6fcb8020ab9b602",
+    "bbox_pdf_pt": [
+      308.86,
+      72,
+      545.11,
+      209.63
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "usage": "Comparison only; never used as a reconstructed figure panel"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "native_author_prompt_text_assets": [],
+  "reconstruction_notes": [
+    "Preserve the tall three-frame aspect ratio and near-contiguous layout.",
+    "Split the single published scientific triptych into exact frame crops.",
+    "Add only three short temporal labels; retain the real orientation vectors and image content."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "case_id": "M12",
+  "slug": "ldm",
+  "version": "2112.10752v2",
+  "paper_title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+  "source_url": "https://arxiv.org/abs/2112.10752v2",
+  "pdf_url": "https://arxiv.org/pdf/2112.10752v2",
+  "original_figure": 3,
+  "pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+  "bytes": 40842586,
+  "pages": 45,
+  "acquired_utc": "2026-12-08T17:04:17.898237+00:00",
+  "authors": "Rombach et al.",
+  "year": 2022,
+  "pdf_page_1based": 4,
+  "original_crop_pdf_bp": [
+    308,
+    71,
+    546,
+    193
+  ],
+  "source_kind": "original_figure",
+  "style": "standard",
+  "original_reference_sha256": "bd10df5a939a8ad7e75e79369aab851e0677cce7139f1278509c1c48670e29ee",
+  "attribution": "Reconstruction study of Rombach et al. (2022), Figure 3; source figure excerpt retained for comparison.",
+  "source_assets": []
+}

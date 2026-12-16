@@ -1,0 +1,262 @@
+{
+  "source": {
+    "source_id": "P021-supplement",
+    "source_url": "https://proceedings.mlr.press/v139/jia21b/jia21b-supp.pdf",
+    "pdf_sha256": "a956778dc04875f9b3ea1626c529c58be450c547a18efbf595bd968cb2d41450",
+    "pdf_pages": 2,
+    "path_base": "recovered_project_root",
+    "text_read_pages_1based": [
+      1,
+      2
+    ],
+    "reviewer": "reader-faa3a1"
+  },
+  "visual_events": [
+    {
+      "event_id": "P021-SV001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "a956778dc04875f9b3ea1626c529c58be450c547a18efbf595bd968cb2d41450",
+      "render_dpi": 135,
+      "render_sha256": "aa829183497872cf9b8e0e55d528a57d6565d48be43dc986da23762ec13ed2d2",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole supplementary page, single table fully assessed",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "fonts": {
+    "1": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 10.062,
+        "spans": 39
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 32
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.862,
+        "spans": 21
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 6.974,
+        "spans": 11
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 9.963,
+        "spans": 10
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 8.966,
+        "spans": 10
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 8
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 10.062,
+        "spans": 5
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 9.963,
+        "spans": 5
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.987,
+        "spans": 5
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 11.955,
+        "spans": 4
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 14.346,
+        "spans": 3
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.948,
+        "spans": 3
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.953,
+        "spans": 3
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.978,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.958,
+        "spans": 2
+      },
+      {
+        "font": "CMEX10",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "CMR7",
+        "size_bp": 6.974,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 10.047,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 9.953,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.928,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.997,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.913,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 5.978,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.984,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.056,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.989,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu-Slant",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "CMMI9",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 9.928,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 10.032,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.893,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 10.037,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.923,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 10.047,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.933,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 9.868,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.868,
+        "spans": 1
+      }
+    ],
+    "2": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 10.062,
+        "spans": 3
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 9.997,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 9.963,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 10.062,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 9.868,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.868,
+        "spans": 1
+      }
+    ]
+  }
+}

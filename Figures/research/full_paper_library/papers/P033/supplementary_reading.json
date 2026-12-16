@@ -1,0 +1,222 @@
+{
+  "status": "SEPARATELY_FULLY_READ",
+  "formal_materials_status": "SEPARATELY_FULLY_READ",
+  "pdf_url": "https://openaccess.thecvf.com/content/CVPR2022/supplemental/Barron_Mip-NeRF_360_Unbounded_CVPR_2022_supplemental.pdf",
+  "pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de",
+  "pdf_pages": 9,
+  "pages": 9,
+  "pdf_bytes": 2407671,
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "section_coverage": [
+    "1 Off-axis IPE, annealing, dilation, interval sampling and background",
+    "2 Jacobian implementation",
+    "3 Proposal bound visualization",
+    "4 Capture and poses, all datasets and color correction",
+    "5 Potential negative impact",
+    "Complete supplementary references",
+    "All six figures and five tables"
+  ],
+  "items": [
+    {
+      "item_id": "SF1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "source_document": "formal_supplement",
+      "actual_view_event": "P033-SV001",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de"
+    },
+    {
+      "item_id": "SF2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "source_document": "formal_supplement",
+      "actual_view_event": "P033-SV002",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de"
+    },
+    {
+      "item_id": "SF3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "source_document": "formal_supplement",
+      "actual_view_event": "P033-SV003",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de"
+    },
+    {
+      "item_id": "SF4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_document": "formal_supplement",
+      "actual_view_event": "P033-SV004",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de"
+    },
+    {
+      "item_id": "SF5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "source_document": "formal_supplement",
+      "actual_view_event": "P033-SV005",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de"
+    },
+    {
+      "item_id": "SF6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "source_document": "formal_supplement",
+      "actual_view_event": "P033-SV007",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de"
+    },
+    {
+      "item_id": "ST1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_document": "formal_supplement",
+      "actual_view_event": "P033-SV004",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de"
+    },
+    {
+      "item_id": "ST2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_document": "formal_supplement",
+      "actual_view_event": "P033-SV004",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de"
+    },
+    {
+      "item_id": "ST3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "source_document": "formal_supplement",
+      "actual_view_event": "P033-SV008",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de"
+    },
+    {
+      "item_id": "ST4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "source_document": "formal_supplement",
+      "actual_view_event": "P033-SV009",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de"
+    },
+    {
+      "item_id": "ST5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "source_document": "formal_supplement",
+      "actual_view_event": "P033-SV009",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P033-SV001",
+      "pdf_page_1based": 1,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de",
+      "render_dpi": 135,
+      "render_sha256": "06c36b59b008fe3e28dddea5346f6a9c6c60d616de4a6b3d55357f6ff94ee4c9",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; all figure/table items assessed"
+    },
+    {
+      "event_id": "P033-SV002",
+      "pdf_page_1based": 2,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de",
+      "render_dpi": 135,
+      "render_sha256": "a8d5a137fd4b579d55b3b1e9aae465aa919820f4ff5f6e371639b756d5f65c03",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; all figure/table items assessed"
+    },
+    {
+      "event_id": "P033-SV003",
+      "pdf_page_1based": 3,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de",
+      "render_dpi": 135,
+      "render_sha256": "7cb8579beedb2e64038ea6865bd6d3ab43378c5884395be073f028abfbecf5bb",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; all figure/table items assessed"
+    },
+    {
+      "event_id": "P033-SV004",
+      "pdf_page_1based": 4,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de",
+      "render_dpi": 135,
+      "render_sha256": "5fdea4cced59e02ecd8c978b9154ccb84105edc619da96c8612773868b090bf5",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; all figure/table items assessed"
+    },
+    {
+      "event_id": "P033-SV005",
+      "pdf_page_1based": 5,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de",
+      "render_dpi": 135,
+      "render_sha256": "60241dde635a1b95bc4c759c27c4d03c37b08b3385928f1c7e8433f5216d257a",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; all figure/table items assessed"
+    },
+    {
+      "event_id": "P033-SV007",
+      "pdf_page_1based": 7,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de",
+      "render_dpi": 135,
+      "render_sha256": "e0fac8d4335e91b76b91571d55c001b86ef8ae37410861be11b2908f727d98fd",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; all figure/table items assessed"
+    },
+    {
+      "event_id": "P033-SV008",
+      "pdf_page_1based": 8,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de",
+      "render_dpi": 135,
+      "render_sha256": "b1a2af171b4959f4cf92e61242db28c06e6a10be1c890ab4acea783910537623",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; all figure/table items assessed"
+    },
+    {
+      "event_id": "P033-SV009",
+      "pdf_page_1based": 9,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de",
+      "render_dpi": 135,
+      "render_sha256": "bc8359796f2e833f62a0be75ba8be9161b3ca653cdd2be68133eb4f9855533a6",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; all figure/table items assessed"
+    }
+  ],
+  "additional_zoom": {
+    "pdf_page_1based": 3,
+    "source_pdf_sha256": "d76625529369b6e7903fa6d7c896b40e8493dd71ba164e0ebe81190a2dd952de",
+    "file": "supplement_SF3_270dpi.png",
+    "actually_displayed": true,
+    "finding": "legend blue target and orange proposal; caption reversed colors"
+  },
+  "reviewer": "reader-51f5e2",
+  "reading_completed_utc": "2026-12-08T21:42:15.775194+00:00",
+  "reproduction_count_contribution": 0
+}

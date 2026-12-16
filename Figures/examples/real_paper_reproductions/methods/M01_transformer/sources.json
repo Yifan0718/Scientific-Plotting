@@ -1,0 +1,27 @@
+{
+  "case_id": "M01",
+  "slug": "transformer",
+  "version": "1706.03762v7",
+  "paper_title": "Attention Is All You Need",
+  "source_url": "https://arxiv.org/abs/1706.03762v7",
+  "pdf_url": "https://arxiv.org/pdf/1706.03762v7",
+  "original_figure": 1,
+  "pdf_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+  "bytes": 2215244,
+  "pages": 15,
+  "acquired_utc": "2026-12-08T17:04:06.605840+00:00",
+  "authors": "Vaswani et al.",
+  "year": 2017,
+  "pdf_page_1based": 3,
+  "original_crop_pdf_bp": [
+    194,
+    64,
+    430,
+    399
+  ],
+  "source_kind": "original_figure",
+  "style": "standard",
+  "original_reference_sha256": "5706e96620c13af87b8fd3811ac5a64079e574177b5dbeedeb5941de97128c7f",
+  "attribution": "Reconstruction study of Vaswani et al. (2017), Figure 1; source figure excerpt retained for comparison.",
+  "source_assets": []
+}

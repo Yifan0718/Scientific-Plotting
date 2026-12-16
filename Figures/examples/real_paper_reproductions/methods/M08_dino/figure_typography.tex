@@ -1,0 +1,19 @@
+% Figure typography only: this file never selects the manuscript's font stack.
+% Keep these definitions literal: paper_plot_support.py reads the same values
+% for PGF text measurement. Rebuild PGF after changing this file or paper_fonts.tex.
+% To use coordinated sans labels, change only \rmfamily below to \sffamily.
+\providecommand{\FigureFontFamily}{\rmfamily}
+\providecommand{\FigureLabelPt}{8.4}
+\providecommand{\FigureSmallPt}{8.0}
+\providecommand{\FigurePanelPt}{9.0}
+\providecommand{\FigurePlotBasePt}{8.0}
+\providecommand{\FigureSymbolPt}{11.0}
+
+% Every ordinary role resets weight and shape. Focus nodes and Ours add \bfseries
+% after the role; changing the text family leaves the paper's math fonts intact.
+\providecommand{\FigLabelFont}{\FigureFontFamily\mdseries\upshape\fontsize{\FigureLabelPt}{\dimexpr\FigureLabelPt pt*6/5\relax}\selectfont}
+\providecommand{\FigSmallFont}{\FigureFontFamily\mdseries\upshape\fontsize{\FigureSmallPt}{\dimexpr\FigureSmallPt pt*6/5\relax}\selectfont}
+\providecommand{\FigPanelFont}{\FigureFontFamily\bfseries\upshape\fontsize{\FigurePanelPt}{\dimexpr\FigurePanelPt pt*6/5\relax}\selectfont}
+\providecommand{\FigMathFont}{\FigureFontFamily\mdseries\upshape\fontsize{\FigureLabelPt}{\dimexpr\FigureLabelPt pt*6/5\relax}\selectfont}
+% Large symbolic objects retain their original 11/12-point size and leading.
+\providecommand{\FigSymbolFont}{\FigureFontFamily\mdseries\upshape\fontsize{\FigureSymbolPt}{\dimexpr\FigureSymbolPt pt*12/11\relax}\selectfont}

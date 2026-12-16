@@ -1,0 +1,3 @@
+Base-model storage accounts for most of the QLoRA memory footprint at the four LLaMA scales. Adapter parameters, weight gradients, optimizer state and input gradients make up the remaining components. The input-gradient estimate uses batch size one, sequence length 512 and gradient checkpointing, excluding attention. Normalized composition and absolute memory labels jointly show how the footprint changes with model scale. The 33B footprint is 24.7GB, just above a 24GB GPU: the authors identify paged optimizers as necessary to train that model on the device.
+
+\textbf{Source.} QLoRA: Efficient Finetuning of Quantized LLMs (2023), Figure 6, PDF page 26. \href{https://arxiv.org/abs/2305.14314v1}{Primary paper}.

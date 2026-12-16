@@ -1,0 +1,185 @@
+{
+  "id": "V36",
+  "title": "Persistent 6-DoF rotation tracking",
+  "style": "dynamic_3d_orientation_triptych",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V36",
+  "source": {
+    "title": "Dynamic 3D Gaussians: Tracking by Persistent Dynamic View Synthesis",
+    "authors": [
+      "Jonathon Luiten",
+      "Georgios Kopanas",
+      "Bastian Leibe",
+      "Deva Ramanan"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint arXiv:2308.09713v1",
+    "url": "https://arxiv.org/pdf/2308.09713v1",
+    "figure": "3",
+    "page_1based": 4,
+    "pdf_sha256": "54eb0093cf68b92812d038a17c57e38b002a23f680d43aa15419c2520c251571",
+    "figure_bbox_pdf_pt": [
+      308.86,
+      72,
+      545.11,
+      209.63
+    ],
+    "examined_version": "2308.09713v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "Can persistent dynamic Gaussians track local orientation as well as position?",
+    "method_mechanism": "Dynamic 3D Gaussians maintains coloured, oriented Gaussian elements across time. Motion is constrained by local rigidity, rotational similarity and long-term isometry while image reconstruction optimizes scene parameters.",
+    "source_result_interpretation": "The original visualization attaches left-facing coloured vectors to 3% of Gaussians in the first frame. In the two later frames the same vectors move and rotate with their Gaussians, showing that the approach correctly models 6-DoF motion.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels."
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Jonathon Luiten; Georgios Kopanas; Bastian Leibe; Deva Ramanan. Dynamic 3D Gaussians: Tracking by Persistent Dynamic View Synthesis. 2308.09713v1. Figure 3.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2308.09713v1"
+  },
+  "size_mm": [
+    180,
+    109
+  ],
+  "assets": [
+    {
+      "id": "orientation_0",
+      "file": "orientation_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          0,
+          0,
+          313,
+          547
+        ]
+      },
+      "meaning": "First-frame left-facing vectors",
+      "size_hint": [
+        313,
+        547
+      ],
+      "pixel_dimensions": [
+        313,
+        547
+      ],
+      "pixel_sha256": "9cf5bd5af8023c60d2b001d5b610b40ac7cfdf370aa99e96e88fa6c564730b64",
+      "png_sha256": "01da21643e38a088558cb083160806ff6621e0790ed1a73278a59a997ba097d2"
+    },
+    {
+      "id": "orientation_1",
+      "file": "orientation_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          313,
+          0,
+          626,
+          547
+        ]
+      },
+      "meaning": "Later orientation state 1",
+      "size_hint": [
+        313,
+        547
+      ],
+      "pixel_dimensions": [
+        313,
+        547
+      ],
+      "pixel_sha256": "998a8af0f4e8392f0b3dd05e5fabf1395abd80f917e181898254c8ee0714d67f",
+      "png_sha256": "4c154d7f4d2fbe487471e828dbd5ff374c41ac0d1d4ba28403aff5739114b893"
+    },
+    {
+      "id": "orientation_2",
+      "file": "orientation_2.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          626,
+          0,
+          939,
+          547
+        ]
+      },
+      "meaning": "Later orientation state 2",
+      "size_hint": [
+        313,
+        547
+      ],
+      "pixel_dimensions": [
+        313,
+        547
+      ],
+      "pixel_sha256": "c4e43733a89ca74cedf2921f8524f38870105ec52b5f0e3ef834f84318c5a77d",
+      "png_sha256": "900dfb9f2faccb180966c4373479014e22a516b436b68898e15540219e772809"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "orientation_0",
+      "x": 1.0,
+      "y": 5.8,
+      "w": 58.5,
+      "h": 102.24
+    },
+    {
+      "type": "text",
+      "x": 30.25,
+      "y": 0.7,
+      "s": "Initial frame",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "orientation_1",
+      "x": 60.7,
+      "y": 5.8,
+      "w": 58.5,
+      "h": 102.24
+    },
+    {
+      "type": "text",
+      "x": 89.95,
+      "y": 0.7,
+      "s": "Later frame 1",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "orientation_2",
+      "x": 120.4,
+      "y": 5.8,
+      "w": 58.5,
+      "h": 102.24
+    },
+    {
+      "type": "text",
+      "x": 149.65,
+      "y": 0.7,
+      "s": "Later frame 2",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "reconstruction_notes": [
+    "Preserve the tall three-frame aspect ratio and near-contiguous layout.",
+    "Split the single published scientific triptych into exact frame crops.",
+    "Add only three short temporal labels; retain the real orientation vectors and image content."
+  ]
+}

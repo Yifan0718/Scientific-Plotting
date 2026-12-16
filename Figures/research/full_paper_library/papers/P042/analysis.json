@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:X03",
+    "source_url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/5dd9db5e033da9c6fb5ba83c7a7ebea9-Abstract.html",
+    "pdf_url": "https://proceedings.neurips.cc/paper/2017/file/5dd9db5e033da9c6fb5ba83c7a7ebea9-Paper.pdf",
+    "version": "Official NIPS 2017 camera-ready publisher PDF; downloaded bytes pinned by SHA256",
+    "pdf_sha256": "6d77db5836cefdea1a1830b802e60996a5c5c85866d5021c24d72c3f26bc1eb8",
+    "pdf_bytes": 923482,
+    "pdf_pages": 11
+  },
+  "paper_id": "P042",
+  "title": "Inductive Representation Learning on Large Graphs",
+  "reviewer": "reader-c36075",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P042-R002",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "6d77db5836cefdea1a1830b802e60996a5c5c85866d5021c24d72c3f26bc1eb8"
+    },
+    {
+      "item_id": "A1",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P042-R004",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "6d77db5836cefdea1a1830b802e60996a5c5c85866d5021c24d72c3f26bc1eb8"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P042-R007",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "6d77db5836cefdea1a1830b802e60996a5c5c85866d5021c24d72c3f26bc1eb8"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P042-R007",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "6d77db5836cefdea1a1830b802e60996a5c5c85866d5021c24d72c3f26bc1eb8"
+    },
+    {
+      "item_id": "SuppA2",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "actual_view_event": "P042-S012",
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "c1bf0605137ccca0bfd551807519c3acbca33d8f96cf032333664ad1052162c1"
+    },
+    {
+      "item_id": "SuppF3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "actual_view_event": "P042-S019",
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "c1bf0605137ccca0bfd551807519c3acbca33d8f96cf032333664ad1052162c1"
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3 Proposed method and objectives",
+    "4 Experiments and runtime",
+    "5 Theoretical analysis",
+    "6 Conclusion",
+    "Acknowledgments",
+    "References",
+    "Separate supplemental appendices A–E, including proof and robustness figure"
+  ],
+  "formal_materials_status": "SEPARATELY_FULLY_READ",
+  "supplement_check": {
+    "status": "SEPARATELY_FULLY_READ",
+    "evidence_urls": [
+      "https://proceedings.neurips.cc/paper/2017/hash/5dd9db5e033da9c6fb5ba83c7a7ebea9-Abstract.html",
+      "https://proceedings.neurips.cc/paper_files/paper/2017/file/5dd9db5e033da9c6fb5ba83c7a7ebea9-Supplemental.zip"
+    ],
+    "finding": "Official supplemental zip contains 19-page full paper. Main pp1–11 were text-diff checked (only two broken cross references); appendices pp12–19 read, all duplicate/main and added figures displayed."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "Sampling for minibatches runs backward in layer index before aggregation forward; target one-hop fanout is S2 for K=2.",
+    "Formal appendix has Algorithm 2 and Figure 3 plus proof; main-only reading would omit them.",
+    "Paper contains dataset-community and pseudocode notation inconsistencies documented in analysis."
+  ],
+  "confirmed_inventory": {
+    "total_items": 6,
+    "numbered_figures": 3,
+    "numbered_tables": 1,
+    "checked_against_full_text_and_pages": true,
+    "numbered_algorithms": 2,
+    "duplicate_items_in_supplement_excluded": [
+      "F1",
+      "A1",
+      "T1",
+      "F2"
+    ]
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "b52c7a7b1300cd4f935ba829752c29300b09dbd8daa1644e06eb2822d6cf041f",
+  "visual_events": [
+    {
+      "event_id": "P042-R002",
+      "source_id": "main_paper",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "6d77db5836cefdea1a1830b802e60996a5c5c85866d5021c24d72c3f26bc1eb8",
+      "render_dpi": 130,
+      "render_sha256": "5bbbb9c8494bcac726158aee468fd6c4e1c7ea8a04d180feec042e93bfc107cc",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P042-R004",
+      "source_id": "main_paper",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "6d77db5836cefdea1a1830b802e60996a5c5c85866d5021c24d72c3f26bc1eb8",
+      "render_dpi": 130,
+      "render_sha256": "608ab76819eecf417fcbceea1a72e17a7372437792f9f22958f2a5d33e7c832a",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P042-R007",
+      "source_id": "main_paper",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "6d77db5836cefdea1a1830b802e60996a5c5c85866d5021c24d72c3f26bc1eb8",
+      "render_dpi": 130,
+      "render_sha256": "563e31d70ae58bf3f78d2c6b853d111ee8a6437ce6501ecaac52074a68c79776",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P042-S002",
+      "source_id": "formal_supplement",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "c1bf0605137ccca0bfd551807519c3acbca33d8f96cf032333664ad1052162c1",
+      "render_dpi": 130,
+      "render_sha256": "5bbbb9c8494bcac726158aee468fd6c4e1c7ea8a04d180feec042e93bfc107cc",
+      "actual_display_confirmed_by": "reader-c36075",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P042-S004",
+      "source_id": "formal_supplement",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "c1bf0605137ccca0bfd551807519c3acbca33d8f96cf032333664ad1052162c1",
+      "render_dpi": 130,
+      "render_sha256": "ecbbfd93090fde271dc0e67cf9a6af815fba1a9bbda9150ae94d551070f888c3",
+      "actual_display_confirmed_by": "reader-c36075",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P042-S007",
+      "source_id": "formal_supplement",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "c1bf0605137ccca0bfd551807519c3acbca33d8f96cf032333664ad1052162c1",
+      "render_dpi": 130,
+      "render_sha256": "563e31d70ae58bf3f78d2c6b853d111ee8a6437ce6501ecaac52074a68c79776",
+      "actual_display_confirmed_by": "reader-c36075",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P042-S012",
+      "source_id": "formal_supplement",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "c1bf0605137ccca0bfd551807519c3acbca33d8f96cf032333664ad1052162c1",
+      "render_dpi": 130,
+      "render_sha256": "1e1d42c22d0ecad77b18ca318fd8b255e8a811d20393639095a9428416c95a0e",
+      "actual_display_confirmed_by": "reader-c36075",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P042-S019",
+      "source_id": "formal_supplement",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "c1bf0605137ccca0bfd551807519c3acbca33d8f96cf032333664ad1052162c1",
+      "render_dpi": 130,
+      "render_sha256": "b45893a75ec98bedbdf473cee44a293fe3c2e55754e6d60a9781d4b1ac93e02b",
+      "actual_display_confirmed_by": "reader-c36075",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "reproduction_count_contribution": 0,
+  "path_base": "recovered_project_root",
+  "supplementary_sources": [
+    {
+      "source_id": "formal_supplement",
+      "pdf_sha256": "c1bf0605137ccca0bfd551807519c3acbca33d8f96cf032333664ad1052162c1",
+      "pdf_pages": 19,
+      "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/5dd9db5e033da9c6fb5ba83c7a7ebea9-Supplemental.zip",
+      "archive_member": "full_paper/paper-graphsage.pdf",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "source_reading_coverage": [
+    {
+      "source_id": "main_paper",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "source_id": "formal_supplement",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "main_duplicate_comparison": "Exact text equal except pp4/6 missing appendix cross references; all supplemental figure pages displayed."
+    }
+  ]
+}

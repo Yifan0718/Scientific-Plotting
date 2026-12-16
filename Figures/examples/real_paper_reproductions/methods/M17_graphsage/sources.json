@@ -1,0 +1,30 @@
+{
+  "case_id": "M17",
+  "paper_title": "Inductive Representation Learning on Large Graphs",
+  "year": 2017,
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/5dd9db5e033da9c6fb5ba83c7a7ebea9-Abstract.html",
+  "pdf_url": "https://proceedings.neurips.cc/paper/2017/file/5dd9db5e033da9c6fb5ba83c7a7ebea9-Paper.pdf",
+  "pdf_sha256": "6d77db5836cefdea1a1830b802e60996a5c5c85866d5021c24d72c3f26bc1eb8",
+  "version": "conference PDF",
+  "original_figure": 1,
+  "pdf_page_1based": 2,
+  "original_crop_pdf_bp": [
+    108,
+    50,
+    505,
+    192
+  ],
+  "source_kind": "original_figure",
+  "original_width_mm": 140.05277777777778,
+  "attribution": "Scientific reconstruction of Inductive Representation Learning on Large Graphs, original Fig. 1; no new experimental run is represented.",
+  "authors": [
+    "William L. Hamilton",
+    "Rex Ying",
+    "Jure Leskovec"
+  ],
+  "style": "aligned scientific graph lineart",
+  "source_assets": [],
+  "method_reading": "Figure 1, page 2; Section 3.1 and Algorithm 1, pages 3–4",
+  "original_reference_sha256": "054dc8784e083beb656cb6c503f5e40b4c7e1b3bd8113c647fdfd62f44986a6b",
+  "license_status": "Primary paper attribution and exact source identity retained; no third-party full PDF redistributed."
+}

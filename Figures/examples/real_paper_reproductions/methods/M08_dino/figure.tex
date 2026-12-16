@@ -1,0 +1,81 @@
+\begingroup%
+\definecolor{SFWMink}{HTML}{233841}%
+\definecolor{SFWMmuted}{HTML}{63747C}%
+\definecolor{SFWMrule}{HTML}{CBD4D7}%
+\definecolor{SFWMpaper}{HTML}{FBF8F0}%
+\definecolor{SFWMteal}{HTML}{176C74}%
+\definecolor{SFWMtealsoft}{HTML}{E4F0EF}%
+\definecolor{SFWMblue}{HTML}{3E6996}%
+\definecolor{SFWMbluesoft}{HTML}{E9F0F8}%
+\definecolor{SFWMamber}{HTML}{AB6A13}%
+\definecolor{SFWMambersoft}{HTML}{FAE9C8}%
+\definecolor{SFWMrose}{HTML}{A34F64}%
+\definecolor{SFWMrosesoft}{HTML}{F5E7EC}%
+\definecolor{SFWMviolet}{HTML}{765590}%
+\definecolor{SFWMvioletsoft}{HTML}{EFE8F4}%
+\definecolor{SFWMwhite}{HTML}{FFFFFF}%
+\definecolor{SFWMgraysoft}{HTML}{F2F4F5}%
+\begin{tikzpicture}[x=1mm,y=-1mm,font=\FigLabelFont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (83,105);
+\begin{scope}[shift={(41.5,96)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=8.8mm] at (41.5,96) {$x$};
+\begin{scope}[shift={(19,80)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=8.8mm] at (19,80) {$x_1$};
+\begin{scope}[shift={(19,63)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft,rounded corners=.65mm] (-15.0,-6.5) rectangle (15.0,6.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=26.8mm] at (19,63) {Student $g_{\theta_s}$};
+\begin{scope}[shift={(19,34)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMpaper,rounded corners=.65mm] (-15.0,-6.0) rectangle (15.0,6.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=26.8mm] at (19,34) {$\operatorname{softmax}(\cdot/\tau_s)$};
+\begin{scope}[shift={(19,18)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=8.8mm] at (19,18) {$p_1$};
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (41.5,91) -- (19,85);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (19,75) -- (19,69.5);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (19,28) -- (19,23);
+\begin{scope}[shift={(64,80)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=8.8mm] at (64,80) {$x_2$};
+\begin{scope}[shift={(64,63)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft,rounded corners=.65mm] (-15.0,-6.5) rectangle (15.0,6.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=26.8mm] at (64,63) {Teacher $g_{\theta_t}$};
+\begin{scope}[shift={(64,34)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMpaper,rounded corners=.65mm] (-15.0,-6.0) rectangle (15.0,6.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=26.8mm] at (64,34) {$\operatorname{softmax}(\cdot/\tau_t)$};
+\begin{scope}[shift={(64,18)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=8.8mm] at (64,18) {$p_2$};
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (41.5,91) -- (64,85);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (64,75) -- (64,69.5);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (64,28) -- (64,23);
+\begin{scope}[shift={(64,49)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft,rounded corners=.65mm] (-14.5,-4.5) rectangle (14.5,4.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=25.8mm] at (64,49) {Centering};
+\begin{scope}[shift={(41.5,5)}]
+\draw[draw=SFWMteal,line width=0.85pt,line join=round,line cap=round,fill=SFWMtealsoft,rounded corners=.65mm] (-16.5,-4.0) rectangle (16.5,4.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont\bfseries},text width=29.8mm] at (41.5,5) {Loss $=-p_2\log p_1$};
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (19,56.5) -- (19,40);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (64,56.5) -- (64,53.5);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (64,44.5) -- (64,40);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (34,63) -- (49,63);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMteal,font={\FigSmallFont}] at (41.5,58) {EMA};
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (19,13) -- (19,5) -- (25,5);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (64,13) -- (64,5) -- (58,5);
+\draw[draw=SFWMteal,line width=0.7pt,line join=round,line cap=round] (62.5,9.5) -- (65.5,8.5);
+\draw[draw=SFWMteal,line width=0.7pt,line join=round,line cap=round] (62.5,11) -- (65.5,10);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMteal,font={\FigSmallFont}] at (72,10) {sg};
+\end{tikzpicture}%
+\endgroup%

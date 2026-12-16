@@ -1,0 +1,56 @@
+{
+  "method": "PDF extractable text spans wholly inside the complete original crop; character-weighted median after same-width scaling. Rasterized text is not measured.",
+  "source_scale_to_common_width": 0.9558643666348716,
+  "extractable_character_count": 254,
+  "median_text_size_pdf_bp": 7.50965236663609,
+  "examples": [
+    [
+      "CNN",
+      7.51
+    ],
+    [
+      "Observation Tokens",
+      7.51
+    ],
+    [
+      "Task Tokens",
+      7.51
+    ],
+    [
+      "Put the knife on the plate",
+      6.26
+    ],
+    [
+      "Language Encoder",
+      7.51
+    ],
+    [
+      "Octo Transformer",
+      12.52
+    ],
+    [
+      "Action Head",
+      7.51
+    ],
+    [
+      "a",
+      7.51
+    ],
+    [
+      "Action Head",
+      7.51
+    ],
+    [
+      "a",
+      7.51
+    ],
+    [
+      "New Observation",
+      7.51
+    ],
+    [
+      "Task",
+      7.51
+    ]
+  ]
+}

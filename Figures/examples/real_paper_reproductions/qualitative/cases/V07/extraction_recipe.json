@@ -1,0 +1,199 @@
+{
+  "source": {
+    "title": "CLIPasso: Semantically-Aware Object Sketching",
+    "authors": [
+      "Yael Vinker",
+      "Ehsan Pajouheshgar",
+      "Jessica Y. Bo",
+      "Roman Christian Bachmann",
+      "Amit Haim Bermano",
+      "Daniel Cohen-Or",
+      "Amir Zamir",
+      "Ariel Shamir"
+    ],
+    "year": 2022,
+    "venue": "ACM Transactions on Graphics 41(4), SIGGRAPH 2022",
+    "url": "https://arxiv.org/pdf/2202.05822v1",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "f05b9a52870db0b89d0945f16fc6e581b3bf692de874b2b062f51ba8ae6bd53f",
+    "figure_bbox_pdf_pt": [
+      58,
+      208,
+      535,
+      379
+    ],
+    "examined_version": "arXiv:2202.05822v1, 11 February 2022, 34 PDF pages including supplementary material; formal paper is SIGGRAPH 2022."
+  },
+  "assets": [
+    {
+      "id": "object_0",
+      "file": "object_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          0,
+          0,
+          290,
+          355
+        ]
+      }
+    },
+    {
+      "id": "object_1",
+      "file": "object_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          299,
+          0,
+          577,
+          355
+        ]
+      }
+    },
+    {
+      "id": "object_2",
+      "file": "object_2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          585,
+          0,
+          866,
+          355
+        ]
+      }
+    },
+    {
+      "id": "object_3",
+      "file": "object_3.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          874,
+          0,
+          1186,
+          355
+        ]
+      }
+    },
+    {
+      "id": "object_4",
+      "file": "object_4.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          0,
+          386,
+          355,
+          704
+        ]
+      }
+    },
+    {
+      "id": "object_5",
+      "file": "object_5.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          360,
+          386,
+          708,
+          704
+        ]
+      }
+    },
+    {
+      "id": "object_6",
+      "file": "object_6.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          716,
+          386,
+          1057,
+          704
+        ]
+      }
+    },
+    {
+      "id": "object_7",
+      "file": "object_7.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1063,
+          386,
+          1385,
+          704
+        ]
+      }
+    },
+    {
+      "id": "object_8",
+      "file": "object_8.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1252,
+          55,
+          1625,
+          298
+        ]
+      }
+    },
+    {
+      "id": "object_9",
+      "file": "object_9.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1647,
+          45,
+          2000,
+          310
+        ]
+      }
+    },
+    {
+      "id": "object_10",
+      "file": "object_10.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1440,
+          330,
+          1736,
+          665
+        ]
+      }
+    },
+    {
+      "id": "object_11",
+      "file": "object_11.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1750,
+          329,
+          2000,
+          670
+        ]
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

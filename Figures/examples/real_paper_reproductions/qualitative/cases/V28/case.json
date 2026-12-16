@@ -1,0 +1,933 @@
+{
+  "id": "V28",
+  "title": "Flow propagation into unmatched regions",
+  "style": "optical_flow_seven_row_ablation",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V28",
+  "source": {
+    "title": "GMFlow: Learning Optical Flow via Global Matching",
+    "authors": [
+      "Haofei Xu",
+      "Jing Zhang",
+      "Jianfei Cai",
+      "Hamid Rezatofighi",
+      "Dacheng Tao"
+    ],
+    "year": 2021,
+    "venue": "arXiv preprint arXiv:2111.13680v1",
+    "url": "https://arxiv.org/pdf/2111.13680v1",
+    "figure": "6",
+    "page_1based": 12,
+    "pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+    "figure_bbox_pdf_pt": [
+      50.5,
+      270.0,
+      541,
+      598
+    ],
+    "examined_version": "2111.13680v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How does feature-similarity flow propagation improve pixels with no valid second-frame match?",
+    "method_mechanism": "GMFlow estimates optical flow through global feature matching with a Transformer and softmax matching. A self-attention propagation layer transfers motion using first-frame feature similarities, including unmatched pixels.",
+    "source_result_interpretation": "The seven-row comparison contains the real image pair, ground-truth flow, predicted flows with and without propagation, and the corresponding published error visualizations. Flow propagation significantly improves the estimates in occluded and out-of-boundary regions.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels.",
+    "error_map_scope": "Published error maps only. Their colour scale is not numerically specified in this figure, so no invented numeric colourbar is added."
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Haofei Xu; Jing Zhang; Jianfei Cai; Hamid Rezatofighi; Dacheng Tao. GMFlow: Learning Optical Flow via Global Matching. 2111.13680v1. Figure 6.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2111.13680v1"
+  },
+  "size_mm": [
+    180,
+    126
+  ],
+  "assets": [
+    {
+      "id": "col0_row0",
+      "file": "col0_row0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "meaning": "Example 1, Image 1",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "e299d019ada6ae828b259270a463d4f753cc230fe23331c527f94946a35d52f7",
+      "png_sha256": "5d6846007557ba7721b606a35066fb06443aa60284801c1ef2b03bab6cbffea4"
+    },
+    {
+      "id": "col1_row0",
+      "file": "col1_row0.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "meaning": "Example 2, Image 1",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "a6ddf385dba2d310b8df16679ecae96b1a095e0284cdba5cfa576a6afb1962a3",
+      "png_sha256": "65d85ea5c103f8c6a98ac13b48a5e962934df618fed25ab8e9b7ce696966b399"
+    },
+    {
+      "id": "col2_row0",
+      "file": "col2_row0.png",
+      "selector": {
+        "type": "native",
+        "index": 12
+      },
+      "meaning": "Example 3, Image 1",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "2f766b6f4ad789aec5e1046850e7cf868d41a4c65453bb3ed9b66f91550fa25b",
+      "png_sha256": "14687c4b3ae4475b4f2cb2e16cda35e8885ddadd551903451986200ee7008ecd"
+    },
+    {
+      "id": "col3_row0",
+      "file": "col3_row0.png",
+      "selector": {
+        "type": "native",
+        "index": 18
+      },
+      "meaning": "Example 4, Image 1",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "7e9ce9e1bb4a1fce98067d500a3c90b172385735055a17062dc87dbef9c9e5fd",
+      "png_sha256": "9454c8774c04d22028e446321a1af04ffac46f49855a5e20cccf8fce4076110c"
+    },
+    {
+      "id": "col0_row1",
+      "file": "col0_row1.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "Example 1, Image 2",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "899c32804da1dab74cc1c9ca9b6167bafb6f37d92532589509032a75c0661344",
+      "png_sha256": "7f10a1336c43bf7019a8f5c45bcca6e3fad4277488124ad5fdcb9cf9872a9c17"
+    },
+    {
+      "id": "col1_row1",
+      "file": "col1_row1.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "meaning": "Example 2, Image 2",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "df05b73764bd6dd754991c211e02749205cb338e99d975a33a14ba818cd96f0a",
+      "png_sha256": "fe9c919a2652fc053bd50b51713e76e27bf0f6272a35ffccf9468bf787160d78"
+    },
+    {
+      "id": "col2_row1",
+      "file": "col2_row1.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "meaning": "Example 3, Image 2",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "c07f68c114a5df32b839a71aa695b5ed7dd1c91ade979798eae35284b2aa10f4",
+      "png_sha256": "ad11b8015c4a390e72a3390f204278314ca6a3e2e3ff317f0d3ae7eaf131ef8e"
+    },
+    {
+      "id": "col3_row1",
+      "file": "col3_row1.png",
+      "selector": {
+        "type": "native",
+        "index": 19
+      },
+      "meaning": "Example 4, Image 2",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "2da22c2a13f02da81246057338e021b5c982533539007da10655990014bb7a52",
+      "png_sha256": "28155bd9168644e48d1ff79e20405ae5dccaddef4a94f24eed66cbee1ebda121"
+    },
+    {
+      "id": "col0_row2",
+      "file": "col0_row2.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "Example 1, GT flow",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "21656277a9e9e8586ab0074088cb62aa961a219c6ab70004a9afd0acf0903c4c",
+      "png_sha256": "ccfca0f7e6728cd341ab702dd340aa385f4bb6e514aa80d37df2c2763f3d8b8a"
+    },
+    {
+      "id": "col1_row2",
+      "file": "col1_row2.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "meaning": "Example 2, GT flow",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "bd2cc1dee2cee522b171a3244bf5580830553029e6d532f28a1f28dce69431e4",
+      "png_sha256": "e0a9d583a33d8c394311809c546b975e1ca6cc0306410cb667cc57001fe0bc5c"
+    },
+    {
+      "id": "col2_row2",
+      "file": "col2_row2.png",
+      "selector": {
+        "type": "native",
+        "index": 14
+      },
+      "meaning": "Example 3, GT flow",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "cd889df882cbda0fee1828215e3d29598ea675ce3bd9ef1e9c4e3bc0678fedef",
+      "png_sha256": "51b9421979cee1c2ab55872d368f2e3f7a2ce287dce84def2a24b98e0459dc2b"
+    },
+    {
+      "id": "col3_row2",
+      "file": "col3_row2.png",
+      "selector": {
+        "type": "native",
+        "index": 20
+      },
+      "meaning": "Example 4, GT flow",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "79d1df6be7e55fe258bc2c1a17dd545d841d47e59e390a89d6b68988c5ff9835",
+      "png_sha256": "ed432184ba8c5e171a5075d021147dca746cda40fc7fa6250882ba92674b3fdc"
+    },
+    {
+      "id": "col0_row3",
+      "file": "col0_row3.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Example 1, Flow no propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "3b5f51d616e7479ec545debcea29f2391ba102826e6896a38026e20fcc40f487",
+      "png_sha256": "b1c2dedc1f0d6c1b7cb8006cbe5ed8616ed627e86091023e676374f28a8f27dc"
+    },
+    {
+      "id": "col1_row3",
+      "file": "col1_row3.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "meaning": "Example 2, Flow no propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "7b5cab3caac5c2e346898cad9d556ae92b7edfda87a10bca2b409a571bcd3d63",
+      "png_sha256": "1faf565ea1377f111674dbb83b429e58a8cb9ccc0ea6a08354bb12180ea842de"
+    },
+    {
+      "id": "col2_row3",
+      "file": "col2_row3.png",
+      "selector": {
+        "type": "native",
+        "index": 15
+      },
+      "meaning": "Example 3, Flow no propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "3f172cf0f72340af117a4a4fa66a51f88fa88235ebabc1941e2dd2e03dc11838",
+      "png_sha256": "7cf944c2a19b59cbd4db14491caf7332c105074bda635d0b798dee46c88ade26"
+    },
+    {
+      "id": "col3_row3",
+      "file": "col3_row3.png",
+      "selector": {
+        "type": "native",
+        "index": 21
+      },
+      "meaning": "Example 4, Flow no propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "2898127db45f1919f1258968cd0ab005d791d7b384a4733ea9103a200a175b8d",
+      "png_sha256": "3de51393512d572609776dec0db63feeddcbd034a20405d48182970e4d2abfdc"
+    },
+    {
+      "id": "col0_row4",
+      "file": "col0_row4.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "Example 1, Flow with propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "c4b33b5ce3b244233289f73e22e4984301b44a5b4e1857c02dcb5b02e0ad6798",
+      "png_sha256": "4dc295080301a8517e72f9764af5582a9899d0b527cc9c8c47f67b852fdcc261"
+    },
+    {
+      "id": "col1_row4",
+      "file": "col1_row4.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "meaning": "Example 2, Flow with propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "f9453c51bb31ae85e86a1a86ccc6fe93dd2488f443a94748981b63833acac3b2",
+      "png_sha256": "b232d601f4642ee5da2498d778239dfcd2baacae4c81ed2057ac444d97310056"
+    },
+    {
+      "id": "col2_row4",
+      "file": "col2_row4.png",
+      "selector": {
+        "type": "native",
+        "index": 16
+      },
+      "meaning": "Example 3, Flow with propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "fad8fd1cdfaaee26419dd77cdc33b1ff680a192f14eb200fef7db45170b9247d",
+      "png_sha256": "96470b8909a045d6bca38792f497c706c414da4548a2439fe65c88566b2c9919"
+    },
+    {
+      "id": "col3_row4",
+      "file": "col3_row4.png",
+      "selector": {
+        "type": "native",
+        "index": 22
+      },
+      "meaning": "Example 4, Flow with propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "cddece224dfb9a78ac87068078fbb26b1f758ed8e6c51190b7a8c817c3b17696",
+      "png_sha256": "b25191ed31ac0e273341396a1376ef61f25282f58e379d4f1c5bea76133cbe65"
+    },
+    {
+      "id": "col0_row5",
+      "file": "col0_row5.png",
+      "selector": {
+        "type": "native",
+        "index": 5,
+        "crop_px": [
+          0,
+          0,
+          960,
+          540
+        ]
+      },
+      "meaning": "Example 1, Error no propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "814f4a2380b6b9fa43d908d68b57c2eb217a45a3928122c4f7b51c9d2c617321",
+      "png_sha256": "f67b545e43f9f622c07049b5c3d0e26398f2a34d6b3d0261dfb5704106ff9820"
+    },
+    {
+      "id": "col1_row5",
+      "file": "col1_row5.png",
+      "selector": {
+        "type": "native",
+        "index": 11,
+        "crop_px": [
+          0,
+          0,
+          960,
+          540
+        ]
+      },
+      "meaning": "Example 2, Error no propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "3ac28edefffe15f791a2886f2c357f5423b07590279da7ef84d16eab3e4c9850",
+      "png_sha256": "162fcfed9de310f7858982c3462b29ff651c0e6c23556e46fe3bfbe5e7febef4"
+    },
+    {
+      "id": "col2_row5",
+      "file": "col2_row5.png",
+      "selector": {
+        "type": "native",
+        "index": 17,
+        "crop_px": [
+          0,
+          0,
+          960,
+          540
+        ]
+      },
+      "meaning": "Example 3, Error no propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "2d416520fbed24f404aee546754c2fd99e66126eb7b9df7a06e8c0d9f3a1ee2d",
+      "png_sha256": "4d34357add3930d1cd4616095a980297a87d3570f38b47bdebb7f44605a72e5d"
+    },
+    {
+      "id": "col3_row5",
+      "file": "col3_row5.png",
+      "selector": {
+        "type": "native",
+        "index": 23,
+        "crop_px": [
+          0,
+          0,
+          960,
+          540
+        ]
+      },
+      "meaning": "Example 4, Error no propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "74785d7d1119584dc9b54a739cc4f4a91667973e587dc911d64564ffcd9e8db8",
+      "png_sha256": "38b1f6b407f4dd32c6702f48a881e4bccd4e609aecd57d2af7894315a5bcfbe2"
+    },
+    {
+      "id": "col0_row6",
+      "file": "col0_row6.png",
+      "selector": {
+        "type": "native",
+        "index": 5,
+        "crop_px": [
+          0,
+          540,
+          960,
+          1080
+        ]
+      },
+      "meaning": "Example 1, Error with propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "f4096d4933e0704222c334853be6786e4c9b876f30cf429470fb8a041a9f440b",
+      "png_sha256": "14fe7871bbdf9afd6a267589f96aa96a10c1eaae3ac917530624cd3f20f00185"
+    },
+    {
+      "id": "col1_row6",
+      "file": "col1_row6.png",
+      "selector": {
+        "type": "native",
+        "index": 11,
+        "crop_px": [
+          0,
+          540,
+          960,
+          1080
+        ]
+      },
+      "meaning": "Example 2, Error with propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "c955f202d46784ca89623a420ad52be013561fc751fc8d2dcf9c761ecaf8fb66",
+      "png_sha256": "1b56dbd0a0b3511ee2c26b6d664c0a44c68fe40b8410974e02f87347f03a5014"
+    },
+    {
+      "id": "col2_row6",
+      "file": "col2_row6.png",
+      "selector": {
+        "type": "native",
+        "index": 17,
+        "crop_px": [
+          0,
+          540,
+          960,
+          1080
+        ]
+      },
+      "meaning": "Example 3, Error with propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "a4fa28f6dcc82c8031979b260fcb212420f0f9f1b7159060cbe648345b66eeb1",
+      "png_sha256": "82aa4920dd57163112474728e8baefbf739dfcf7a8780d4fc27a51eca33fd895"
+    },
+    {
+      "id": "col3_row6",
+      "file": "col3_row6.png",
+      "selector": {
+        "type": "native",
+        "index": 23,
+        "crop_px": [
+          0,
+          540,
+          960,
+          1080
+        ]
+      },
+      "meaning": "Example 4, Error with propagation",
+      "size_hint": [
+        960,
+        540
+      ],
+      "pixel_dimensions": [
+        960,
+        540
+      ],
+      "pixel_sha256": "8e98046402017a71c0ee1272549174606467edf15243c91118fff81471b5941f",
+      "png_sha256": "6d400eb46d7ed7f366cde3e468e0d0c33a1fa7aec5b7518fd3b2737f4a4cf47e"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 1,
+      "y": 5.5,
+      "s": "Image 1",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row0",
+      "x": 25.0,
+      "y": 1.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row0",
+      "x": 63.5,
+      "y": 1.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row0",
+      "x": 102.0,
+      "y": 1.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row0",
+      "x": 140.5,
+      "y": 1.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 23.3,
+      "s": "Image 2",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row1",
+      "x": 25.0,
+      "y": 18.8,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row1",
+      "x": 63.5,
+      "y": 18.8,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row1",
+      "x": 102.0,
+      "y": 18.8,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row1",
+      "x": 140.5,
+      "y": 18.8,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 41.1,
+      "s": "GT flow",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row2",
+      "x": 25.0,
+      "y": 36.6,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row2",
+      "x": 63.5,
+      "y": 36.6,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row2",
+      "x": 102.0,
+      "y": 36.6,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row2",
+      "x": 140.5,
+      "y": 36.6,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 58.900000000000006,
+      "s": "Flow\nno propagation",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row3",
+      "x": 25.0,
+      "y": 54.400000000000006,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row3",
+      "x": 63.5,
+      "y": 54.400000000000006,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row3",
+      "x": 102.0,
+      "y": 54.400000000000006,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row3",
+      "x": 140.5,
+      "y": 54.400000000000006,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 76.7,
+      "s": "Flow\nwith propagation",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row4",
+      "x": 25.0,
+      "y": 72.2,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row4",
+      "x": 63.5,
+      "y": 72.2,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row4",
+      "x": 102.0,
+      "y": 72.2,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row4",
+      "x": 140.5,
+      "y": 72.2,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 94.5,
+      "s": "Error\nno propagation",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row5",
+      "x": 25.0,
+      "y": 90.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row5",
+      "x": 63.5,
+      "y": 90.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row5",
+      "x": 102.0,
+      "y": 90.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row5",
+      "x": 140.5,
+      "y": 90.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 112.30000000000001,
+      "s": "Error\nwith propagation",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row6",
+      "x": 25.0,
+      "y": 107.80000000000001,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row6",
+      "x": 63.5,
+      "y": 107.80000000000001,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row6",
+      "x": 102.0,
+      "y": 107.80000000000001,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row6",
+      "x": 140.5,
+      "y": 107.80000000000001,
+      "w": 37.5,
+      "h": 17.1
+    }
+  ],
+  "reconstruction_notes": [
+    "Preserve all four examples and all seven scientific rows.",
+    "Use shared row labels and narrow gutters close to the original dense matrix.",
+    "Keep the original error images as separate source outputs; do not calculate new error values from colour.",
+    "Restore the original displayed panel aspect ratio and avoid an unnecessary example-title row; only narrow row gutters add height."
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "path": "assets/source_stroke_sketch.png",
+    "pdf_page_1based": 4,
+    "original_figure": 4,
+    "crop_pdf_bp": [
+      315,
+      139,
+      490,
+      220
+    ],
+    "sha256": "e79e60b15adff59f4c9bfacbf033ee9ba1d538810bbf8177270130ddaff0fa80",
+    "extraction": "Original source Fig.4 pen-stroke example rendered at 288dpi; auxiliary input representation, not a claimed decoder reconstruction"
+  }
+]

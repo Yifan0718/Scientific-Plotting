@@ -1,0 +1,1 @@
+\paragraph{Contrastive learning.} Two augmentations are independently sampled from the same family. Encoder $f$ and nonlinear projection head $g$ share parameters across the two branches. The contrastive loss compares the two projections and uses other augmented examples in the minibatch as negatives. Downstream prediction uses the encoder representation $h=f(\widetilde{x})$.

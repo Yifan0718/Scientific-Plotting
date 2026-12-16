@@ -1,0 +1,169 @@
+{
+  "id": "V27",
+  "title": "Small-object motion after learned upsampling",
+  "style": "optical_flow_ablation_pair",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V27",
+  "source": {
+    "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
+    "authors": [
+      "Zachary Teed",
+      "Jia Deng"
+    ],
+    "year": 2020,
+    "venue": "arXiv preprint arXiv:2003.12039v3",
+    "url": "https://arxiv.org/pdf/2003.12039v3",
+    "figure": "9",
+    "page_1based": 20,
+    "pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+    "figure_bbox_pdf_pt": [
+      34.02,
+      232.53,
+      379.85,
+      317.57
+    ],
+    "examined_version": "2003.12039v3; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How does learned convex upsampling affect thin motion boundaries and small moving objects?",
+    "method_mechanism": "RAFT builds all-pairs multi-scale correlations and recurrently updates a low-resolution flow field. Its learned upsampler predicts convex weights over nine coarse neighbours for each high-resolution output pixel.",
+    "source_result_interpretation": "The original bird example shows a sharper small-object flow region with convex upsampling than with bilinear interpolation. The figure is a qualitative upsampling ablation, without an accompanying numeric error map.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels.",
+    "roi_identity": {
+      "region_px_each_flow_panel": [
+        330,
+        0,
+        485,
+        90
+      ],
+      "purpose": "Identical spatial bird window; no synthesized detail or error metric."
+    }
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Zachary Teed; Jia Deng. RAFT: Recurrent All-Pairs Field Transforms for Optical Flow. 2003.12039v3. Figure 9.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2003.12039v3"
+  },
+  "size_mm": [
+    180,
+    44
+  ],
+  "assets": [
+    {
+      "id": "flow_0",
+      "file": "flow_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          0,
+          34,
+          520,
+          256
+        ]
+      },
+      "meaning": "Bilinear upsampling flow field",
+      "size_hint": [
+        520,
+        222
+      ],
+      "pixel_dimensions": [
+        520,
+        222
+      ],
+      "pixel_sha256": "29ad135a159ca623eec559b39496a4e8d6ab8996c3ee0a582abd0598c6699580",
+      "png_sha256": "5518af0d94774b9556338bd8aa95fcc783534e4804e6cc942a5726ebf67f09aa"
+    },
+    {
+      "id": "flow_1",
+      "file": "flow_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          520,
+          34,
+          1041,
+          256
+        ]
+      },
+      "meaning": "Learned convex upsampling flow field",
+      "size_hint": [
+        521,
+        222
+      ],
+      "pixel_dimensions": [
+        521,
+        222
+      ],
+      "pixel_sha256": "332068187e3167b41e23aab46ed396f614d14ee741ea6fd062950abaf6aacff8",
+      "png_sha256": "0940df23632fd9ba50dec07306036eaa049ac18c843ca1b25604c72c1f7ff7bb"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "flow_0",
+      "x": 1,
+      "y": 6,
+      "w": 88,
+      "h": 37.57
+    },
+    {
+      "type": "text",
+      "x": 45,
+      "y": 1,
+      "s": "Bilinear upsampling",
+      "size": 9,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "rect",
+      "x": 56.84615384615385,
+      "y": 6,
+      "w": 26.23076923076923,
+      "h": 15.231081081081081,
+      "color": "#535C66",
+      "width": 0.22,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "flow_1",
+      "x": 91,
+      "y": 6,
+      "w": 88,
+      "h": 37.57
+    },
+    {
+      "type": "text",
+      "x": 135,
+      "y": 1,
+      "s": "Convex upsampling",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "rect",
+      "x": 146.73896353166987,
+      "y": 6,
+      "w": 26.18042226487524,
+      "h": 15.231081081081081,
+      "color": "#535C66",
+      "width": 0.22,
+      "fill": null
+    }
+  ],
+  "reconstruction_notes": [
+    "Retain the original tight side-by-side flow-field strip at almost the same width and height.",
+    "Replace embedded raster condition titles with independent TeX text.",
+    "Mark the same bird window in both panels without creating a second row of enlargements."
+  ]
+}

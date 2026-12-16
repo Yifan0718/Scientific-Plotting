@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.5-source-figure-identity-map-1",
+  "paper_id": "P029",
+  "basis": "Explicit SHA-bound cross-version matching of complete source figures, using actual source-crop and primary-page visual examination. Primary whole-paper reading remains in the unchanged analysis record. Figure identity does not assert that every other page/version is identical.",
+  "analysis_sha256": "08fddb42300d0d4b36291df4a1c85392bf03f9baa4857fc90edfdf9729a5ea5b",
+  "reviewer": "audit_paper_library",
+  "source_figure_mappings": [
+    {
+      "source_id": "reproduction_pinned_source",
+      "source_pdf_sha256": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+      "source_label": "F5",
+      "source_figure_number": "5",
+      "pdf_page_1based": 4,
+      "canonical_item_id": "F5",
+      "canonical_item_ids": [
+        "F5"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P029-IDENTITY-Q02-SOURCE",
+      "primary_actual_view_event": "P029-IDENTITY-Q02-PRIMARY",
+      "identity_relation": "Same complete scientific figure; all crop RGB bytes match at Matrix(4,4), and both pinned original crop and primary page were actually displayed.",
+      "pixel_equivalence": {
+        "case_id": "Q02",
+        "original_sha": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+        "primary_sha": "e1b10db76adeb0d21a014b9abcf42f6a6af928540c223f010fa1d8c293d9d105",
+        "same_crop_pixel_bytes": true,
+        "original_crop_size": [
+          992,
+          584
+        ],
+        "primary_crop_size": [
+          992,
+          584
+        ],
+        "original_pixels_sha256": "7b74cb9ae03dec1c5bd1ab2bb9b514b1ec2484915f94b3acdaccdfb83aa9f704",
+        "primary_pixels_sha256": "7b74cb9ae03dec1c5bd1ab2bb9b514b1ec2484915f94b3acdaccdfb83aa9f704"
+      },
+      "source_crop_pdf_bp": [
+        306,
+        323,
+        554,
+        469
+      ],
+      "case_ids": [
+        "Q02"
+      ]
+    },
+    {
+      "source_id": "reproduction_pinned_source",
+      "source_pdf_sha256": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+      "source_label": "F7",
+      "source_figure_number": "7",
+      "pdf_page_1based": 5,
+      "canonical_item_id": "F7",
+      "canonical_item_ids": [
+        "F7"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P029-IDENTITY-Q03-SOURCE",
+      "primary_actual_view_event": "P029-IDENTITY-Q03-PRIMARY",
+      "identity_relation": "Same complete scientific figure; all crop RGB bytes match at Matrix(4,4), and both pinned original crop and primary page were actually displayed.",
+      "pixel_equivalence": {
+        "case_id": "Q03",
+        "original_sha": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+        "primary_sha": "e1b10db76adeb0d21a014b9abcf42f6a6af928540c223f010fa1d8c293d9d105",
+        "same_crop_pixel_bytes": true,
+        "original_crop_size": [
+          964,
+          836
+        ],
+        "primary_crop_size": [
+          964,
+          836
+        ],
+        "original_pixels_sha256": "ffa74ffb84de7386191163ae5ef68bcc02e833406f2c96ed95cf499bcc32fdc4",
+        "primary_pixels_sha256": "ffa74ffb84de7386191163ae5ef68bcc02e833406f2c96ed95cf499bcc32fdc4"
+      },
+      "source_crop_pdf_bp": [
+        306,
+        66,
+        547,
+        275
+      ],
+      "case_ids": [
+        "Q03"
+      ]
+    },
+    {
+      "source_id": "reproduction_pinned_source",
+      "source_pdf_sha256": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+      "source_label": "F8",
+      "source_figure_number": "8",
+      "pdf_page_1based": 6,
+      "canonical_item_id": "F8",
+      "canonical_item_ids": [
+        "F8"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P029-IDENTITY-Q04-SOURCE",
+      "primary_actual_view_event": "P029-IDENTITY-Q04-PRIMARY",
+      "identity_relation": "Same complete scientific figure; all crop RGB bytes match at Matrix(4,4), and both pinned original crop and primary page were actually displayed.",
+      "pixel_equivalence": {
+        "case_id": "Q04",
+        "original_sha": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+        "primary_sha": "e1b10db76adeb0d21a014b9abcf42f6a6af928540c223f010fa1d8c293d9d105",
+        "same_crop_pixel_bytes": true,
+        "original_crop_size": [
+          696,
+          424
+        ],
+        "primary_crop_size": [
+          696,
+          424
+        ],
+        "original_pixels_sha256": "d1169a79740dcebe8823806deb0b03c43d68df53260ae942fc68fddb867dcee6",
+        "primary_pixels_sha256": "d1169a79740dcebe8823806deb0b03c43d68df53260ae942fc68fddb867dcee6"
+      },
+      "source_crop_pdf_bp": [
+        84,
+        182,
+        258,
+        288
+      ],
+      "case_ids": [
+        "Q04"
+      ]
+    },
+    {
+      "source_id": "reproduction_pinned_source",
+      "source_pdf_sha256": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+      "source_label": "F9",
+      "source_figure_number": "9",
+      "pdf_page_1based": 7,
+      "canonical_item_id": "F9",
+      "canonical_item_ids": [
+        "F9"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P029-IDENTITY-Q05-SOURCE",
+      "primary_actual_view_event": "P029-IDENTITY-Q05-PRIMARY",
+      "identity_relation": "Same complete scientific figure; all crop RGB bytes match at Matrix(4,4), and both pinned original crop and primary page were actually displayed.",
+      "pixel_equivalence": {
+        "case_id": "Q05",
+        "original_sha": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+        "primary_sha": "e1b10db76adeb0d21a014b9abcf42f6a6af928540c223f010fa1d8c293d9d105",
+        "same_crop_pixel_bytes": true,
+        "original_crop_size": [
+          952,
+          624
+        ],
+        "primary_crop_size": [
+          952,
+          624
+        ],
+        "original_pixels_sha256": "00549e10f899b92b2e4969a7719a3dbfd1e9e0e135db7c3df4646aecd1124a80",
+        "primary_pixels_sha256": "00549e10f899b92b2e4969a7719a3dbfd1e9e0e135db7c3df4646aecd1124a80"
+      },
+      "source_crop_pdf_bp": [
+        54,
+        274,
+        292,
+        430
+      ],
+      "case_ids": [
+        "Q05"
+      ]
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P029-IDENTITY-Q02-SOURCE",
+      "source_pdf_sha256": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+      "pdf_page_1based": 4,
+      "rendered_image_path": "v15_work/engineering_preflight_104_20261209/q_review/Q02_comparison.jpg",
+      "rendered_image_sha256": "63ef4a3b03452796fd2f4a99c0e5f4ae1ec180b08542d104de97d946de0993fa",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "actual_display_scope": "Entire original figure crop in left column of displayed original/fresh comparison; crop verified from pinned PDF.",
+      "reading_claim": "Figure-identity visual comparison only; does not assert a new whole-paper text reading."
+    },
+    {
+      "event_id": "P029-IDENTITY-Q02-PRIMARY",
+      "source_pdf_sha256": "e1b10db76adeb0d21a014b9abcf42f6a6af928540c223f010fa1d8c293d9d105",
+      "pdf_page_1based": 4,
+      "rendered_image_path": "v15_work/engineering_preflight_104_20261209/q_review/identity/P029_F5_primary_p004.png",
+      "rendered_image_sha256": "d395721a0d4231dd0feaf6499b2385a5e97a7223fd58cba0bd63c1bbb383b45e",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "actual_display_scope": "Entire primary-edition page displayed, with complete figure and caption inspected.",
+      "reading_claim": "Figure-identity visual comparison only; does not assert a new whole-paper text reading."
+    },
+    {
+      "event_id": "P029-IDENTITY-Q03-SOURCE",
+      "source_pdf_sha256": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+      "pdf_page_1based": 5,
+      "rendered_image_path": "v15_work/engineering_preflight_104_20261209/q_review/Q03_comparison.jpg",
+      "rendered_image_sha256": "a9daa91e941da86a8c0924e6cc66afe18984368d03a6fcd13e96ccf0d71d5af5",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "actual_display_scope": "Entire original figure crop in left column of displayed original/fresh comparison; crop verified from pinned PDF.",
+      "reading_claim": "Figure-identity visual comparison only; does not assert a new whole-paper text reading."
+    },
+    {
+      "event_id": "P029-IDENTITY-Q03-PRIMARY",
+      "source_pdf_sha256": "e1b10db76adeb0d21a014b9abcf42f6a6af928540c223f010fa1d8c293d9d105",
+      "pdf_page_1based": 5,
+      "rendered_image_path": "v15_work/engineering_preflight_104_20261209/q_review/identity/P029_F7_primary_p005.png",
+      "rendered_image_sha256": "94244e338de631a091c319e6da4d4a5a006d44cce2e31ed6b56f6b6e5c57e30d",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "actual_display_scope": "Entire primary-edition page displayed, with complete figure and caption inspected.",
+      "reading_claim": "Figure-identity visual comparison only; does not assert a new whole-paper text reading."
+    },
+    {
+      "event_id": "P029-IDENTITY-Q04-SOURCE",
+      "source_pdf_sha256": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+      "pdf_page_1based": 6,
+      "rendered_image_path": "v15_work/engineering_preflight_104_20261209/q_review/Q04_comparison.jpg",
+      "rendered_image_sha256": "c28f5b83d1590d40bfba20b5f61b7851d30c92098a5cae8db879ca2fb5f8b7b5",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "actual_display_scope": "Entire original figure crop in left column of displayed original/fresh comparison; crop verified from pinned PDF.",
+      "reading_claim": "Figure-identity visual comparison only; does not assert a new whole-paper text reading."
+    },
+    {
+      "event_id": "P029-IDENTITY-Q04-PRIMARY",
+      "source_pdf_sha256": "e1b10db76adeb0d21a014b9abcf42f6a6af928540c223f010fa1d8c293d9d105",
+      "pdf_page_1based": 6,
+      "rendered_image_path": "v15_work/engineering_preflight_104_20261209/q_review/identity/P029_F8_primary_p006.png",
+      "rendered_image_sha256": "97d5886a4343b15a7ffba00fa402e22846f8d9905bf31c86f5e29b7f010da3b0",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "actual_display_scope": "Entire primary-edition page displayed, with complete figure and caption inspected.",
+      "reading_claim": "Figure-identity visual comparison only; does not assert a new whole-paper text reading."
+    },
+    {
+      "event_id": "P029-IDENTITY-Q05-SOURCE",
+      "source_pdf_sha256": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+      "pdf_page_1based": 7,
+      "rendered_image_path": "v15_work/engineering_preflight_104_20261209/q_review/Q05_comparison.jpg",
+      "rendered_image_sha256": "395bef478a7ef5e6cbed3ed4ce1961ce7aa927d329e72a5d3d6bd549b2c02303",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "actual_display_scope": "Entire original figure crop in left column of displayed original/fresh comparison; crop verified from pinned PDF.",
+      "reading_claim": "Figure-identity visual comparison only; does not assert a new whole-paper text reading."
+    },
+    {
+      "event_id": "P029-IDENTITY-Q05-PRIMARY",
+      "source_pdf_sha256": "e1b10db76adeb0d21a014b9abcf42f6a6af928540c223f010fa1d8c293d9d105",
+      "pdf_page_1based": 7,
+      "rendered_image_path": "v15_work/engineering_preflight_104_20261209/q_review/identity/P029_F9_primary_p007.png",
+      "rendered_image_sha256": "5cb881b96789f31d4d23616be3f27a785be54ccfb79f9c5c83cb64d0aae0fc32",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "actual_display_scope": "Entire primary-edition page displayed, with complete figure and caption inspected.",
+      "reading_claim": "Figure-identity visual comparison only; does not assert a new whole-paper text reading."
+    }
+  ],
+  "public_paper_count_increment": 0,
+  "reproduction_count_increment": 0
+}

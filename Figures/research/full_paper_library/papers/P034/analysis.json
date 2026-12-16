@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:B14",
+    "source_url": "https://openreview.net/forum?id=FjNys5c7VyY",
+    "pdf_url": "https://arxiv.org/pdf/2209.14988v1",
+    "version": "arXiv:2209.14988v1, 2022-09-29, reviewed preprint; formal venue independently verified as ICLR 2023",
+    "pdf_sha256": "4473f1693549e74ae651447936a959ce010ee988a943165a8df907c2e2d9fdcb",
+    "pdf_bytes": 10952958,
+    "pdf_pages": 18
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 9,
+    "numbered_tables": 1,
+    "total_items": 10,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P034",
+  "reviewer": "reader-51f5e2",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "section_coverage": [
+    "Abstract and introduction",
+    "1 Related work",
+    "2 Diffusion models and score distillation sampling including all derivations",
+    "3 Algorithm and complete rendering/training details",
+    "4 All experiments and progressive ablations",
+    "5 Discussion",
+    "Complete References pp10–14",
+    "A1 Pseudocode",
+    "A2 NeRF details and all hyperparameters",
+    "A3 Evaluation protocol",
+    "A4 SDS derivation and score matching connections",
+    "A5 Guidance and seed sweep"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "source_document": "main_paper",
+      "actual_view_event": "P034-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_document": "main_paper",
+      "actual_view_event": "P034-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "source_document": "main_paper",
+      "actual_view_event": "P034-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "source_document": "main_paper",
+      "actual_view_event": "P034-V007"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "source_document": "main_paper",
+      "actual_view_event": "P034-V008"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "source_document": "main_paper",
+      "actual_view_event": "P034-V009"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "source_document": "main_paper",
+      "actual_view_event": "P034-V015"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "source_document": "main_paper",
+      "actual_view_event": "P034-V015"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "source_document": "main_paper",
+      "actual_view_event": "P034-V018"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "source_document": "main_paper",
+      "actual_view_event": "P034-V008"
+    }
+  ],
+  "core_150_eligible": true,
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "formal_materials_basis": "Author project links the fixed arXiv v1 18-page PDF, whose A1–A5 have been fully read. OpenReview page/API returned verification/403; no claim of reading inaccessible additional attachments or online videos.",
+  "bibliographic_crosscheck": {
+    "official_project": "https://dreamfusion3d.github.io/",
+    "fixed_arxiv": "https://arxiv.org/abs/2209.14988v1",
+    "tool_references": [
+      "turn350936689view0",
+      "turn708032965view0",
+      "turn708032965view1"
+    ],
+    "openreview_access": "403/verification challenge",
+    "source_code_execution_claimed": false
+  },
+  "reading_completed_utc": "2026-12-08T21:49:00.766088+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "793f16cecc445d3298ee6e32a29d34476231d732a4d0d41fe0bc619f0e9eea82",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P034-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "4473f1693549e74ae651447936a959ce010ee988a943165a8df907c2e2d9fdcb",
+      "render_dpi": 135,
+      "render_sha256": "5c4d1f707c0c02ab3c8645f4e0427b34c160c9028de364edfe80da39fa201602",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P034-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "4473f1693549e74ae651447936a959ce010ee988a943165a8df907c2e2d9fdcb",
+      "render_dpi": 135,
+      "render_sha256": "c765052b4a56fb29695bd6d4d7227841a36074ee7dc673ee5def02211b570617",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P034-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "4473f1693549e74ae651447936a959ce010ee988a943165a8df907c2e2d9fdcb",
+      "render_dpi": 135,
+      "render_sha256": "30ac3e4fa9e89cb43e9565d1e01b690a40d69991ad1350815719b7a8cdccfddc",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P034-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "4473f1693549e74ae651447936a959ce010ee988a943165a8df907c2e2d9fdcb",
+      "render_dpi": 135,
+      "render_sha256": "921328043abe54f298c0689d8b5873266d310ded0c8d1b4cc180ec8be83125d5",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P034-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "4473f1693549e74ae651447936a959ce010ee988a943165a8df907c2e2d9fdcb",
+      "render_dpi": 135,
+      "render_sha256": "f4be25d7b7af44d919b3d3aa52aae66ecc74e887ea7a4485ebf197559a19be9c",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P034-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "4473f1693549e74ae651447936a959ce010ee988a943165a8df907c2e2d9fdcb",
+      "render_dpi": 135,
+      "render_sha256": "8692c0f2e21387b00f8597dbb27d3913f797b31de60aba5c7ad19d32818bd458",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P034-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "4473f1693549e74ae651447936a959ce010ee988a943165a8df907c2e2d9fdcb",
+      "render_dpi": 135,
+      "render_sha256": "65423785f832e486bd34da2c3123e266adbc8b56556bf7861f24b20e84dd39e5",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P034-V018",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "4473f1693549e74ae651447936a959ce010ee988a943165a8df907c2e2d9fdcb",
+      "render_dpi": 135,
+      "render_sha256": "46ae36f9cf7762986320cfb285ce393fb5d138bfc79183c4a41f90102f15414b",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

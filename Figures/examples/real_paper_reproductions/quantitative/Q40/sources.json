@@ -1,0 +1,48 @@
+{
+  "case_id": "Q40",
+  "paper_title": "Densely Connected Convolutional Networks",
+  "authors": [
+    "Gao Huang",
+    "Zhuang Liu",
+    "Laurens van der Maaten",
+    "Kilian Q. Weinberger"
+  ],
+  "year": 2017,
+  "venue": "CVPR 2017 proceedings, pages 4700\u20134708",
+  "source_url": "https://openaccess.thecvf.com/content_cvpr_2017/html/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.html",
+  "pdf_url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.pdf",
+  "pdf_sha256": "94d6252e5508eb047be64bbc7bd095a46064d0b51fc73206d9591578477aaee1",
+  "version": "CVPR 2017 proceedings, pages 4700\u20134708; exact fixed bytes identified by SHA256",
+  "original_figure": "Figure 3",
+  "pdf_page_1based": 6,
+  "original_crop_pdf_bp": [
+    244,
+    62,
+    544,
+    171
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "Dense feature reuse improves parameter and computation efficiency",
+  "chart_type": "Complete two-panel accuracy\u2013cost comparison with all model labels",
+  "method_context": [
+    "DenseNet concatenates all earlier features within each dense block.",
+    "The four ImageNet DenseNet-BC models use growth 32, except the wider 161-layer model with growth 48.",
+    "Figure 3 reports single-crop ImageNet validation error against parameters and source FLOPs.",
+    "The original vector plot and Table 3 contain different values for some DenseNet models; this reproduction is pinned to the complete original Figure 3."
+  ],
+  "original_full_figure_included": true,
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "All recovered scientific values and original graphical elements"
+    },
+    {
+      "path": "extraction.json",
+      "role": "Exact source vector commands, axis calibration and printed text evidence"
+    }
+  ],
+  "attribution": "Reconstruction of complete Figure 3 in Densely Connected Convolutional Networks. Scientific data and comparison belong to the original study; plotting source and TeX layout are newly authored.",
+  "full_read_library_record": "P142; see full paper and all figure/table analysis"
+}

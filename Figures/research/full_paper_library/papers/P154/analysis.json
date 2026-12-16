@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V38",
+    "source_url": "https://arxiv.org/abs/2108.10869v1",
+    "pdf_url": "https://arxiv.org/pdf/2108.10869v1",
+    "version": "2108.10869v1",
+    "pdf_sha256": "e036cf5c57d5a1267de7f6d3230fe1e8224001ce74bdecd4b97869e1df7832d5",
+    "pdf_bytes": 11130224,
+    "pdf_pages": 16
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 10,
+    "numbered_tables": 6,
+    "total_items": 16,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P154",
+  "title": "DROID-SLAM: Deep Visual SLAM for Monocular, Stereo, and RGB-D Cameras",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction and contributions",
+    "2 Related work",
+    "3 Overview and frame graph",
+    "3.1 Feature extraction and correlation",
+    "3.2 Recurrent update and dense bundle adjustment",
+    "3.3 Training and losses",
+    "3.4 Tracking, backend, stereo and RGB-D",
+    "4 Experiments and datasets",
+    "Ablations",
+    "Timing and memory",
+    "5 Conclusions",
+    "References 1–61",
+    "Appendix A TartanAir trajectories",
+    "Appendix B Camera model and Jacobians",
+    "Appendix C Network architecture"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "analysis_heading": "F1具体观察、迁移与核验",
+      "actual_view_event": "P154-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "F2具体观察、迁移与核验",
+      "actual_view_event": "P154-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "F3具体观察、迁移与核验",
+      "actual_view_event": "P154-V007"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "F4具体观察、迁移与核验",
+      "actual_view_event": "P154-V009"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "F5具体观察、迁移与核验",
+      "actual_view_event": "P154-V010"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "F6具体观察、迁移与核验",
+      "actual_view_event": "P154-V010"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "F7具体观察、迁移与核验",
+      "actual_view_event": "P154-V010"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "F8具体观察、迁移与核验",
+      "actual_view_event": "P154-V014"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "F9具体观察、迁移与核验",
+      "actual_view_event": "P154-V016"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "F10具体观察、迁移与核验",
+      "actual_view_event": "P154-V016"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T1具体观察、迁移与核验",
+      "actual_view_event": "P154-V007"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T2具体观察、迁移与核验",
+      "actual_view_event": "P154-V008"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T3具体观察、迁移与核验",
+      "actual_view_event": "P154-V008"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T4具体观察、迁移与核验",
+      "actual_view_event": "P154-V008"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "T5具体观察、迁移与核验",
+      "actual_view_event": "P154-V009"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "T6具体观察、迁移与核验",
+      "actual_view_event": "P154-V009"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Zachary Teed",
+      "Jia Deng"
+    ],
+    "venue": "NeurIPS 2021",
+    "year": 2021,
+    "arxiv_version": "2108.10869v1"
+  },
+  "bibliographic_crosscheck": {
+    "official_code": "https://github.com/princeton-vl/DROID-SLAM",
+    "tool_references": [
+      "turn700581357view0"
+    ],
+    "current_code_used_only_for_mathematical_crosscheck_not_as_v1_configuration": true,
+    "code_sha256": {
+      "official_droid_slam_geom_projective_ops.py": "1fb5fe17787bd0f8421d9d35e8cd6643a7f69d28526db0dcc6948c576ce0e183",
+      "official_droid_slam_modules_extractor.py": "4952aaaae9afb60cd1c65ac005427d438af3e46e127d14687b73cec019d32b2f",
+      "official_droid_slam_droid_net.py": "dc84eef8e62733afbb1742750b44bdc85ec80768f59b96a1ce9a1c0bf93dcc12"
+    }
+  },
+  "reading_completed_utc": "2026-12-08T20:49:47.462148+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "5e3308caabb9c543a733b448ea388046ef0efbeaac6a846d8181d6af1e3dc520",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P154-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "e036cf5c57d5a1267de7f6d3230fe1e8224001ce74bdecd4b97869e1df7832d5",
+      "render_dpi": 135,
+      "render_sha256": "d8cbf8c077172890f7bcea3889a8958c3d48a650b56e81d023377c1dbc5951b4",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P154-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "e036cf5c57d5a1267de7f6d3230fe1e8224001ce74bdecd4b97869e1df7832d5",
+      "render_dpi": 135,
+      "render_sha256": "2a18367a2c0361743fafbc6b6d49a9693699fe23b8d50f3ca6b908719308b397",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P154-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "e036cf5c57d5a1267de7f6d3230fe1e8224001ce74bdecd4b97869e1df7832d5",
+      "render_dpi": 135,
+      "render_sha256": "a29d41c5c145ef3c3b6c286f67d4f10eadebabface3bf044e65c5e4d62a56480",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P154-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "e036cf5c57d5a1267de7f6d3230fe1e8224001ce74bdecd4b97869e1df7832d5",
+      "render_dpi": 135,
+      "render_sha256": "0821f808540e95dc101919ba3214311119aea49642db32f01f2f4bd97e417f44",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P154-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "e036cf5c57d5a1267de7f6d3230fe1e8224001ce74bdecd4b97869e1df7832d5",
+      "render_dpi": 135,
+      "render_sha256": "b45568186b8ec7314d9ca1a7c6fe6ce730a76614afe922666eb92462a93c00c5",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P154-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "e036cf5c57d5a1267de7f6d3230fe1e8224001ce74bdecd4b97869e1df7832d5",
+      "render_dpi": 135,
+      "render_sha256": "aa358fbbf56c878da7148e07224e6ce1f6ce5e341891432ee84c6be9b5ba72db",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P154-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "e036cf5c57d5a1267de7f6d3230fe1e8224001ce74bdecd4b97869e1df7832d5",
+      "render_dpi": 135,
+      "render_sha256": "ba034fcb82b25f640744542e79ddd7435ce68fd8cddf5d5e959288ce5246ce5b",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P154-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "e036cf5c57d5a1267de7f6d3230fe1e8224001ce74bdecd4b97869e1df7832d5",
+      "render_dpi": 135,
+      "render_sha256": "c11f9838b0a5d98d8c919a48abdda6c45bc87c969c40527201e9f7ac941f56c3",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "id": "V15",
+  "title": "Prompt style and object representation",
+  "style": "text_style_contact_sheet",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders",
+    "authors": [
+      "Kevin Frans",
+      "L. B. Soros",
+      "Olaf Witkowski"
+    ],
+    "year": 2022,
+    "venue": "NeurIPS 2022",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf",
+    "figure": "6",
+    "page_1based": 7,
+    "pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+    "figure_bbox_pdf_pt": [
+      108,
+      72,
+      504,
+      154
+    ],
+    "examined_version": "Official NeurIPS 2022 conference PDF, 12 pages; arXiv began in 2021, while the cited publication year is 2022."
+  },
+  "scientific_brief": {
+    "question": "How do style terms alter the output of the same text-to-drawing optimizer?",
+    "method_mechanism": "CLIPDraw optimizes colored Bézier curves to match text and image encodings.",
+    "source_result_interpretation": "The six cat outputs show style-dependent changes in texture and in the represented form.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Kevin Frans; L. B. Soros; Olaf Witkowski. CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders. NeurIPS 2022, 2022. Figure 6.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf"
+  },
+  "size_mm": [
+    180,
+    42
+  ],
+  "assets": [
+    {
+      "id": "cat_style_0",
+      "file": "cat_style_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          10,
+          8,
+          356,
+          354
+        ]
+      },
+      "meaning": "Drawing",
+      "size_hint": [
+        346,
+        346
+      ],
+      "pixel_dimensions": [
+        346,
+        346
+      ],
+      "pixel_sha256": "e8d058476c958c46f232da43b45a91d95687958fe775e2b5a90df93567c57e58",
+      "png_sha256": "872501db316e05989f3633d4a985288f8ca2bfcf7a1e016281e2da960ffa83ee"
+    },
+    {
+      "id": "cat_style_1",
+      "file": "cat_style_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          398,
+          8,
+          745,
+          354
+        ]
+      },
+      "meaning": "Photograph",
+      "size_hint": [
+        347,
+        346
+      ],
+      "pixel_dimensions": [
+        347,
+        346
+      ],
+      "pixel_sha256": "a30d4b921bc040181ef3438131e91a1a05d69114790924381e0f8e871cab5a47",
+      "png_sha256": "ad7fe803a4ff8556117b2102d11a99dfbe3afa8e36212cf50df662bf0826ecd0"
+    },
+    {
+      "id": "cat_style_2",
+      "file": "cat_style_2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          787,
+          8,
+          1134,
+          354
+        ]
+      },
+      "meaning": "3D render",
+      "size_hint": [
+        347,
+        346
+      ],
+      "pixel_dimensions": [
+        347,
+        346
+      ],
+      "pixel_sha256": "abca59e31c7ebf3245c52c079ac42fd68f021f1efe633319ee18a9124f5bb2de",
+      "png_sha256": "a0093c2119450025b47202514fe53f679beb370260587b2c5806543a019347bc"
+    },
+    {
+      "id": "cat_style_3",
+      "file": "cat_style_3.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1175,
+          6,
+          1521,
+          352
+        ]
+      },
+      "meaning": "Woodblock",
+      "size_hint": [
+        346,
+        346
+      ],
+      "pixel_dimensions": [
+        346,
+        346
+      ],
+      "pixel_sha256": "3c1d9246f9462331285f3012a25d8f938cf09ed5f4f31ee76d2be55e6e43844f",
+      "png_sha256": "096bd7d0806e8decbdb7de22938b52512341a789fb0d58c7197fa8083e82e8da"
+    },
+    {
+      "id": "cat_style_4",
+      "file": "cat_style_4.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1563,
+          5,
+          1910,
+          352
+        ]
+      },
+      "meaning": "Watercolor",
+      "size_hint": [
+        347,
+        347
+      ],
+      "pixel_dimensions": [
+        347,
+        347
+      ],
+      "pixel_sha256": "6973b6a1bfca2de1b9d71ac986d864caea1c62bd790913832cc4b258c2632ebd",
+      "png_sha256": "941ea0cc30f262378feff0b60d81124cb01f01436219cd7a945d5ed3206bcbca"
+    },
+    {
+      "id": "cat_style_5",
+      "file": "cat_style_5.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1952,
+          4,
+          2299,
+          350
+        ]
+      },
+      "meaning": "Wireframe",
+      "size_hint": [
+        347,
+        346
+      ],
+      "pixel_dimensions": [
+        347,
+        346
+      ],
+      "pixel_sha256": "8518f29fc4aad76b1304153305dd9dc830f8816933c9db77ba1ab646ba46eec6",
+      "png_sha256": "9c2255a32f1b4b566e3d67616190652528476fc0286a6e20ee02a061aac43b81"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "cat_style_0",
+      "x": 1.5,
+      "y": 1.0,
+      "w": 27.5,
+      "h": 27.5
+    },
+    {
+      "type": "text",
+      "x": 15.25,
+      "y": 29.5,
+      "s": "\"A drawing\nof a cat\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cat_style_1",
+      "x": 31.4,
+      "y": 1.0396253602305467,
+      "w": 27.5,
+      "h": 27.420749279538907
+    },
+    {
+      "type": "text",
+      "x": 45.15,
+      "y": 29.5,
+      "s": "\"A realistic\nphotograph\nof a cat\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cat_style_2",
+      "x": 61.3,
+      "y": 1.0396253602305467,
+      "w": 27.5,
+      "h": 27.420749279538907
+    },
+    {
+      "type": "text",
+      "x": 75.05,
+      "y": 29.5,
+      "s": "\"A cat as 3D\nrendered in\nUnreal Engine\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cat_style_3",
+      "x": 91.19999999999999,
+      "y": 1.0,
+      "w": 27.5,
+      "h": 27.5
+    },
+    {
+      "type": "text",
+      "x": 104.94999999999999,
+      "y": 29.5,
+      "s": "\"A Japanese\nwoodblock print\nof one cat\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cat_style_4",
+      "x": 121.1,
+      "y": 1.0,
+      "w": 27.5,
+      "h": 27.5
+    },
+    {
+      "type": "text",
+      "x": 134.85,
+      "y": 29.5,
+      "s": "\"A watercolor\npainting of a cat\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cat_style_5",
+      "x": 151.0,
+      "y": 1.0396253602305467,
+      "w": 27.5,
+      "h": 27.420749279538907
+    },
+    {
+      "type": "text",
+      "x": 164.75,
+      "y": 29.5,
+      "s": "\"A 3D wireframe\nmodel of a cat\"",
+      "size": 8.0,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "new29",
+  "original_prompt_strings": [
+    "A drawing of a cat",
+    "A realistic photograph of a cat",
+    "A cat as 3D rendered in Unreal Engine",
+    "A Japanese woodblock print of one cat",
+    "A watercolor painting of a cat",
+    "A 3D wireframe model of a cat"
+  ],
+  "reconstruction_notes": [
+    "Keep the source compact six-style strip and essentially the same object scale.",
+    "Retain all six original prompt strings in native TeX below their matching scientific outputs."
+  ]
+}

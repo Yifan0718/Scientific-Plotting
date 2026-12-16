@@ -1,0 +1,432 @@
+{
+  "paper": {
+    "key": "real_v22",
+    "title": "Instant Neural Graphics Primitives with a Multiresolution Hash Encoding",
+    "authors": [
+      "Thomas Müller",
+      "Alex Evans",
+      "Christoph Schied",
+      "Alexander Keller"
+    ],
+    "year": 2022,
+    "venue": "ACM Transactions on Graphics 41(4), SIGGRAPH 2022",
+    "url": "https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf"
+  },
+  "examined_version": "Author-hosted TOG 41(4) 2022 manuscript (mueller2022instant.pdf); SHA256 pinned",
+  "figure_number": "9",
+  "pdf_page_1based": 8,
+  "source_pdf_url": "https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf",
+  "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+  "original_figure_bbox_pdf_pt": [
+    51.5,
+    498,
+    561,
+    644
+  ],
+  "original_figure_complete": true,
+  "style": "neural_radiance_cache_view_scale_comparison",
+  "license": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Thomas Müller; Alex Evans; Christoph Schied; Alexander Keller. Instant Neural Graphics Primitives with a Multiresolution Hash Encoding. ACM Transactions on Graphics 41(4), SIGGRAPH 2022, 2022. Figure 9.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "nrc_0_0",
+      "file": "assets/nrc_0_0.png",
+      "meaning": "Multiresolution hash far view",
+      "selector": {
+        "type": "native",
+        "index": 32,
+        "crop_px": [
+          393,
+          0,
+          1120,
+          1080
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 32,
+        "xref": 473,
+        "source_bbox_pdf_pt": [
+          6.770061492919922,
+          519.1416015625,
+          227.72366333007812,
+          643.427978515625
+        ],
+        "native_dimensions": [
+          1920,
+          1080
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          393,
+          0,
+          1120,
+          1080
+        ]
+      },
+      "decoded_source_pixel_sha256": "02f488836cfb995bbb8ecaed7bb66ccd1ded90984f4e11f563c3b5a72e8928e3",
+      "asset_pixel_sha256": "3a04f075f171fa2af1cd2e249b019f5fb4b5e1a1630cbfea2521aea33df5e7a3",
+      "asset_file_sha256": "c891beb2ee5bd6e11957c2662c7cd013a745e44c2d70efb2260d0f43b16906f9",
+      "dimensions": [
+        727,
+        1080
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "nrc_0_1",
+      "file": "assets/nrc_0_1.png",
+      "meaning": "Multiresolution hash medium view",
+      "selector": {
+        "type": "native",
+        "index": 34,
+        "crop_px": [
+          601,
+          0,
+          1324,
+          1080
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 34,
+        "xref": 476,
+        "source_bbox_pdf_pt": [
+          67.77595520019531,
+          519.1416015625,
+          288.72955322265625,
+          643.427978515625
+        ],
+        "native_dimensions": [
+          1920,
+          1080
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          601,
+          0,
+          1324,
+          1080
+        ]
+      },
+      "decoded_source_pixel_sha256": "68bfa8d3e4f6f93329a9de51205708f2f57ad13a2e42341078ad901ba97f1d53",
+      "asset_pixel_sha256": "5917378f8e162c32665d7e2cce1bbc32890323590250b39d190075bc3fb14691",
+      "asset_file_sha256": "a5070645bc0b34ba0f874f1d85c8c2ae920268d69afc3236b8841909b910c1d0",
+      "dimensions": [
+        723,
+        1080
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "nrc_0_2",
+      "file": "assets/nrc_0_2.png",
+      "meaning": "Multiresolution hash close view",
+      "selector": {
+        "type": "native",
+        "index": 35,
+        "crop_px": [
+          603,
+          0,
+          1325,
+          1080
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 35,
+        "xref": 478,
+        "source_bbox_pdf_pt": [
+          152.63294982910156,
+          519.1416015625,
+          373.5865478515625,
+          643.427978515625
+        ],
+        "native_dimensions": [
+          1920,
+          1080
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          603,
+          0,
+          1325,
+          1080
+        ]
+      },
+      "decoded_source_pixel_sha256": "e9daebe301d223ca853bb036e64986167080b2c917aa672c7f46a2e062b819dd",
+      "asset_pixel_sha256": "487e2bcd75e9ed2a9bfacb0da19168dce599f247b8596d9be043a5b75171446a",
+      "asset_file_sha256": "76a2eafc6bf9c991c0b9f9e6439671780dd0c6fb70a9fbefee2ba4097fcc5937",
+      "dimensions": [
+        722,
+        1080
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "nrc_inset_0",
+      "file": "assets/nrc_inset_0.png",
+      "meaning": "Multiresolution hash original far-view enlarged region",
+      "selector": {
+        "type": "native",
+        "index": 33,
+        "crop_px": [
+          489,
+          520,
+          642,
+          586
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 33,
+        "xref": 473,
+        "source_bbox_pdf_pt": [
+          -143.4513397216797,
+          409.2439880371094,
+          623.5502319335938,
+          840.682373046875
+        ],
+        "native_dimensions": [
+          1920,
+          1080
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          489,
+          520,
+          642,
+          586
+        ]
+      },
+      "decoded_source_pixel_sha256": "02f488836cfb995bbb8ecaed7bb66ccd1ded90984f4e11f563c3b5a72e8928e3",
+      "asset_pixel_sha256": "1d3fa3b5309bf7bf17530f771f79aae0a024426a9cc4bde3a463cf3a88443b58",
+      "asset_file_sha256": "b05a88d60e0c4e1ce17ff19b1cd4a7b8f8df488156c0b51407a32e2e68e6e126",
+      "dimensions": [
+        153,
+        66
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "nrc_1_0",
+      "file": "assets/nrc_1_0.png",
+      "meaning": "Triangle-wave encoding far view",
+      "selector": {
+        "type": "native",
+        "index": 36,
+        "crop_px": [
+          395,
+          0,
+          1121,
+          1080
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 36,
+        "xref": 480,
+        "source_bbox_pdf_pt": [
+          260.50604248046875,
+          519.1416015625,
+          481.45965576171875,
+          643.427978515625
+        ],
+        "native_dimensions": [
+          1920,
+          1080
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          395,
+          0,
+          1121,
+          1080
+        ]
+      },
+      "decoded_source_pixel_sha256": "56e4643bb438a2aaf91545569ee598975b03ecc06fde2600bc81b5a3f588e515",
+      "asset_pixel_sha256": "5f61381b2590a6e4ed8610a298a251686439ac2f975153f1f3067d35c323b88e",
+      "asset_file_sha256": "9c2e90838d28d9c47593f15295202dd7d428109370f733ce23a3a0763142582f",
+      "dimensions": [
+        726,
+        1080
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "nrc_1_1",
+      "file": "assets/nrc_1_1.png",
+      "meaning": "Triangle-wave encoding medium view",
+      "selector": {
+        "type": "native",
+        "index": 38,
+        "crop_px": [
+          604,
+          0,
+          1325,
+          1080
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 38,
+        "xref": 483,
+        "source_bbox_pdf_pt": [
+          321.511962890625,
+          519.1416015625,
+          542.465576171875,
+          643.427978515625
+        ],
+        "native_dimensions": [
+          1920,
+          1080
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          604,
+          0,
+          1325,
+          1080
+        ]
+      },
+      "decoded_source_pixel_sha256": "7388d4879cc87cbc6076a18acbb525dfdae74c29440225eda68024b23b85d6a8",
+      "asset_pixel_sha256": "d064e86e036420edfe972f7014f451e1ea7a814e3ca998a8d1cca1f94ed953fe",
+      "asset_file_sha256": "790b15ed90a53ae4f6f67f471c381089b7b192cb781a201fdbff3a5ffe502d00",
+      "dimensions": [
+        721,
+        1080
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "nrc_1_2",
+      "file": "assets/nrc_1_2.png",
+      "meaning": "Triangle-wave encoding close view",
+      "selector": {
+        "type": "native",
+        "index": 39,
+        "crop_px": [
+          605,
+          0,
+          1335,
+          1080
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 39,
+        "xref": 485,
+        "source_bbox_pdf_pt": [
+          406.36895751953125,
+          519.1416015625,
+          627.3225708007812,
+          643.427978515625
+        ],
+        "native_dimensions": [
+          1920,
+          1080
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          605,
+          0,
+          1335,
+          1080
+        ]
+      },
+      "decoded_source_pixel_sha256": "a731628b0bea2503f2f4678c3bbb8ddf9d03701d90dee994367d17ba404f5a3b",
+      "asset_pixel_sha256": "36f831b329c7b41184a0e66a30bbb290dfb17aa0df7112faabe5244c518be536",
+      "asset_file_sha256": "40a61e22e3a82c6f930ad19b788f352ed01a5fb4cd109bfc6015223d35be629a",
+      "dimensions": [
+        730,
+        1080
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "nrc_inset_1",
+      "file": "assets/nrc_inset_1.png",
+      "meaning": "Triangle-wave encoding original far-view enlarged region",
+      "selector": {
+        "type": "native",
+        "index": 37,
+        "crop_px": [
+          490,
+          520,
+          643,
+          586
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 37,
+        "xref": 480,
+        "source_bbox_pdf_pt": [
+          110.28465270996094,
+          409.2439880371094,
+          877.2862548828125,
+          840.682373046875
+        ],
+        "native_dimensions": [
+          1920,
+          1080
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          490,
+          520,
+          643,
+          586
+        ]
+      },
+      "decoded_source_pixel_sha256": "56e4643bb438a2aaf91545569ee598975b03ecc06fde2600bc81b5a3f588e515",
+      "asset_pixel_sha256": "bbbce2223d71026e5d8607dc5544d68a0d63b966dc4a80dc8a820f858f9803bd",
+      "asset_file_sha256": "0abc9da8173b9438a442c38808b31f1b3f9a93a3bf034b6766b3ee2c5c6bb7ec",
+      "dimensions": [
+        153,
+        66
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "e443b5867e83d64ee65d321704f45324e2a1fcbc2b63ed1c785b6e88349cd25f",
+    "bbox_pdf_pt": [
+      51.5,
+      498.0,
+      561.0,
+      644.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "native_author_prompt_text_assets": [],
+  "reconstruction_notes": [
+    "Keep the source side-by-side encoding groups, each with three viewing scales.",
+    "Move only the far-view insets below their source images to avoid occlusion; keep original timing annotations and linked ROIs."
+  ]
+}

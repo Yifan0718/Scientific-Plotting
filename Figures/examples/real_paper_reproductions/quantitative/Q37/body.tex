@@ -1,0 +1,5 @@
+Loshchilov and Hutter use a cosine multiplier to control the update schedule. In cycle $i$, with current position $T_{\mathrm{cur}}$ and length $T_i$, the multiplier is
+ \[\eta=\frac{1+\cos(\pi T_{\mathrm{cur}}/T_i)}{2},\qquad T_i=100\cdot2^i.\]
+ Figure~\ref{fig:Q37} shows the four complete cycles from their supplementary schedule. At the start of a new cycle the multiplier rises to 1 while the network keeps its learned weights. The base learning rate $\alpha$ and weight-decay parameter retain the paper's separate definitions. The solutions at $\eta=0$, at epochs 100, 300, 700 and 1,500, are the optimizer-recommended solutions; more recent endpoints receive priority.
+
+\textbf{Source.} Decoupled Weight Decay Regularization, 2019, SuppFigure 1. \href{https://arxiv.org/abs/1711.05101v3}{Primary paper.}

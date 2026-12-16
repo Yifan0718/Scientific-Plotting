@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:C11",
+    "source_url": "https://arxiv.org/abs/2303.03378v1",
+    "pdf_url": "https://arxiv.org/pdf/2303.03378v1",
+    "version": "arXiv:2303.03378v1",
+    "pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+    "pdf_bytes": 10707237,
+    "pdf_pages": 18
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 8,
+    "numbered_tables": 10,
+    "total_items": 18,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P053",
+  "title": "PaLM-E: An Embodied Multimodal Language Model",
+  "reviewer": "reader-346df8",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P053-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P053-V002"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P053-V006"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P053-V007"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P053-V008"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P053-V009"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P053-V014"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "actual_view_event": "P053-V015"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P053-V008"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P053-V009"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P053-V009"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P053-V009"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P053-V009"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "actual_view_event": "P053-V015"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "actual_view_event": "P053-V016"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "actual_view_event": "P053-V017"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "actual_view_event": "P053-V018"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "actual_view_event": "P053-V018"
+    }
+  ],
+  "section_coverage": [
+    "1 Introduction",
+    "2 Related work",
+    "3 Embodied multimodal language model",
+    "4 Input and scene representations",
+    "5 Training recipes",
+    "6 Experiments 6.1-6.6",
+    "7 Summary and discussion",
+    "8 Conclusion",
+    "References",
+    "Appendix A Data mixture",
+    "Appendix B Environment details",
+    "Appendix C Language evaluations",
+    "Appendix D Affordance and detection",
+    "Appendix E Image attribution"
+  ],
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "supplement_check": {
+    "status": "IN_MAIN_DOCUMENT",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2303.03378v1",
+      "https://palm-e.github.io/"
+    ],
+    "finding": "Complete v1 main PDF includes formal Appendices A-E on PDF14-18. Official project paper/demo page checked; no separate formal supplement PDF listed. Project video demos not claimed watched."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "Text outputs condition separate low-level policies; PaLM-E is not a direct continuous-action controller.",
+    "Table2 Task1 validation accuracy differs from Task2/3 80-rollout success rates.",
+    "Mobile affordance and failure F1 are not whole-task robot success.",
+    "Figure3 jointly varies pretrained components and mixture, not isolated data causality.",
+    "Figure6 3.9 percent versus Table8 -3.8 percent maximal-scale NLG drop retained as displayed precision difference.",
+    "Table7 object-centric ViT+TL p1 is printed 9.2, not silently corrected."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "2cf25b0d940dd7799ccc64896ab42b2d089b5f7d0734cbb22425c0331b4c78d7",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P053-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+      "render_dpi": 135,
+      "render_sha256": "875b9bece9bb6bb2048bfadf51065beff86ebcadf68af9b9af9794dc7ad7c670",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P053-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+      "render_dpi": 135,
+      "render_sha256": "26000ec94620e1d5fd09130255d47fd21d6a8a02ea7508eae343f837025caecc",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P053-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+      "render_dpi": 135,
+      "render_sha256": "7acde7121302ad92febbab527c9dd7442438e81905982f5692c3c502047f210e",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P053-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+      "render_dpi": 135,
+      "render_sha256": "f0aeb8dd169f2d6ece7c2aa9fb353deb23feda8f8e85b4b8d5bbc4dc49abdb1c",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P053-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+      "render_dpi": 135,
+      "render_sha256": "ae6113ee734471b0eb99169cfeedb34a2a12f2dc12e7e494355897f23f42a1c2",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P053-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+      "render_dpi": 135,
+      "render_sha256": "f3eee98faa3c3bc6aef540f13b8ff76b98a608db364d743f996207afdde7757a",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P053-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+      "render_dpi": 135,
+      "render_sha256": "f2e6e6821062cd67b97e2040db2d64ecf7ab628963b3ead44a1497c3988944d6",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P053-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+      "render_dpi": 135,
+      "render_sha256": "80793fbd065ca123c81dc925536821dea65bc698bb83e712038370370a146449",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P053-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+      "render_dpi": 135,
+      "render_sha256": "f8defffd145a0aca9b1ed22a36dcbba925a4394ecc18493234c43b596c80e427",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P053-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+      "render_dpi": 135,
+      "render_sha256": "be4ea6dbd89bb88523c825358e58a3f7da3445978918480e0a17879174e81e77",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P053-V018",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "535cc3c7fe1ae7428b9ac7d6a3738a0529975aadc372b2229ea0cb2ce724576a",
+      "render_dpi": 135,
+      "render_sha256": "87ddf938415acf9a63ac8880a675a93b15451592063271dda94d567a9a92daaf",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "path_base": "recovered_project_root"
+}

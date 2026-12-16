@@ -1,0 +1,31 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,121);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont ] at (42,1) {No distortion loss};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont ] at (96,1) {No distortion loss + noise};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont \bfseries ] at (150,1) {With distortion loss};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont ] at (1,21) {RGB};
+\node[anchor=north west,inner sep=0pt] at (17,7) {\includegraphics[width=49mm,height=32.56103476151981mm]{assets/rgb_0.png}};
+\node[anchor=north west,inner sep=0pt] at (71,7) {\includegraphics[width=49mm,height=32.56103476151981mm]{assets/rgb_1.png}};
+\node[anchor=north west,inner sep=0pt] at (125,7) {\includegraphics[width=49mm,height=32.56103476151981mm]{assets/rgb_2.png}};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont ] at (1,57) {Depth};
+\node[anchor=north west,inner sep=0pt] at (17,43) {\includegraphics[width=49mm,height=32.56103476151981mm]{assets/depth_0.png}};
+\node[anchor=north west,inner sep=0pt] at (71,43) {\includegraphics[width=49mm,height=32.56103476151981mm]{assets/depth_1.png}};
+\node[anchor=north west,inner sep=0pt] at (125,43) {\includegraphics[width=49mm,height=32.56103476151981mm]{assets/depth_2.png}};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (1,92) {Depth\\detail};
+\node[anchor=north west,inner sep=0pt] at (17,82) {\includegraphics[width=49mm,height=35.81454545454545mm]{assets/depth_roi_0.png}};
+\draw[draw={rgb,255:red,49;green,107;blue,142},line width=0.28mm] (17,59.637025060630556) rectangle (38.78658043654002,75.5610347615198);
+\node[anchor=north west,inner sep=0pt] at (71,82) {\includegraphics[width=49mm,height=35.81454545454545mm]{assets/depth_roi_1.png}};
+\draw[draw={rgb,255:red,49;green,107;blue,142},line width=0.28mm] (71,59.637025060630556) rectangle (92.78658043654002,75.5610347615198);
+\node[anchor=north west,inner sep=0pt] at (125,82) {\includegraphics[width=49mm,height=35.81454545454545mm]{assets/depth_roi_2.png}};
+\draw[draw={rgb,255:red,49;green,107;blue,142},line width=0.28mm] (125,59.637025060630556) rectangle (146.78658043654002,75.5610347615198);
+\end{tikzpicture}
+\end{document}

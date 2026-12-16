@@ -1,0 +1,196 @@
+{
+  "size_mm": [
+    180,
+    106
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "image",
+      "asset": "query_0",
+      "file": "assets/query_0.png",
+      "x": 27.5,
+      "y": 5,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "text",
+      "x": 49.4,
+      "y": 0.6,
+      "text": "Street queries",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "query_1",
+      "file": "assets/query_1.png",
+      "x": 118.5,
+      "y": 5,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "text",
+      "x": 140.4,
+      "y": 0.6,
+      "text": "Indoor shop queries",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "pred_0_0",
+      "file": "assets/pred_0_0.png",
+      "x": 1.0,
+      "y": 30.7,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_0_1",
+      "file": "assets/pred_0_1.png",
+      "x": 45.6,
+      "y": 30.7,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_0_2",
+      "file": "assets/pred_0_2.png",
+      "x": 91.4,
+      "y": 30.7,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_0_3",
+      "file": "assets/pred_0_3.png",
+      "x": 136.0,
+      "y": 30.7,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "text",
+      "x": 1.95,
+      "y": 31.55,
+      "text": "TAPIR",
+      "size": 7.3,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "pred_1_0",
+      "file": "assets/pred_1_0.png",
+      "x": 1.0,
+      "y": 55.9,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_1_1",
+      "file": "assets/pred_1_1.png",
+      "x": 45.6,
+      "y": 55.9,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_1_2",
+      "file": "assets/pred_1_2.png",
+      "x": 91.4,
+      "y": 55.9,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_1_3",
+      "file": "assets/pred_1_3.png",
+      "x": 136.0,
+      "y": 55.9,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "text",
+      "x": 1.95,
+      "y": 56.75,
+      "text": "TAP-Net",
+      "size": 7.3,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "pred_2_0",
+      "file": "assets/pred_2_0.png",
+      "x": 1.0,
+      "y": 81.1,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_2_1",
+      "file": "assets/pred_2_1.png",
+      "x": 45.6,
+      "y": 81.1,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_2_2",
+      "file": "assets/pred_2_2.png",
+      "x": 91.4,
+      "y": 81.1,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_2_3",
+      "file": "assets/pred_2_3.png",
+      "x": 136.0,
+      "y": 81.1,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "text",
+      "x": 1.95,
+      "y": 81.95,
+      "text": "PIPs",
+      "size": 7.3,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 28.6,
+      "y": 5.95,
+      "text": "Query points",
+      "size": 7.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

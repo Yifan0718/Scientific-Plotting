@@ -1,0 +1,43 @@
+{
+  "case_id": "M24",
+  "paper_title": "A Neural Representation of Sketch Drawings",
+  "authors": [
+    "David Ha",
+    "Douglas Eck"
+  ],
+  "year": 2017,
+  "source_url": "https://arxiv.org/abs/1704.03477v2",
+  "pdf_url": "https://arxiv.org/pdf/1704.03477v2",
+  "version": "v2",
+  "source_kind": "original_figure",
+  "attribution": "Scientific reconstruction of A Neural Representation of Sketch Drawings, original Fig. 5; no new experimental run is represented.",
+  "original_figure": 5,
+  "pdf_page_1based": 4,
+  "original_crop_pdf_bp": [
+    104,
+    426,
+    489,
+    560
+  ],
+  "original_width_mm": 135.81944444444446,
+  "pdf_sha256": "05bfce2dca8b9e27a4519d62c04b8976a46cd3d68d520da98c64aa0f3b23e186",
+  "source_assets": [
+    {
+      "path": "assets/source_stroke_sketch.png",
+      "pdf_page_1based": 4,
+      "original_figure": 4,
+      "crop_pdf_bp": [
+        315,
+        139,
+        490,
+        220
+      ],
+      "sha256": "e79e60b15adff59f4c9bfacbf033ee9ba1d538810bbf8177270130ddaff0fa80",
+      "extraction": "Original source Fig.4 pen-stroke example rendered at 288dpi; auxiliary input representation, not a claimed decoder reconstruction"
+    }
+  ],
+  "style": "semantic pen-action hybrid with precise recurrent architecture",
+  "method_reading": "Sections 3.2–3.3 and Figures 4–5, pages 4–5",
+  "original_reference_sha256": "b4b22c9d5e04f730a7355827c39d0de629f2464e65f7a11fa3ad5de7dadeea7a",
+  "license_status": "Primary paper attribution and exact source identity retained; no third-party full PDF redistributed."
+}

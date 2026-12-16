@@ -1,0 +1,45 @@
+{
+  "tools": [
+    "Knowledge retrieval",
+    "Text detector",
+    "Image captioner",
+    "Query generator",
+    "Bing search"
+  ],
+  "models": [
+    "ChatGPT",
+    "GPT-4"
+  ],
+  "called_percent": [
+    [
+      72,
+      17,
+      10,
+      2,
+      3
+    ],
+    [
+      81,
+      30,
+      6,
+      11,
+      11
+    ]
+  ],
+  "not_called_percent": [
+    [
+      28,
+      83,
+      90,
+      98,
+      97
+    ],
+    [
+      19,
+      70,
+      94,
+      89,
+      89
+    ]
+  ]
+}

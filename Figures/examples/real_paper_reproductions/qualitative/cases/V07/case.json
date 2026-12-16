@@ -1,0 +1,545 @@
+{
+  "id": "V07",
+  "title": "Semantic structure under abstraction",
+  "style": "semantic_object_abstraction_sequences",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "CLIPasso: Semantically-Aware Object Sketching",
+    "authors": [
+      "Yael Vinker",
+      "Ehsan Pajouheshgar",
+      "Jessica Y. Bo",
+      "Roman Christian Bachmann",
+      "Amit Haim Bermano",
+      "Daniel Cohen-Or",
+      "Amir Zamir",
+      "Ariel Shamir"
+    ],
+    "year": 2022,
+    "venue": "ACM Transactions on Graphics 41(4), SIGGRAPH 2022",
+    "url": "https://arxiv.org/pdf/2202.05822v1",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "f05b9a52870db0b89d0945f16fc6e581b3bf692de874b2b062f51ba8ae6bd53f",
+    "figure_bbox_pdf_pt": [
+      58,
+      208,
+      535,
+      379
+    ],
+    "examined_version": "arXiv:2202.05822v1, 11 February 2022, 34 PDF pages including supplementary material; formal paper is SIGGRAPH 2022."
+  },
+  "scientific_brief": {
+    "question": "Which object features survive when the sketch is reduced to fewer strokes?",
+    "method_mechanism": "CLIPasso combines semantic and geometric objectives while optimizing a set of Bézier strokes.",
+    "source_result_interpretation": "The full teaser contains three abstraction levels for flamingo and horse, plus sketches from two artwork inputs.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Yael Vinker; Ehsan Pajouheshgar; Jessica Y. Bo; Roman Christian Bachmann; Amit Haim Bermano; Daniel Cohen-Or; Amir Zamir; Ariel Shamir. CLIPasso: Semantically-Aware Object Sketching. ACM Transactions on Graphics 41(4), SIGGRAPH 2022, 2022. Figure 1.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://arxiv.org/pdf/2202.05822v1"
+  },
+  "size_mm": [
+    180,
+    74
+  ],
+  "assets": [
+    {
+      "id": "object_0",
+      "file": "object_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          0,
+          0,
+          290,
+          355
+        ]
+      },
+      "meaning": "Published source image or sketch panel 1",
+      "size_hint": [
+        290,
+        355
+      ],
+      "pixel_dimensions": [
+        290,
+        355
+      ],
+      "pixel_sha256": "43c89541b2446c7cc4c9ca805d59ab3322f7753560a42f280375bd2a799d2f5c",
+      "png_sha256": "c9cc56d865466c136a8e739cb93b0d9df8d410fa1401a11f096b518306c41733"
+    },
+    {
+      "id": "object_1",
+      "file": "object_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          299,
+          0,
+          577,
+          355
+        ]
+      },
+      "meaning": "Published source image or sketch panel 2",
+      "size_hint": [
+        278,
+        355
+      ],
+      "pixel_dimensions": [
+        278,
+        355
+      ],
+      "pixel_sha256": "40c32acce3236c3d2988a707570b1cd06be497ff285d6b0ad13004c2ce5ab633",
+      "png_sha256": "dd87f178849ea5e71f07cf8e6d69fa0cae3c74ed232649fe47e4fb8bc9e6b958"
+    },
+    {
+      "id": "object_2",
+      "file": "object_2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          585,
+          0,
+          866,
+          355
+        ]
+      },
+      "meaning": "Published source image or sketch panel 3",
+      "size_hint": [
+        281,
+        355
+      ],
+      "pixel_dimensions": [
+        281,
+        355
+      ],
+      "pixel_sha256": "1f203a30c42453c15e3c061edff77999f1f33dcfc7614de1ed650bc35621942f",
+      "png_sha256": "daeb3032f2bee32aba9253d9269215b3d69aeb14a7c9bd24a161ae56bd9113ac"
+    },
+    {
+      "id": "object_3",
+      "file": "object_3.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          874,
+          0,
+          1186,
+          355
+        ]
+      },
+      "meaning": "Published source image or sketch panel 4",
+      "size_hint": [
+        312,
+        355
+      ],
+      "pixel_dimensions": [
+        312,
+        355
+      ],
+      "pixel_sha256": "5875872da6fe8bcc77b2727fccb5b10350206e5f134152cf3184ea69976a7790",
+      "png_sha256": "21329205d1e689bffd011ddf5c4b6f5263a93df6e288107a960c60193103e78b"
+    },
+    {
+      "id": "object_4",
+      "file": "object_4.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          0,
+          386,
+          355,
+          704
+        ]
+      },
+      "meaning": "Published source image or sketch panel 5",
+      "size_hint": [
+        355,
+        318
+      ],
+      "pixel_dimensions": [
+        355,
+        318
+      ],
+      "pixel_sha256": "13d6d5654dfcb49349443e76e08d8a83e2ab86bd3ba753c3d1677e7eeb85d4d8",
+      "png_sha256": "59bdda4cf99b4310dcef6ca9a5593e5ef1cd94dc4dcfb77ec3fac62327b79389"
+    },
+    {
+      "id": "object_5",
+      "file": "object_5.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          360,
+          386,
+          708,
+          704
+        ]
+      },
+      "meaning": "Published source image or sketch panel 6",
+      "size_hint": [
+        348,
+        318
+      ],
+      "pixel_dimensions": [
+        348,
+        318
+      ],
+      "pixel_sha256": "7944974e906fa89d2ee236282e690beaa561afb68b6f2f153412fe51b3cc6b27",
+      "png_sha256": "a70805b3d904b6d2073ad34609fb38b215ff04f7f3cdb13251def77c7aa2279c"
+    },
+    {
+      "id": "object_6",
+      "file": "object_6.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          716,
+          386,
+          1057,
+          704
+        ]
+      },
+      "meaning": "Published source image or sketch panel 7",
+      "size_hint": [
+        341,
+        318
+      ],
+      "pixel_dimensions": [
+        341,
+        318
+      ],
+      "pixel_sha256": "390a9487a9ea1837fe2ddf4e0b35d8d7258958f21f7623b4f67aefeb428fa71b",
+      "png_sha256": "f69997cfcbde95f2df727fbce2520df77a863f2835ce201e4fa8c58c8e1633b6"
+    },
+    {
+      "id": "object_7",
+      "file": "object_7.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1063,
+          386,
+          1385,
+          704
+        ]
+      },
+      "meaning": "Published source image or sketch panel 8",
+      "size_hint": [
+        322,
+        318
+      ],
+      "pixel_dimensions": [
+        322,
+        318
+      ],
+      "pixel_sha256": "353f96cb8457a788d3857554449dc8e8d8f6405afc50894fc09cf23b7fe9928d",
+      "png_sha256": "3c1405b661c5d2c8511b8a64f434686184e1aca4418e59c5c91fa3daf8dcd88d"
+    },
+    {
+      "id": "object_8",
+      "file": "object_8.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1252,
+          55,
+          1625,
+          298
+        ]
+      },
+      "meaning": "Published source image or sketch panel 9",
+      "size_hint": [
+        373,
+        243
+      ],
+      "pixel_dimensions": [
+        373,
+        243
+      ],
+      "pixel_sha256": "7974dfc2ed8b7ce436031f09bc4fd6a721d48a1a6ea0312a3ba692b56a1bb46f",
+      "png_sha256": "b19f50f8d3e8a594a1e5ac13a6a96f7a12ccc673834134288e101c4ba28f85e9"
+    },
+    {
+      "id": "object_9",
+      "file": "object_9.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1647,
+          45,
+          2000,
+          310
+        ]
+      },
+      "meaning": "Published source image or sketch panel 10",
+      "size_hint": [
+        353,
+        265
+      ],
+      "pixel_dimensions": [
+        353,
+        265
+      ],
+      "pixel_sha256": "70e596b90f3bf579712581794904a59dff0d0307e86b72f32556a231da328fe7",
+      "png_sha256": "c2bcf2fb35fbf85fa00da0952537f71fa66043eb580ab9d26e9fac2692c3bfbb"
+    },
+    {
+      "id": "object_10",
+      "file": "object_10.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1440,
+          330,
+          1736,
+          665
+        ]
+      },
+      "meaning": "Published source image or sketch panel 11",
+      "size_hint": [
+        296,
+        335
+      ],
+      "pixel_dimensions": [
+        296,
+        335
+      ],
+      "pixel_sha256": "fc84d1370a6ed0262ce13a660cf8c972eec447055a597f0dae745890a02bb88b",
+      "png_sha256": "1ab6486bca9d2c66c01dda3895e92f6148686872ce125d49eaf6a63b1ff51de2"
+    },
+    {
+      "id": "object_11",
+      "file": "object_11.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1750,
+          329,
+          2000,
+          670
+        ]
+      },
+      "meaning": "Published source image or sketch panel 12",
+      "size_hint": [
+        250,
+        341
+      ],
+      "pixel_dimensions": [
+        250,
+        341
+      ],
+      "pixel_sha256": "d64c4a17f4a3c1f3639e6c5aa2a9f5901069bc35e8e70a5c3a7f61911170aa99",
+      "png_sha256": "c78f6c2ed126e0eee2c46bcb0032ca3b80911302253dba54eb38d286a1910f5d"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 14.75,
+      "y": 1,
+      "s": "Input",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 44.45,
+      "y": 1,
+      "s": "Sketch 1",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 74.15,
+      "y": 1,
+      "s": "Sketch 2",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 103.85,
+      "y": 1,
+      "s": "Sketch 3",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 134.75,
+      "y": 1,
+      "s": "Artwork",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 164.45,
+      "y": 1,
+      "s": "Sketch",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "object_0",
+      "x": 3.517605633802818,
+      "y": 7.000000000000002,
+      "w": 22.464788732394364,
+      "h": 27.499999999999996
+    },
+    {
+      "type": "image",
+      "asset": "object_1",
+      "x": 33.68239436619719,
+      "y": 7.000000000000002,
+      "w": 21.535211267605632,
+      "h": 27.499999999999996
+    },
+    {
+      "type": "image",
+      "asset": "object_2",
+      "x": 63.26619718309859,
+      "y": 7.000000000000002,
+      "w": 21.767605633802816,
+      "h": 27.499999999999996
+    },
+    {
+      "type": "image",
+      "asset": "object_3",
+      "x": 91.76549295774647,
+      "y": 7.000000000000002,
+      "w": 24.16901408450704,
+      "h": 27.499999999999996
+    },
+    {
+      "type": "image",
+      "asset": "object_8",
+      "x": 121.0,
+      "y": 11.792225201072387,
+      "w": 27.499999999999996,
+      "h": 17.915549597855225
+    },
+    {
+      "type": "image",
+      "asset": "object_9",
+      "x": 150.7,
+      "y": 10.427762039660056,
+      "w": 27.5,
+      "h": 20.644475920679888
+    },
+    {
+      "type": "image",
+      "asset": "object_4",
+      "x": 1.0000000000000018,
+      "y": 39.433098591549296,
+      "w": 27.499999999999996,
+      "h": 24.633802816901408
+    },
+    {
+      "type": "image",
+      "asset": "object_5",
+      "x": 30.7,
+      "y": 39.185344827586206,
+      "w": 27.5,
+      "h": 25.129310344827587
+    },
+    {
+      "type": "image",
+      "asset": "object_6",
+      "x": 60.4,
+      "y": 38.92741935483871,
+      "w": 27.5,
+      "h": 25.64516129032258
+    },
+    {
+      "type": "image",
+      "asset": "object_7",
+      "x": 90.1,
+      "y": 38.17080745341615,
+      "w": 27.5,
+      "h": 27.1583850931677
+    },
+    {
+      "type": "image",
+      "asset": "object_10",
+      "x": 122.60074626865672,
+      "y": 38.0,
+      "w": 24.29850746268657,
+      "h": 27.5
+    },
+    {
+      "type": "image",
+      "asset": "object_11",
+      "x": 154.36935483870965,
+      "y": 38.0,
+      "w": 20.161290322580644,
+      "h": 27.5
+    },
+    {
+      "type": "line",
+      "x1": 119,
+      "y1": 1,
+      "x2": 119,
+      "y2": 66,
+      "arrow": false,
+      "color": "#AEB5BD",
+      "width": 0.18
+    },
+    {
+      "type": "text",
+      "x": 49,
+      "y": 67,
+      "s": "Fewer strokes",
+      "size": 7.8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "line",
+      "x1": 76,
+      "y1": 69,
+      "x2": 116,
+      "y2": 69,
+      "arrow": true,
+      "color": "#AEB5BD",
+      "width": 0.18
+    }
+  ],
+  "source_key": "new15",
+  "reconstruction_notes": [
+    "Keep the original two-row, six-panel packing and its object/artwork grouping.",
+    "Add only local input/stage labels and the decreasing-stroke direction, without inventing counts."
+  ]
+}

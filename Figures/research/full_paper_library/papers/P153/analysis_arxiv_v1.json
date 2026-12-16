@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V37",
+    "source_url": "https://arxiv.org/abs/2310.08528v1",
+    "pdf_url": "https://arxiv.org/pdf/2310.08528v1",
+    "version": "2310.08528v1",
+    "pdf_sha256": "f577f71689ddafb363e3c54850578ee35163ccbd3aac894a3c97bd5177c37e64",
+    "pdf_bytes": 11000849,
+    "pdf_pages": 11
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 10,
+    "numbered_tables": 4,
+    "total_items": 14,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P153",
+  "title": "4D Gaussian Splatting for Real-Time Dynamic Scene Rendering",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Dynamic rendering, acceleration and point-cloud related work",
+    "3.1 Gaussian splatting",
+    "3.2 Dynamic NeRF deformation fields",
+    "4.1 Canonical Gaussian deformation",
+    "4.2 Six-plane multiresolution encoding and residual heads",
+    "4.3 Static initialization and loss",
+    "5.1 Settings and three datasets",
+    "5.2 Quantitative and qualitative results",
+    "5.3 Encoder, capacity, two-stage, fast training and image-loss ablations",
+    "6 Conclusion",
+    "References 1–47"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "F1具体观察、迁移与核验",
+      "actual_view_event": "P153-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "F2具体观察、迁移与核验",
+      "actual_view_event": "P153-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "F3具体观察、迁移与核验",
+      "actual_view_event": "P153-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "F4具体观察、迁移与核验",
+      "actual_view_event": "P153-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "F5具体观察、迁移与核验",
+      "actual_view_event": "P153-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "F6具体观察、迁移与核验",
+      "actual_view_event": "P153-V006"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "F7具体观察、迁移与核验",
+      "actual_view_event": "P153-V007"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "F8具体观察、迁移与核验",
+      "actual_view_event": "P153-V007"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "F9具体观察、迁移与核验",
+      "actual_view_event": "P153-V008"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "F10具体观察、迁移与核验",
+      "actual_view_event": "P153-V009"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T1具体观察、迁移与核验",
+      "actual_view_event": "P153-V007"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T2具体观察、迁移与核验",
+      "actual_view_event": "P153-V008"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T3具体观察、迁移与核验",
+      "actual_view_event": "P153-V008"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "T4具体观察、迁移与核验",
+      "actual_view_event": "P153-V009"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Guanjun Wu",
+      "Taoran Yi",
+      "Jiemin Fang",
+      "Lingxi Xie",
+      "Xiaopeng Zhang",
+      "Wei Wei",
+      "Wenyu Liu",
+      "Qi Tian",
+      "Xinggang Wang"
+    ],
+    "venue": "CVPR 2024",
+    "year": 2024,
+    "arxiv_version": "2310.08528v1"
+  },
+  "bibliographic_crosscheck": {
+    "project": "https://guanjunwu.github.io/4dgs/",
+    "official_code": "https://github.com/hustvl/4DGaussians",
+    "tool_references": [
+      "turn680790522view0",
+      "turn169223939view0"
+    ]
+  },
+  "reading_completed_utc": "2026-12-08T20:43:48.040239+00:00",
+  "analysis_file": "analysis_arxiv_v1.md",
+  "analysis_sha256": "b5adfe98980c73b618cf1c62a3257d510dda8c9dd95468a3e9df93db92ca2f7a",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P153-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "f577f71689ddafb363e3c54850578ee35163ccbd3aac894a3c97bd5177c37e64",
+      "render_dpi": 135,
+      "render_sha256": "64297dbe23315408103a0da6c37dec2b1f1b0b035196ba19bcabf20e1baa9666",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P153-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "f577f71689ddafb363e3c54850578ee35163ccbd3aac894a3c97bd5177c37e64",
+      "render_dpi": 135,
+      "render_sha256": "23e3878690a484053643edb51f5e3e840033522a61daa147a7453154caef7c4e",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P153-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "f577f71689ddafb363e3c54850578ee35163ccbd3aac894a3c97bd5177c37e64",
+      "render_dpi": 135,
+      "render_sha256": "5c60277fddc6dc75e8ba429ca549b0dc96b54a48a108d5183b9290d2c6c7b324",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P153-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "f577f71689ddafb363e3c54850578ee35163ccbd3aac894a3c97bd5177c37e64",
+      "render_dpi": 135,
+      "render_sha256": "268f5b602942a8a56f2405567c304433934684deae21fc7ccc52f9cef35766b6",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P153-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "f577f71689ddafb363e3c54850578ee35163ccbd3aac894a3c97bd5177c37e64",
+      "render_dpi": 135,
+      "render_sha256": "07b56e18960cf24d1a060105985fd14759e71e774517104d7e886694e62393cb",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P153-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "f577f71689ddafb363e3c54850578ee35163ccbd3aac894a3c97bd5177c37e64",
+      "render_dpi": 135,
+      "render_sha256": "2049a74ba8ab4336c56bcccbce7254350ecc61b17e2a4accb622f5fa1e77a522",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P153-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "f577f71689ddafb363e3c54850578ee35163ccbd3aac894a3c97bd5177c37e64",
+      "render_dpi": 135,
+      "render_sha256": "5abb00e8353d3cffb0a6c07db3fe42f5217836789c7c769910ffdfdc631fe87c",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

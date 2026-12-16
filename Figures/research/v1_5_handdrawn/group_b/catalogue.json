@@ -1,0 +1,2133 @@
+{
+  "schema_version": "1.0",
+  "research_batch": "v1.5 B: CG/NPR and semantic-object vector sketching",
+  "generated_utc": "2026-12-08T17:04:14.624477+00:00",
+  "included_independent_new_papers": 27,
+  "all_included_have_actual_successful_display": true,
+  "evidence_scope": "Primary rendering/sketch/vector methods and observed figures. Algorithm schematics, output samples and dataset examples are explicitly distinguished; no blanket claim that these are hand-drawn scientific Figure 1s or causal readability evidence.",
+  "dedup_scope": {
+    "root": "archive/v14/Scientific_Figure_AI_Workflow_20261208",
+    "roots": [
+      "research",
+      "references"
+    ],
+    "files_scanned": 74,
+    "file_manifest": [
+      {
+        "path": "references/SOURCES.md",
+        "bytes": 5789,
+        "sha256": "9e02bb5c5da711fa368dd3203304b483cc9b715db7aa81c58071817bcc7d8bc4"
+      },
+      {
+        "path": "references/community_general_sources.md",
+        "bytes": 2684,
+        "sha256": "ab07e1ef05d6e0eef881dd8f2198d1707c0408f5251f34b6d040babad02ae390"
+      },
+      {
+        "path": "references/community_general_visual_evidence.json",
+        "bytes": 748,
+        "sha256": "d4e409ed2efe3434af436810af3e8a2f3043d2340cbfd4f9f7dd9e3e78da0e0f"
+      },
+      {
+        "path": "references/community_guidance.md",
+        "bytes": 4756,
+        "sha256": "52512a99866e367704850cf71d353c9de8a7d806e21895de9fc5e83435e10314"
+      },
+      {
+        "path": "references/community_quantitative_sizes.md",
+        "bytes": 27548,
+        "sha256": "1b6f7d74eb912bdcc3bc55e29005e7ffaf0fd90a63dbd8a6367a58746ac05039"
+      },
+      {
+        "path": "references/community_quantitative_source_evidence.json",
+        "bytes": 18595,
+        "sha256": "3fb9d29016fceeec73ce89977c49e8af3f563727a01a8201b5c6dc8ac069d8b2"
+      },
+      {
+        "path": "references/community_specialized_sources.md",
+        "bytes": 3543,
+        "sha256": "9c21fd38b76a867b32c4ca1d5d1a740dc166f4c2f78b20cfe93374fe317d8fba"
+      },
+      {
+        "path": "references/community_styles_sizes.md",
+        "bytes": 23838,
+        "sha256": "8b53928951a32cd11b69da5ffd1fa8a9dcca7a2cef6d8e82d421179ef94e8306"
+      },
+      {
+        "path": "references/community_styles_sizes_sourceevidence.json",
+        "bytes": 38700,
+        "sha256": "191997b5d882aa297a5078243dfff4e2cc5afd5088a4d1a07a6d92b7ebfb3839"
+      },
+      {
+        "path": "references/complex_figures_source_identity.json",
+        "bytes": 1982,
+        "sha256": "07385a6f10da4c44f9763ccb1b5a3a43bbd7c8a3497f21158d4938650c578fe9"
+      },
+      {
+        "path": "references/complex_figures_tex_sources.md",
+        "bytes": 3709,
+        "sha256": "b5e7056288b603ff13477627cb78b30fa795d0fd73a735bdca0d8d7518749a57"
+      },
+      {
+        "path": "references/fig1_patterns/ADOPTION_DELTA.md",
+        "bytes": 4551,
+        "sha256": "389f8ae895cb07c116e980b2707ec9668d65e6ea34bf48ce7c00cbb1d898c32c"
+      },
+      {
+        "path": "references/fig1_patterns/FIG1_PATTERNS_RESEARCH.md",
+        "bytes": 33485,
+        "sha256": "3388f7c8366ca4b9efc6016acf99f36747dd1757b604590437b94d5c2c277d23"
+      },
+      {
+        "path": "references/fig1_patterns/PACKAGE_SCOPE.md",
+        "bytes": 1056,
+        "sha256": "200c41ce86277630489b97eded0ca6a6673b6a0a0232f62de56cd58ac7babe78"
+      },
+      {
+        "path": "references/fig1_patterns/REPORT_IDENTITY.json",
+        "bytes": 2306,
+        "sha256": "e8a382085179d0d3af03c9fd170bf479de8a4a5b061805d088aa8a916000f317"
+      },
+      {
+        "path": "references/fig1_patterns/guidance_repository_identity.json",
+        "bytes": 4034,
+        "sha256": "7b8d9870d7ff102fdfdc25d6c1a2f0eaf1bc2862ca29f28481dda9c43d22e3e3"
+      },
+      {
+        "path": "references/fig1_patterns/local_smoke_evidence.json",
+        "bytes": 1567,
+        "sha256": "718fb8e7d2fd1ec8194bc3a965617cf3f72c2aca53e818957b820efa6a9e6148"
+      },
+      {
+        "path": "references/fig1_patterns/new_paper_font_spans.json",
+        "bytes": 62013,
+        "sha256": "9950252ab72e100b27c6029efe197496a3eebcccd24ad9cd79cd4da3d26893d3"
+      },
+      {
+        "path": "references/fig1_patterns/paper_download_identity.json",
+        "bytes": 8876,
+        "sha256": "15e24821c23a212581a6272d1656cc713fa00e1c122c88861c511225533a4bd2"
+      },
+      {
+        "path": "references/fig1_patterns/pattern_catalog.json",
+        "bytes": 9284,
+        "sha256": "e5069f3398dfa8b14852f0188a6da48e3525934013ed7bc47a2be16f001c1002"
+      },
+      {
+        "path": "references/fig1_patterns/render_manifest.json",
+        "bytes": 3502,
+        "sha256": "010c050e25dc2741b1157bd586b7aa2e5f290c7edfbf04c92b67aa95de480a46"
+      },
+      {
+        "path": "references/fig1_patterns/repository_identity.json",
+        "bytes": 30307,
+        "sha256": "05b4fa6e39c394148e5c7225f87baed3753c10d37b0435cf178be8fcf2a7ab6c"
+      },
+      {
+        "path": "references/fig1_patterns/source_provenance.json",
+        "bytes": 27107,
+        "sha256": "9dfc21a25ed8e2fbe180f33850d7ee648162e93cd1d64f513661a436a7a712c0"
+      },
+      {
+        "path": "references/nonml_visual_evidence.json",
+        "bytes": 8456,
+        "sha256": "a75458faa4d9cf1f542f64e303e0f96abcd8711eb06c67e4929ca3841cefeb47"
+      },
+      {
+        "path": "references/open_source_tools.md",
+        "bytes": 19937,
+        "sha256": "73abdc7e4b85798cc4a48e6c7d2fdba0ab9497aeb4d1b66bd72da5c235ec8c30"
+      },
+      {
+        "path": "references/paper_figures.md",
+        "bytes": 23720,
+        "sha256": "07d98b843a17a25fa219b279723cd30e51467a3531009ecd3d7b2e139a2e22fa"
+      },
+      {
+        "path": "references/typography/PACKAGE_SCOPE.md",
+        "bytes": 629,
+        "sha256": "b77258900dc2efa23add26f39a0ceeef8fb95858d3d7b2de0e6d0e6c5db684c9"
+      },
+      {
+        "path": "references/typography/REPORT_IDENTITY.json",
+        "bytes": 535,
+        "sha256": "eb47efb732e561acabb1eb51c722d3a58e8d88034861937ecde30701507a803a"
+      },
+      {
+        "path": "references/typography/download_identity.json",
+        "bytes": 994,
+        "sha256": "7cdff019af1acaec8cd529430e2f817840f69bcccc1af98f45c8cff38cf0c934"
+      },
+      {
+        "path": "references/typography/font_evidence.json",
+        "bytes": 68667,
+        "sha256": "d7a4dc62809363ae241fb8dcf4eb8865380a07ff42c4173a6004d3c1c30eefd5"
+      },
+      {
+        "path": "references/typography/font_research.md",
+        "bytes": 9683,
+        "sha256": "9f3b9cd98081a606baeb27857ec1de179cd16821e4d5170469a045c13dd4ab57"
+      },
+      {
+        "path": "references/visual_evidence_manifest.json",
+        "bytes": 3747,
+        "sha256": "4878e7c1c19c14925d544feba7bf692b20c21e887a2b9157c04bb7314316f41c"
+      },
+      {
+        "path": "references/visual_focus_source_identity.json",
+        "bytes": 3324,
+        "sha256": "da4bfa5e383dd34ae274077f7241a77286803b8aebe39ee83291ae15f11981b4"
+      },
+      {
+        "path": "references/visual_focus_sources.md",
+        "bytes": 5563,
+        "sha256": "41bf48f6332436e865f000bbfb23dc95f28ecb5ed97d691493d5cc43141b0cb5"
+      },
+      {
+        "path": "research/v1_4_expansion/PAPER_ATLAS_62.md",
+        "bytes": 47167,
+        "sha256": "36003a8a3fa32d6924304544a97076680e339c0fffa742b8923bd597bd73f72f"
+      },
+      {
+        "path": "research/v1_4_expansion/README.md",
+        "bytes": 9109,
+        "sha256": "c5d7c9ff32f562430eea9f09ae056e061447f1ef58cb34fd1e0dd74ec993f961"
+      },
+      {
+        "path": "research/v1_4_expansion/TECHNICAL_SOURCES.md",
+        "bytes": 3441,
+        "sha256": "4dd9817a52067ecaf727f90fc8b1a1202d715113f5e76f5e29c930eee68d3f79"
+      },
+      {
+        "path": "research/v1_4_expansion/bibliography_validation.json",
+        "bytes": 467,
+        "sha256": "5e4099885f5fab3384ae1b621b4c3aa55acfbba5704092ebf48771ffd3d3ea77"
+      },
+      {
+        "path": "research/v1_4_expansion/catalogue.csv",
+        "bytes": 90070,
+        "sha256": "0d221197aa3a2e9067ca8847929f580dd32fa25848739ec4a651b248901dbb63"
+      },
+      {
+        "path": "research/v1_4_expansion/catalogue.json",
+        "bytes": 688301,
+        "sha256": "480ce9c77b7ceee6d07cddeb09d48b5d04fb8e58eb8b0d922e322365f4234191"
+      },
+      {
+        "path": "research/v1_4_expansion/group_a/FONT_FINDINGS.md",
+        "bytes": 17052,
+        "sha256": "5ebef307f592f839697a3152f5bf4796868d7b977aab97da829328010d2f9c2f"
+      },
+      {
+        "path": "research/v1_4_expansion/group_a/RESEARCH.md",
+        "bytes": 39528,
+        "sha256": "4bf1fc0d23b0f0f946105234723a46ac5c651603e784ff20572a6d6bbbd2522a"
+      },
+      {
+        "path": "research/v1_4_expansion/group_a/SEMANTIC_COMICS_RULES.md",
+        "bytes": 18647,
+        "sha256": "1ed890d3d608ab3479741d4b083bdb2e12958031b6b0ce73b7a4bc1ac7245cce"
+      },
+      {
+        "path": "research/v1_4_expansion/group_a/font_identity.json",
+        "bytes": 118541,
+        "sha256": "2a92a5f7e293c507a39a74681ee2da5e7912ec8bc55b889a7df509ed10c97669"
+      },
+      {
+        "path": "research/v1_4_expansion/group_a/font_spans.json",
+        "bytes": 1085503,
+        "sha256": "a958d259edc8e42ab614e9dff6b5d7980d04f2576939943acef4ffb508642a49"
+      },
+      {
+        "path": "research/v1_4_expansion/group_a/papers.json",
+        "bytes": 335171,
+        "sha256": "c54dbcdb67b162f7337cce0801e3593245d35c5ad889de4cb1de875be843984e"
+      },
+      {
+        "path": "research/v1_4_expansion/group_a/source_identity.json",
+        "bytes": 31572,
+        "sha256": "75c4490c5759020cf85da9744b9eee7555cf910b58a65e3980354f0f4c937c44"
+      },
+      {
+        "path": "research/v1_4_expansion/group_a/typography_sources.json",
+        "bytes": 2282,
+        "sha256": "4b8d929c60043483745858d74afae305ac71c3e2129c7cc6f29c0ebe22569ddc"
+      },
+      {
+        "path": "research/v1_4_expansion/group_a/view_log.json",
+        "bytes": 45756,
+        "sha256": "384c4ef28c2851b2433a565a2c700979919dc1db088306e27a577fe8324146b1"
+      },
+      {
+        "path": "research/v1_4_expansion/group_b/EXTRAS.md",
+        "bytes": 8090,
+        "sha256": "a28c7fe0d169b4811ce114d1edff6250d0d0499efb51d7ed4741c44fd40e7e84"
+      },
+      {
+        "path": "research/v1_4_expansion/group_b/FONT_FINDINGS.md",
+        "bytes": 20943,
+        "sha256": "fc4090b83cd665abbf644b206a75cc3b10e283e851a60dde69479d239b01d756"
+      },
+      {
+        "path": "research/v1_4_expansion/group_b/RESEARCH.md",
+        "bytes": 46605,
+        "sha256": "ed341d8a840cf8c2ab23a32bdc387d7907f97b2734a97b1e0c8a15cfea98b0f1"
+      },
+      {
+        "path": "research/v1_4_expansion/group_b/font_guide_inputs_62.json",
+        "bytes": 7459,
+        "sha256": "1ded3b6a5692af46ddbba8a69acff358bb9ea3bdad079bd2a0b78f13fb52a86c"
+      },
+      {
+        "path": "research/v1_4_expansion/group_b/font_guide_sources.json",
+        "bytes": 1307,
+        "sha256": "6ae6bc3b0c8e9c975bc9ea2db74b53c96b0e885ba01e11d387e28e5010f6b936"
+      },
+      {
+        "path": "research/v1_4_expansion/group_b/font_spans.json",
+        "bytes": 664649,
+        "sha256": "bc9b746a0fa017ee9e8abe55aab33dfb35685a75c2ecba96c2bd7b35c53485aa"
+      },
+      {
+        "path": "research/v1_4_expansion/group_b/papers.json",
+        "bytes": 364422,
+        "sha256": "40e146f3722ee09ebe085a32e7477b0edc0c347714f53ef789393223d25fca13"
+      },
+      {
+        "path": "research/v1_4_expansion/group_b/source_identity.json",
+        "bytes": 33289,
+        "sha256": "07d58a05b1cc7d2f7a5adf7a7d87ff6e5c655ba011dd09527b33462a5087277f"
+      },
+      {
+        "path": "research/v1_4_expansion/group_b/type3_fallback_audit.json",
+        "bytes": 865,
+        "sha256": "73e4c06eb622798ac597dd35ba9af2685b30fde787678d98ce9edf8ab45c6e22"
+      },
+      {
+        "path": "research/v1_4_expansion/group_b/view_log.json",
+        "bytes": 54299,
+        "sha256": "d0b57a5a4f888d39feeaecec2c1590c57d0bbde9a70eb88f90333d346fa145bd"
+      },
+      {
+        "path": "research/v1_4_expansion/group_c/FONT_FINDINGS.md",
+        "bytes": 15471,
+        "sha256": "d8f13d804387a20dfb60b6201bf5376b98dcdbfbfd517facfc7b1b15870a4291"
+      },
+      {
+        "path": "research/v1_4_expansion/group_c/RESEARCH.md",
+        "bytes": 35104,
+        "sha256": "de94c0bb1692d4eb2b7685b92221bffb596c7384622eeaef8b338e27532d61ae"
+      },
+      {
+        "path": "research/v1_4_expansion/group_c/font_guidance_sources.json",
+        "bytes": 870,
+        "sha256": "e9adf4176ff71209b7968781834c1b09ad50a88e9dc6f6d46eef94e1d228e5b1"
+      },
+      {
+        "path": "research/v1_4_expansion/group_c/font_spans.json",
+        "bytes": 712652,
+        "sha256": "af44fad46504adf0524887d645f45e0690fdca2c41fd5faec01145c16b6c5a0c"
+      },
+      {
+        "path": "research/v1_4_expansion/group_c/papers.json",
+        "bytes": 278206,
+        "sha256": "24d18a1771f27fe4dc3cd4ad0235f569a1f758e4bfe0a36683a34c9031336803"
+      },
+      {
+        "path": "research/v1_4_expansion/group_c/source_identity.json",
+        "bytes": 32291,
+        "sha256": "04bea2a1132c53c46498108b6fea959ff3cba9001dbbd26c197840a8e83abbff"
+      },
+      {
+        "path": "research/v1_4_expansion/group_c/view_log.json",
+        "bytes": 41259,
+        "sha256": "ff26563383e91b4ac3bf9f211097ead850b344181ceb234b63164a513ad29f3a"
+      },
+      {
+        "path": "research/v1_4_expansion/integration_provenance.json",
+        "bytes": 6625,
+        "sha256": "37ea4ec2b6f161880086bbaf321859214d510db6cb4d73ee0b73a3b769e9f713"
+      },
+      {
+        "path": "research/v1_4_expansion/legacy_overlap_audit.json",
+        "bytes": 7342,
+        "sha256": "a187292cbd014aa5bd0fccac83efb07d4cc1b49b11b8f8bc1a9c3378028df0e0"
+      },
+      {
+        "path": "research/v1_4_expansion/papers_62.bib",
+        "bytes": 45265,
+        "sha256": "c8379984f36dadddf09756305d96e41243e14d192bda3497b538f087eac8411c"
+      },
+      {
+        "path": "research/v1_4_expansion/source_identity.json",
+        "bytes": 97044,
+        "sha256": "1f3a5f454d5fb8f7411b664958cf9dab898c37061c54f900ed8922eb292c18b2"
+      },
+      {
+        "path": "research/v1_4_expansion/technical_sources.json",
+        "bytes": 6844,
+        "sha256": "64ff060348416a2d46b5012aea09185ac9d51328a0997d41da6e3463286fa776"
+      },
+      {
+        "path": "research/v1_4_expansion/verification_report.json",
+        "bytes": 2950,
+        "sha256": "34c0bded3619294bba961323a117b7717fef1be6684a330610b2fc9fdc8a6f1f"
+      },
+      {
+        "path": "research/v1_4_expansion/verify_expansion.py",
+        "bytes": 15688,
+        "sha256": "c8e7def7dc668c0cf606e4657700d45c47fd0aad8d6bebe5becb5414d882601b"
+      },
+      {
+        "path": "research/v1_4_expansion/view_log.json",
+        "bytes": 141207,
+        "sha256": "e2cda0b543bc0a05b5e95196ba244f9b5cb05c334b47972863560cdb3a8e157d"
+      }
+    ],
+    "results": [
+      {
+        "paper_id": "B01",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B02",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B03",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B04",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B05",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B07",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B08",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B09",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B10",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B11",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B12",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B13",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B14",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B15",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B16",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B17",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B18",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B19",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B20",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B21",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B22",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B23",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B24",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B25",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B26",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B28",
+        "new": true,
+        "matched_records": []
+      },
+      {
+        "paper_id": "B29",
+        "new": true,
+        "matched_records": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "B01",
+      "title": "Computer-Generated Pen-and-Ink Illustration",
+      "authors": [
+        "Georges Winkenbach",
+        "David H. Salesin"
+      ],
+      "year": 1994,
+      "venue": "SIGGRAPH 1994",
+      "doi": "10.1145/192161.192184",
+      "arxiv": null,
+      "examined_version": "University of Washington technical report TR 94-01-08b, 23 June 1994, 11 PDF pages; inspected UC Davis university-course mirror. Figure/page references belong to this report, not the 10-page proceedings layout.",
+      "figures": [
+        {
+          "pdf_page_1based": 3,
+          "figure": "1",
+          "category": "rendering_output_comparison",
+          "caption_paraphrase": "Two wooden doors compare regular and exaggerated waviness of material strokes.",
+          "context_read": "Pen-and-ink stroke and texture discussion.",
+          "display_event_ids": [
+            "BVIEW001"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        },
+        {
+          "pdf_page_1based": 5,
+          "figure": "3",
+          "category": "rendering_output_comparison",
+          "caption_paraphrase": "Brick texture is drawn at three scales with scale-dependent detail.",
+          "context_read": "Stroke textures, scale and outline/occlusion discussion.",
+          "display_event_ids": [
+            "BVIEW028"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者把笔触纹理用于同时控制明暗与材质，并讨论随图像比例选择不同细节、用轮廓强调遮挡和阴影。",
+        "visual_observation": "门板轮廓和木纹不是同一类线：内部纹理可变化，但物件边界仍可辨。砖墙随显示尺度改变内部线条密度，并非把同一组笔画整体缩放。",
+        "design_transfer_inference": "为数据卡片、仪器、文件堆分别定义轮廓、结构线、材质线；定稿尺寸缩小后重新删减纹理，不按固定笔画数或单一毫米阈值执行。",
+        "boundary": "这是渲染方法及样例；图中材质变化不能证明某种手绘风格提高论文理解。"
+      },
+      "topic_family": "contour_hatching",
+      "metadata_source_url": "https://grail.cs.washington.edu/projects/cg-illus/",
+      "title_in_examined_pdf": "Computer-Generated Pen-and-Ink Illustration",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://www.cs.ucdavis.edu/~ma/SIGGRAPH02/course23/notes/papers/Winkenbach.pdf",
+        "resolved_url": "https://www.cs.ucdavis.edu/~ma/SIGGRAPH02/course23/notes/papers/Winkenbach.pdf",
+        "pdf_sha256": "8090122f5028ab005d2224d5fd1cbbec758a68e960db7de4872fae594a812c69",
+        "pdf_bytes": 352493,
+        "pdf_pages": 11,
+        "retrieved_utc": "2026-12-08T16:48:45.181904+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW001",
+        "BVIEW028"
+      ]
+    },
+    {
+      "id": "B02",
+      "title": "Orientable Textures for Image-Based Pen-and-Ink Illustration",
+      "authors": [
+        "Michael P. Salisbury",
+        "Michael T. Wong",
+        "John F. Hughes",
+        "David H. Salesin"
+      ],
+      "year": 1997,
+      "venue": "SIGGRAPH 1997",
+      "doi": "10.1145/258734.258890",
+      "arxiv": null,
+      "examined_version": "Author-hosted six-page SIGGRAPH 1997 paper at Brown University.",
+      "figures": [
+        {
+          "pdf_page_1based": 2,
+          "figure": "3",
+          "category": "rendering_process_and_output",
+          "caption_paraphrase": "A paintbrush illustration progresses through orientation/texture specification to a pen-and-ink result.",
+          "context_read": "Section 2 and the Fig.3 caption.",
+          "display_event_ids": [
+            "BVIEW002"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者提出可定向纹理，使插画笔触的方向可由方向场控制。",
+        "visual_observation": "刷毛、金属箍和圆柱手柄使用不同方向的线条；方向随物件部件与表面改变，而不是全图统一斜纹。",
+        "design_transfer_inference": "让线条方向服务于功能结构：流入管道沿轴线、卷轴沿卷曲面、容器沿曲面；不同部件先分区再排线，箭头通道不铺背景纹理。",
+        "boundary": "这里直接支撑表面方向与笔触的关系；把它应用到计算流程物件是设计推论。"
+      },
+      "topic_family": "contour_hatching",
+      "metadata_source_url": "https://cs.brown.edu/people/jhughes/papers/Salisbury-OTF-1997/main.htm",
+      "title_in_examined_pdf": "Orientable Textures for Image-Based Pen-and-Ink Illustration",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://cs.brown.edu/people/jhughes/papers/Salisbury-OTF-1997/paper.pdf",
+        "resolved_url": "https://cs.brown.edu/people/jhughes/papers/Salisbury-OTF-1997/paper.pdf",
+        "pdf_sha256": "dc8530529d93106898f364525b89aebbc27bfe3fab4c4ccc67f4b940e5b87bc3",
+        "pdf_bytes": 1819887,
+        "pdf_pages": 6,
+        "retrieved_utc": "2026-12-08T16:48:45.079766+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW002"
+      ]
+    },
+    {
+      "id": "B03",
+      "title": "Real-Time Hatching",
+      "authors": [
+        "Emil Praun",
+        "Hugues Hoppe",
+        "Matthew Webb",
+        "Adam Finkelstein"
+      ],
+      "year": 2001,
+      "venue": "SIGGRAPH 2001",
+      "doi": "10.1145/383259.383328",
+      "arxiv": null,
+      "examined_version": "Author-hosted six-page SIGGRAPH 2001 paper from Hugues Hoppe; DOI metadata and author project identify the work.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "rendering_output_gallery",
+          "caption_paraphrase": "A creature and an open shell illustrate real-time hatching.",
+          "context_read": "Abstract and introduction on tonal art maps and coherence.",
+          "display_event_ids": [
+            "BVIEW003"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者以 tonal art maps 支持随色调与尺度变化仍保持连贯的排线渲染。",
+        "visual_observation": "排线在壳面和躯体曲面上形成有方向的阴影；亮面留白，外轮廓仍独立于排线。",
+        "design_transfer_inference": "科学物件用有限的阴影层级表达体积，留出亮区；同一实体在相邻计算阶段保持相同排线方向与密度规则，避免纹理跳变被误读为状态变化。",
+        "boundary": "动态渲染的一致性结论不能直接替换静态论文图的阅读测试。"
+      },
+      "topic_family": "contour_hatching",
+      "metadata_source_url": "https://hhoppe.com/proj/hatching/",
+      "title_in_examined_pdf": "Real-Time Hatching",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://hhoppe.com/hatching.pdf",
+        "resolved_url": "https://hhoppe.com/hatching.pdf",
+        "pdf_sha256": "0e43ea2695d00cbf3dfd0abf302a9564fe895fe7234eec9148710e79c5145800",
+        "pdf_bytes": 2172825,
+        "pdf_pages": 6,
+        "retrieved_utc": "2026-12-08T16:48:45.518800+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW003"
+      ]
+    },
+    {
+      "id": "B04",
+      "title": "Suggestive Contours for Conveying Shape",
+      "authors": [
+        "Doug DeCarlo",
+        "Adam Finkelstein",
+        "Szymon Rusinkiewicz",
+        "Anthony Santella"
+      ],
+      "year": 2003,
+      "venue": "ACM Transactions on Graphics 22(3), SIGGRAPH 2003",
+      "doi": "10.1145/882262.882354",
+      "arxiv": null,
+      "examined_version": "Author-hosted eight-page SIGGRAPH 2003 paper at Princeton.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "rendering_output_comparison",
+          "caption_paraphrase": "A bust is shown with contours and with additional suggestive contours.",
+          "context_read": "Abstract, introduction and definition of suggestive contours.",
+          "display_event_ids": [
+            "BVIEW004"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者用在邻近视点可能成为轮廓的曲线，补充单纯外轮廓对三维形状表达的不足。",
+        "visual_observation": "只有轮廓时脸部内部结构很少；增加少量眼窝、鼻面和下颌附近的结构线后，形体关系更完整。",
+        "design_transfer_inference": "简笔物件保留身份所需内部结构，例如书页开口、传感器镜头、筛网孔口；不要把“简洁”机械等同于只画外轮廓。",
+        "boundary": "本次审读的是算法对照图，不是用户识别率实验；“更完整”指可见形状信息。"
+      },
+      "topic_family": "contour_hatching",
+      "metadata_source_url": "https://gfx.cs.princeton.edu/pubs/DeCarlo_2003_SCF/",
+      "title_in_examined_pdf": "Suggestive Contours for Conveying Shape",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://gfx.cs.princeton.edu/pubs/DeCarlo_2003_SCF/DeCarlo2003.pdf",
+        "resolved_url": "https://gfx.cs.princeton.edu/pubs/DeCarlo_2003_SCF/DeCarlo2003.pdf",
+        "pdf_sha256": "2b5f67b4ff5c3c58f817ede106cbf51e8f2c40503676b81e54f5a584d2f069ce",
+        "pdf_bytes": 1808332,
+        "pdf_pages": 8,
+        "retrieved_utc": "2026-12-08T16:48:47.369878+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW004"
+      ]
+    },
+    {
+      "id": "B05",
+      "title": "Apparent Ridges for Line Drawing",
+      "authors": [
+        "Tilke Judd",
+        "Frédo Durand",
+        "Edward Adelson"
+      ],
+      "year": 2007,
+      "venue": "ACM Transactions on Graphics 26(3), SIGGRAPH 2007",
+      "doi": "10.1145/1276377.1276401",
+      "arxiv": null,
+      "examined_version": "Author-hosted SIGGRAPH 2007 paper from MIT CSAIL.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "rendering_output_comparison",
+          "caption_paraphrase": "A shaded head is compared with contours, suggestive contours, ridges/valleys and apparent ridges.",
+          "context_read": "Abstract, introduction and the method comparison caption.",
+          "display_event_ids": [
+            "BVIEW005"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者定义依赖视点的 apparent ridges，以屏幕中呈现的表面法线变化确定线条。",
+        "visual_observation": "不同线集对鼻梁、眼部与脸颊的表达明显不同；多线不自动等于有效结构，视点改变哪些线有解释价值。",
+        "design_transfer_inference": "先选能展示输入口、加工部位和输出口的物件视角，再选结构线；相同部件避免因视角随意改变而失去对应关系。",
+        "boundary": "轮廓算法用于三维表面，不能声称自动解决流程箭头或文字布局。"
+      },
+      "topic_family": "contour_hatching",
+      "metadata_source_url": "https://people.csail.mit.edu/tjudd/apparentridges.html",
+      "title_in_examined_pdf": "Apparent Ridges for Line Drawing",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://people.csail.mit.edu/tjudd/apparentLines.pdf",
+        "resolved_url": "https://people.csail.mit.edu/tjudd/apparentLines.pdf",
+        "pdf_sha256": "0f61ad102eb5926020803c8c3a8e2233067e062a8d996fb35c6eb1f489349ee6",
+        "pdf_bytes": 6954783,
+        "pdf_pages": 7,
+        "retrieved_utc": "2026-12-08T16:48:46.366430+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW005"
+      ]
+    },
+    {
+      "id": "B07",
+      "title": "Illustrating Smooth Surfaces",
+      "authors": [
+        "Aaron Hertzmann",
+        "Denis Zorin"
+      ],
+      "year": 2000,
+      "venue": "SIGGRAPH 2000",
+      "doi": "10.1145/344779.345074",
+      "arxiv": null,
+      "examined_version": "Author-hosted ten-page SIGGRAPH 2000 paper at NYU.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "rendering_output_gallery",
+          "caption_paraphrase": "A Cupid model is illustrated at whole-body and head scales.",
+          "context_read": "Abstract and introduction on silhouettes and hatching direction fields.",
+          "display_event_ids": [
+            "BVIEW006"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者研究光滑表面的轮廓提取与遵循曲面方向场的排线。",
+        "visual_observation": "人物面部和躯干的短线顺着局部曲面；轮廓较连续，亮部仍有大面积留白。",
+        "design_transfer_inference": "弯管、胶囊、柔性膜和球体以少数顺形线表达曲面；给信息连接和标签留下真正的空白，不将所有空白补成纹理。",
+        "boundary": "这里是表面描绘方法样例；留白对流程阅读的迁移属于设计判断。"
+      },
+      "topic_family": "contour_hatching",
+      "metadata_source_url": "https://mrl.cs.nyu.edu/publications/illustrating-smooth/",
+      "title_in_examined_pdf": "Illustrating Smooth Surfaces",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://mrl.cs.nyu.edu/publications/illustrating-smooth/hertzmann-zorin.pdf",
+        "resolved_url": "https://mrl.cs.nyu.edu/publications/illustrating-smooth/hertzmann-zorin.pdf",
+        "pdf_sha256": "25b0dd7b0aadd5b4390fcfbfba0b480cb1ed930f65ea4ca51842b6ace907bdd4",
+        "pdf_bytes": 7265181,
+        "pdf_pages": 10,
+        "retrieved_utc": "2026-12-08T16:48:46.110776+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW006"
+      ]
+    },
+    {
+      "id": "B08",
+      "title": "A Non-Photorealistic Lighting Model For Automatic Technical Illustration",
+      "authors": [
+        "Amy Gooch",
+        "Bruce Gooch",
+        "Peter Shirley",
+        "Elaine Cohen"
+      ],
+      "year": 1998,
+      "venue": "SIGGRAPH 1998",
+      "doi": "10.1145/280814.280950",
+      "arxiv": null,
+      "examined_version": "Author-hosted SIGGRAPH 1998 six-page PDF at Northwestern.",
+      "figures": [
+        {
+          "pdf_page_1based": 5,
+          "figure": "3–8",
+          "category": "technical_rendering_comparison",
+          "caption_paraphrase": "A mechanical claw-like model compares diffuse, edge/highlight, Phong and cool/warm tone renderings.",
+          "context_read": "Lighting-model discussion and captions of Figs.3–8.",
+          "display_event_ids": [
+            "BVIEW029"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者让色调变化承担形状表达，并为边缘线与高光保留亮度范围，服务于技术插画。",
+        "visual_observation": "暖冷中间色能与暗轮廓和亮高光同时存在；机械部件的爪、接头和遮挡边界没有被大块深阴影吞没。",
+        "design_transfer_inference": "用浅至中等明度填色承载部件身份，深色留给轮廓和必要结构，白色留作净空/高光；避免全图深填充迫使连接和文字争抢对比。",
+        "boundary": "p1 Fig.1 是作者引用的 Susan Ashurst 彩铅大蒜插画，已看但不作为算法结果；核心证据选 p5。该论文并不规定唯一配色。"
+      },
+      "topic_family": "technical_illustration",
+      "metadata_source_url": "https://users.cs.northwestern.edu/~ago820/SIG98/abstract.html",
+      "title_in_examined_pdf": "A Non-Photorealistic Lighting Model For Automatic Technical Illustration",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://users.cs.northwestern.edu/~ago820/SIG98/gooch98.pdf",
+        "resolved_url": "https://users.cs.northwestern.edu/~ago820/SIG98/gooch98.pdf",
+        "pdf_sha256": "06845fa14dc65cc429b2725bf033e41e88ea4be7a16eb7b5a2f8366bc6efa631",
+        "pdf_bytes": 751348,
+        "pdf_pages": 6,
+        "retrieved_utc": "2026-12-08T16:48:45.352314+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW007",
+        "BVIEW029"
+      ]
+    },
+    {
+      "id": "B09",
+      "title": "Learning to Simplify: Fully Convolutional Networks for Rough Sketch Cleanup",
+      "authors": [
+        "Edgar Simo-Serra",
+        "Satoshi Iizuka",
+        "Kazuma Sasaki",
+        "Hiroshi Ishikawa"
+      ],
+      "year": 2016,
+      "venue": "ACM Transactions on Graphics 35(4), SIGGRAPH 2016",
+      "doi": "10.1145/2897824.2925972",
+      "arxiv": null,
+      "examined_version": "Author-hosted SIGGRAPH 2016 paper from ESSLab.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "sketch_cleanup_comparison",
+          "caption_paraphrase": "Paired rough and cleaned drawings include a street scene and a girl with a horse.",
+          "context_read": "Abstract and introduction describing rough-sketch cleanup.",
+          "display_event_ids": [
+            "BVIEW008"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者学习把粗略草图清理成简化线稿，去除重复和辅助笔触。",
+        "visual_observation": "清理后人物姿态、马与场景关系保留，构造线与模糊重描减少；完成后的手绘线稿并不依赖每条边界抖动。",
+        "design_transfer_inference": "把手绘过程中的搜索线和最终表达线分开：保留对象姿态及关键结构，删除无语义重描、漂浮短线与无意交叉。",
+        "boundary": "网络本身产生可供后续矢量化的栅格线稿；不能把该论文写成直接输出语义 SVG 分组。"
+      },
+      "topic_family": "cleanup",
+      "metadata_source_url": "https://esslab.jp/~ess/en/research/sketch/",
+      "title_in_examined_pdf": "Learning to Simplify: Fully Convolutional Networks for Rough Sketch Cleanup",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://esslab.jp/~ess/publications/SimoSerraSIGGRAPH2016.pdf",
+        "resolved_url": "https://esslab.jp/~ess/publications/SimoSerraSIGGRAPH2016.pdf",
+        "pdf_sha256": "1a91fdcc5732648f8bc714264aca9177db19fb62bae844420451f703d2d25025",
+        "pdf_bytes": 7827957,
+        "pdf_pages": 11,
+        "retrieved_utc": "2026-12-08T16:48:52.236869+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW008"
+      ]
+    },
+    {
+      "id": "B10",
+      "title": "Mastering Sketching: Adversarial Augmentation for Structured Prediction",
+      "authors": [
+        "Edgar Simo-Serra",
+        "Satoshi Iizuka",
+        "Hiroshi Ishikawa"
+      ],
+      "year": 2018,
+      "venue": "ACM Transactions on Graphics 37(1), article 11",
+      "doi": "10.1145/3132703",
+      "arxiv": null,
+      "examined_version": "Author-hosted 13-page manuscript; footer contains placeholder DOI/volume information. Formal title, authors, year and venue are verified against the author publication page and publisher-deposited Crossref metadata.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "sketch_cleanup_comparison",
+          "caption_paraphrase": "An input character sketch is compared with the earlier simplification method and this method.",
+          "context_read": "Abstract, introduction and Fig.1 method labels.",
+          "display_event_ids": [
+            "BVIEW009"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者以对抗式数据扩增改进结构化预测，并用于草图简化。",
+        "visual_observation": "人物的脸、手与躯干连接比基线更连贯；清理目标不仅是变黑变细，还涉及保留跨局部的结构关系。",
+        "design_transfer_inference": "清理手绘计算物件时检查端口、把手、管线和支架的连续性；局部笔画漂亮不能代替完整部件连接。",
+        "boundary": "这张比较图展示具体输出，不能据此概括所有领域的正确率；PDF 页脚的虚拟 DOI 不应进入参考文献。"
+      },
+      "topic_family": "cleanup",
+      "metadata_source_url": "https://esslab.jp/~ess/publications/",
+      "title_in_examined_pdf": "Mastering Sketching: Adversarial Augmentation for Structured Prediction",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://esslab.jp/~ess/publications/SimoSerraTOG2018.pdf",
+        "resolved_url": "https://esslab.jp/~ess/publications/SimoSerraTOG2018.pdf",
+        "pdf_sha256": "a3c763499bc92793d68aaef32393c390cd5674b6a5d2f95254ff1aca68d4421e",
+        "pdf_bytes": 4092547,
+        "pdf_pages": 13,
+        "retrieved_utc": "2026-12-08T16:48:53.222830+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW009"
+      ]
+    },
+    {
+      "id": "B11",
+      "title": "DeepSVG: A Hierarchical Generative Network for Vector Graphics Animation",
+      "authors": [
+        "Alexandre Carlier",
+        "Martin Danelljan",
+        "Alexandre Alahi",
+        "Radu Timofte"
+      ],
+      "year": 2020,
+      "venue": "NeurIPS 2020",
+      "doi": null,
+      "arxiv": "2007.11301",
+      "examined_version": "Official NeurIPS 2020 proceedings PDF.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "vector_generation_and_interpolation",
+          "caption_paraphrase": "Rows interpolate between multi-part vector icons.",
+          "context_read": "Abstract, introduction and Fig.1 explanation of hierarchical vector graphics.",
+          "display_event_ids": [
+            "BVIEW010"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者以分层表示处理向量图形及其生成/插值。",
+        "visual_observation": "图标在变化过程中仍由不同颜色的路径与形状组成；多部件对象可以作为可编辑结构处理。",
+        "design_transfer_inference": "制作阶段复用对象组和部件路径；一条计算链中只改变与状态相关的部件，保留对象身份。插值动画可用于探索形变，但不能把任意形变解释成计算因果。",
+        "boundary": "展示的是平面矢量图标及插值，不能列作手绘科学流程图或理解效果证据。"
+      },
+      "topic_family": "editable_vector",
+      "metadata_source_url": "https://papers.nips.cc/paper_files/paper/2020/hash/bcf9d6bd14a2095866ce8c950b702341-Abstract.html",
+      "title_in_examined_pdf": "DeepSVG: A Hierarchical Generative Network for Vector Graphics Animation",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://papers.nips.cc/paper_files/paper/2020/file/bcf9d6bd14a2095866ce8c950b702341-Paper.pdf",
+        "resolved_url": "https://papers.nips.cc/paper_files/paper/2020/file/bcf9d6bd14a2095866ce8c950b702341-Paper.pdf",
+        "pdf_sha256": "44b8778a357003d0be94d60aac15a0563802d15263feef09c4e940127227470c",
+        "pdf_bytes": 3390667,
+        "pdf_pages": 11,
+        "retrieved_utc": "2026-12-08T16:48:53.556572+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW010"
+      ]
+    },
+    {
+      "id": "B12",
+      "title": "Differentiable Vector Graphics Rasterization for Editing and Learning",
+      "authors": [
+        "Tzu-Mao Li",
+        "Michal Lukáč",
+        "Michaël Gharbi",
+        "Jonathan Ragan-Kelley"
+      ],
+      "year": 2020,
+      "venue": "ACM Transactions on Graphics 39(6), SIGGRAPH Asia 2020",
+      "doi": "10.1145/3414685.3417871",
+      "arxiv": null,
+      "examined_version": "Author-hosted SIGGRAPH Asia 2020 paper from MIT CSAIL.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "method_capability_gallery",
+          "caption_paraphrase": "Examples cover vector sculpting, painterly rendering, image vectorization, seam carving and generative modeling.",
+          "context_read": "Abstract and the capability-gallery caption.",
+          "display_event_ids": [
+            "BVIEW011"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者提出可微矢量图形栅格化，使矢量参数可以通过栅格图像上的目标函数优化。",
+        "visual_observation": "同一底层矢量工具能产生绘画、轮廓、图像重建等不同风格；“可微/矢量”本身不决定语义对象是否分组清楚。",
+        "design_transfer_inference": "将几何路径保留为可编辑资产，同时另建对象/部件语义分组；不要因输出扩展名是 SVG 就视为已满足论文图的编辑与连接需求。",
+        "boundary": "图集展示工具能力，没有证明自动生成的路径具有科学对象层级或因果正确性。"
+      },
+      "topic_family": "editable_vector",
+      "metadata_source_url": "https://people.csail.mit.edu/tzumao/diffvg/",
+      "title_in_examined_pdf": "Differentiable Vector Graphics Rasterization for Editing and Learning",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://people.csail.mit.edu/tzumao/diffvg/diffvg.pdf",
+        "resolved_url": "https://people.csail.mit.edu/tzumao/diffvg/diffvg.pdf",
+        "pdf_sha256": "df3c19e3847e1ebc79fa93381b4895eabaa0ebd9b42a3806aff801b8258e250f",
+        "pdf_bytes": 17665402,
+        "pdf_pages": 15,
+        "retrieved_utc": "2026-12-08T16:48:53.216943+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW011"
+      ]
+    },
+    {
+      "id": "B13",
+      "title": "Towards Layer-wise Image Vectorization",
+      "authors": [
+        "Xu Ma",
+        "Yuqian Zhou",
+        "Xingqian Xu",
+        "Bin Sun",
+        "Valerii Filev",
+        "Nikita Orlov",
+        "Yun Fu",
+        "Humphrey Shi"
+      ],
+      "year": 2022,
+      "venue": "CVPR 2022",
+      "doi": null,
+      "arxiv": "2206.04655",
+      "examined_version": "Official CVPR 2022 open-access proceedings PDF.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "vectorization_progression",
+          "caption_paraphrase": "An illustration and an architectural photo are reconstructed progressively with more paths.",
+          "context_read": "Abstract and Fig.1 caption on coarse-to-fine layer-wise construction.",
+          "display_event_ids": [
+            "BVIEW012"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者按层进行由粗到细的图像矢量化，用有限路径逐步逼近图像。",
+        "visual_observation": "少量路径先形成大色块/剪影，随后路径增加才补足细节；不同图像的路径预算明显不同。",
+        "design_transfer_inference": "先验收科学物件的大形状、功能分区及遮挡，再增加结构细节；不要先用大量碎片重建纹理，最后才尝试整理对象语义。",
+        "boundary": "论文的重建层不必等同于有意义的对象部件层；科学插画还需要人为建立语义层级。"
+      },
+      "topic_family": "editable_vector",
+      "metadata_source_url": "https://openaccess.thecvf.com/content/CVPR2022/html/Ma_Towards_Layer-Wise_Image_Vectorization_CVPR_2022_paper.html",
+      "title_in_examined_pdf": "Towards Layer-wise Image Vectorization",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Ma_Towards_Layer-Wise_Image_Vectorization_CVPR_2022_paper.pdf",
+        "resolved_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Ma_Towards_Layer-Wise_Image_Vectorization_CVPR_2022_paper.pdf",
+        "pdf_sha256": "3adf90d18e5ecc6134e3561ab6b5559fd5b416c39d3c58edeb1234fa745ae047",
+        "pdf_bytes": 6480298,
+        "pdf_pages": 10,
+        "retrieved_utc": "2026-12-08T16:48:54.246642+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW012"
+      ]
+    },
+    {
+      "id": "B14",
+      "title": "Im2Vec: Synthesizing Vector Graphics without Vector Supervision",
+      "authors": [
+        "Pradyumna Reddy",
+        "Michaël Gharbi",
+        "Michal Lukáč",
+        "Niloy J. Mitra"
+      ],
+      "year": 2021,
+      "venue": "CVPR 2021",
+      "doi": null,
+      "arxiv": "2102.02798",
+      "examined_version": "arXiv:2102.02798v1, 4 February 2021, 11 PDF pages; formal venue CVPR 2021.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "vector_generation_and_interpolation",
+          "caption_paraphrase": "Reconstruction, generation and interpolation examples include a grill, digits and emoji.",
+          "context_read": "Abstract and Fig.1 caption.",
+          "display_event_ids": [
+            "BVIEW013"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者从栅格图像学习显式矢量图形而无需矢量监督。",
+        "visual_observation": "小图标依靠部件形状、叠放与填色共同成立，轮廓之外的少数内部部件仍承担识别作用。",
+        "design_transfer_inference": "把容器、内部数据、控制部件拆成可单独选择的路径；操作只改变有关部件，不通过重绘整个对象引入无关差异。",
+        "boundary": "这些是矢量生成样例，不是手绘线条风格评价，也未证明科学术语的正确生成。"
+      },
+      "topic_family": "editable_vector",
+      "metadata_source_url": "https://arxiv.org/abs/2102.02798",
+      "title_in_examined_pdf": "Im2Vec: Synthesizing Vector Graphics without Vector Supervision",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://arxiv.org/pdf/2102.02798v1",
+        "resolved_url": "https://arxiv.org/pdf/2102.02798v1",
+        "pdf_sha256": "4ff4503431410d8602edaf0d666d98712aedfabb14499bbec1f1f3ae9cdd133f",
+        "pdf_bytes": 6248192,
+        "pdf_pages": 11,
+        "retrieved_utc": "2026-12-08T16:48:53.222630+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW013"
+      ]
+    },
+    {
+      "id": "B15",
+      "title": "CLIPasso: Semantically-Aware Object Sketching",
+      "authors": [
+        "Yael Vinker",
+        "Ehsan Pajouheshgar",
+        "Jessica Y. Bo",
+        "Roman Christian Bachmann",
+        "Amit Haim Bermano",
+        "Daniel Cohen-Or",
+        "Amir Zamir",
+        "Ariel Shamir"
+      ],
+      "year": 2022,
+      "venue": "ACM Transactions on Graphics 41(4), SIGGRAPH 2022",
+      "doi": "10.1145/3528223.3530068",
+      "arxiv": "2202.05822",
+      "examined_version": "arXiv:2202.05822v1, 11 February 2022, 34 PDF pages including supplementary material; formal paper is SIGGRAPH 2022.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "semantic_sketch_abstraction",
+          "caption_paraphrase": "Flamingo and horse sketches become progressively sparser while retaining key form; further object examples accompany them.",
+          "context_read": "Abstract and Fig.1 caption on semantic and structural preservation.",
+          "display_event_ids": [
+            "BVIEW014"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者以语义与几何约束将物件照片转为不同抽象程度的 Bézier 笔画草图。",
+        "visual_observation": "火烈鸟的颈/腿和奔马的姿态在笔画减少后仍被保留；删除不是均匀擦除边缘，而是保留能指示对象身份与姿态的特征。",
+        "design_transfer_inference": "为每类计算物件列出必保留的语义标志：检索器的查询入口、筛选器的孔隙、文档的页边与选中内容；先保证标志，后决定纹理预算。",
+        "boundary": "识别自然物件的样例不能自动推出任意抽象计算操作都可由一个图标解释；操作含义仍需明示。"
+      },
+      "topic_family": "semantic_abstraction",
+      "metadata_source_url": "https://clipasso.github.io/clipasso/",
+      "title_in_examined_pdf": "CLIPasso: Semantically-Aware Object Sketching",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://arxiv.org/pdf/2202.05822v1",
+        "resolved_url": "https://arxiv.org/pdf/2202.05822v1",
+        "pdf_sha256": "f05b9a52870db0b89d0945f16fc6e581b3bf692de874b2b062f51ba8ae6bd53f",
+        "pdf_bytes": 15483093,
+        "pdf_pages": 34,
+        "retrieved_utc": "2026-12-08T16:48:53.835867+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW014"
+      ]
+    },
+    {
+      "id": "B16",
+      "title": "CLIPascene: Scene Sketching with Different Types and Levels of Abstraction",
+      "authors": [
+        "Yael Vinker",
+        "Yuval Alaluf",
+        "Daniel Cohen-Or",
+        "Ariel Shamir"
+      ],
+      "year": 2023,
+      "venue": "ICCV 2023",
+      "doi": null,
+      "arxiv": "2211.17256",
+      "examined_version": "Official ICCV 2023 open-access proceedings PDF; ICCV is the canonical venue, not CVPR.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "scene_sketch_abstraction",
+          "caption_paraphrase": "Scene examples accompany a grid that varies fidelity and simplicity along separate axes.",
+          "context_read": "Abstract and introduction on the two abstraction controls.",
+          "display_event_ids": [
+            "BVIEW015"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        },
+        {
+          "pdf_page_1based": 3,
+          "figure": "6",
+          "category": "post_editing_demonstration",
+          "caption_paraphrase": "A dancer scene is restyled with brush strokes in Adobe Illustrator.",
+          "context_read": "Fig.6 caption and Section 3 discussion of fidelity/simplicity.",
+          "display_event_ids": [
+            "BVIEW035"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者将场景草图的抽象拆成 fidelity 与 simplicity 两个控制，并输出可进一步编辑的矢量笔画。",
+        "visual_observation": "同样的场景关系可有稀疏或密集、精确或自由的不同版本；p3 的笔触风格编辑作为后续操作出现。",
+        "design_transfer_inference": "分开决定“保留多少对象/关系”和“线条多自由”：先锁定语义空间关系，再套用统一笔触；不要用更抖或更稀疏代替关系设计。",
+        "boundary": "场景抽象和后期风格化是不同操作；论文未给所有论文图一个固定笔画数或尺寸。"
+      },
+      "topic_family": "semantic_abstraction",
+      "metadata_source_url": "https://openaccess.thecvf.com/content/ICCV2023/html/Vinker_CLIPascene_Scene_Sketching_with_Different_Types_and_Levels_of_Abstraction_ICCV_2023_paper.html",
+      "title_in_examined_pdf": "CLIPascene: Scene Sketching with Different Types and Levels of Abstraction",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Vinker_CLIPascene_Scene_Sketching_with_Different_Types_and_Levels_of_Abstraction_ICCV_2023_paper.pdf",
+        "resolved_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Vinker_CLIPascene_Scene_Sketching_with_Different_Types_and_Levels_of_Abstraction_ICCV_2023_paper.pdf",
+        "pdf_sha256": "d9fe5ce2a636158013afe76442a514f3caa4028af720e8b264977f7b9a34c76d",
+        "pdf_bytes": 9532336,
+        "pdf_pages": 11,
+        "retrieved_utc": "2026-12-08T16:48:55.923329+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW015",
+        "BVIEW035"
+      ]
+    },
+    {
+      "id": "B17",
+      "title": "DiffSketcher: Text Guided Vector Sketch Synthesis through Latent Diffusion Models",
+      "authors": [
+        "Ximing Xing",
+        "Chuang Wang",
+        "Haitao Zhou",
+        "Jing Zhang",
+        "Qian Yu",
+        "Dong Xu"
+      ],
+      "year": 2023,
+      "venue": "NeurIPS 2023",
+      "doi": null,
+      "arxiv": "2306.14685",
+      "examined_version": "Official NeurIPS 2023 conference PDF.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "text_to_sketch_and_optimization",
+          "caption_paraphrase": "Prompt-driven sketches use different abstraction levels; a parrot sketch develops across optimization iterations.",
+          "context_read": "Abstract, Fig.1 caption and stroke-based output description.",
+          "display_event_ids": [
+            "BVIEW016"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者用潜在扩散模型引导文本到矢量草图生成，通过优化笔画得到抽象输出。",
+        "visual_observation": "对象由连续的曲线逐步成形，不同笔画预算改变内部细节；轻细线在整页缩略显示时接近消失。",
+        "design_transfer_inference": "生成式工具适合提出语义物件草案；交付前在真实尺寸检查关键短线是否消失，并把科学文字、符号和数值另置于精确排版层。",
+        "boundary": "样例体现对象生成，不证明精确文字生成或科研叙事的因果正确性。"
+      },
+      "topic_family": "semantic_generation",
+      "metadata_source_url": "https://papers.nips.cc/paper_files/paper/2023/hash/333e67fc4728f147d31608db3ca78e09-Abstract-Conference.html",
+      "title_in_examined_pdf": "DiffSketcher: Text Guided Vector Sketch Synthesis through Latent Diffusion Models",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://papers.nips.cc/paper_files/paper/2023/file/333e67fc4728f147d31608db3ca78e09-Paper-Conference.pdf",
+        "resolved_url": "https://papers.nips.cc/paper_files/paper/2023/file/333e67fc4728f147d31608db3ca78e09-Paper-Conference.pdf",
+        "pdf_sha256": "965ad6ad24dc983863a0226b41d07f09d932a67affb145ce1e7f264ee16a0129",
+        "pdf_bytes": 15762826,
+        "pdf_pages": 21,
+        "retrieved_utc": "2026-12-08T16:48:59.913914+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW016"
+      ]
+    },
+    {
+      "id": "B18",
+      "title": "VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models",
+      "authors": [
+        "Ajay Jain",
+        "Amber Xie",
+        "Pieter Abbeel"
+      ],
+      "year": 2023,
+      "venue": "CVPR 2023",
+      "doi": null,
+      "arxiv": "2211.11319",
+      "examined_version": "arXiv:2211.11319v1, 21 November 2022, 13 PDF pages; formal venue CVPR 2023.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "text_to_vector_comparison",
+          "caption_paraphrase": "Prompt columns compare raster diffusion, vectorization, fine-tuned vector generation and generation from scratch.",
+          "context_read": "Abstract and method-comparison labels in Fig.1.",
+          "display_event_ids": [
+            "BVIEW017"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者借助像素扩散模型的知识生成 SVG，并比较不同初始化/优化方案。",
+        "visual_observation": "“马在红车旁”“狐狸拉大提琴”等提示涉及多个语义部件及关系，输出之间的形状与细节并不完全一致。",
+        "design_transfer_inference": "将对象、动作、工具、相对位置分别列为验收项；生成结果只有同时满足这些项才能进入科学流程图，不能只检查整体像不像提示词。",
+        "boundary": "图集是文本到矢量生成的比较；本次没有把每个输出判为关系正确，也未把图标本身称作手绘方法图。"
+      },
+      "topic_family": "semantic_generation",
+      "metadata_source_url": "https://arxiv.org/abs/2211.11319",
+      "title_in_examined_pdf": "VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://arxiv.org/pdf/2211.11319v1",
+        "resolved_url": "https://arxiv.org/pdf/2211.11319v1",
+        "pdf_sha256": "297122a09d0d365f3a6abe6495467875261b42daa0203ac5661522ac0c07c39a",
+        "pdf_bytes": 27991595,
+        "pdf_pages": 13,
+        "retrieved_utc": "2026-12-08T16:49:21.623044+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW017"
+      ]
+    },
+    {
+      "id": "B19",
+      "title": "SVGDreamer: Text Guided SVG Generation with Diffusion Model",
+      "authors": [
+        "Ximing Xing",
+        "Haitao Zhou",
+        "Chuang Wang",
+        "Jing Zhang",
+        "Dong Xu",
+        "Qian Yu"
+      ],
+      "year": 2024,
+      "venue": "CVPR 2024",
+      "doi": null,
+      "arxiv": "2312.16476",
+      "examined_version": "Official CVPR 2024 open-access proceedings PDF; selected Fig.1 occurs on PDF page 3, not PDF page 1.",
+      "figures": [
+        {
+          "pdf_page_1based": 3,
+          "figure": "1",
+          "category": "vector_style_gallery",
+          "caption_paraphrase": "A gallery spans iconography, pixel art, low-poly, painting, sketch and ink styles.",
+          "context_read": "Abstract and Fig.1 style labels.",
+          "display_event_ids": [
+            "BVIEW018"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        },
+        {
+          "pdf_page_1based": 8,
+          "figure": "6",
+          "category": "semantic_vector_decomposition_comparison",
+          "caption_paraphrase": "Semantic image vectorization separates background, foreground assets and added glyphs; a LIVE example is shown as accumulated path layers.",
+          "context_read": "Fig.6 caption and Section 4.4 applications; caption explicitly states glyphs were manually added.",
+          "display_event_ids": [
+            "BVIEW034"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者提出面向语义的图像矢量化分解以提高编辑性；Fig.6 说明示例中的字形由人工添加。",
+        "visual_observation": "Fig.6 可以把宇航员、背景和另一个前景对象独立展示；仅按层累积路径的对照并不呈现同样清楚的对象分离。Fig.1 是多种风格选项的并列，不是同一张图应混用的风格规范。",
+        "design_transfer_inference": "采用“对象/部件语义层 + 精确文字层”；连接线附着于对象定义的局部端口，重新着色或移动对象时保持部件与标签关系。先选一种表现语言，再统一所有物件。",
+        "boundary": "语义分解的效果依赖输入/模型，作者也讨论编辑性局限；不能只凭 SVG 路径存在就认定语义层已完成。Fig.6 的 Foreground 2 名称在 caption 与可见图形之间有措辞差异，本文仅按“前景对象”描述。"
+      },
+      "topic_family": "editable_vector",
+      "metadata_source_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Xing_SVGDreamer_Text_Guided_SVG_Generation_with_Diffusion_Model_CVPR_2024_paper.html",
+      "title_in_examined_pdf": "SVGDreamer: Text Guided SVG Generation with Diffusion Model",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xing_SVGDreamer_Text_Guided_SVG_Generation_with_Diffusion_Model_CVPR_2024_paper.pdf",
+        "resolved_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xing_SVGDreamer_Text_Guided_SVG_Generation_with_Diffusion_Model_CVPR_2024_paper.pdf",
+        "pdf_sha256": "bfa49d46c167980db139fbdc8701d54defdc744df67982dc93d5747d38e473c0",
+        "pdf_bytes": 31216294,
+        "pdf_pages": 10,
+        "retrieved_utc": "2026-12-08T16:49:44.440164+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW018",
+        "BVIEW034"
+      ]
+    },
+    {
+      "id": "B20",
+      "title": "IconShop: Text-Guided Vector Icon Synthesis with Autoregressive Transformers",
+      "authors": [
+        "Ronghuan Wu",
+        "Wanchao Su",
+        "Kede Ma",
+        "Jing Liao"
+      ],
+      "year": 2023,
+      "venue": "ACM Transactions on Graphics, SIGGRAPH Asia 2023",
+      "doi": null,
+      "arxiv": "2304.14400",
+      "examined_version": "arXiv:2304.14400v1, 27 April 2023, 17 PDF pages. This version says Text-Based in the title; the formal paper is titled Text-Guided. They are one work, counted once.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "text_to_icon_output_gallery",
+          "caption_paraphrase": "Monochrome vector icons respond to keywords and sentences, including a phone book, mop, bridge, laboratory flask and calendar.",
+          "context_read": "Abstract and Fig.1 caption on keyword vs sentence inputs.",
+          "display_event_ids": [
+            "BVIEW019"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者用自回归 Transformer 生成由文本指定的矢量图标。",
+        "visual_observation": "少数外轮廓加内部提示就能区分物件类别；图集中线描和实心样式都出现，轮廓/填充规则必须额外统一。",
+        "design_transfer_inference": "先设计能承担数据或操作角色的对象族，再统一线宽、端帽、内部标志和填色；“从同一个模型生成”不等于全图风格一致。",
+        "boundary": "这是矢量图标生成样例；单个图标不自动承载动作、状态变化和空间关系。"
+      },
+      "topic_family": "semantic_generation",
+      "metadata_source_url": "https://arxiv.org/abs/2304.14400",
+      "title_in_examined_pdf": "IconShop: Text-Based Vector Icon Synthesis with Autoregressive Transformers",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://arxiv.org/pdf/2304.14400v1",
+        "resolved_url": "https://arxiv.org/pdf/2304.14400v1",
+        "pdf_sha256": "ddb48a831c20ffe71c97a238bdde4c9eeabf4a3130ef04e938bc567c50330959",
+        "pdf_bytes": 1808614,
+        "pdf_pages": 17,
+        "retrieved_utc": "2026-12-08T16:49:30.576379+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW019"
+      ]
+    },
+    {
+      "id": "B21",
+      "title": "StrokeNUWA—Tokenizing Strokes for Vector Graphic Synthesis",
+      "authors": [
+        "Zecheng Tang",
+        "Chenfei Wu",
+        "Zekai Zhang",
+        "Minheng Ni",
+        "Shengming Yin",
+        "Yu Liu",
+        "Zhengyuan Yang",
+        "Lijuan Wang",
+        "Zicheng Liu",
+        "Juntao Li",
+        "Nan Duan"
+      ],
+      "year": 2024,
+      "venue": "ICML 2024, Proceedings of Machine Learning Research 235",
+      "doi": null,
+      "arxiv": "2401.17093",
+      "examined_version": "Official PMLR source-repository PDF from mlresearch/v235, tang24h, 16 PDF pages; publisher landing page independently checked. The direct PMLR PDF URL returned 404, so repository copy was used.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "object_bearing_method_comparison",
+          "caption_paraphrase": "A shark contrasts grid tokenization with stroke tokenization; colored strokes connect to stroke-code representations.",
+          "context_read": "Abstract and Fig.1 caption and surrounding introduction.",
+          "display_event_ids": [
+            "BVIEW020"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者以笔画为 token 单位组织矢量图形，区别于网格化图像 token。",
+        "visual_observation": "鲨鱼本身就是被分解和编码的数据对象；下排有色线段与对应表示相连，图像语义进入方法对照，而不只是贴在方框旁。",
+        "design_transfer_inference": "让论文方法中的真实数据对象贯穿“拆分—编码—重组”：同色局部部件与表示保持对应，箭头接到被处理部位；标签仍用准确排版。",
+        "boundary": "本图有正式模块与符号，是方法解释而非全图自由手绘；可迁移的是对象与表示的语义对应。"
+      },
+      "topic_family": "semantic_method_diagram",
+      "metadata_source_url": "https://proceedings.mlr.press/v235/tang24h.html",
+      "title_in_examined_pdf": "StrokeNUWA—Tokenizing Strokes for Vector Graphic Synthesis",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/tang24h/tang24h.pdf",
+        "resolved_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/tang24h/tang24h.pdf",
+        "pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+        "pdf_bytes": 6479278,
+        "pdf_pages": 16,
+        "retrieved_utc": "2026-12-08T16:50:16.440898+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW020"
+      ]
+    },
+    {
+      "id": "B22",
+      "title": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+      "authors": [
+        "Sagi Polaczek",
+        "Yuval Alaluf",
+        "Elad Richardson",
+        "Yael Vinker",
+        "Daniel Cohen-Or"
+      ],
+      "year": 2025,
+      "venue": "ICCV 2025",
+      "doi": "10.1109/ICCV51701.2025.01434",
+      "arxiv": "2501.03992",
+      "examined_version": "Official ICCV 2025 open-access proceedings PDF; conference metadata verified separately from the arXiv record.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "editable_vector_output_and_layers",
+          "caption_paraphrase": "A pen, portrait, peacock and punk rocker demonstrate ordered shapes and palette variants.",
+          "context_read": "Abstract and Fig.1 caption.",
+          "display_event_ids": [
+            "BVIEW021"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        },
+        {
+          "pdf_page_1based": 8,
+          "figure": "11–13",
+          "category": "generation_control_comparison",
+          "caption_paraphrase": "Palette controls, native aspect-ratio control versus squeezing, and sketches with 4/8/16/32 strokes are shown.",
+          "context_read": "Section 5.2 and captions of Figs.11–13.",
+          "display_event_ids": [
+            "BVIEW036"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者学习隐式表示以产生有序可编辑形状，并演示色板、长宽比及开放笔画输出控制。",
+        "visual_observation": "直接横向压扁的狗/跑车和按长宽比生成的对象不同；火烈鸟和玫瑰增加笔画主要增加细节。颜色、形状比例和笔画数是可分别调整的维度。",
+        "design_transfer_inference": "为版面重排重新构图或重画对象，避免非等比压缩；用统一色板保持类别，按最终尺度删减内部细节，不用增加笔画掩盖结构问题。",
+        "boundary": "有序形状是表示能力，科学对象的部件含义与可连接端口仍需设计者定义。"
+      },
+      "topic_family": "editable_vector",
+      "metadata_source_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.html",
+      "title_in_examined_pdf": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf",
+        "resolved_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf",
+        "pdf_sha256": "ef100728dba43a834b055047f0e50f15a7e232290f0d8b89cdd632c24b2ed435",
+        "pdf_bytes": 5224258,
+        "pdf_pages": 11,
+        "retrieved_utc": "2026-12-08T16:49:31.963208+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW021",
+        "BVIEW036"
+      ]
+    },
+    {
+      "id": "B23",
+      "title": "A Neural Representation of Sketch Drawings",
+      "authors": [
+        "David Ha",
+        "Douglas Eck"
+      ],
+      "year": 2018,
+      "venue": "ICLR 2018",
+      "doi": null,
+      "arxiv": "1704.03477",
+      "examined_version": "Google Research-hosted PDF is arXiv:1704.03477v2, 16 April 2017, 20 PDF pages. Canonical venue is ICLR 2018; preprint year is recorded separately, not counted as another paper.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "sketch_generation_latent_space",
+          "caption_paraphrase": "A gallery arranges generated cat/firetruck sketches in a latent space.",
+          "context_read": "Abstract and first-page caption.",
+          "display_event_ids": [
+            "BVIEW022"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        },
+        {
+          "pdf_page_1based": 4,
+          "figure": "4",
+          "category": "stroke_representation_explanation",
+          "caption_paraphrase": "A turtle sketch is shown as a colored sequence of strokes and coordinates.",
+          "context_read": "Section 3 sketch representation and the Fig.4 caption.",
+          "display_event_ids": [
+            "BVIEW030"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者以笔画序列及 pen state 表示草图，并学习序列式生成模型。",
+        "visual_observation": "乌龟由多段断续笔画构成；颜色把可见部位和笔画顺序对应起来，轮廓并不要求每一处都闭合。",
+        "design_transfer_inference": "用可命名的笔画组表达部件及绘制顺序；断线可以是风格选择，但连接端口、接触点和物件遮挡不能因断线而含混。",
+        "boundary": "p4 另有网络方框图 Fig.5，本次没有把它当作手绘方法图；选取 Fig.4 的对象与编码关系。"
+      },
+      "topic_family": "semantic_method_diagram",
+      "metadata_source_url": "https://research.google/pubs/a-neural-representation-of-sketch-drawings/",
+      "title_in_examined_pdf": "A Neural Representation of Sketch Drawings",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/46008.pdf",
+        "resolved_url": "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/46008.pdf",
+        "pdf_sha256": "9d98e59eecf0c686f5f153bdef673521ae2dc8e40c92ecf2f02bf66c904e1733",
+        "pdf_bytes": 5598696,
+        "pdf_pages": 20,
+        "retrieved_utc": "2026-12-08T16:49:33.015333+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW022",
+        "BVIEW030"
+      ]
+    },
+    {
+      "id": "B24",
+      "title": "Creative Sketch Generation",
+      "authors": [
+        "Songwei Ge",
+        "Vedanuj Goswami",
+        "C. Lawrence Zitnick",
+        "Devi Parikh"
+      ],
+      "year": 2021,
+      "venue": "ICLR 2021",
+      "doi": null,
+      "arxiv": "2011.10039",
+      "examined_version": "arXiv:2011.10039v1, 19 November 2020, 26 PDF pages; formal ICLR 2021 identity verified through the author institution publication record. OpenReview PDF attempt returned 403.",
+      "figures": [
+        {
+          "pdf_page_1based": 5,
+          "figure": "3",
+          "category": "part_based_generation_method",
+          "caption_paraphrase": "DoodlerGAN training/inference shows partial colored bird parts and a completed bird.",
+          "context_read": "Method section on part channels and Fig.3 caption; text discusses disconnected legs when part channels are omitted.",
+          "display_event_ids": [
+            "BVIEW031"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者提出带部件标注的数据集与逐部件生成方法；方法文本指出部件通道有助于在正确位置生成相应部件。",
+        "visual_observation": "眼、头、喙等局部在部分草图中保留对应位置，生成步骤通过增添部件构成完整对象。",
+        "design_transfer_inference": "以局部锚点布置工具、输入口和输出口：管道必须接到容器开口、抓手接触被操作对象、数据流从执行动作的功能部位进出。",
+        "boundary": "p1 Fig.1 明确是挑选的数据集样例，不能标作模型输出；本研究核心选 p5 Fig.3。本文不转述其创意人评结果为科学图可读性证据。"
+      },
+      "topic_family": "semantic_method_diagram",
+      "metadata_source_url": "https://arxiv.org/abs/2011.10039",
+      "title_in_examined_pdf": "Creative Sketch Generation",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://arxiv.org/pdf/2011.10039v1",
+        "resolved_url": "https://arxiv.org/pdf/2011.10039v1",
+        "pdf_sha256": "bd6669f83686cb84721a48e5c9d73cda65c4526c1fa94b71bb3ef911392a595b",
+        "pdf_bytes": 11134861,
+        "pdf_pages": 26,
+        "retrieved_utc": "2026-12-08T16:50:18.669714+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW023",
+        "BVIEW031"
+      ]
+    },
+    {
+      "id": "B25",
+      "title": "SketchAgent: Language-Driven Sequential Sketch Generation",
+      "authors": [
+        "Yael Vinker",
+        "Tamar Rott Shaham",
+        "Kristine Zheng",
+        "Alex Zhao",
+        "Judith E. Fan",
+        "Antonio Torralba"
+      ],
+      "year": 2025,
+      "venue": "CVPR 2025",
+      "doi": "10.1109/CVPR52734.2025.02175",
+      "arxiv": "2411.17673",
+      "examined_version": "arXiv:2411.17673v1, 26 November 2024, 42 PDF pages; formal CVPR 2025 metadata checked separately. The selected page renders correctly; problematic font/color extraction elsewhere is not used as evidence.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "sequential_sketch_capability_gallery",
+          "caption_paraphrase": "Examples cover object sketches, a circuit/neural-network drawing, collaborative completion and conversational edits to a robot drawing with brush and canvas.",
+          "context_read": "Abstract and Fig.1 caption.",
+          "display_event_ids": [
+            "BVIEW024"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者让多模态语言模型通过草图语言进行顺序绘制、协作和对话编辑。",
+        "visual_observation": "给机器人加入画笔和画布后，动作与场景关系随指令改变，主体仍可辨认；交互不是只更换旁边的文字标签。",
+        "design_transfer_inference": "把计算动词落实为可见物件动作和状态变化：检索应出现取出候选、筛选应出现通过/被排除的对象、合并应出现输入物件聚合；复用主体以维持身份。",
+        "boundary": "能力图并不能保证图中的电路或神经网络技术正确；科学内容须按论文定义另行核对。"
+      },
+      "topic_family": "semantic_generation",
+      "metadata_source_url": "https://sketch-agent.csail.mit.edu/",
+      "title_in_examined_pdf": "SketchAgent: Language-Driven Sequential Sketch Generation",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://arxiv.org/pdf/2411.17673v1",
+        "resolved_url": "https://arxiv.org/pdf/2411.17673v1",
+        "pdf_sha256": "707c6fc2574fa3c054e08ac604bf2112ce2ac31a929fab750ebaffa4442e362c",
+        "pdf_bytes": 29657039,
+        "pdf_pages": 42,
+        "retrieved_utc": "2026-12-08T16:49:31.813536+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW024"
+      ]
+    },
+    {
+      "id": "B26",
+      "title": "SwiftSketch: A Diffusion Model for Image-to-Vector Sketch Generation",
+      "authors": [
+        "Ellie Arar",
+        "Yarden Frenkel",
+        "Daniel Cohen-Or",
+        "Ariel Shamir",
+        "Yael Vinker"
+      ],
+      "year": 2025,
+      "venue": "SIGGRAPH 2025 Conference Papers, article 82",
+      "doi": "10.1145/3721238.3730612",
+      "arxiv": "2502.08642",
+      "examined_version": "The project-hosted static/paper.pdf is a 13-page anonymous manuscript (author line Anonymous Authors). Work identity/authors/venue come from the official repository citation and publisher-deposited Crossref metadata, not from the anonymous title page.",
+      "figures": [
+        {
+          "pdf_page_1based": 1,
+          "figure": "1",
+          "category": "vector_denoising_process_and_output",
+          "caption_paraphrase": "A bicycle emerges from noisy stroke coordinates; further image/sketch pairs include an astronaut, a statue and a rabbit.",
+          "context_read": "Abstract and Fig.1 caption on denoising stroke-coordinate space.",
+          "display_event_ids": [
+            "BVIEW025"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者在笔画坐标空间进行扩散去噪，从图像生成矢量草图。",
+        "visual_observation": "自行车从噪声到对象时，轮圈、车架与连接关系逐渐构成整体；只剩若干弯曲线条的阶段还没有承担对象结构。",
+        "design_transfer_inference": "验收首先看部件拓扑和关键连接，再看线条是否像手绘；装饰性噪声、随机弯曲或抖动矩形不能代替可辨识的计算物件。",
+        "boundary": "这是生成过程与输出，不是人工手绘流程图；匿名稿和正式出版元数据必须分别保留。"
+      },
+      "topic_family": "semantic_generation",
+      "metadata_source_url": "https://swiftsketch.github.io/",
+      "title_in_examined_pdf": "SwiftSketch: A Diffusion Model for Image-to-Vector Sketch Generation",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://swiftsketch.github.io/static/paper.pdf",
+        "resolved_url": "https://swiftsketch.github.io/static/paper.pdf",
+        "pdf_sha256": "91dfb3581d14e1eb21d42718669bdf460801165e2d10140eb3d989cd1b97dfa1",
+        "pdf_bytes": 19920734,
+        "pdf_pages": 13,
+        "retrieved_utc": "2026-12-08T16:49:33.330879+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW025"
+      ]
+    },
+    {
+      "id": "B28",
+      "title": "Rendering Parametric Surfaces in Pen and Ink",
+      "authors": [
+        "Georges Winkenbach",
+        "David H. Salesin"
+      ],
+      "year": 1996,
+      "venue": "SIGGRAPH 1996",
+      "doi": "10.1145/237170.237287",
+      "arxiv": null,
+      "examined_version": "Eight-page proceedings-layout PDF from a University of California, Irvine course mirror; formal metadata verified against publisher-deposited Crossref record.",
+      "figures": [
+        {
+          "pdf_page_1based": 8,
+          "figure": "8",
+          "category": "parametric_surface_rendering_output",
+          "caption_paraphrase": "A hat and cane show hatching on curved surfaces, a ribbon and a curved shadow on the brim.",
+          "context_read": "Fig.8 caption and text on parametric surface pen-and-ink rendering.",
+          "display_event_ids": [
+            "BVIEW027"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者把参数曲面的几何结构与笔触组织结合，用钢笔排线表达曲面。",
+        "visual_observation": "帽带、帽檐和手杖钩部仍有独立边界；排线随着曲率变化，局部投影让物件在空间中分离。",
+        "design_transfer_inference": "让计算动作发生在明确的空间层级中：对象的前后、接触、容纳和遮挡由轮廓与少量局部阴影表达，不能用相同的矩形边框替代所有空间关系。",
+        "boundary": "帽子/手杖是渲染输出样例；将空间表现用于方法图是本研究设计推论。"
+      },
+      "topic_family": "contour_hatching",
+      "metadata_source_url": "https://doi.org/10.1145/237170.237287",
+      "title_in_examined_pdf": "Rendering Parametric Surfaces in Pen and Ink",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://ics.uci.edu/~gopi/ICS280Win02/PenNInk.pdf",
+        "resolved_url": "https://ics.uci.edu/~gopi/ICS280Win02/PenNInk.pdf",
+        "pdf_sha256": "1fd4d13afa492eecc78532020a2fd55632823a0ecbe60b5c4cf712e25d86c222",
+        "pdf_bytes": 315407,
+        "pdf_pages": 8,
+        "retrieved_utc": "2026-12-08T16:49:35.923387+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW027"
+      ]
+    },
+    {
+      "id": "B29",
+      "title": "CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders",
+      "authors": [
+        "Kevin Frans",
+        "L. B. Soros",
+        "Olaf Witkowski"
+      ],
+      "year": 2022,
+      "venue": "NeurIPS 2022",
+      "doi": null,
+      "arxiv": "2106.14843",
+      "examined_version": "Official NeurIPS 2022 conference PDF, 12 pages; arXiv began in 2021, while the cited publication year is 2022.",
+      "figures": [
+        {
+          "pdf_page_1based": 3,
+          "figure": "2–3",
+          "category": "method_diagram_and_optimization_output",
+          "caption_paraphrase": "A vector/raster/encoder loop and a spaceship drawing across optimization steps illustrate the method.",
+          "context_read": "Section 2 and captions of Figs.2–3.",
+          "display_event_ids": [
+            "BVIEW032"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        },
+        {
+          "pdf_page_1based": 7,
+          "figure": "6–7",
+          "category": "style_and_stroke_budget_comparison",
+          "caption_paraphrase": "Cat styles and Eiffel Tower drawings vary with style terms and 16–512 strokes.",
+          "context_read": "Section 3 and captions of Figs.6–7.",
+          "display_event_ids": [
+            "BVIEW033"
+          ],
+          "actually_displayed": true,
+          "caption_or_context_read": true
+        }
+      ],
+      "evidence": {
+        "author_claim": "作者优化彩色 Bézier 曲线以匹配文本/图像编码；图例探索风格用词与笔画预算对输出的影响。",
+        "visual_observation": "增加笔画不仅补轮廓，还带入背景、色调和材质；不同风格词也可能改变内容的造型和构图。",
+        "design_transfer_inference": "把语义结构与样式分别锁定；增加笔画前说明该线服务于哪个部件或状态。若风格变换改变对象数量、接口位置或动作方向，应回到结构稿修正。",
+        "boundary": "Fig.2 包含常规模块框，它是优化算法示意；不能把整篇称作完整手绘科学 Fig.1。风格变化示例并非设计通则实验。"
+      },
+      "topic_family": "semantic_generation",
+      "metadata_source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/21f76686538a5f06dc431efea5f475f5-Abstract-Conference.html",
+      "title_in_examined_pdf": "CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders",
+      "prior_work_dedup": {
+        "is_new_relative_to_v1_4": true,
+        "matching_old_records": [],
+        "method": "Unicode/punctuation-normalized full canonical title, examined title, DOI and arXiv ID searched through all specified old research/references text records."
+      },
+      "source_identity": {
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf",
+        "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf",
+        "pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+        "pdf_bytes": 13454561,
+        "pdf_pages": 12,
+        "retrieved_utc": "2026-12-08T16:52:54.923441+00:00",
+        "third_party_pdf_in_public_package": false
+      },
+      "display_events": [
+        "BVIEW032",
+        "BVIEW033"
+      ]
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "id": "B06",
+      "title": "Coherent Line Drawing",
+      "counted_as_new": false,
+      "reason": "No successful figure display: first author-hosted URL returned HTTP 404; CiteSeer alternate returned HTTP 503. No PDF bytes were obtained from these attempts, so no content hash is assigned.",
+      "attempted_url": "https://umsl.edu/cmpsci/about/People/Faculty/HenryKang/coon.pdf",
+      "pdf_sha256": null
+    },
+    {
+      "id": "B27",
+      "title": "Scale-Dependent Reproduction of Pen-and-Ink Illustrations",
+      "counted_as_new": false,
+      "reason": "PDF downloaded and page displayed, but figure artwork was replaced by EPS filename placeholders. This does not count as a successful figure review.",
+      "source_identity": {
+        "id": "B27",
+        "url": "https://grail.cs.washington.edu/wp-content/uploads/2015/08/salisbury-1996-sro.pdf",
+        "resolved_url": "https://grail.cs.washington.edu/wp-content/uploads/2015/08/salisbury-1996-sro.pdf",
+        "status": "success",
+        "bytes": 82564,
+        "sha256": "729ab571e6a405b5331963f827c4368e7d5faa4d94ed2a4922fb3caa33a349da",
+        "pages": 8,
+        "retrieved_utc": "2026-12-08T16:49:34.501227+00:00",
+        "path": "archive/v15_work/research_b/private/B27.pdf"
+      },
+      "failed_view_ids": [
+        "BVIEW026"
+      ]
+    }
+  ]
+}

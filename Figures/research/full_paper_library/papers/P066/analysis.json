@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A04",
+    "source_url": "https://doi.org/10.1145/3290605.3300335",
+    "pdf_url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/78956780/Datatoon_drawing_data_comics_about_dynamic_networks_with_pan_touch_interaction.pdf",
+    "version": "Edinburgh repository 的作者 manuscript，含封面。",
+    "pdf_sha256": "5d4111d027e03c8fdb6c4b7c062e2aea4fe687ba207af349211bcdb747754baf",
+    "pdf_bytes": 10503979,
+    "pdf_pages": 13
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "unnumbered_figures": 1,
+    "total_items": 8,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P066",
+  "title": "DataToon: Drawing Dynamic Network Comics With Pen + Touch Interaction",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "section_coverage": [
+    "Repository cover, abstract and introduction",
+    "Background: comics, authoring and data-driven design",
+    "Three design goals and complete WW1 usage scenario",
+    "Data/story abstraction, all pen/touch interactions",
+    "Automatic transitions, recommendations and implementation",
+    "Eight-participant reproduction study: procedure, results and version changes",
+    "Discussion, limitations, future work, conclusion and all references",
+    "No main-PDF appendix; official video and gallery checked"
+  ],
+  "text_read_method": "Full text displayed in complete untruncated page batches, then all figures/tables/listings actually displayed and analyzed; high-resolution crops for dense items.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P066-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P066-V005"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P066-V007"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P066-V007"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P066-V008"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P066-V009"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "actual_view_event": "P066-V011"
+    },
+    {
+      "item_id": "U1",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 6,
+      "description": "Three inline pen-tool symbols; repeated Magic pen is one semantic symbol",
+      "actual_view_event": "P066-V006"
+    }
+  ],
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P066/pages/F7_300dpi.png",
+      "sha256": "1dc81f2fd25a117e9b96a529dd1d321bd479631d0805303b33a68c5f76b4452f",
+      "actual_display": "tools.view_image"
+    },
+    {
+      "image": "research/full_paper_library/P066/companion/ww1.png",
+      "sha256": "efba2b571d1d503a77ad2287ffcf2326daeb47a04da238595a2b4110d4cf1eb3",
+      "actual_display": "tools.view_image"
+    },
+    {
+      "image": "research/full_paper_library/P066/companion/video_sampled_6_frames.jpg",
+      "sha256": "bd5f523fbb2cc31d270df68fc508430aaba80a7e2b17c04d8d19e8caaed2f52a",
+      "actual_display": "tools.view_image"
+    }
+  ],
+  "supplement_check": {
+    "official_urls": [
+      "https://datatoon.github.io/",
+      "https://doi.org/10.1145/3290605.3300335"
+    ],
+    "main_pdf_has_appendix": false,
+    "formal_separate_supplement_pdf_listed": false,
+    "formal_video": "pn1744.mp4 / official video.mp4",
+    "video_duration_seconds": 296.533333,
+    "actual_sampled_video_frames_seconds": [
+      10,
+      60,
+      120,
+      180,
+      240,
+      290
+    ],
+    "video_watch_scope": "Six sampled frames actually displayed; not a full viewing claim",
+    "companion_comic_read_in_full": "https://datatoon.github.io/examples/ww1.png"
+  },
+  "verification_notes": [
+    "Seven numbered figures and one inline-tool-symbol group confirmed manually.",
+    "Eight gallery comics read at 300 dpi.",
+    "Official WW1 comic actually displayed in full.",
+    "Formal video frame sampling is not counted as full-text appendix reading."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "9d05bdccdc7d3d0e4e0153d8887e0e31f86deb83164a17047a37c6f5265c96f6",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P066-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "5d4111d027e03c8fdb6c4b7c062e2aea4fe687ba207af349211bcdb747754baf",
+      "render_dpi": 135,
+      "render_sha256": "442df8ecba05ef6c6db34688f49945923d0214866615cfa501393576b650b233",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P066-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "5d4111d027e03c8fdb6c4b7c062e2aea4fe687ba207af349211bcdb747754baf",
+      "render_dpi": 135,
+      "render_sha256": "2d961a8bce33aa19c621ec1841006dee19f07ed0c40f05a5a94c047d356117fb",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P066-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "5d4111d027e03c8fdb6c4b7c062e2aea4fe687ba207af349211bcdb747754baf",
+      "render_dpi": 135,
+      "render_sha256": "a09b1fed47a80302a3bee2ae7f5d8cb18d14896aba75c939a9a066a4810d7dac",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P066-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "5d4111d027e03c8fdb6c4b7c062e2aea4fe687ba207af349211bcdb747754baf",
+      "render_dpi": 135,
+      "render_sha256": "9c616c4be70d24ec7eb00bfa37c752b0cb983feb160febf61131d909be0f256a",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P066-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "5d4111d027e03c8fdb6c4b7c062e2aea4fe687ba207af349211bcdb747754baf",
+      "render_dpi": 135,
+      "render_sha256": "5c42c9bbb7b835cbb41ebc118af558adee00aed3c78feea7abadf4125fadbf0f",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P066-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "5d4111d027e03c8fdb6c4b7c062e2aea4fe687ba207af349211bcdb747754baf",
+      "render_dpi": 135,
+      "render_sha256": "56efa578d82f5ccad1003db295857191d6961fa57b90ff7c7246f768e98584c9",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P066-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "5d4111d027e03c8fdb6c4b7c062e2aea4fe687ba207af349211bcdb747754baf",
+      "render_dpi": 135,
+      "render_sha256": "1c6f27aeebf35e43ebf2222f62714caf236165391dc9b2fe9c80c5f0d4ec6f41",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

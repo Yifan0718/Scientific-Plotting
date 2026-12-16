@@ -1,0 +1,56 @@
+{
+  "method": "PDF extractable text spans wholly inside the complete original crop; character-weighted median after same-width scaling. Rasterized text is not measured.",
+  "source_scale_to_common_width": 0.9885462272067029,
+  "extractable_character_count": 129,
+  "median_text_size_pdf_bp": 8.208734104241305,
+  "examples": [
+    [
+      "trainable copy",
+      8.21
+    ],
+    [
+      "zero convolution",
+      8.21
+    ],
+    [
+      "zero convolution",
+      8.21
+    ],
+    [
+      "+",
+      8.21
+    ],
+    [
+      "c",
+      8.21
+    ],
+    [
+      "ControlNet",
+      8.21
+    ],
+    [
+      "(a) Before",
+      8.21
+    ],
+    [
+      "(b) Aer",
+      8.21
+    ],
+    [
+      "neural network ",
+      8.21
+    ],
+    [
+      "block",
+      8.21
+    ],
+    [
+      "x",
+      8.21
+    ],
+    [
+      "y",
+      8.21
+    ]
+  ]
+}

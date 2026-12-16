@@ -1,0 +1,636 @@
+{
+  "id": "V11",
+  "title": "Palette conditioning",
+  "style": "palette_control_matrix",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+    "authors": [
+      "Sagi Polaczek",
+      "Yuval Alaluf",
+      "Elad Richardson",
+      "Yael Vinker",
+      "Daniel Cohen-Or"
+    ],
+    "year": 2025,
+    "venue": "ICCV 2025",
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf",
+    "figure": "11",
+    "page_1based": 8,
+    "pdf_sha256": "ef100728dba43a834b055047f0e50f15a7e232290f0d8b89cdd632c24b2ed435",
+    "figure_bbox_pdf_pt": [
+      60,
+      72,
+      292,
+      291
+    ],
+    "examined_version": "Official ICCV 2025 open-access proceedings PDF; conference metadata verified separately from the arXiv record."
+  },
+  "scientific_brief": {
+    "question": "Can one learned vector representation produce varied palettes while preserving the object?",
+    "method_mechanism": "NeuralSVG conditions its learned representation on a background color, yielding corresponding shape colors.",
+    "source_result_interpretation": "Four complete object rows show five palette examples each. Palette columns are example indices, not measured color coordinates.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Sagi Polaczek; Yuval Alaluf; Elad Richardson; Yael Vinker; Daniel Cohen-Or. NeuralSVG: An Implicit Representation for Text-to-Vector Generation. ICCV 2025, 2025. Figure 11.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf"
+  },
+  "size_mm": [
+    180,
+    169
+  ],
+  "assets": [
+    {
+      "id": "palette_0_0",
+      "file": "palette_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "meaning": "Teapot, published palette 1",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "453da8c82f2d73d7dc317e393f6864de03988134068b7858d22e28c8e28d030a",
+      "png_sha256": "8b740a6d036d1f1a5da2c967b2b2c754fd0b787f9079d04bae16dec710558c3b"
+    },
+    {
+      "id": "palette_0_1",
+      "file": "palette_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "Teapot, published palette 2",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "6e1c4148dcd8d49f64e59e0c755ded2200f78a6cc427be5211b2e072fb75230b",
+      "png_sha256": "aec2d6d72c4a987ba387504334cb5ef52ba0ff4f444943111e00c7aef48c5c24"
+    },
+    {
+      "id": "palette_0_2",
+      "file": "palette_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Teapot, published palette 3",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "893574e8eb83826d699620bf0d06ca1be469ce020c61fe91dbbfacc5cdcda2ed",
+      "png_sha256": "151628b6a1b636c282f6a5dc797f7a4ecdd408b8c720e069690ec6c3a6cdc46b"
+    },
+    {
+      "id": "palette_0_3",
+      "file": "palette_0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "Teapot, published palette 4",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "d12328e8c4a06b5f0220163e6bda26e54211c50299f3a32067b7d5e5efb41472",
+      "png_sha256": "dabf75449d4fa367ec7478d1a4b50190bfc7d9b62ad9ec9e096ea2691a56122f"
+    },
+    {
+      "id": "palette_0_4",
+      "file": "palette_0_4.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "Teapot, published palette 5",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "e69c024911e1e3e0d09ac98b058cf8a794f2a6b2894f53f48ecba9322ff7bb78",
+      "png_sha256": "4bde800454848348069065e6cba26648ee896cabdcd031e2391dfb20973ea5cc"
+    },
+    {
+      "id": "palette_1_0",
+      "file": "palette_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "meaning": "Knight, published palette 1",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "c19019289b209d4742a6a7a310dc70e4b9b1a2eb066f29315177e2a0a33137b8",
+      "png_sha256": "da06ad8a47f204a469c6300bcd357580caf6887de74e003bd5b4d526fdd1177b"
+    },
+    {
+      "id": "palette_1_1",
+      "file": "palette_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "meaning": "Knight, published palette 2",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "973d497d93b1275feba6ecd243c3df8504aa005f1032e8e7c4fcc697ce03597c",
+      "png_sha256": "f0df15589deef73faa324cdba6a7aba12b943971bb36cb3973a8c8d49f2ead23"
+    },
+    {
+      "id": "palette_1_2",
+      "file": "palette_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "meaning": "Knight, published palette 3",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "e676c333835e97c7befa783888669f52a4eea4ed9de39eb012e66c1aecea1c96",
+      "png_sha256": "2a10835179975c58c70f4f650c4e4e487cb1f94b5f2961f8d4ea0d9ed550fa35"
+    },
+    {
+      "id": "palette_1_3",
+      "file": "palette_1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "meaning": "Knight, published palette 4",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "9ee2a9cae426d9a80f52d7ff5d75dda4940a0455b431fbd3c3ee473e918baa5e",
+      "png_sha256": "6a667042af549477f430f701aacaa150fb34a7cdfce519d29fc9d8df26032ee0"
+    },
+    {
+      "id": "palette_1_4",
+      "file": "palette_1_4.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "meaning": "Knight, published palette 5",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "42ccdde5e57d0da3a547b5b38a3376a918b868ad9c16e38be16b910be169a597",
+      "png_sha256": "41f48720415c3df988fa6bb7740f5b6f0bd204e36d51750f6fffe945bdfcb307"
+    },
+    {
+      "id": "palette_2_0",
+      "file": "palette_2_0.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "meaning": "Peacock, published palette 1",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "bfef6ce3eb1d158e6003b3d0776a23b2612b0d324998b8d490b321fb84099b6d",
+      "png_sha256": "dd31fd790e0b145e50bc0dcba2c7507dec637f861941708e05220fbdb1aa7f56"
+    },
+    {
+      "id": "palette_2_1",
+      "file": "palette_2_1.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "meaning": "Peacock, published palette 2",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "bfb8733062252222533f1fd2283d101a17d06e82e850b4df94db2f29ed5a8d2e",
+      "png_sha256": "27a7e3e10b93b136e464b759aa5ab7b44373fea7eac41a8d7a6541faf7073c4f"
+    },
+    {
+      "id": "palette_2_2",
+      "file": "palette_2_2.png",
+      "selector": {
+        "type": "native",
+        "index": 12
+      },
+      "meaning": "Peacock, published palette 3",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "bc6c9d2e2da924302f48ef874adf7831a0ba5f5e674f51e49f93707c3513f7f3",
+      "png_sha256": "c4c7151b36d966006c11d8c173def45d270d0745e7e56e83bb032f338bb5df10"
+    },
+    {
+      "id": "palette_2_3",
+      "file": "palette_2_3.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "meaning": "Peacock, published palette 4",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "3ddac1f28a39b3c4fe84eaa8d9d752b7d5990bbd2acb851bcafb9dadd249de3a",
+      "png_sha256": "6a7506942a5f2caeaa66058e57859b00be1ca9c88386acb7b1f1ed78656f919b"
+    },
+    {
+      "id": "palette_2_4",
+      "file": "palette_2_4.png",
+      "selector": {
+        "type": "native",
+        "index": 14
+      },
+      "meaning": "Peacock, published palette 5",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "1041a36df068a9ba77b7b9735894fb0d500cd5da41d0c9ba43cefcbc231875a4",
+      "png_sha256": "4d85ec449cb5ae201cd8c4421905a9a23d2913f5919dbbf7186a1c876fb9b09f"
+    },
+    {
+      "id": "palette_3_0",
+      "file": "palette_3_0.png",
+      "selector": {
+        "type": "native",
+        "index": 15
+      },
+      "meaning": "Cat, published palette 1",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "0d2d0cf8dcf78e3d60a8af6534ae6aca59aeb35955ebd6aaeafaf00e7a78ad49",
+      "png_sha256": "f457da22b1d0951dce76165019ca02f3fc96e1c78471f060968959bac530c824"
+    },
+    {
+      "id": "palette_3_1",
+      "file": "palette_3_1.png",
+      "selector": {
+        "type": "native",
+        "index": 16
+      },
+      "meaning": "Cat, published palette 2",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "3c965034193f5cd7e3357740b084ef79f659c4fc182f2d7842276775fba5d7e0",
+      "png_sha256": "0295989943befde675709298d42505595da2ad87b0ebf67022e11ce7309c03e7"
+    },
+    {
+      "id": "palette_3_2",
+      "file": "palette_3_2.png",
+      "selector": {
+        "type": "native",
+        "index": 17
+      },
+      "meaning": "Cat, published palette 3",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "c0a775bfbb4a8c1e4816e98b887ff791823002133b5fc203bb22dbd4b6b33f61",
+      "png_sha256": "2474ce1644001cb4dce13d0c49fa6e07e9c887d41b7f84b72dcb3b15a7e1ee98"
+    },
+    {
+      "id": "palette_3_3",
+      "file": "palette_3_3.png",
+      "selector": {
+        "type": "native",
+        "index": 18
+      },
+      "meaning": "Cat, published palette 4",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "c7c9905eb8e5d170809c0868cff9f748f4c7f81df3a267171ba114c53f2c3824",
+      "png_sha256": "1fba22be80590ffeacf56585b5a80c49379380867b5eda6f4ef5c9ee4520c33b"
+    },
+    {
+      "id": "palette_3_4",
+      "file": "palette_3_4.png",
+      "selector": {
+        "type": "native",
+        "index": 19
+      },
+      "meaning": "Cat, published palette 5",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "ce68637308af37148700f766df61b6de6626c55d0e02fe5a106e3182e0a83f3f",
+      "png_sha256": "32bc3bbd22c72fd75b87d51d84e64b5bb6527191c96825e621d61a8c535c98c2"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 1.2,
+      "y": 1,
+      "s": "\"a teapot\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "palette_0_0",
+      "x": 1.2,
+      "y": 6,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_0_1",
+      "x": 37.0,
+      "y": 6,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_0_2",
+      "x": 72.8,
+      "y": 6,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_0_3",
+      "x": 108.6,
+      "y": 6,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_0_4",
+      "x": 144.39999999999998,
+      "y": 6,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "text",
+      "x": 1.2,
+      "y": 43,
+      "s": "\"a knight holding a long sword\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "palette_1_0",
+      "x": 1.2,
+      "y": 48,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_1_1",
+      "x": 37.0,
+      "y": 48,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_1_2",
+      "x": 72.8,
+      "y": 48,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_1_3",
+      "x": 108.6,
+      "y": 48,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_1_4",
+      "x": 144.39999999999998,
+      "y": 48,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "text",
+      "x": 1.2,
+      "y": 85,
+      "s": "\"a peacock\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "palette_2_0",
+      "x": 1.2,
+      "y": 90,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_2_1",
+      "x": 37.0,
+      "y": 90,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_2_2",
+      "x": 72.8,
+      "y": 90,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_2_3",
+      "x": 108.6,
+      "y": 90,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_2_4",
+      "x": 144.39999999999998,
+      "y": 90,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "text",
+      "x": 1.2,
+      "y": 127,
+      "s": "\"a cat as 3D rendered in Unreal Engine\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "palette_3_0",
+      "x": 1.2,
+      "y": 132,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_3_1",
+      "x": 37.0,
+      "y": 132,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_3_2",
+      "x": 72.8,
+      "y": 132,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_3_3",
+      "x": 108.6,
+      "y": 132,
+      "w": 34.4,
+      "h": 34.4
+    },
+    {
+      "type": "image",
+      "asset": "palette_3_4",
+      "x": 144.39999999999998,
+      "y": 132,
+      "w": 34.4,
+      "h": 34.4
+    }
+  ],
+  "source_key": "new22",
+  "reconstruction_notes": [
+    "Preserve the original full-width five-palette rows and object scale.",
+    "Retain each original prompt verbatim above its corresponding five-palette row."
+  ]
+}

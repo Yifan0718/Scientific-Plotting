@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-08",
+  "author_role": "quantitative_plot_rules research subagent",
+  "status": "ready for root integration; not independent final-package acceptance",
+  "report_path": "archive/research/community_quantitative_size_survey.md",
+  "report_sha256": "f7895e89819fde647bd0b023476b60698e17778851c453b0a1ff42d028b82bb9",
+  "source_groups": [
+    {
+      "id": "C01",
+      "community": "Wilke author visualization book",
+      "type": "first-party author manuscript and experience guidance",
+      "pages": [
+        {
+          "url": "https://clauswilke.com/dataviz/multi-panel-figures.html",
+          "web_ref": "turn921740542view0",
+          "read_scope": "small multiples, compound figures, scales, ordering, panel labels, consistency"
+        },
+        {
+          "url": "https://clauswilke.com/dataviz/small-axis-labels.html",
+          "web_ref": "turn921740542view1",
+          "read_scope": "font/marker relative sizes and realistic output scale"
+        },
+        {
+          "url": "https://clauswilke.com/dataviz/figure-titles-captions.html",
+          "web_ref": "turn921740542view2",
+          "read_scope": "titles, captions, units, necessary and redundant labels"
+        }
+      ],
+      "visual_status": "four original figures inspected locally",
+      "rule_ids": [
+        "05-D",
+        "CQ05",
+        "CQ12"
+      ],
+      "qualification": "Author guidance; not a journal-wide numeric standard."
+    },
+    {
+      "id": "C02",
+      "community": "ggplot2",
+      "type": "current official API plus explicitly provisional author book",
+      "pages": [
+        {
+          "url": "https://ggplot2.tidyverse.org/reference/facet_wrap.html",
+          "web_ref": "turn582843972view0",
+          "read_scope": "scales, space, shrink, drop, axes, layer layout"
+        },
+        {
+          "url": "https://ggplot2.tidyverse.org/reference/facet_grid.html",
+          "web_ref": "turn582843972view1",
+          "read_scope": "scales, space, shrink, drop, axes, repeated layer layout"
+        },
+        {
+          "url": "https://ggplot2.tidyverse.org/reference/geom_jitter.html",
+          "web_ref": "turn420091209view0",
+          "read_scope": "width/height defaults and position adjustment"
+        },
+        {
+          "url": "https://ggplot2-book.org/facet",
+          "web_ref": "turn753067791view1",
+          "read_scope": "fixed/free comparisons and facet behavior; third edition WIP warning recorded"
+        }
+      ],
+      "visual_status": "text/API inspected; no standalone API figure visual acceptance claimed",
+      "rule_ids": [
+        "05-B",
+        "05-D",
+        "CQ02",
+        "CQ05"
+      ],
+      "qualification": "Book facet chapter is work in progress and discourages reading the unfinished chapter. API facts cross-checked against current official references; comparison-task rules are synthesis."
+    },
+    {
+      "id": "C03",
+      "community": "patchwork",
+      "type": "first-party official guide",
+      "pages": [
+        {
+          "url": "https://patchwork.data-imaginist.com/articles/guides/layout.html",
+          "web_ref": "turn411432774view1",
+          "read_scope": "panel sizing versus outer content, fixed aspect, insets and guides"
+        }
+      ],
+      "visual_status": "one inset example inspected locally",
+      "rule_ids": [
+        "05-D",
+        "CQ05",
+        "CQ12"
+      ],
+      "qualification": "Layout examples demonstrate APIs, not guaranteed manuscript-ready designs."
+    },
+    {
+      "id": "C04",
+      "community": "seaborn",
+      "type": "official tutorials",
+      "pages": [
+        {
+          "url": "https://seaborn.pydata.org/tutorial/relational.html",
+          "web_ref": "turn292164490view2",
+          "read_scope": "default aggregation and CI; units; estimator=None; sort; semantic mappings"
+        },
+        {
+          "url": "https://seaborn.pydata.org/tutorial/error_bars.html",
+          "web_ref": "turn929534842view3",
+          "read_scope": "data spread versus estimator uncertainty; sd, se, pi, ci"
+        }
+      ],
+      "visual_status": "text and code read; no locally inspected source image claimed",
+      "rule_ids": [
+        "05-A",
+        "CQ01"
+      ],
+      "qualification": "Defaults do not establish statistical validity for a particular repeated/nested design."
+    },
+    {
+      "id": "C05",
+      "community": "ggdist",
+      "type": "author official vignette",
+      "pages": [
+        {
+          "url": "https://mjskay.github.io/ggdist/articles/slabinterval.html",
+          "web_ref": "turn234468391view1",
+          "read_scope": "slab/interval/point components; stat versus geom; observed/bootstrap/posterior samples; quantile versus highest-density intervals"
+        }
+      ],
+      "visual_status": "one quantile-versus-HDI original example inspected locally",
+      "rule_ids": [
+        "05-C",
+        "CQ03"
+      ],
+      "qualification": "Distribution identity and interval meaning must be supplied by the analysis."
+    },
+    {
+      "id": "C06",
+      "community": "DABEST",
+      "type": "developer official tutorial",
+      "pages": [
+        {
+          "url": "https://acclab.github.io/DABEST-python/tutorials/03-shared_control_and_repeated_measures.html",
+          "web_ref": "turn980028722view0",
+          "read_scope": "paired baseline/sequential, ID column, shared-control versus repeated measures"
+        }
+      ],
+      "visual_status": "two original paired examples inspected locally",
+      "rule_ids": [
+        "05-C",
+        "CQ04"
+      ],
+      "qualification": "Source example uses generated demonstration data; its numeric results are not research evidence."
+    },
+    {
+      "id": "C07",
+      "community": "colorspace scientific accessibility",
+      "type": "developer official guide",
+      "pages": [
+        {
+          "url": "https://colorspace.r-forge.r-project.org/articles/color_vision_deficiency.html",
+          "web_ref": "turn411432774view3",
+          "read_scope": "Machado simulation, severity, linear RGB change, sequential and diverging comparisons"
+        }
+      ],
+      "visual_status": "two complete original simulation comparison figures inspected locally",
+      "rule_ids": [
+        "05/06-F",
+        "CQ11"
+      ],
+      "qualification": "Simulation provides a defined diagnostic, not a claim to represent every viewer; test the intended semantic distinction."
+    },
+    {
+      "id": "C08",
+      "community": "scikit-learn",
+      "type": "developer official docs/examples",
+      "pages": [
+        {
+          "url": "https://scikit-learn.org/stable/auto_examples/model_selection/plot_precision_recall.html",
+          "web_ref": "turn411432774view2",
+          "read_scope": "AP definition, trapezoidal difference, micro averaging, prevalence reference"
+        },
+        {
+          "url": "https://scikit-learn.org/stable/auto_examples/model_selection/plot_roc.html",
+          "web_ref": "turn753067791view0",
+          "read_scope": "OvR/OvO, micro/macro and metric recomputation"
+        },
+        {
+          "url": "https://scikit-learn.org/stable/modules/calibration.html",
+          "web_ref": "turn467901402view0",
+          "read_scope": "mean predicted probability, observed fraction, probability bins and counts"
+        }
+      ],
+      "visual_status": "multiclass PR example inspected locally; ROC/calibration text/code read",
+      "rule_ids": [
+        "06-A",
+        "06-B",
+        "CQ06",
+        "CQ07"
+      ],
+      "qualification": "Do not copy every tutorial annotation into a small publication panel; select the research comparison."
+    },
+    {
+      "id": "C09",
+      "community": "lifelines survival",
+      "type": "official tutorials/API",
+      "pages": [
+        {
+          "url": "https://lifelines.readthedocs.io/en/latest/Survival%20analysis%20with%20lifelines.html",
+          "web_ref": "turn147114048view0",
+          "read_scope": "durations/events, Kaplan-Meier, CI, risk table"
+        },
+        {
+          "url": "https://lifelines.readthedocs.io/en/latest/lifelines.plotting.html",
+          "web_ref": "turn220296654view1",
+          "read_scope": "add_at_risk_counts, rows, time points and start/end-period count option"
+        }
+      ],
+      "visual_status": "text/API read; image download blocked, no actual visual inspection claimed",
+      "rule_ids": [
+        "06-C",
+        "CQ08"
+      ],
+      "qualification": "KMunicate original abstract located, full text/figures not successfully read and no unverified quantitative results extracted."
+    },
+    {
+      "id": "C10",
+      "community": "Cartopy geospatial",
+      "type": "official tutorial",
+      "pages": [
+        {
+          "url": "https://cartopy.readthedocs.io/stable/tutorials/understanding_transform.html",
+          "web_ref": "turn425428875view2",
+          "read_scope": "projection versus transform, same-CRS trap, rotated-pole example code"
+        }
+      ],
+      "visual_status": "text/code read; image URLs returned but local requests 403; placeholders not counted as inspection",
+      "rule_ids": [
+        "06-D",
+        "CQ09"
+      ],
+      "qualification": "No source-figure visual claims; rules use verified coordinate-system/API definitions."
+    },
+    {
+      "id": "C11",
+      "community": "NetworkX",
+      "type": "official API",
+      "pages": [
+        {
+          "url": "https://networkx.org/documentation/stable/reference/generated/networkx.drawing.layout.spring_layout.html",
+          "web_ref": "turn147114048view1",
+          "read_scope": "pos, fixed, seed, edge weight, store_pos_as"
+        }
+      ],
+      "visual_status": "API text read; no graph image inspection claimed",
+      "rule_ids": [
+        "06-E",
+        "CQ10"
+      ],
+      "qualification": "Seed initializes layout; cross-condition positional comparability is a workflow rule requiring saved positions and IDs."
+    },
+    {
+      "id": "C12",
+      "community": "aquatic ecology ASLO",
+      "type": "author essay/review with source-code demonstrations",
+      "pages": [
+        {
+          "url": "https://aslopubs.onlinelibrary.wiley.com/doi/full/10.1002/lol2.10288",
+          "web_ref": "turn411432774view0",
+          "read_scope": "cognitive tasks, technical recommendations, Box1/Fig3 and publication metadata"
+        },
+        {
+          "url": "https://github.com/MatthewRobertson2452/Show-and-Tell",
+          "web_ref": "turn324403913view0",
+          "read_scope": "Fig3 source code, data points, jitter, typography, facets"
+        }
+      ],
+      "visual_status": "complete Fig3 author-repository image inspected locally",
+      "rule_ids": [
+        "05-B",
+        "05-D",
+        "CQ02",
+        "CQ12"
+      ],
+      "qualification": "Essay, first online 2022 and issue 2023, not a new controlled visualization experiment. Teaching code is checked against current data and API assumptions."
+    }
+  ],
+  "visual_inspection_count": 12,
+  "visual_inspections": [
+    {
+      "source_id": "C01",
+      "source_url": "https://clauswilke.com/dataviz/small_axis_labels_files/figure-html/Aus-athletes-small-1.png",
+      "local_path": "archive/research/community_images/wilke_small_bad.png",
+      "sha256": "1aa3a97bf2aeb3a3bcea948a8e5d339c7daacac2c2d04a9d3c064687a0b08b44",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "Fig24.1: small labels relative to plotting region"
+    },
+    {
+      "source_id": "C01",
+      "source_url": "https://clauswilke.com/dataviz/small_axis_labels_files/figure-html/Aus-athletes-big-good-1.png",
+      "local_path": "archive/research/community_images/wilke_small_good.png",
+      "sha256": "ca1117f8d49d4904e780366d034d11a6f2b778550f3ae7c068c6a7c705b96397",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "Fig24.5: enlarged text and marks together for small reproduction"
+    },
+    {
+      "source_id": "C01",
+      "source_url": "https://clauswilke.com/dataviz/multi-panel_figures_files/figure-html/BA-degrees-variable-y-lims-1.png",
+      "local_path": "archive/research/community_images/wilke_free_scales.png",
+      "sha256": "95f18a8368e5bb8e3817d6660ba341a917f3a5d7078612f52492a168ff781b0a",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "Fig21.3: varying y ranges"
+    },
+    {
+      "source_id": "C01",
+      "source_url": "https://clauswilke.com/dataviz/multi-panel_figures_files/figure-html/BA-degrees-fixed-y-lims-1.png",
+      "local_path": "archive/research/community_images/wilke_shared_scales.png",
+      "sha256": "4891ca1b173df346b5126a571e8784347167cc7749948dbe6607cbc2f419e7b7",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "Fig21.4: common y ranges"
+    },
+    {
+      "source_id": "C03",
+      "source_url": "https://patchwork.data-imaginist.com/articles/guides/layout_files/figure-html/unnamed-chunk-23-1.png",
+      "local_path": "archive/research/community_images/patchwork_inset.png",
+      "sha256": "cc022e2b9db4fdb743d4d7809e858480aa4895aaf49a042b8da77292b99ce8ef",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "inset boxplot located inside scatter panel"
+    },
+    {
+      "source_id": "C05",
+      "source_url": "https://mjskay.github.io/ggdist/articles/slabinterval_files/figure-html/halfeye_qi_vs_hdi_spikes-1.png",
+      "local_path": "archive/research/community_images/ggdist_intervals.png",
+      "sha256": "26f0c63a8000b79763729c71b1ebadf3076cf38d0cf44567baed10f4408ac688",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "median/quantile interval versus mode/HDI"
+    },
+    {
+      "source_id": "C06",
+      "source_url": "https://acclab.github.io/DABEST-python/tutorials/03-shared_control_and_repeated_measures_files/figure-html/cell-12-output-1.png",
+      "local_path": "archive/research/community_images/dabest_baseline.png",
+      "sha256": "a0a98e53e8c56c650fe51b72e9386d0f479836eaee2a020e0fede0ba32fbde77",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "paired baseline comparison"
+    },
+    {
+      "source_id": "C06",
+      "source_url": "https://acclab.github.io/DABEST-python/tutorials/03-shared_control_and_repeated_measures_files/figure-html/cell-15-output-1.png",
+      "local_path": "archive/research/community_images/dabest_sequential.png",
+      "sha256": "ba899c55fdf39ffe176b8570fa57f8d1e76b8f085ffc93555abdfc5a12bb4750",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "paired sequential comparison"
+    },
+    {
+      "source_id": "C07",
+      "source_url": "https://colorspace.r-forge.r-project.org/articles/color_vision_deficiency_files/figure-html/heatmap-sequential-1.png",
+      "local_path": "archive/research/community_images/colorspace_heatmap.png",
+      "sha256": "ef1e87583768c71a76b7bcd1ee3d68695dff81cc80eda98d7a7e490cc5b9723d",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "sequential palette and CVD/grayscale comparison"
+    },
+    {
+      "source_id": "C07",
+      "source_url": "https://colorspace.r-forge.r-project.org/articles/color_vision_deficiency_files/figure-html/map-diverging-1.png",
+      "local_path": "archive/research/community_images/colorspace_map.png",
+      "sha256": "cfbb740d10e0473b40e251f0a9c22a505177859b40ff2657771977f2ccfac528",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "diverging palette and CVD/grayscale comparison"
+    },
+    {
+      "source_id": "C08",
+      "source_url": "https://scikit-learn.org/stable/_images/sphx_glr_plot_precision_recall_005.png",
+      "local_path": "archive/research/community_images/precision_recall.png",
+      "sha256": "2afc7fa283a79e8f280e075c32783414df830f0120142c84e9b5cb43424d4ef2",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "multiclass PR, AP, micro average and reference iso-F1"
+    },
+    {
+      "source_id": "C12",
+      "source_url": "https://raw.githubusercontent.com/MatthewRobertson2452/Show-and-Tell/master/README_files/figure-gfm/unnamed-chunk-33-1.png",
+      "local_path": "archive/research/community_images/ecology_fig3.png",
+      "sha256": "eca60b6d97042e4ed4b1c73f38b515df29b659e0caa8bafbe6e0c3cfd3e8aef7",
+      "inspection_method": "local view_image full original image; qualitative source-example inspection, not physical-size acceptance of a manuscript",
+      "observed": "complete author Fig3 iterative refinement"
+    }
+  ],
+  "open_items": [
+    {
+      "item": "Cartopy and lifelines source figure image review",
+      "status": "optional display only; text/API rules already supported; blocked downloads not represented as visual inspection"
+    },
+    {
+      "item": "KMunicate full text and figures",
+      "status": "not read; original abstract found; not needed for current rule merge"
+    },
+    {
+      "item": "ggplot2 book provisional status",
+      "status": "resolved: WIP recorded and current official facet APIs cross-checked"
+    },
+    {
+      "item": "merged handbook independent review",
+      "status": "to be performed by root reviewer on current candidate"
+    }
+  ],
+  "storage_note": "Source images are research inspection material, not automatically included in handoff ZIP."
+}

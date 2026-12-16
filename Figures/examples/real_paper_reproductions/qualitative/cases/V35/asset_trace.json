@@ -1,0 +1,1391 @@
+{
+  "source_pdf_sha256": "f28cb0969f59b6566610b89feca5aede848cdcf5eac964d17b1564bf6c2e2299",
+  "source_page_1based": 8,
+  "generated_utc": "2026-12-08T19:23:24.931504+00:00",
+  "assets": [
+    {
+      "asset_id": "query_0",
+      "file": "assets/query_0.png",
+      "meaning": "Published first-frame queries, scene 1",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          113.25141906738281,
+          74.04815673828125,
+          233.40724182128906,
+          141.61669921875
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          113.25141906738281,
+          74.04815673828125,
+          233.40724182128906,
+          141.61669921875
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "a5bc57569c9b9f42a03e0688b3ccc718546d5f680e7e8405ba2dfc186524d600",
+      "asset_pixel_sha256": "a5bc57569c9b9f42a03e0688b3ccc718546d5f680e7e8405ba2dfc186524d600",
+      "asset_file_sha256": "518482545daae98dfaf3fd24c455a94e9aeb99a68d4f4f88209bc7ed4348ff0b",
+      "dimensions": [
+        481,
+        271
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "query_0",
+        "changed_pixels": 1217,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          271,
+          481,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "query_1",
+      "file": "assets/query_1.png",
+      "meaning": "Published first-frame queries, scene 2",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          362.0238342285156,
+          74.04815673828125,
+          482.1796569824219,
+          141.61669921875
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          362.0238342285156,
+          74.04815673828125,
+          482.1796569824219,
+          141.61669921875
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "938aaaab2ac858faceb3c878e3db4709a543bcb308cc3815009cca65ba2b067d",
+      "asset_pixel_sha256": "938aaaab2ac858faceb3c878e3db4709a543bcb308cc3815009cca65ba2b067d",
+      "asset_file_sha256": "d86e097baa590cebd7aea17597886b6f3be164663768c67e9996608b119b5bef",
+      "dimensions": [
+        481,
+        271
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "query_1",
+        "changed_pixels": 0,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          271,
+          481,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_0_0",
+      "file": "assets/pred_0_0.png",
+      "meaning": "TAPIR, scene 1, later time sample 1; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          52.31332778930664,
+          144.69558715820312,
+          172.46914672851562,
+          212.26412963867188
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          52.31332778930664,
+          144.69558715820312,
+          172.46914672851562,
+          212.26412963867188
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "c7a8a5d37883f7130184fe76b5b61a22a9059ab14bd70bc6f275795c274ae9df",
+      "asset_pixel_sha256": "c7a8a5d37883f7130184fe76b5b61a22a9059ab14bd70bc6f275795c274ae9df",
+      "asset_file_sha256": "428bcfd1e5ddc99d3f354b4eaf1a7483a2da3bd4402b51a360e34574d5943046",
+      "dimensions": [
+        481,
+        272
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_0_0",
+        "changed_pixels": 639,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          272,
+          481,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_0_1",
+      "file": "assets/pred_0_1.png",
+      "meaning": "TAPIR, scene 1, later time sample 2; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          175.86285400390625,
+          144.69558715820312,
+          296.0186767578125,
+          212.26412963867188
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          175.86285400390625,
+          144.69558715820312,
+          296.0186767578125,
+          212.26412963867188
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "0b0419f616390a5ca48507dcc830dfc4f7e02c667f120d8eb05d37457c91a63b",
+      "asset_pixel_sha256": "0b0419f616390a5ca48507dcc830dfc4f7e02c667f120d8eb05d37457c91a63b",
+      "asset_file_sha256": "8a76007a1d8543d1d019d04b5880905edbc3c35d029a05e0b6fdeefaacb8a637",
+      "dimensions": [
+        482,
+        272
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_0_1",
+        "changed_pixels": 0,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          272,
+          482,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_0_2",
+      "file": "assets/pred_0_2.png",
+      "meaning": "TAPIR, scene 2, later time sample 1; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          299.41241455078125,
+          144.69558715820312,
+          419.5682373046875,
+          212.26412963867188
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          299.41241455078125,
+          144.69558715820312,
+          419.5682373046875,
+          212.26412963867188
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "3d423b50302d582a82d0f7b4bd870a2d1282af4399860ddeef12d6dda88b2fb8",
+      "asset_pixel_sha256": "3d423b50302d582a82d0f7b4bd870a2d1282af4399860ddeef12d6dda88b2fb8",
+      "asset_file_sha256": "5e87dd2dd428795dc44b05335a3744b5038e431d70c718bb2cd2de1901bd4d0d",
+      "dimensions": [
+        482,
+        272
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_0_2",
+        "changed_pixels": 0,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          272,
+          482,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_0_3",
+      "file": "assets/pred_0_3.png",
+      "meaning": "TAPIR, scene 2, later time sample 2; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          422.9619140625,
+          144.69558715820312,
+          543.1177368164062,
+          212.26412963867188
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          422.9619140625,
+          144.69558715820312,
+          543.1177368164062,
+          212.26412963867188
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "a9c2ccfecbe0e69ed100f0af209906536e5555fc2dfc2db4e69234978559a6d5",
+      "asset_pixel_sha256": "a9c2ccfecbe0e69ed100f0af209906536e5555fc2dfc2db4e69234978559a6d5",
+      "asset_file_sha256": "1f85e30f5b76761593b6ad036e086683ae870df1d9a5ffe27051049ea5b9c332",
+      "dimensions": [
+        482,
+        272
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_0_3",
+        "changed_pixels": 0,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          272,
+          482,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_1_0",
+      "file": "assets/pred_1_0.png",
+      "meaning": "TAP-Net, scene 1, later time sample 1; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          52.31332778930664,
+          215.41326904296875,
+          172.46914672851562,
+          282.9818115234375
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          52.31332778930664,
+          215.41326904296875,
+          172.46914672851562,
+          282.9818115234375
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "deb01d472de7338acb5d6b2aaa3b92729facca6231106e31c2d05c96807c5806",
+      "asset_pixel_sha256": "deb01d472de7338acb5d6b2aaa3b92729facca6231106e31c2d05c96807c5806",
+      "asset_file_sha256": "a0a39be2084c56101f0af30123bd6557ccda00ce657dabfd0a304386022e0d56",
+      "dimensions": [
+        481,
+        271
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_1_0",
+        "changed_pixels": 759,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          271,
+          481,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_1_1",
+      "file": "assets/pred_1_1.png",
+      "meaning": "TAP-Net, scene 1, later time sample 2; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          175.86285400390625,
+          215.41326904296875,
+          296.0186767578125,
+          282.9818115234375
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          175.86285400390625,
+          215.41326904296875,
+          296.0186767578125,
+          282.9818115234375
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "8f7d35a9e4dff6f755398c5b4f6744ecc1a94ce384f649fe6ce8aebb3e0af485",
+      "asset_pixel_sha256": "8f7d35a9e4dff6f755398c5b4f6744ecc1a94ce384f649fe6ce8aebb3e0af485",
+      "asset_file_sha256": "e85a20d9fb7f7f31d55b58901460f4915522ebfd50ef12d98530afd429b5be80",
+      "dimensions": [
+        482,
+        271
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_1_1",
+        "changed_pixels": 0,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          271,
+          482,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_1_2",
+      "file": "assets/pred_1_2.png",
+      "meaning": "TAP-Net, scene 2, later time sample 1; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          299.41241455078125,
+          215.41326904296875,
+          419.5682373046875,
+          282.9818115234375
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          299.41241455078125,
+          215.41326904296875,
+          419.5682373046875,
+          282.9818115234375
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "82ccfb4c657c645b5abf6c3ce2e8d85b7480c7787a1b8a0071e7cb2dade04966",
+      "asset_pixel_sha256": "82ccfb4c657c645b5abf6c3ce2e8d85b7480c7787a1b8a0071e7cb2dade04966",
+      "asset_file_sha256": "b8a717a1f3b4c3b7342f11b367f13cc44775d2dffd764f80a0e472bb71c66a7c",
+      "dimensions": [
+        482,
+        271
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_1_2",
+        "changed_pixels": 0,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          271,
+          482,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_1_3",
+      "file": "assets/pred_1_3.png",
+      "meaning": "TAP-Net, scene 2, later time sample 2; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          422.9619140625,
+          215.41326904296875,
+          543.1177368164062,
+          282.9818115234375
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          422.9619140625,
+          215.41326904296875,
+          543.1177368164062,
+          282.9818115234375
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "0f8e1644bcd852762ca6646bfb928c06bd3d61d634fffe2f9696a03fbdbb593b",
+      "asset_pixel_sha256": "0f8e1644bcd852762ca6646bfb928c06bd3d61d634fffe2f9696a03fbdbb593b",
+      "asset_file_sha256": "c438726b90efdf6fd032bb3491fa7b443ddf75ecf5f6b3804256f22e4ffe078c",
+      "dimensions": [
+        482,
+        271
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_1_3",
+        "changed_pixels": 0,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          271,
+          482,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_2_0",
+      "file": "assets/pred_2_0.png",
+      "meaning": "PIPs, scene 1, later time sample 1; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          52.31332778930664,
+          286.13092041015625,
+          172.46914672851562,
+          353.699462890625
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          52.31332778930664,
+          286.13092041015625,
+          172.46914672851562,
+          353.699462890625
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "74718b7f74788d941049a5b2751375b751200684f59922c7fd8b50612042d96a",
+      "asset_pixel_sha256": "74718b7f74788d941049a5b2751375b751200684f59922c7fd8b50612042d96a",
+      "asset_file_sha256": "d147f5cb09f8b32f58c9195981ce80593577511491230d27e857c3ab28f6499f",
+      "dimensions": [
+        481,
+        271
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_2_0",
+        "changed_pixels": 454,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          271,
+          481,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_2_1",
+      "file": "assets/pred_2_1.png",
+      "meaning": "PIPs, scene 1, later time sample 2; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          175.86285400390625,
+          286.13092041015625,
+          296.0186767578125,
+          353.699462890625
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          175.86285400390625,
+          286.13092041015625,
+          296.0186767578125,
+          353.699462890625
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "530a14e5820598639020b276dc958233d53aba10a859637379a327e75b26558b",
+      "asset_pixel_sha256": "530a14e5820598639020b276dc958233d53aba10a859637379a327e75b26558b",
+      "asset_file_sha256": "52358313289772e53e51b3cc11981f501a5af9d8df6255983c7543595343aa67",
+      "dimensions": [
+        482,
+        271
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_2_1",
+        "changed_pixels": 0,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          271,
+          482,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_2_2",
+      "file": "assets/pred_2_2.png",
+      "meaning": "PIPs, scene 2, later time sample 1; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          299.41241455078125,
+          286.13092041015625,
+          419.5682373046875,
+          353.699462890625
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          299.41241455078125,
+          286.13092041015625,
+          419.5682373046875,
+          353.699462890625
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "751f5595df4a0a9717e252f29c0f17f22be03bdcfc78e36c5cf2d8e74fa650ec",
+      "asset_pixel_sha256": "751f5595df4a0a9717e252f29c0f17f22be03bdcfc78e36c5cf2d8e74fa650ec",
+      "asset_file_sha256": "f1c3f44fc64e4fac148d2e3e1d2ad6aa498514f4df6aea742a7749df11dc909d",
+      "dimensions": [
+        482,
+        271
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_2_2",
+        "changed_pixels": 0,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          271,
+          482,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "pred_2_3",
+      "file": "assets/pred_2_3.png",
+      "meaning": "PIPs, scene 2, later time sample 2; original points/GT segments",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          422.9619140625,
+          286.13092041015625,
+          543.1177368164062,
+          353.699462890625
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          422.9619140625,
+          286.13092041015625,
+          543.1177368164062,
+          353.699462890625
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "4d279a3107d8015e7e01d94e56f9c2c958d4ed887985fed66aa6b29303eac5a1",
+      "asset_pixel_sha256": "4d279a3107d8015e7e01d94e56f9c2c958d4ed887985fed66aa6b29303eac5a1",
+      "asset_file_sha256": "f9426b9fa32d00b23938eabbc53ea48cd98c10820a0259ef6038c9713c6bcb89",
+      "dimensions": [
+        482,
+        271
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V35",
+        "asset": "pred_2_3",
+        "changed_pixels": 0,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          271,
+          482,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "65726c9f2a5ea3409b83ccdc3491e8fa50a40944a26c7a9d0f5580d6f9079529",
+    "bbox_pdf_pt": [
+      50.1,
+      74,
+      543.2,
+      354
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "usage": "Comparison only; never used as a reconstructed figure panel"
+  }
+}

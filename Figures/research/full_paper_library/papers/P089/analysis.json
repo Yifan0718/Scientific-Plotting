@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_MAIN_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A28",
+    "source_url": "https://doi.org/10.1016/j.cag.2024.104055",
+    "pdf_url": "https://pure.st-andrews.ac.uk/ws/portalfiles/portal/309839031/Fogwill_2024_CG_Interactive-data-comics-for-communicating-medical-data_CC.pdf",
+    "version": "St Andrews 的 final published version，含一页 repository 封面；PDF p5 为印刷 p4；正文 CC BY。",
+    "pdf_sha256": "9f7838d8afa9f0787dae86ec0d6832c341923695d9f6f05435b5fa3fa59ff8fe",
+    "pdf_bytes": 2145686,
+    "pdf_pages": 10
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 9,
+    "numbered_tables": 1,
+    "total_items": 10,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P089",
+  "reviewer": "root-fullpaper-reading",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "section_coverage": [
+    "Institution cover and complete nine-page article, including methods, results, discussion, statements and all references",
+    "All nine figures and one table actually displayed; formal supplementary file not retrieved and not claimed read"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P089-V004"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P089-V005"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P089-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P089-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P089-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P089-V007"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "pdf_page_1based": 8,
+      "actual_view_event": "P089-V008"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "pdf_page_1based": 9,
+      "actual_view_event": "P089-V009"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "pdf_page_1based": 9,
+      "actual_view_event": "P089-V009"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P089-V007"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "9adc19ea9fab94adfc7acfc003d818ba415482fd752a7d748cd9fa5af6a31071",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P089-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "9f7838d8afa9f0787dae86ec0d6832c341923695d9f6f05435b5fa3fa59ff8fe",
+      "render_dpi": 135,
+      "render_sha256": "f750c998f50674012ee18a9287b2c129a1610da3ef2a4f56d8ffa365b99b0f8c",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P089-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "9f7838d8afa9f0787dae86ec0d6832c341923695d9f6f05435b5fa3fa59ff8fe",
+      "render_dpi": 135,
+      "render_sha256": "d10147402182b27e06a386861ecaa142592121a53792f5d75b3c2e76db06b2a3",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P089-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "9f7838d8afa9f0787dae86ec0d6832c341923695d9f6f05435b5fa3fa59ff8fe",
+      "render_dpi": 135,
+      "render_sha256": "3a59ecfb8aee7f0ea1f1e5e1ab3e2a5c814e497c72cf405058eedab9c31f5926",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P089-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "9f7838d8afa9f0787dae86ec0d6832c341923695d9f6f05435b5fa3fa59ff8fe",
+      "render_dpi": 135,
+      "render_sha256": "b9dd4867c1dada89e855815f6437c1c03a67861542fdc826f565107e29a60a07",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P089-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "9f7838d8afa9f0787dae86ec0d6832c341923695d9f6f05435b5fa3fa59ff8fe",
+      "render_dpi": 135,
+      "render_sha256": "0611a6c066db96b992f0523510a38a61d906e62548cf68b5736834d5418644b2",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P089-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "9f7838d8afa9f0787dae86ec0d6832c341923695d9f6f05435b5fa3fa59ff8fe",
+      "render_dpi": 135,
+      "render_sha256": "91cfa0c73162e8a48a78114c4d0d4b5fdaf0fb9a0dca1803d8579c8c9804ac2a",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ],
+  "core_150_eligible": false,
+  "selection_decision": "Excluded from core full-supplement corpus: supplementary study materials not retrieved. Used only for fully observed primary-article design analysis."
+}

@@ -1,0 +1,440 @@
+{
+  "source_pdf_sha256": "3adf90d18e5ecc6134e3561ab6b5559fd5b416c39d3c58edeb1234fa745ae047",
+  "source_page_1based": 1,
+  "generated_utc": "2026-12-08T18:28:04.516590+00:00",
+  "assets": [
+    {
+      "asset_id": "row0_0",
+      "file": "assets/row0_0.png",
+      "meaning": "Illustration",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "extraction": {
+        "pdf_image_index": 11,
+        "xref": 530,
+        "source_bbox_pdf_pt": [
+          58.660247802734375,
+          207.81332397460938,
+          134.55270385742188,
+          283.7057800292969
+        ],
+        "native_dimensions": [
+          313,
+          313
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "09799e084a3a9d05b6000f39eaf75c11ebb274b89d555c21b26d6b3b38666a12",
+      "asset_pixel_sha256": "09799e084a3a9d05b6000f39eaf75c11ebb274b89d555c21b26d6b3b38666a12",
+      "asset_file_sha256": "d159c365fc07a1c04c825137d04255e80be97e4a2b730aa63166bb70d37bc2f7",
+      "dimensions": [
+        313,
+        313
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "row0_1",
+      "file": "assets/row0_1.png",
+      "meaning": "Illustration",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "extraction": {
+        "pdf_image_index": 10,
+        "xref": 529,
+        "source_bbox_pdf_pt": [
+          145.81512451171875,
+          207.7197265625,
+          221.7075958251953,
+          283.79913330078125
+        ],
+        "native_dimensions": [
+          406,
+          407
+        ],
+        "soft_mask_xref": 739,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "8855b1a5130129a3afe53874cbf507871a742cc4e7348f18e78cabc4125d32ba",
+      "asset_pixel_sha256": "8855b1a5130129a3afe53874cbf507871a742cc4e7348f18e78cabc4125d32ba",
+      "asset_file_sha256": "25facc7e5817f163131ed1ef92d548af7731d88d8710c3e17cc802f844334a5d",
+      "dimensions": [
+        406,
+        407
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "row0_2",
+      "file": "assets/row0_2.png",
+      "meaning": "Illustration",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "extraction": {
+        "pdf_image_index": 9,
+        "xref": 528,
+        "source_bbox_pdf_pt": [
+          224.1376495361328,
+          207.7197265625,
+          300.217041015625,
+          283.79913330078125
+        ],
+        "native_dimensions": [
+          407,
+          407
+        ],
+        "soft_mask_xref": 738,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "3b6d1b90df9531bbc99a329dfa2302636005dac39b339575ed5b43e0b08c4f4a",
+      "asset_pixel_sha256": "3b6d1b90df9531bbc99a329dfa2302636005dac39b339575ed5b43e0b08c4f4a",
+      "asset_file_sha256": "0bc06ea65a41943d98158cb5f49704cb97377d0bc1a876cf6a70b329d5bbf45c",
+      "dimensions": [
+        407,
+        407
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "row0_3",
+      "file": "assets/row0_3.png",
+      "meaning": "Illustration",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "extraction": {
+        "pdf_image_index": 8,
+        "xref": 538,
+        "source_bbox_pdf_pt": [
+          302.4601135253906,
+          207.7197265625,
+          378.35260009765625,
+          283.79913330078125
+        ],
+        "native_dimensions": [
+          406,
+          407
+        ],
+        "soft_mask_xref": 747,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "6692816f073e3536775690ded3751021a63dbcb17c2c9040a4905f2a7637003f",
+      "asset_pixel_sha256": "6692816f073e3536775690ded3751021a63dbcb17c2c9040a4905f2a7637003f",
+      "asset_file_sha256": "b137093d4080b0d973bdacc57e4ac42d75f385314bdeed8c4808865fa56deb0b",
+      "dimensions": [
+        406,
+        407
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "row0_4",
+      "file": "assets/row0_4.png",
+      "meaning": "Illustration",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "extraction": {
+        "pdf_image_index": 7,
+        "xref": 537,
+        "source_bbox_pdf_pt": [
+          380.5957336425781,
+          207.7197265625,
+          456.6751403808594,
+          283.79913330078125
+        ],
+        "native_dimensions": [
+          407,
+          407
+        ],
+        "soft_mask_xref": 746,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "aa2c5dec0e5366b5654118e7e20db4b317e485436c3dfa8017e04ed2ac5d0b86",
+      "asset_pixel_sha256": "aa2c5dec0e5366b5654118e7e20db4b317e485436c3dfa8017e04ed2ac5d0b86",
+      "asset_file_sha256": "eddc39ac21204ae2835520e18d117fb43feb0101fe24b5a1fd4c9a67b0178ff8",
+      "dimensions": [
+        407,
+        407
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "row0_5",
+      "file": "assets/row0_5.png",
+      "meaning": "Illustration",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "extraction": {
+        "pdf_image_index": 6,
+        "xref": 536,
+        "source_bbox_pdf_pt": [
+          458.7313232421875,
+          207.7197265625,
+          534.8107299804688,
+          283.79913330078125
+        ],
+        "native_dimensions": [
+          407,
+          407
+        ],
+        "soft_mask_xref": 745,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "352f8f3fe526eca1ed12348481b364351fe56c4ec853ccb1f17e20dd4afaaa39",
+      "asset_pixel_sha256": "352f8f3fe526eca1ed12348481b364351fe56c4ec853ccb1f17e20dd4afaaa39",
+      "asset_file_sha256": "7abf68985249c5000d235e72b63137a9adc840132256df32d7f8f6ac6e21336d",
+      "dimensions": [
+        407,
+        407
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "row1_0",
+      "file": "assets/row1_0.png",
+      "meaning": "Architecture photo",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 527,
+        "source_bbox_pdf_pt": [
+          58.660247802734375,
+          293.9866943359375,
+          134.55270385742188,
+          408.19927978515625
+        ],
+        "native_dimensions": [
+          341,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "1af862e523da0a672451517bcd0fb38742e90b872f7c63f0be1a91540d8d0504",
+      "asset_pixel_sha256": "1af862e523da0a672451517bcd0fb38742e90b872f7c63f0be1a91540d8d0504",
+      "asset_file_sha256": "9f69ccbd5141c15d83346856aa096ae4ffe0bdbfd6259a7c3d60ade582d3dd5f",
+      "dimensions": [
+        341,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "row1_1",
+      "file": "assets/row1_1.png",
+      "meaning": "Architecture photo",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 531,
+        "source_bbox_pdf_pt": [
+          145.81512451171875,
+          293.8932189941406,
+          221.89453125,
+          408.292724609375
+        ],
+        "native_dimensions": [
+          407,
+          612
+        ],
+        "soft_mask_xref": 740,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "3e1b5c8fa64bf89d7a8debbbda25ab4c9b380796710af86fdb3dbb726eab62b0",
+      "asset_pixel_sha256": "3e1b5c8fa64bf89d7a8debbbda25ab4c9b380796710af86fdb3dbb726eab62b0",
+      "asset_file_sha256": "c19eee686b42bbeef169c579129ff41b36c2ff2909eca04d764a0c7fd30a536b",
+      "dimensions": [
+        407,
+        612
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "row1_2",
+      "file": "assets/row1_2.png",
+      "meaning": "Architecture photo",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "extraction": {
+        "pdf_image_index": 2,
+        "xref": 532,
+        "source_bbox_pdf_pt": [
+          224.1376495361328,
+          293.8932189941406,
+          300.217041015625,
+          408.292724609375
+        ],
+        "native_dimensions": [
+          407,
+          612
+        ],
+        "soft_mask_xref": 741,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "e3b25c37c360f75fab5dbccfa5e4e33ba626743e8520c4786f0c04db90b3af65",
+      "asset_pixel_sha256": "e3b25c37c360f75fab5dbccfa5e4e33ba626743e8520c4786f0c04db90b3af65",
+      "asset_file_sha256": "bc4648c720980b0f1622ed3f4a6d65ca5876b2e5151bbfed7733c766e0ffb33d",
+      "dimensions": [
+        407,
+        612
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "row1_3",
+      "file": "assets/row1_3.png",
+      "meaning": "Architecture photo",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "extraction": {
+        "pdf_image_index": 3,
+        "xref": 533,
+        "source_bbox_pdf_pt": [
+          302.4601135253906,
+          293.8932189941406,
+          378.35260009765625,
+          408.292724609375
+        ],
+        "native_dimensions": [
+          406,
+          612
+        ],
+        "soft_mask_xref": 742,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "66ee490ce8894be4e6a793cc4842a235796576ef7fcc48e37e20d4dd2c1bdf59",
+      "asset_pixel_sha256": "66ee490ce8894be4e6a793cc4842a235796576ef7fcc48e37e20d4dd2c1bdf59",
+      "asset_file_sha256": "7efd77fe0216be9d2b0ed729d78b170ce23ebef5aa5319bcab1958f1e6c82a8b",
+      "dimensions": [
+        406,
+        612
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "row1_4",
+      "file": "assets/row1_4.png",
+      "meaning": "Architecture photo",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "extraction": {
+        "pdf_image_index": 4,
+        "xref": 534,
+        "source_bbox_pdf_pt": [
+          380.5957336425781,
+          293.8932189941406,
+          456.6751403808594,
+          408.292724609375
+        ],
+        "native_dimensions": [
+          407,
+          612
+        ],
+        "soft_mask_xref": 743,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "6e859385164f56ef828a7b3febe3797d7621093483c604b0262d577c052deffe",
+      "asset_pixel_sha256": "6e859385164f56ef828a7b3febe3797d7621093483c604b0262d577c052deffe",
+      "asset_file_sha256": "8f6e03010074bb0debc836dface83a6cc07d0e8646603fbcfef69a873633b2fb",
+      "dimensions": [
+        407,
+        612
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "row1_5",
+      "file": "assets/row1_5.png",
+      "meaning": "Architecture photo",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "extraction": {
+        "pdf_image_index": 5,
+        "xref": 535,
+        "source_bbox_pdf_pt": [
+          458.7313232421875,
+          293.8932189941406,
+          534.8107299804688,
+          408.292724609375
+        ],
+        "native_dimensions": [
+          407,
+          612
+        ],
+        "soft_mask_xref": 744,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "58ab700ace0fa05b220f8183a485bede02c4a47f43bd86f47ed9c9023957d6ec",
+      "asset_pixel_sha256": "58ab700ace0fa05b220f8183a485bede02c4a47f43bd86f47ed9c9023957d6ec",
+      "asset_file_sha256": "9ccf60507930e753717c107a3380e619c2103e33c64a1ddfb4c26ccc2136993d",
+      "dimensions": [
+        407,
+        612
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "c0a17c120e5516da66d4ef09abb7936fcd87253eacb17073adfd6f272154d82e",
+    "bbox_pdf_pt": [
+      54,
+      204,
+      542,
+      430
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  }
+}

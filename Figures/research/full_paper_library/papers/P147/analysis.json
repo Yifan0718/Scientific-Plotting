@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V31",
+    "source_url": "https://arxiv.org/abs/2503.11651v1",
+    "pdf_url": "https://arxiv.org/pdf/2503.11651v1",
+    "version": "2503.11651v1",
+    "pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+    "pdf_bytes": 3161073,
+    "pdf_pages": 20
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "numbered_tables": 10,
+    "total_items": 17,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P147",
+  "title": "VGGT: Visual Geometry Grounded Transformer",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related work",
+    "3.1 Problem definition and over-complete predictions",
+    "3.2 Feature backbone and alternating attention",
+    "3.3 Camera, dense, tracking heads and coordinate frame",
+    "3.4 Training and multi-task losses",
+    "4.1 Camera pose",
+    "4.2 MVS",
+    "4.3 Point maps",
+    "4.4 Image matching",
+    "4.5 Ablations",
+    "4.6 Downstream fine-tuning",
+    "5 Discussions",
+    "Appendix A Definitions of 3D annotations",
+    "Appendix B Training details",
+    "Appendix C Additional experiments",
+    "Appendix D Qualitative examples",
+    "Appendix E Related work",
+    "References 1–161"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "真实重建的首图主叙事",
+      "actual_view_event": "P147-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "analysis_heading": "交替注意力分组",
+      "actual_view_event": "P147-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "挑战条件与时间锚点",
+      "actual_view_event": "P147-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "不等宽结果画廊",
+      "actual_view_event": "P147-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "静态与动态跟踪",
+      "actual_view_event": "P147-V008"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "NVS 输入和目标视角",
+      "actual_view_event": "P147-V009"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "照片与绘画的单视图重建",
+      "actual_view_event": "P147-V013"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "前向与BA独立性能点",
+      "actual_view_event": "P147-V007"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "GT相机条件",
+      "actual_view_event": "P147-V007"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "点图与深度相机路径",
+      "actual_view_event": "P147-V007"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "匹配AUC阈值",
+      "actual_view_event": "P147-V007"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "注意力总层数",
+      "actual_view_event": "P147-V008"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "始终保留点图损失",
+      "actual_view_event": "P147-V009"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "NVS源相机条件",
+      "actual_view_event": "P147-V009"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "微调跟踪指标层级",
+      "actual_view_event": "P147-V010"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "骨干扩展性计时",
+      "actual_view_event": "P147-V010"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "IMC独立模式",
+      "actual_view_event": "P147-V012"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Jianyuan Wang",
+      "Minghao Chen",
+      "Nikita Karaev",
+      "Andrea Vedaldi",
+      "Christian Rupprecht",
+      "David Novotny"
+    ],
+    "venue": "CVPR 2025",
+    "year": 2025,
+    "arxiv_version": "2503.11651v1"
+  },
+  "bibliographic_crosscheck": {
+    "official_code": "https://github.com/facebookresearch/vggt",
+    "version_page": "https://arxiv.org/abs/2503.11651v1",
+    "tool_references": [
+      "turn414327949view0"
+    ],
+    "finding": "Current repository provides CVPR2025 identity and later 2026 updates; numerical review stays on v1."
+  },
+  "reading_completed_utc": "2026-12-08T20:17:18.248595+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "d54d037598a7c4d0ff2338364226aad53c4dcd5047ac3d53a3e9b2508d81ad8f",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P147-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+      "render_dpi": 135,
+      "render_sha256": "2d9841db30505005e563658457596ef7e38204a9ec80839f1531223039ca8e2e",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P147-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+      "render_dpi": 135,
+      "render_sha256": "5df6946f416d1f191d79bf49d21b584ee51eca43559b3ca139ada16107e92eff",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P147-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+      "render_dpi": 135,
+      "render_sha256": "2a03fcee2e8855a701d52735d27ef9b0aef6b4afadeaf530d44f040b029d99d8",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P147-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+      "render_dpi": 135,
+      "render_sha256": "1c6044b6385d2a94767824ed5d0112656e6cb99809e7dea433494828e4c29181",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P147-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+      "render_dpi": 135,
+      "render_sha256": "189565848243e457e1a05d402aede1fa081d3c79c141d097cf3496c498097ff3",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P147-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+      "render_dpi": 135,
+      "render_sha256": "3738578d6a84d36f30afe3cc0ba199a8c17a21be3efd02373150c79f784cb3d3",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P147-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+      "render_dpi": 135,
+      "render_sha256": "e5c7d0223b01937bacd384ede563fb2f707ac4060b782343287fa29c79680497",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P147-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+      "render_dpi": 135,
+      "render_sha256": "30414c353ffaefdcdb55e647f08f86a53a8bb90cc1d7ae6887406a433d0ab87f",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P147-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+      "render_dpi": 135,
+      "render_sha256": "1092492dbe8a222c2b99771a1c168ad69f4b2edb67f8ebcae8757e81eee12a0d",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P147-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+      "render_dpi": 135,
+      "render_sha256": "c358333a9c0119cefdd551d5fbaec82ad428bd59c77d6d86c9a003aaa273b0ae",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

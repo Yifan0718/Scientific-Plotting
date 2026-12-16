@@ -1,0 +1,46 @@
+{
+  "case_id": "M09",
+  "slug": "clip",
+  "version": "2103.00020v1",
+  "paper_title": "Learning Transferable Visual Models From Natural Language Supervision",
+  "source_url": "https://arxiv.org/abs/2103.00020v1",
+  "pdf_url": "https://arxiv.org/pdf/2103.00020v1",
+  "original_figure": 1,
+  "pdf_sha256": "6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5",
+  "bytes": 6813639,
+  "pages": 48,
+  "acquired_utc": "2026-12-08T17:04:17.445608+00:00",
+  "authors": "Radford et al.",
+  "year": 2021,
+  "pdf_page_1based": 2,
+  "original_crop_pdf_bp": [
+    54,
+    45,
+    543,
+    247
+  ],
+  "source_kind": "original_figure",
+  "style": "standard",
+  "original_reference_sha256": "7af0960a53c8920f54faecff2735246c2b953855694dca68191da62f45086c7d",
+  "attribution": "Reconstruction study of Radford et al. (2021), Figure 1; source figure excerpt retained for comparison.",
+  "source_assets": [
+    {
+      "path": "assets/source_xref_113.png",
+      "source_pdf_xref": 113,
+      "sha256": "b5fe7bd4be0b000dd71433ef8ceb6d1439724087ae6630a83868b084746311fe",
+      "width_px": 120,
+      "height_px": 120,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_114.png",
+      "source_pdf_xref": 114,
+      "sha256": "96bac632609d95615f7b18c6c626d8dd923d3c315fe1062968f3f67833b6c613",
+      "width_px": 120,
+      "height_px": 120,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    }
+  ]
+}

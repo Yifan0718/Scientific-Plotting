@@ -1,0 +1,61 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,73);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont ] at (22.5,0.6) {Ground truth};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.7}{8.854999999999999}\selectfont ] at (11.5,5) {Cookie};
+\node[anchor=north west,inner sep=0pt] at (1,9) {\includegraphics[width=21mm,height=37.6mm]{assets/cookie_0.png}};
+\node[anchor=north west,inner sep=0pt] at (1.2,32.1) {\includegraphics[width=14.3mm,height=14.3mm]{assets/cookie_detail_0.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (1.2,32.1) rectangle (15.5,46.400000000000006);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.7}{8.854999999999999}\selectfont ] at (33.5,5) {Chicken};
+\node[anchor=north west,inner sep=0pt] at (23,9) {\includegraphics[width=21mm,height=37.6mm]{assets/chicken_0.png}};
+\node[anchor=north west,inner sep=0pt] at (23.2,32.1) {\includegraphics[width=14.3mm,height=14.3mm]{assets/chicken_detail_0.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (23.2,32.1) rectangle (37.5,46.400000000000006);
+\node[anchor=north west,inner sep=0pt] at (1,50) {\includegraphics[width=43mm,height=21.5mm]{assets/lemon_0.png}};
+\node[anchor=north west,inner sep=0pt] at (1.2,56.1) {\includegraphics[width=15.1mm,height=15.1mm]{assets/lemon_detail_0.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (1.2,56.1) rectangle (16.3,71.2);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont ] at (67.5,0.6) {TiNeuVox};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.7}{8.854999999999999}\selectfont ] at (56.5,5) {Cookie};
+\node[anchor=north west,inner sep=0pt] at (46,9) {\includegraphics[width=21mm,height=37.6mm]{assets/cookie_1.png}};
+\node[anchor=north west,inner sep=0pt] at (46.2,32.1) {\includegraphics[width=14.3mm,height=14.3mm]{assets/cookie_detail_1.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (46.2,32.1) rectangle (60.5,46.400000000000006);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.7}{8.854999999999999}\selectfont ] at (78.5,5) {Chicken};
+\node[anchor=north west,inner sep=0pt] at (68,9) {\includegraphics[width=21mm,height=37.6mm]{assets/chicken_1.png}};
+\node[anchor=north west,inner sep=0pt] at (68.2,32.1) {\includegraphics[width=14.3mm,height=14.3mm]{assets/chicken_detail_1.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (68.2,32.1) rectangle (82.5,46.400000000000006);
+\node[anchor=north west,inner sep=0pt] at (46,50) {\includegraphics[width=43mm,height=21.5mm]{assets/lemon_1.png}};
+\node[anchor=north west,inner sep=0pt] at (46.2,56.1) {\includegraphics[width=15.1mm,height=15.1mm]{assets/lemon_detail_1.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (46.2,56.1) rectangle (61.300000000000004,71.2);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont ] at (112.5,0.6) {3D-GS};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.7}{8.854999999999999}\selectfont ] at (101.5,5) {Cookie};
+\node[anchor=north west,inner sep=0pt] at (91,9) {\includegraphics[width=21mm,height=37.6mm]{assets/cookie_2.png}};
+\node[anchor=north west,inner sep=0pt] at (91.2,32.1) {\includegraphics[width=14.3mm,height=14.3mm]{assets/cookie_detail_2.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (91.2,32.1) rectangle (105.5,46.400000000000006);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.7}{8.854999999999999}\selectfont ] at (123.5,5) {Chicken};
+\node[anchor=north west,inner sep=0pt] at (113,9) {\includegraphics[width=21mm,height=37.6mm]{assets/chicken_2.png}};
+\node[anchor=north west,inner sep=0pt] at (113.2,32.1) {\includegraphics[width=14.3mm,height=14.3mm]{assets/chicken_detail_2.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (113.2,32.1) rectangle (127.5,46.400000000000006);
+\node[anchor=north west,inner sep=0pt] at (91,50) {\includegraphics[width=43mm,height=21.5mm]{assets/lemon_2.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (91.246778,56.301722) rectangle (106.639165,71.28376);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont \bfseries ] at (157.5,0.6) {4D-GS};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.7}{8.854999999999999}\selectfont ] at (146.5,5) {Cookie};
+\node[anchor=north west,inner sep=0pt] at (136,9) {\includegraphics[width=21mm,height=37.6mm]{assets/cookie_3.png}};
+\node[anchor=north west,inner sep=0pt] at (136.2,32.1) {\includegraphics[width=14.3mm,height=14.3mm]{assets/cookie_detail_3.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (136.2,32.1) rectangle (150.5,46.400000000000006);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.7}{8.854999999999999}\selectfont ] at (168.5,5) {Chicken};
+\node[anchor=north west,inner sep=0pt] at (158,9) {\includegraphics[width=21mm,height=37.6mm]{assets/chicken_3.png}};
+\node[anchor=north west,inner sep=0pt] at (158.2,32.1) {\includegraphics[width=14.3mm,height=14.3mm]{assets/chicken_detail_3.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (158.2,32.1) rectangle (172.5,46.400000000000006);
+\node[anchor=north west,inner sep=0pt] at (136,50) {\includegraphics[width=43mm,height=21.5mm]{assets/lemon_3.png}};
+\node[anchor=north west,inner sep=0pt] at (136.2,56.1) {\includegraphics[width=15.1mm,height=15.1mm]{assets/lemon_detail_3.png}};
+\draw[draw={rgb,255:red,34;green,34;blue,34},line width=0.16mm] (136.2,56.1) rectangle (151.29999999999998,71.2);
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.6}{8.739999999999998}\selectfont ] at (1,47.4) {Lemon};
+\end{tikzpicture}
+\end{document}

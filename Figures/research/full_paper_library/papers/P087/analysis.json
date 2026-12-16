@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A26",
+    "source_url": "https://doi.org/10.3758/s13428-025-02887-w",
+    "pdf_url": "https://cogtoolslab.github.io/pdf/mukherjee_things_2026.pdf",
+    "version": "作者实验室公开的 Springer 已发表 PDF，online 2026-01-30。",
+    "pdf_sha256": "02d7bfe515f75d4d1d6957ca31e6339598542dc614a8914a137415948f5cea48",
+    "pdf_bytes": 3833177,
+    "pdf_pages": 22
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "total_items": 7,
+    "checked_against_full_text_and_pages": true,
+    "supplementary_numbered_figures": 2,
+    "total_items_including_formal_supplement": 9
+  },
+  "paper_id": "P087",
+  "reviewer": "root-fullpaper-reading",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "section_coverage": [
+    "Complete introduction, methods, all results, discussion, declarations and references, pages 1–22",
+    "Formal publisher supplement pages 1–2 fully read and both figures actually displayed",
+    "Author SDI implementation and relevant notebook cells checked, not claimed as a full repository review"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P087-V003"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P087-V005"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "pdf_page_1based": 8,
+      "actual_view_event": "P087-V008"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "pdf_page_1based": 11,
+      "actual_view_event": "P087-V011"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "pdf_page_1based": 12,
+      "actual_view_event": "P087-V012"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "pdf_page_1based": 13,
+      "actual_view_event": "P087-V013"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "pdf_page_1based": 15,
+      "actual_view_event": "P087-V015"
+    }
+  ],
+  "supplementary_reading_file": "supplementary_reading.json",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "c5ddcea300197e4544fada3cde915f01d1f3ca20ab9a09fea2fb5f09d6e37738",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P087-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "02d7bfe515f75d4d1d6957ca31e6339598542dc614a8914a137415948f5cea48",
+      "render_dpi": 135,
+      "render_sha256": "8a0de124bf7836a683b60847abe7c57fd3bc5d02e2fe158b6b252df2e4d087c1",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P087-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "02d7bfe515f75d4d1d6957ca31e6339598542dc614a8914a137415948f5cea48",
+      "render_dpi": 135,
+      "render_sha256": "6b58fb900f73efc714a5594b61f3fdb7caee9c3e5e564e7b99faef7e72c5a220",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P087-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "02d7bfe515f75d4d1d6957ca31e6339598542dc614a8914a137415948f5cea48",
+      "render_dpi": 135,
+      "render_sha256": "b67a8ce135a5ec2eb4e8fd40ee231b9b9c6f5c3cbd0ae5660ace784639d12822",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P087-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "02d7bfe515f75d4d1d6957ca31e6339598542dc614a8914a137415948f5cea48",
+      "render_dpi": 135,
+      "render_sha256": "a7b02257b7d9e5ea9082e9b8adcc14de70d29b3e19b396963be0abb2c264d054",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P087-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "02d7bfe515f75d4d1d6957ca31e6339598542dc614a8914a137415948f5cea48",
+      "render_dpi": 135,
+      "render_sha256": "7635172c2db372919d35414c2bc6ee117069a8b69bbd7ce2a0db833b4469a3a3",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P087-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "02d7bfe515f75d4d1d6957ca31e6339598542dc614a8914a137415948f5cea48",
+      "render_dpi": 135,
+      "render_sha256": "aaf5e33ef987f8bb0c6c9d1454f44b828e70f6b1981af25a06c5d349f6dda548",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P087-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "02d7bfe515f75d4d1d6957ca31e6339598542dc614a8914a137415948f5cea48",
+      "render_dpi": 135,
+      "render_sha256": "71da16617ec974ec0ff31d042758d22dc0e463758959febee8a4a4128733e3c4",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ],
+  "supplementary_reading": {
+    "status": "FORMAL_SUPPLEMENT_FULLY_READ",
+    "source_url": "https://static-content.springer.com/esm/art%3A10.3758%2Fs13428-025-02887-w/MediaObjects/13428_2025_2887_MOESM1_ESM.pdf",
+    "pdf_sha256": "8d2118a713f9eea562f5bd10d886fa7ea96d437f6e641867c5de305ec7b0a559",
+    "pages": 2,
+    "text_read_pages_1based": [
+      1,
+      2
+    ],
+    "actually_displayed_pages_1based": [
+      1,
+      2
+    ],
+    "reviewer": "root-fullpaper-reading",
+    "items": [
+      {
+        "item_id": "SF1",
+        "kind": "figure",
+        "pdf_page_1based": 1,
+        "printed_page": 54,
+        "actual_view_event": "P087-SV001"
+      },
+      {
+        "item_id": "SF2",
+        "kind": "figure",
+        "pdf_page_1based": 2,
+        "printed_page": 55,
+        "actual_view_event": "P087-SV002"
+      }
+    ],
+    "visual_events": [
+      {
+        "event_id": "P087-SV001",
+        "pdf_page_1based": 1,
+        "render_sha256": "750ef0e9034addad74ee90d9e7b83e818af3f4b46ba1766c27e9009265e84a66",
+        "render_dpi": 135,
+        "actual_display_confirmed_by": "root-fullpaper-reading"
+      },
+      {
+        "event_id": "P087-SV002",
+        "pdf_page_1based": 2,
+        "render_sha256": "e0bd1381ded1f4857225daebb239969a828c6a06cadc333198c0d9f0762ebe24",
+        "render_dpi": 135,
+        "actual_display_confirmed_by": "root-fullpaper-reading"
+      }
+    ]
+  }
+}

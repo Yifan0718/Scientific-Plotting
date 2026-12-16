@@ -1,0 +1,747 @@
+{
+  "id": "V31",
+  "title": "Geometry from one, two and many views",
+  "style": "multiview_pointcloud_method_comparison",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V31",
+  "source": {
+    "title": "VGGT: Visual Geometry Grounded Transformer",
+    "authors": [
+      "Jianyuan Wang",
+      "Minghao Chen",
+      "Nikita Karaev",
+      "Andrea Vedaldi",
+      "Christian Rupprecht",
+      "David Novotny"
+    ],
+    "year": 2025,
+    "venue": "arXiv preprint arXiv:2503.11651v1",
+    "url": "https://arxiv.org/pdf/2503.11651v1",
+    "figure": "3",
+    "page_1based": 4,
+    "pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+    "figure_bbox_pdf_pt": [
+      58.5,
+      72,
+      553.5,
+      324.4
+    ],
+    "examined_version": "2503.11651v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How does a feed-forward geometry transformer behave with single, non-overlapping and repeated-texture inputs?",
+    "method_mechanism": "VGGT alternates frame-wise and global self-attention and predicts camera parameters, depth, pointmaps and tracks. Its geometric outputs share the coordinate frame of the first camera.",
+    "source_result_interpretation": "The source explicitly reports VGGT recovering painting geometry versus a slightly distorted DUSt3R plane, successful two-view scene recovery without overlap versus DUSt3R failure, and high-quality repeated-texture reconstruction. The 32-view times are <0.6 s and >200 s, respectively; examples above 32 frames are absent because DUSt3R runs out of memory.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels."
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Jianyuan Wang; Minghao Chen; Nikita Karaev; Andrea Vedaldi; Christian Rupprecht; David Novotny. VGGT: Visual Geometry Grounded Transformer. 2503.11651v1. Figure 3.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2503.11651v1"
+  },
+  "size_mm": [
+    180,
+    96
+  ],
+  "assets": [
+    {
+      "id": "cloud_0_0",
+      "file": "cloud_0_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          162.03,
+          84.44,
+          353.82,
+          158.69
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            326,
+            84.0,
+            354,
+            98.0
+          ]
+        ]
+      },
+      "meaning": "Single-view painting, VGGT paired cloud views",
+      "size_hint": [
+        768,
+        298
+      ],
+      "pixel_dimensions": [
+        768,
+        298
+      ],
+      "pixel_sha256": "414191ab20470d91b7f492c801e390c759476c7de6bae22bb4644e479bd6f713",
+      "png_sha256": "81c721262930414caffde2f245a1c40f05da8f44d67e8fe6cfcfaf5534a10c32"
+    },
+    {
+      "id": "cloud_0_1",
+      "file": "cloud_0_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          359.99,
+          84.44,
+          551.78,
+          158.69
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            526,
+            84.0,
+            552,
+            98.0
+          ]
+        ]
+      },
+      "meaning": "Single-view painting, DUSt3R paired cloud views",
+      "size_hint": [
+        769,
+        298
+      ],
+      "pixel_dimensions": [
+        769,
+        298
+      ],
+      "pixel_sha256": "22c4f22073cd30a13540564822dd0bf4a1b6bcd222f88ccfc39d1ce7c264fab3",
+      "png_sha256": "2240deea2ead63e9cf4272f8127ae633c320b284ac1e5595048f553f85c97220"
+    },
+    {
+      "id": "cloud_1_0",
+      "file": "cloud_1_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          162.03,
+          165.55,
+          353.82,
+          240.14
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            326,
+            165.0,
+            354,
+            179.0
+          ]
+        ]
+      },
+      "meaning": "Two non-overlapping views, VGGT paired cloud views",
+      "size_hint": [
+        768,
+        299
+      ],
+      "pixel_dimensions": [
+        768,
+        299
+      ],
+      "pixel_sha256": "a3c64946214f49202e240431532c1bfc21718fb48093399f6f11dc7c4f5423c7",
+      "png_sha256": "beddbb6dc8ac40b26eda9ade67c9de3dc05940a2602f543f4d17b1a293d28f67"
+    },
+    {
+      "id": "cloud_1_1",
+      "file": "cloud_1_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          359.99,
+          165.55,
+          551.78,
+          240.14
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            526,
+            165.0,
+            552,
+            179.0
+          ]
+        ]
+      },
+      "meaning": "Two non-overlapping views, DUSt3R paired cloud views",
+      "size_hint": [
+        769,
+        299
+      ],
+      "pixel_dimensions": [
+        769,
+        299
+      ],
+      "pixel_sha256": "225c9604367e32314ac9c97aa95d5eb856bf43f87542ef460cbaf44fc7e69a37",
+      "png_sha256": "7ffabdcc4589c70d658cb6a1956db9e631d8fc711b861f0fd79f3ab858d906f8"
+    },
+    {
+      "id": "cloud_2_0",
+      "file": "cloud_2_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          162.03,
+          247.0,
+          353.82,
+          321.25
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            326,
+            247.3,
+            354,
+            261.3
+          ]
+        ]
+      },
+      "meaning": "32-view pyramid scene, VGGT paired cloud views",
+      "size_hint": [
+        768,
+        297
+      ],
+      "pixel_dimensions": [
+        768,
+        297
+      ],
+      "pixel_sha256": "cba336b4d89234d85d10557fcdf2e4803d0ba88f0956c0e29918c66ca1c00ee0",
+      "png_sha256": "3cffd82c36f0c41100f26fb7e8f483429be46dab7c8d34da8d5a5be82b60cd05"
+    },
+    {
+      "id": "cloud_2_1",
+      "file": "cloud_2_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          359.65,
+          247.0,
+          551.43,
+          321.59
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            526,
+            247.3,
+            552,
+            261.3
+          ]
+        ]
+      },
+      "meaning": "32-view pyramid scene, DUSt3R paired cloud views",
+      "size_hint": [
+        768,
+        299
+      ],
+      "pixel_dimensions": [
+        768,
+        299
+      ],
+      "pixel_sha256": "d881e93bcf1db7a104e6b6f2e98e8ec0012cad08b8890c4662b97593844ac8d5",
+      "png_sha256": "514cee8ec0534a0a4a421c245d33a3a73b55b15a2a356453f33cb5e03bc50147"
+    },
+    {
+      "id": "input_painting",
+      "file": "input_painting.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Single painting input",
+      "size_hint": [
+        634,
+        414
+      ],
+      "pixel_dimensions": [
+        634,
+        414
+      ],
+      "pixel_sha256": "88c54310b74b0ad53247191c251b9624ece4916e87940eec9336887c17566c36",
+      "png_sha256": "98b374f79025d4fd6468de8ae5987db84d729ca08c8fd9660b0b5ca423c11543"
+    },
+    {
+      "id": "input_pair_0",
+      "file": "input_pair_0.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "meaning": "Non-overlapping image 1",
+      "size_hint": [
+        317,
+        238
+      ],
+      "pixel_dimensions": [
+        317,
+        238
+      ],
+      "pixel_sha256": "18e61324603d8472a3c9b8d14a50e71d511db70188549946bd0a83a4244ef29d",
+      "png_sha256": "a3e7d1f94ad1cd65838bf8559736eb6b11dccd06d58ee5854035592fe1a63d3d"
+    },
+    {
+      "id": "input_pair_1",
+      "file": "input_pair_1.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "meaning": "Non-overlapping image 2",
+      "size_hint": [
+        317,
+        238
+      ],
+      "pixel_dimensions": [
+        317,
+        238
+      ],
+      "pixel_sha256": "1ba8bef2d419db89f6f5c6185085a0aa75d2cf27b8c42506e8284009fd014fba",
+      "png_sha256": "88d2fdc87b1e19f5cc8e8f5cc28e0e78bfae7b5a188743cb2c2ed22cc5beb460"
+    },
+    {
+      "id": "input_32_0_0",
+      "file": "input_32_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "meaning": "Displayed 32-view input thumbnail row 1, column 1",
+      "size_hint": [
+        177,
+        222
+      ],
+      "pixel_dimensions": [
+        177,
+        222
+      ],
+      "pixel_sha256": "45682a5c42a181a4d37936e9ffce09bf475ab077ee25d0f4aa1b512900968032",
+      "png_sha256": "c1bfe20f6c651f5093de031777e46897c3c5cfa0b8b35b7c3063348d808cb931"
+    },
+    {
+      "id": "input_32_0_1",
+      "file": "input_32_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "meaning": "Displayed 32-view input thumbnail row 1, column 2",
+      "size_hint": [
+        177,
+        222
+      ],
+      "pixel_dimensions": [
+        177,
+        222
+      ],
+      "pixel_sha256": "89ef31eea0e9cafa9bffec3009f2fb04c14db079169a4d95a7b448d677be0c47",
+      "png_sha256": "e2d45ba06218bcd7f761640a44485f8396f7196e25e2115b5b18a1dc88dbadef"
+    },
+    {
+      "id": "input_32_0_2",
+      "file": "input_32_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 12
+      },
+      "meaning": "Displayed 32-view input thumbnail row 1, column 3",
+      "size_hint": [
+        177,
+        222
+      ],
+      "pixel_dimensions": [
+        177,
+        222
+      ],
+      "pixel_sha256": "1c3828f7ad5afe4c915f188030c9e4280c041d5241f0a7e235154c08a31cda8c",
+      "png_sha256": "88f263b31d99cac9dce37b2701f90bbb2cb11ed4f3dfc37de64d09be2fc4aa4c"
+    },
+    {
+      "id": "input_32_1_0",
+      "file": "input_32_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "meaning": "Displayed 32-view input thumbnail row 2, column 1",
+      "size_hint": [
+        177,
+        222
+      ],
+      "pixel_dimensions": [
+        177,
+        222
+      ],
+      "pixel_sha256": "b0c488fcfa1553accc8177de2fae184f491b3f330c74c83f45fe3d99bd103a8f",
+      "png_sha256": "ed6ef2d70df0b75f87fb0596149b878efb1c251be1507a187ea9673455298b5c"
+    },
+    {
+      "id": "input_32_1_1",
+      "file": "input_32_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 14
+      },
+      "meaning": "Displayed 32-view input thumbnail row 2, column 2",
+      "size_hint": [
+        177,
+        222
+      ],
+      "pixel_dimensions": [
+        177,
+        222
+      ],
+      "pixel_sha256": "f1f20c94d45ec689acef55db7ba8639d8ed3844391b77d01bdfb2b0918e19eb2",
+      "png_sha256": "fc020455800fb3a682dc1f96b16a42eba4e7fd3cf1f58da15f2a1fd14bc6a059"
+    },
+    {
+      "id": "input_32_1_2",
+      "file": "input_32_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 15
+      },
+      "meaning": "Displayed 32-view input thumbnail row 2, column 3",
+      "size_hint": [
+        177,
+        222
+      ],
+      "pixel_dimensions": [
+        177,
+        222
+      ],
+      "pixel_sha256": "235599ce28684fe5baf43772fb4acabd16f66f13b97cb69788fe40f5616ac1f8",
+      "png_sha256": "46a589058d4c87df9163851d3eb59ac3d8dfad3233d9fde418c22ad98f7c31ef"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "cloud_0_0",
+      "x": 37,
+      "y": 6,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 37,
+      "y": 6,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 106,
+      "y": 6.6,
+      "s": "$<0.1\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cloud_0_1",
+      "x": 109,
+      "y": 6,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 109,
+      "y": 6,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 178,
+      "y": 6.6,
+      "s": "$<0.1\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cloud_1_0",
+      "x": 37,
+      "y": 36,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 37,
+      "y": 36,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 106,
+      "y": 36.6,
+      "s": "$<0.1\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cloud_1_1",
+      "x": 109,
+      "y": 36,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 109,
+      "y": 36,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 178,
+      "y": 36.6,
+      "s": "$<0.1\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cloud_2_0",
+      "x": 37,
+      "y": 66,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 37,
+      "y": 66,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 106,
+      "y": 66.6,
+      "s": "$<0.6\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cloud_2_1",
+      "x": 109,
+      "y": 66,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 109,
+      "y": 66,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 178,
+      "y": 66.6,
+      "s": "$>200\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 18,
+      "y": 1,
+      "s": "Input",
+      "size": 8.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 1,
+      "s": "VGGT",
+      "size": 8.8,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 144,
+      "y": 1,
+      "s": "DUSt3R",
+      "size": 8.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "input_painting",
+      "x": 1,
+      "y": 8,
+      "w": 33.5,
+      "h": 21.87
+    },
+    {
+      "type": "text",
+      "x": 17.75,
+      "y": 30.5,
+      "s": "Single view",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "input_pair_0",
+      "x": 1,
+      "y": 41,
+      "w": 16.5,
+      "h": 12.39
+    },
+    {
+      "type": "image",
+      "asset": "input_pair_1",
+      "x": 18,
+      "y": 41,
+      "w": 16.5,
+      "h": 12.39
+    },
+    {
+      "type": "text",
+      "x": 17.75,
+      "y": 55.5,
+      "s": "Two views",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "input_32_0_0",
+      "x": 1,
+      "y": 66.0,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "image",
+      "asset": "input_32_0_1",
+      "x": 13,
+      "y": 66.0,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "image",
+      "asset": "input_32_0_2",
+      "x": 25,
+      "y": 66.0,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "text",
+      "x": 23.65,
+      "y": 70.0,
+      "s": "...",
+      "size": 7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "input_32_1_0",
+      "x": 1,
+      "y": 78.1,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "image",
+      "asset": "input_32_1_1",
+      "x": 13,
+      "y": 78.1,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "image",
+      "asset": "input_32_1_2",
+      "x": 25,
+      "y": 78.1,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "text",
+      "x": 23.65,
+      "y": 82.1,
+      "s": "...",
+      "size": 7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 17.75,
+      "y": 91,
+      "s": "32 views",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "reconstruction_notes": [
+    "Retain the input/VGGT/DUSt3R column structure and the paired 3D views inside each method cell.",
+    "Separate the exact source timing labels into TeX text.",
+    "Keep view counts next to the input thumbnails and preserve the original compact three-row density."
+  ]
+}

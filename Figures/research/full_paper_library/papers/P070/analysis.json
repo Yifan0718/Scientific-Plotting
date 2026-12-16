@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A09",
+    "source_url": "https://doi.org/10.1145/3290605.3300483",
+    "pdf_url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/78946952/Data_Comics_Study_CHI_2019_2_.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "4efd7510768466ad45c6b9845b78740f1f9ec0479cb149ac2ea9e51a6329e627",
+    "pdf_bytes": 28454363,
+    "pdf_pages": 13
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 8,
+    "unnumbered_figures": 4,
+    "total_items": 12,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P070",
+  "title": "Comparing Effectiveness and Engagement of Data Comics and Infographics",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "section_coverage": [
+    "Repository cover and full abstract/introduction",
+    "All background and study-design-space sections",
+    "Lab study: materials, participants, hypotheses, procedure, statistics and all results",
+    "Field study, discussion, limitations, conclusion",
+    "All 54 references"
+  ],
+  "text_read_method": "All page text read in complete batches; truncated batch repeated. All figure-bearing and inline-chart pages actually displayed at 135 dpi; F3-F6 also cropped at 300 dpi.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P070-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P070-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P070-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P070-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P070-V007"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P070-V008"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P070-V008"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P070-V008"
+    },
+    {
+      "item_id": "U1",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P070-V006"
+    },
+    {
+      "item_id": "U2",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P070-V009"
+    },
+    {
+      "item_id": "U3",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P070-V009"
+    },
+    {
+      "item_id": "U4",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P070-V009"
+    }
+  ],
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P070/pages/F3_300dpi.png",
+      "sha256": "3e0215738e9df5eb305fbab2e12ab4861301e7491cffac44dabdc7c8be353736",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P070/pages/F4_300dpi.png",
+      "sha256": "d9602ab40e220ac7fbfa018f23002c8a827ce9c3d4f3ff6746a570f637635d9e",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P070/pages/F5_300dpi.png",
+      "sha256": "ec39bf1d8092716347fc670b980f6923362128d3e572d8b9a45858d317701dc7",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P070/pages/F6_300dpi.png",
+      "sha256": "25e9797cf74b726b7ae3e47282157228d2e6dadf33ca8488c570075153ed9cce",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    }
+  ],
+  "supplement_check": {
+    "main_pdf_has_appendix": false,
+    "formal_separate_text_appendix_evidence_found": false,
+    "raw_materials_named_in_body": [
+      "study stories",
+      "questionnaires",
+      "interview quotations",
+      "reading sequence records"
+    ],
+    "raw_materials_scope": "Not retrieved from retired datacomics.net entry; not claimed read. No independent formal textual appendix found. Main publication and every published figure/chart reviewed."
+  },
+  "verification_notes": [
+    "F5 vs F6 overall Comic baseline .70 vs .75; percentage requires same source values.",
+    "F5 Alliances Comic .53 vs prose .52; Economics Text .63 vs prose .62.",
+    "Retrospective user-drawn reading traces are not recorded eye tracking.",
+    "Alliances and Economics lab stimuli have intentionally changed fictional content.",
+    "Procedure paragraph visibly ends mid-sentence before section 5 in source PDF; not an extraction truncation."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "bcf5e071581300890183e649ed140f3485d73bf2edfeae1281fe797c85ed316a",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P070-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "4efd7510768466ad45c6b9845b78740f1f9ec0479cb149ac2ea9e51a6329e627",
+      "render_dpi": 135,
+      "render_sha256": "ed86cc8bc461b9c3614f1fa1c1b1afcb31e7502ec6c3cf36b8279a9de82928ee",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P070-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "4efd7510768466ad45c6b9845b78740f1f9ec0479cb149ac2ea9e51a6329e627",
+      "render_dpi": 135,
+      "render_sha256": "de00e2ea0c6557e87cb04f436dbfefbfc820b6ecfd01d5f7d27369ef23aecd5e",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P070-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "4efd7510768466ad45c6b9845b78740f1f9ec0479cb149ac2ea9e51a6329e627",
+      "render_dpi": 135,
+      "render_sha256": "b1a2e1633b2938425e38fec52b782c0b8b3c1daef55e77bb703d05f793d11cef",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P070-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "4efd7510768466ad45c6b9845b78740f1f9ec0479cb149ac2ea9e51a6329e627",
+      "render_dpi": 135,
+      "render_sha256": "73ba264276f19b340e5c61e6f7727526dc7e3c395150f76788893cba826f30fd",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P070-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "4efd7510768466ad45c6b9845b78740f1f9ec0479cb149ac2ea9e51a6329e627",
+      "render_dpi": 135,
+      "render_sha256": "b736aa607be06fadfa8f1b309ad033066addc005ef5692543cdb598cc96fe831",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P070-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "4efd7510768466ad45c6b9845b78740f1f9ec0479cb149ac2ea9e51a6329e627",
+      "render_dpi": 135,
+      "render_sha256": "305f60dc2b27121cefee8e107c72b2a130408ae2379ece76b22b23e8ad096c67",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P070-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "4efd7510768466ad45c6b9845b78740f1f9ec0479cb149ac2ea9e51a6329e627",
+      "render_dpi": 135,
+      "render_sha256": "6641c2c9789152c3a8e6cb6178cb9237053f111dcec35f78b2226e7c20564c18",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

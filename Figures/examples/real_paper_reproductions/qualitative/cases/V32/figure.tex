@@ -1,0 +1,29 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,94);
+\node[anchor=north west,inner sep=0pt] at (23.4,6) {\includegraphics[width=42.8mm,height=25.8mm]{assets/input_roundabout.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.8}{10.12}\selectfont ] at (44.8,1) {Roundabout input};
+\node[anchor=north west,inner sep=0pt] at (113.4,6) {\includegraphics[width=42.8mm,height=25.8mm]{assets/input_graffiti.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.8}{10.12}\selectfont ] at (134.8,1) {Graffiti input};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.1}{9.315}\selectfont \bfseries ] at (22.4,34.3) {Depth Anything};
+\node[anchor=north west,inner sep=0pt] at (1,39) {\includegraphics[width=42.8mm,height=26.31mm]{assets/depth_round_0.png}};
+\node[anchor=north west,inner sep=0pt] at (1,67) {\includegraphics[width=42.8mm,height=26.31mm]{assets/generated_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.1}{9.315}\selectfont ] at (67.4,34.3) {MiDaS};
+\node[anchor=north west,inner sep=0pt] at (46,39) {\includegraphics[width=42.8mm,height=26.31mm]{assets/depth_round_1.png}};
+\node[anchor=north west,inner sep=0pt] at (46,67) {\includegraphics[width=42.8mm,height=26.31mm]{assets/generated_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.1}{9.315}\selectfont \bfseries ] at (112.4,34.3) {Depth Anything};
+\node[anchor=north west,inner sep=0pt] at (91,39) {\includegraphics[width=42.8mm,height=26.31mm]{assets/depth_wall_0.png}};
+\node[anchor=north west,inner sep=0pt] at (91,67) {\includegraphics[width=42.8mm,height=26.31mm]{assets/generated_2.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.1}{9.315}\selectfont ] at (157.4,34.3) {MiDaS};
+\node[anchor=north west,inner sep=0pt] at (136,39) {\includegraphics[width=42.8mm,height=26.31mm]{assets/depth_wall_1.png}};
+\node[anchor=north west,inner sep=0pt] at (136,67) {\includegraphics[width=42.8mm,height=26.31mm]{assets/generated_3.png}};
+\end{tikzpicture}
+\end{document}

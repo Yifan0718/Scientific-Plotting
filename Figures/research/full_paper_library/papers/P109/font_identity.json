@@ -1,0 +1,3223 @@
+{
+  "main": {
+    "1": [
+      {
+        "font": "Cambria",
+        "size_bp": 7.372,
+        "spans": 25
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.049,
+        "spans": 16
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.384,
+        "spans": 11
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 11.955,
+        "spans": 5
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 4
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.89,
+        "spans": 3
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.97,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 17.215,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.942,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.974,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.935,
+        "spans": 2
+      },
+      {
+        "font": "txsys",
+        "size_bp": 8.767,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.894,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.962,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.994,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.03,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.026,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.043,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.002,
+        "spans": 1
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.898,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.914,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.894,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.966,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.906,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "Times-Roman",
+        "size_bp": 20.0,
+        "spans": 1
+      }
+    ],
+    "4": [
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 39
+      },
+      {
+        "font": "LibertineMathMI",
+        "size_bp": 8.966,
+        "spans": 30
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 26
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 8.966,
+        "spans": 26
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.97,
+        "spans": 22
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.97,
+        "spans": 22
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.273,
+        "spans": 22
+      },
+      {
+        "font": "txsys",
+        "size_bp": 8.966,
+        "spans": 12
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.97,
+        "spans": 10
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 7.97,
+        "spans": 9
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.177,
+        "spans": 8
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 7
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.273,
+        "spans": 6
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 7.97,
+        "spans": 5
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.038,
+        "spans": 5
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.926,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 4
+      },
+      {
+        "font": "txmiaX",
+        "size_bp": 8.966,
+        "spans": 4
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.885,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 6.667,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 9.056,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.926,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.049,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.014,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.024,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.007,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.993,
+        "spans": 2
+      },
+      {
+        "font": "LibertineMathMI5",
+        "size_bp": 5.479,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.033,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.939,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.02,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.998,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.944,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.016,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.912,
+        "spans": 2
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.002,
+        "spans": 1
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 6.198,
+        "spans": 1
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 6.306,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.876,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.051,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.948,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.047,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.975,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.899,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.962,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.971,
+        "spans": 1
+      }
+    ],
+    "6": [
+      {
+        "font": "Cambria",
+        "size_bp": 7.085,
+        "spans": 31
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.099,
+        "spans": 14
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 5.952,
+        "spans": 11
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 7.099,
+        "spans": 11
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 5.243,
+        "spans": 10
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 5.257,
+        "spans": 10
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 10
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 7.085,
+        "spans": 9
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.89,
+        "spans": 9
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.97,
+        "spans": 7
+      },
+      {
+        "font": "LibertineMathMI",
+        "size_bp": 8.966,
+        "spans": 6
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 5.966,
+        "spans": 5
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.177,
+        "spans": 5
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 7.97,
+        "spans": 5
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 5
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.049,
+        "spans": 4
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.97,
+        "spans": 4
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.349,
+        "spans": 4
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.273,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.938,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.912,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 10.642,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumTB",
+        "size_bp": 7.97,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.902,
+        "spans": 2
+      },
+      {
+        "font": "txmiaX",
+        "size_bp": 8.966,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.033,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 2
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "Cambria-Bold",
+        "size_bp": 7.085,
+        "spans": 1
+      },
+      {
+        "font": "Cambria-Bold",
+        "size_bp": 10.642,
+        "spans": 1
+      },
+      {
+        "font": "Cambria-Bold",
+        "size_bp": 10.628,
+        "spans": 1
+      },
+      {
+        "font": "txmiaX",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumTI",
+        "size_bp": 7.89,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.918,
+        "spans": 1
+      },
+      {
+        "font": "txsys",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.921,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.962,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.042,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.98,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.93,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.876,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.908,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.899,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 9.056,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.971,
+        "spans": 1
+      }
+    ],
+    "7": [
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 28
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 20
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 6.143,
+        "spans": 12
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 11
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.051,
+        "spans": 5
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 8.966,
+        "spans": 5
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.948,
+        "spans": 5
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.126,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.998,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.944,
+        "spans": 3
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 8.966,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.011,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.002,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.881,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.049,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.016,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.899,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "LibertineMathMI",
+        "size_bp": 8.966,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.876,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.89,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.03,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.006,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.906,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumTB",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.007,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.948,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.935,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.998,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.98,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.89,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.908,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.957,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.912,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.024,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.989,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.971,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.02,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.962,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.042,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.926,
+        "spans": 1
+      }
+    ],
+    "8": [
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.97,
+        "spans": 27
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 14
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 7
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.97,
+        "spans": 7
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 7.97,
+        "spans": 7
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 10.021,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.049,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.918,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.957,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.926,
+        "spans": 2
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.939,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.921,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.989,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.971,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.935,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.993,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.881,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.953,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.002,
+        "spans": 1
+      }
+    ],
+    "9": [
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 14
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.354,
+        "spans": 8
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 7
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 5
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 9.522,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 9.51,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.367,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.042,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.975,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.908,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.966,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.045,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.049,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.894,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.98,
+        "spans": 1
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.89,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.02,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.93,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.903,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.912,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.935,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.876,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.047,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.926,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.917,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.953,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.038,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.944,
+        "spans": 1
+      }
+    ],
+    "10": [
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 11
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 10
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 8
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 8.168,
+        "spans": 8
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 8.182,
+        "spans": 8
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 6.953,
+        "spans": 7
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 6.941,
+        "spans": 5
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 8.976,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.042,
+        "spans": 2
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.99,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.939,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.993,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.989,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.033,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.975,
+        "spans": 1
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.908,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.971,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.944,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.016,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.98,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.002,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.926,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.894,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.899,
+        "spans": 1
+      },
+      {
+        "font": "txsys",
+        "size_bp": 8.966,
+        "spans": 1
+      }
+    ],
+    "13": [
+      {
+        "font": "Cambria",
+        "size_bp": 8.102,
+        "spans": 5
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 8.113,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 1
+      }
+    ],
+    "14": [
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 9.055,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 9.068,
+        "spans": 3
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 1
+      }
+    ],
+    "15": [
+      {
+        "font": "Cambria",
+        "size_bp": 9.055,
+        "spans": 6
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 1
+      }
+    ],
+    "16": [
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 9.055,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 9.068,
+        "spans": 3
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 1
+      }
+    ],
+    "17": [
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 1
+      }
+    ]
+  },
+  "v4": {
+    "1": [
+      {
+        "font": "Cambria",
+        "size_bp": 7.372,
+        "spans": 25
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.049,
+        "spans": 16
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.384,
+        "spans": 11
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 11.955,
+        "spans": 5
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 4
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.97,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.97,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 17.215,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.034,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.994,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.974,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.935,
+        "spans": 2
+      },
+      {
+        "font": "txsys",
+        "size_bp": 8.767,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.95,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.918,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.906,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.038,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.043,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.002,
+        "spans": 1
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.006,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.014,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.95,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.89,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.978,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.962,
+        "spans": 1
+      },
+      {
+        "font": "Times-Roman",
+        "size_bp": 20.0,
+        "spans": 1
+      }
+    ],
+    "4": [
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 29
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 8.966,
+        "spans": 29
+      },
+      {
+        "font": "LibertineMathMI",
+        "size_bp": 8.966,
+        "spans": 28
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.273,
+        "spans": 24
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.97,
+        "spans": 23
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 21
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.97,
+        "spans": 19
+      },
+      {
+        "font": "txsys",
+        "size_bp": 8.966,
+        "spans": 16
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.97,
+        "spans": 12
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 12
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 7.97,
+        "spans": 9
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.177,
+        "spans": 8
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.921,
+        "spans": 7
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 7.97,
+        "spans": 5
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.049,
+        "spans": 5
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.002,
+        "spans": 5
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.042,
+        "spans": 5
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 4
+      },
+      {
+        "font": "txmiaX",
+        "size_bp": 8.966,
+        "spans": 4
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.273,
+        "spans": 4
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.273,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.89,
+        "spans": 3
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 6.667,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.049,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.051,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.912,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.016,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.953,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.944,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.989,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.998,
+        "spans": 2
+      },
+      {
+        "font": "txmiaX",
+        "size_bp": 7.273,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.98,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.011,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.029,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.984,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.975,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.033,
+        "spans": 2
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 6.198,
+        "spans": 1
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 6.306,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.993,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.047,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.957,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.962,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.89,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.93,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 9.042,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.921,
+        "spans": 1
+      },
+      {
+        "font": "LibertineMathMI5",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.953,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.944,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.885,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.885,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.899,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.939,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.971,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.989,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.975,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 9.016,
+        "spans": 1
+      }
+    ],
+    "5": [
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 8.966,
+        "spans": 41
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.077,
+        "spans": 34
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 24
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 5.237,
+        "spans": 18
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 7.077,
+        "spans": 17
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.092,
+        "spans": 14
+      },
+      {
+        "font": "txsys",
+        "size_bp": 8.966,
+        "spans": 12
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 5.945,
+        "spans": 11
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 11
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 8
+      },
+      {
+        "font": "LibertineMathMI",
+        "size_bp": 8.966,
+        "spans": 6
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.273,
+        "spans": 6
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 5.959,
+        "spans": 5
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 7.97,
+        "spans": 5
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.97,
+        "spans": 5
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.89,
+        "spans": 5
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.007,
+        "spans": 5
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.918,
+        "spans": 4
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.97,
+        "spans": 4
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.912,
+        "spans": 4
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.033,
+        "spans": 4
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.002,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 7.092,
+        "spans": 3
+      },
+      {
+        "font": "Cambria-Bold",
+        "size_bp": 7.077,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.273,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.029,
+        "spans": 3
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 5.251,
+        "spans": 2
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 11.748,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.914,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumTB",
+        "size_bp": 7.97,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.177,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.038,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.018,
+        "spans": 2
+      },
+      {
+        "font": "txmiaX",
+        "size_bp": 8.966,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.962,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.975,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.908,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.98,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.024,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.894,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.926,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.984,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.957,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.02,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 9.056,
+        "spans": 1
+      }
+    ],
+    "6": [
+      {
+        "font": "LibertineMathMI",
+        "size_bp": 8.966,
+        "spans": 51
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 36
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 33
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 28
+      },
+      {
+        "font": "txsys",
+        "size_bp": 8.966,
+        "spans": 26
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.273,
+        "spans": 25
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.273,
+        "spans": 17
+      },
+      {
+        "font": "txmiaX",
+        "size_bp": 8.966,
+        "spans": 7
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 8.966,
+        "spans": 7
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 6
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.903,
+        "spans": 6
+      },
+      {
+        "font": "txsyb",
+        "size_bp": 8.966,
+        "spans": 4
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.273,
+        "spans": 4
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.975,
+        "spans": 4
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.989,
+        "spans": 4
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.935,
+        "spans": 4
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.349,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.024,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.93,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.051,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.049,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.912,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.89,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.98,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.953,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.926,
+        "spans": 2
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 8.975,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.962,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 8.89,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.948,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.016,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumTI",
+        "size_bp": 8.049,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.042,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 8.876,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.876,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 9.056,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.002,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.921,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.971,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 9.024,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 9.024,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.957,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.944,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 8.926,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.926,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.974,
+        "spans": 1
+      }
+    ],
+    "7": [
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 30
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 17
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 6.143,
+        "spans": 12
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 12
+      },
+      {
+        "font": "LibertineMathMI",
+        "size_bp": 8.966,
+        "spans": 8
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.93,
+        "spans": 5
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.993,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.126,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.049,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.894,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.917,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.962,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.01,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.01,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.038,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.98,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.024,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.939,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.881,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.033,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.007,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.993,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.89,
+        "spans": 1
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.935,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 8.876,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.93,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.881,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.002,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.903,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 8.917,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.051,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.02,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.975,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.926,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.047,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.971,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.957,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.944,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.948,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.011,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.016,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTB",
+        "size_bp": 8.998,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.998,
+        "spans": 1
+      }
+    ],
+    "8": [
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.273,
+        "spans": 32
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.273,
+        "spans": 21
+      },
+      {
+        "font": "LinLibertineTZ",
+        "size_bp": 7.273,
+        "spans": 14
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.974,
+        "spans": 13
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 13
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 10
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.273,
+        "spans": 7
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 5
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.049,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.033,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.939,
+        "spans": 3
+      },
+      {
+        "font": "CairoFont-0-0",
+        "size_bp": 7.305,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.89,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.881,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "CairoFont-0-0",
+        "size_bp": 7.292,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.01,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.014,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.948,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.051,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.957,
+        "spans": 1
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.903,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.93,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.921,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.975,
+        "spans": 1
+      }
+    ],
+    "9": [
+      {
+        "font": "Cambria",
+        "size_bp": 7.773,
+        "spans": 20
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.273,
+        "spans": 20
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 14
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 13
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.974,
+        "spans": 13
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.273,
+        "spans": 13
+      },
+      {
+        "font": "LinLibertineTZ",
+        "size_bp": 7.273,
+        "spans": 6
+      },
+      {
+        "font": "txsys",
+        "size_bp": 8.966,
+        "spans": 5
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.038,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.912,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.917,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.939,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.899,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.903,
+        "spans": 2
+      },
+      {
+        "font": "LibertineMathMI",
+        "size_bp": 8.966,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.034,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.898,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.89,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.011,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.033,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.962,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.02,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.935,
+        "spans": 1
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.273,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.002,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 8.876,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.885,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.016,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.042,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.953,
+        "spans": 1
+      }
+    ],
+    "10": [
+      {
+        "font": "CambriaMath",
+        "size_bp": 5.637,
+        "spans": 10
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 6.949,
+        "spans": 9
+      },
+      {
+        "font": "LibertineMathMI7",
+        "size_bp": 7.97,
+        "spans": 8
+      },
+      {
+        "font": "txsys",
+        "size_bp": 7.97,
+        "spans": 7
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 5.637,
+        "spans": 6
+      },
+      {
+        "font": "txsys",
+        "size_bp": 6.177,
+        "spans": 4
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 4
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 6.961,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.934,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 7.934,
+        "spans": 3
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 3
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 8.027,
+        "spans": 2
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 5.65,
+        "spans": 2
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 5.65,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 6.177,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.944,
+        "spans": 2
+      },
+      {
+        "font": "LibertineMathMI",
+        "size_bp": 8.966,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.908,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.93,
+        "spans": 2
+      },
+      {
+        "font": "txsys",
+        "size_bp": 5.479,
+        "spans": 1
+      },
+      {
+        "font": "txmiaX",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.939,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.051,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.899,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.993,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.926,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.047,
+        "spans": 1
+      }
+    ],
+    "11": [
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.056,
+        "spans": 19
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.28,
+        "spans": 12
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.585,
+        "spans": 8
+      },
+      {
+        "font": "Cambria",
+        "size_bp": 7.598,
+        "spans": 8
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 9.963,
+        "spans": 8
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.876,
+        "spans": 8
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.966,
+        "spans": 6
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 6.974,
+        "spans": 3
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.97,
+        "spans": 2
+      },
+      {
+        "font": "Inconsolatazi4-Regular",
+        "size_bp": 8.966,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.998,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.042,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.002,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.049,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.917,
+        "spans": 2
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.02,
+        "spans": 2
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.998,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.93,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.98,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.016,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 9.024,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.993,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.89,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 8.01,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.894,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.926,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.984,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineT",
+        "size_bp": 8.989,
+        "spans": 1
+      },
+      {
+        "font": "LinLibertineTI",
+        "size_bp": 9.02,
+        "spans": 1
+      },
+      {
+        "font": "LinBiolinumT",
+        "size_bp": 7.946,
+        "spans": 1
+      }
+    ]
+  }
+}

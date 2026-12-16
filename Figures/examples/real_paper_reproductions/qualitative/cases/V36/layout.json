@@ -1,0 +1,67 @@
+{
+  "size_mm": [
+    180,
+    109
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "image",
+      "asset": "orientation_0",
+      "file": "assets/orientation_0.png",
+      "x": 1.0,
+      "y": 5.8,
+      "w": 58.5,
+      "h": 102.24
+    },
+    {
+      "type": "text",
+      "x": 30.25,
+      "y": 0.7,
+      "text": "Initial frame",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "orientation_1",
+      "file": "assets/orientation_1.png",
+      "x": 60.7,
+      "y": 5.8,
+      "w": 58.5,
+      "h": 102.24
+    },
+    {
+      "type": "text",
+      "x": 89.95,
+      "y": 0.7,
+      "text": "Later frame 1",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "orientation_2",
+      "file": "assets/orientation_2.png",
+      "x": 120.4,
+      "y": 5.8,
+      "w": 58.5,
+      "h": 102.24
+    },
+    {
+      "type": "text",
+      "x": 149.65,
+      "y": 0.7,
+      "text": "Later frame 2",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

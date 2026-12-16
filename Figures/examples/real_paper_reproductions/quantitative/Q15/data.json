@@ -1,0 +1,25 @@
+{
+  "categories": [
+    "Concept",
+    "Commonsense",
+    "Overall"
+  ],
+  "series": [
+    {
+      "name": "Direct",
+      "y": [
+        3,
+        5,
+        0
+      ]
+    },
+    {
+      "name": "Self-Refine",
+      "y": [
+        35,
+        10,
+        32
+      ]
+    }
+  ]
+}

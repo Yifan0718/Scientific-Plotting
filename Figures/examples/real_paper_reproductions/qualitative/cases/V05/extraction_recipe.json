@@ -1,0 +1,297 @@
+{
+  "source": {
+    "title": "IconShop: Text-Guided Vector Icon Synthesis with Autoregressive Transformers",
+    "authors": [
+      "Ronghuan Wu",
+      "Wanchao Su",
+      "Kede Ma",
+      "Jing Liao"
+    ],
+    "year": 2023,
+    "venue": "ACM Transactions on Graphics, SIGGRAPH Asia 2023",
+    "url": "https://arxiv.org/pdf/2304.14400v1",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "ddb48a831c20ffe71c97a238bdde4c9eeabf4a3130ef04e938bc567c50330959",
+    "figure_bbox_pdf_pt": [
+      51,
+      192,
+      563,
+      472
+    ],
+    "examined_version": "arXiv:2304.14400v1, 27 April 2023, 17 PDF pages. This version says Text-Based in the title; the formal paper is titled Text-Guided. They are one work, counted once."
+  },
+  "assets": [
+    {
+      "id": "icon_0_0",
+      "file": "icon_0_0.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          0,
+          0,
+          430,
+          405
+        ]
+      }
+    },
+    {
+      "id": "icon_0_1",
+      "file": "icon_0_1.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          465,
+          0,
+          905,
+          405
+        ]
+      }
+    },
+    {
+      "id": "icon_0_2",
+      "file": "icon_0_2.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          970,
+          0,
+          1380,
+          405
+        ]
+      }
+    },
+    {
+      "id": "icon_0_3",
+      "file": "icon_0_3.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1450,
+          0,
+          1885,
+          405
+        ]
+      }
+    },
+    {
+      "id": "icon_0_4",
+      "file": "icon_0_4.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1930,
+          0,
+          2370,
+          405
+        ]
+      }
+    },
+    {
+      "id": "icon_0_5",
+      "file": "icon_0_5.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          2400,
+          0,
+          2824,
+          405
+        ]
+      }
+    },
+    {
+      "id": "icon_1_0",
+      "file": "icon_1_0.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          0,
+          555,
+          430,
+          925
+        ]
+      }
+    },
+    {
+      "id": "icon_1_1",
+      "file": "icon_1_1.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          465,
+          555,
+          905,
+          925
+        ]
+      }
+    },
+    {
+      "id": "icon_1_2",
+      "file": "icon_1_2.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          970,
+          555,
+          1380,
+          925
+        ]
+      }
+    },
+    {
+      "id": "icon_1_3",
+      "file": "icon_1_3.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1450,
+          555,
+          1885,
+          925
+        ]
+      }
+    },
+    {
+      "id": "icon_1_4",
+      "file": "icon_1_4.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1930,
+          555,
+          2370,
+          925
+        ]
+      }
+    },
+    {
+      "id": "icon_1_5",
+      "file": "icon_1_5.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          2400,
+          555,
+          2824,
+          925
+        ]
+      }
+    },
+    {
+      "id": "icon_2_0",
+      "file": "icon_2_0.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          0,
+          1058,
+          430,
+          1440
+        ]
+      }
+    },
+    {
+      "id": "icon_2_1",
+      "file": "icon_2_1.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          465,
+          1058,
+          905,
+          1440
+        ]
+      }
+    },
+    {
+      "id": "icon_2_2",
+      "file": "icon_2_2.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          970,
+          1058,
+          1380,
+          1440
+        ]
+      }
+    },
+    {
+      "id": "icon_2_3",
+      "file": "icon_2_3.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1450,
+          1058,
+          1885,
+          1440
+        ]
+      }
+    },
+    {
+      "id": "icon_2_4",
+      "file": "icon_2_4.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1930,
+          1058,
+          2370,
+          1440
+        ]
+      }
+    },
+    {
+      "id": "icon_2_5",
+      "file": "icon_2_5.png",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          2400,
+          1110,
+          2824,
+          1440
+        ]
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

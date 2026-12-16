@@ -1,0 +1,189 @@
+{
+  "1": [
+    {
+      "font": "Times-Roman",
+      "size_bp": 11.0,
+      "spans": 12
+    },
+    {
+      "font": "Times-Roman",
+      "size_bp": 10.0,
+      "spans": 11
+    },
+    {
+      "font": "Times-Roman",
+      "size_bp": 9.0,
+      "spans": 5
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 10.0,
+      "spans": 3
+    },
+    {
+      "font": "Times-Roman",
+      "size_bp": 17.0,
+      "spans": 2
+    },
+    {
+      "font": "Times-Roman",
+      "size_bp": 13.0,
+      "spans": 1
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 9.0,
+      "spans": 1
+    },
+    {
+      "font": "Times-Bold",
+      "size_bp": 10.0,
+      "spans": 1
+    },
+    {
+      "font": "Times-Bold",
+      "size_bp": 11.0,
+      "spans": 1
+    }
+  ],
+  "4": [
+    {
+      "font": "Times-Roman",
+      "size_bp": 11.0,
+      "spans": 15
+    },
+    {
+      "font": "Times-Roman",
+      "size_bp": 9.0,
+      "spans": 5
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 11.0,
+      "spans": 2
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 9.0,
+      "spans": 2
+    },
+    {
+      "font": "Times-Bold",
+      "size_bp": 11.0,
+      "spans": 1
+    }
+  ],
+  "6": [
+    {
+      "font": "Times-Roman",
+      "size_bp": 11.0,
+      "spans": 17
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 11.0,
+      "spans": 3
+    },
+    {
+      "font": "Times-Roman",
+      "size_bp": 9.0,
+      "spans": 3
+    },
+    {
+      "font": "Times-Bold",
+      "size_bp": 11.0,
+      "spans": 2
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 9.0,
+      "spans": 1
+    }
+  ],
+  "7": [
+    {
+      "font": "Times-Roman",
+      "size_bp": 11.0,
+      "spans": 23
+    },
+    {
+      "font": "Times-Roman",
+      "size_bp": 9.0,
+      "spans": 13
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 11.0,
+      "spans": 6
+    },
+    {
+      "font": "Times-Bold",
+      "size_bp": 9.0,
+      "spans": 2
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 9.0,
+      "spans": 1
+    }
+  ],
+  "8": [
+    {
+      "font": "Times-Roman",
+      "size_bp": 11.0,
+      "spans": 11
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 11.0,
+      "spans": 3
+    },
+    {
+      "font": "Times-Roman",
+      "size_bp": 9.0,
+      "spans": 3
+    },
+    {
+      "font": "Symbol",
+      "size_bp": 11.0,
+      "spans": 1
+    },
+    {
+      "font": "Times-Roman",
+      "size_bp": 7.0,
+      "spans": 1
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 9.0,
+      "spans": 1
+    }
+  ],
+  "9": [
+    {
+      "font": "Times-Roman",
+      "size_bp": 11.0,
+      "spans": 25
+    },
+    {
+      "font": "Times-Roman",
+      "size_bp": 9.0,
+      "spans": 25
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 9.0,
+      "spans": 3
+    },
+    {
+      "font": "Times-Italic",
+      "size_bp": 11.0,
+      "spans": 1
+    },
+    {
+      "font": "Times-Bold",
+      "size_bp": 11.0,
+      "spans": 1
+    }
+  ]
+}

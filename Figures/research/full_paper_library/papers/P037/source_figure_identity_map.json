@@ -1,0 +1,1032 @@
+{
+  "schema_version": "1.5-source-figure-identity-map-1",
+  "paper_id": "P037",
+  "basis": "Actual full reading of pinned arXiv, formal main and formal supplement; complete figure pixels reviewed, see analysis.json visual_events. Bare figure numbers are not cross-version identity.",
+  "analysis_sha256": "602fc35b358ddc8465f47c32c6ea892a0cdbcd6cdeb88e7501261238b05ed060",
+  "source_figure_mappings": [
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F1",
+      "source_figure_number": "1",
+      "pdf_page_1based": 1,
+      "canonical_item_id": "F1",
+      "canonical_item_ids": [
+        "F1"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F2",
+      "source_figure_number": "2",
+      "pdf_page_1based": 2,
+      "canonical_item_id": "F2",
+      "canonical_item_ids": [
+        "F2"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F3",
+      "source_figure_number": "3",
+      "pdf_page_1based": 4,
+      "canonical_item_id": "F3",
+      "canonical_item_ids": [
+        "F3"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F4",
+      "source_figure_number": "4",
+      "pdf_page_1based": 5,
+      "canonical_item_id": "F4",
+      "canonical_item_ids": [
+        "F4"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F5",
+      "source_figure_number": "5",
+      "pdf_page_1based": 6,
+      "canonical_item_id": "F5",
+      "canonical_item_ids": [
+        "F5"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F6",
+      "source_figure_number": "6",
+      "pdf_page_1based": 6,
+      "canonical_item_id": "F6",
+      "canonical_item_ids": [
+        "F6"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F7",
+      "source_figure_number": "7",
+      "pdf_page_1based": 6,
+      "canonical_item_id": "F7",
+      "canonical_item_ids": [
+        "F7"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F8",
+      "source_figure_number": "8",
+      "pdf_page_1based": 7,
+      "canonical_item_id": "F8",
+      "canonical_item_ids": [
+        "F8"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F9",
+      "source_figure_number": "9",
+      "pdf_page_1based": 7,
+      "canonical_item_id": "F9",
+      "canonical_item_ids": [
+        "F9"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F10",
+      "source_figure_number": "10",
+      "pdf_page_1based": 8,
+      "canonical_item_id": "F10",
+      "canonical_item_ids": [
+        "F10"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F11",
+      "source_figure_number": "11",
+      "pdf_page_1based": 9,
+      "canonical_item_id": "F11",
+      "canonical_item_ids": [
+        "F11"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F12",
+      "source_figure_number": "12",
+      "pdf_page_1based": 14,
+      "canonical_item_id": "F12",
+      "canonical_item_ids": [
+        "F12"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F13",
+      "source_figure_number": "13",
+      "pdf_page_1based": 15,
+      "canonical_item_id": "F13",
+      "canonical_item_ids": [
+        "F13"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F14",
+      "source_figure_number": "14",
+      "pdf_page_1based": 18,
+      "canonical_item_id": "F14",
+      "canonical_item_ids": [
+        "F14"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F15",
+      "source_figure_number": "15",
+      "pdf_page_1based": 20,
+      "canonical_item_id": "F15",
+      "canonical_item_ids": [
+        "F15"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F16",
+      "source_figure_number": "16",
+      "pdf_page_1based": 21,
+      "canonical_item_id": "F16",
+      "canonical_item_ids": [
+        "F16"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F17",
+      "source_figure_number": "17",
+      "pdf_page_1based": 22,
+      "canonical_item_id": "F17",
+      "canonical_item_ids": [
+        "F17"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F18",
+      "source_figure_number": "18",
+      "pdf_page_1based": 23,
+      "canonical_item_id": "F18",
+      "canonical_item_ids": [
+        "F18"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F19",
+      "source_figure_number": "19",
+      "pdf_page_1based": 30,
+      "canonical_item_id": "F19",
+      "canonical_item_ids": [
+        "F19"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F20",
+      "source_figure_number": "20",
+      "pdf_page_1based": 31,
+      "canonical_item_id": "F20",
+      "canonical_item_ids": [
+        "F20"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F21",
+      "source_figure_number": "21",
+      "pdf_page_1based": 32,
+      "canonical_item_id": "F21",
+      "canonical_item_ids": [
+        "F21"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F22",
+      "source_figure_number": "22",
+      "pdf_page_1based": 33,
+      "canonical_item_id": "F22",
+      "canonical_item_ids": [
+        "F22"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F23",
+      "source_figure_number": "23",
+      "pdf_page_1based": 34,
+      "canonical_item_id": "F23",
+      "canonical_item_ids": [
+        "F23"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F24",
+      "source_figure_number": "24",
+      "pdf_page_1based": 35,
+      "canonical_item_id": "F24",
+      "canonical_item_ids": [
+        "F24"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F25",
+      "source_figure_number": "25",
+      "pdf_page_1based": 36,
+      "canonical_item_id": "F25",
+      "canonical_item_ids": [
+        "F25"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F26",
+      "source_figure_number": "26",
+      "pdf_page_1based": 37,
+      "canonical_item_id": "F26",
+      "canonical_item_ids": [
+        "F26"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F27",
+      "source_figure_number": "27",
+      "pdf_page_1based": 38,
+      "canonical_item_id": "F27",
+      "canonical_item_ids": [
+        "F27"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F28",
+      "source_figure_number": "28",
+      "pdf_page_1based": 39,
+      "canonical_item_id": "F28",
+      "canonical_item_ids": [
+        "F28"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F29",
+      "source_figure_number": "29",
+      "pdf_page_1based": 40,
+      "canonical_item_id": "F29",
+      "canonical_item_ids": [
+        "F29"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F30",
+      "source_figure_number": "30",
+      "pdf_page_1based": 41,
+      "canonical_item_id": "F30",
+      "canonical_item_ids": [
+        "F30"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F31",
+      "source_figure_number": "31",
+      "pdf_page_1based": 42,
+      "canonical_item_id": "F31",
+      "canonical_item_ids": [
+        "F31"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F32",
+      "source_figure_number": "32",
+      "pdf_page_1based": 43,
+      "canonical_item_id": "F32",
+      "canonical_item_ids": [
+        "F32"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F33",
+      "source_figure_number": "33",
+      "pdf_page_1based": 44,
+      "canonical_item_id": "F33",
+      "canonical_item_ids": [
+        "F33"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "main_paper",
+      "source_pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+      "source_label": "F34",
+      "source_figure_number": "34",
+      "pdf_page_1based": 45,
+      "canonical_item_id": "F34",
+      "canonical_item_ids": [
+        "F34"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": null,
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_main",
+      "source_pdf_sha256": "5e2b3a5c07d5ed193d5d115270c8a601732c6d8a25dc25fa0c9448dac53c9a82",
+      "source_label": "F1",
+      "source_figure_number": "1",
+      "pdf_page_1based": 1,
+      "canonical_item_id": "F1",
+      "canonical_item_ids": [
+        "F1"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_main-R001",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_main",
+      "source_pdf_sha256": "5e2b3a5c07d5ed193d5d115270c8a601732c6d8a25dc25fa0c9448dac53c9a82",
+      "source_label": "F2",
+      "source_figure_number": "2",
+      "pdf_page_1based": 2,
+      "canonical_item_id": "F2",
+      "canonical_item_ids": [
+        "F2"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_main-R002",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_main",
+      "source_pdf_sha256": "5e2b3a5c07d5ed193d5d115270c8a601732c6d8a25dc25fa0c9448dac53c9a82",
+      "source_label": "F3",
+      "source_figure_number": "3",
+      "pdf_page_1based": 4,
+      "canonical_item_id": "F3",
+      "canonical_item_ids": [
+        "F3"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_main-R004",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_main",
+      "source_pdf_sha256": "5e2b3a5c07d5ed193d5d115270c8a601732c6d8a25dc25fa0c9448dac53c9a82",
+      "source_label": "F4",
+      "source_figure_number": "4",
+      "pdf_page_1based": 5,
+      "canonical_item_id": "F4",
+      "canonical_item_ids": [
+        "F4"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_main-R005",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_main",
+      "source_pdf_sha256": "5e2b3a5c07d5ed193d5d115270c8a601732c6d8a25dc25fa0c9448dac53c9a82",
+      "source_label": "F5",
+      "source_figure_number": "5",
+      "pdf_page_1based": 5,
+      "canonical_item_id": "F6",
+      "canonical_item_ids": [
+        "F6"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_main-R005",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_main",
+      "source_pdf_sha256": "5e2b3a5c07d5ed193d5d115270c8a601732c6d8a25dc25fa0c9448dac53c9a82",
+      "source_label": "F6",
+      "source_figure_number": "6",
+      "pdf_page_1based": 5,
+      "canonical_item_id": "F7",
+      "canonical_item_ids": [
+        "F7"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_main-R005",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_main",
+      "source_pdf_sha256": "5e2b3a5c07d5ed193d5d115270c8a601732c6d8a25dc25fa0c9448dac53c9a82",
+      "source_label": "F7",
+      "source_figure_number": "7",
+      "pdf_page_1based": 6,
+      "canonical_item_id": "CF7",
+      "canonical_item_ids": [
+        "CF7"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_main-R006",
+      "identity_relation": "substantive composite version; separately analyzed as CF7",
+      "overlaps_canonical_item_ids": [
+        "F5",
+        "F8"
+      ],
+      "counting_note": "CF7 is an analysis identity, not independent case credit. Review overlap with F5/F8 before any count."
+    },
+    {
+      "source_id": "formal_main",
+      "source_pdf_sha256": "5e2b3a5c07d5ed193d5d115270c8a601732c6d8a25dc25fa0c9448dac53c9a82",
+      "source_label": "F8",
+      "source_figure_number": "8",
+      "pdf_page_1based": 7,
+      "canonical_item_id": "F9",
+      "canonical_item_ids": [
+        "F9"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_main-R007",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_main",
+      "source_pdf_sha256": "5e2b3a5c07d5ed193d5d115270c8a601732c6d8a25dc25fa0c9448dac53c9a82",
+      "source_label": "F9",
+      "source_figure_number": "9",
+      "pdf_page_1based": 7,
+      "canonical_item_id": "F10",
+      "canonical_item_ids": [
+        "F10"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_main-R007",
+      "identity_relation": "same complete super-resolution comparison as primary F10",
+      "scope": "2 rows (cat; yellow car) × 3 columns (Bicubic; LDM-SR; SR3), all 6 result panels",
+      "evidence_sections": [
+        "analysis.md § F10",
+        "analysis.md cross-version table",
+        "analysis.json source_occurrences formal_main:F9"
+      ],
+      "primary_source_page_1based": 8
+    },
+    {
+      "source_id": "formal_main",
+      "source_pdf_sha256": "5e2b3a5c07d5ed193d5d115270c8a601732c6d8a25dc25fa0c9448dac53c9a82",
+      "source_label": "F10",
+      "source_figure_number": "10",
+      "pdf_page_1based": 8,
+      "canonical_item_id": "F11",
+      "canonical_item_ids": [
+        "F11"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_main-R008",
+      "identity_relation": "source-version complete figure with two removal pairs; primary F11 contains three pairs",
+      "counting_note": "Two-pair formal figure and three-pair primary figure share the same scientific-task identity F11; no second credit for the version."
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F11",
+      "source_figure_number": "11",
+      "pdf_page_1based": 1,
+      "canonical_item_id": "F12",
+      "canonical_item_ids": [
+        "F12"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R001",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F12",
+      "source_figure_number": "12",
+      "pdf_page_1based": 3,
+      "canonical_item_id": "F14",
+      "canonical_item_ids": [
+        "F14"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R003",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F13",
+      "source_figure_number": "13",
+      "pdf_page_1based": 5,
+      "canonical_item_id": "F15",
+      "canonical_item_ids": [
+        "F15"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R005",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F14",
+      "source_figure_number": "14",
+      "pdf_page_1based": 7,
+      "canonical_item_id": "SF14",
+      "canonical_item_ids": [
+        "SF14"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R007",
+      "identity_relation": "substantive sample-layout version; separately analyzed as SF14",
+      "overlaps_canonical_item_ids": [
+        "F5"
+      ],
+      "counting_note": "Sample-layout variants do not automatically add case credit."
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F15",
+      "source_figure_number": "15",
+      "pdf_page_1based": 8,
+      "canonical_item_id": "F16",
+      "canonical_item_ids": [
+        "F16"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R008",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F16",
+      "source_figure_number": "16",
+      "pdf_page_1based": 8,
+      "canonical_item_id": "F17",
+      "canonical_item_ids": [
+        "F17"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R008",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F17",
+      "source_figure_number": "17",
+      "pdf_page_1based": 9,
+      "canonical_item_id": "F18",
+      "canonical_item_ids": [
+        "F18"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R009",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F18",
+      "source_figure_number": "18",
+      "pdf_page_1based": 16,
+      "canonical_item_id": "F19",
+      "canonical_item_ids": [
+        "F19"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R016",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F19",
+      "source_figure_number": "19",
+      "pdf_page_1based": 17,
+      "canonical_item_id": "F20",
+      "canonical_item_ids": [
+        "F20"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R017",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F20",
+      "source_figure_number": "20",
+      "pdf_page_1based": 18,
+      "canonical_item_id": "F21",
+      "canonical_item_ids": [
+        "F21"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R018",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F21",
+      "source_figure_number": "21",
+      "pdf_page_1based": 19,
+      "canonical_item_id": "F22",
+      "canonical_item_ids": [
+        "F22"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R019",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F22",
+      "source_figure_number": "22",
+      "pdf_page_1based": 20,
+      "canonical_item_id": "F23",
+      "canonical_item_ids": [
+        "F23"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R020",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F23",
+      "source_figure_number": "23",
+      "pdf_page_1based": 21,
+      "canonical_item_id": "F24",
+      "canonical_item_ids": [
+        "F24"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R021",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F24",
+      "source_figure_number": "24",
+      "pdf_page_1based": 22,
+      "canonical_item_id": "F25",
+      "canonical_item_ids": [
+        "F25"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R022",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F25",
+      "source_figure_number": "25",
+      "pdf_page_1based": 23,
+      "canonical_item_id": "F26",
+      "canonical_item_ids": [
+        "F26"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R023",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F26",
+      "source_figure_number": "26",
+      "pdf_page_1based": 24,
+      "canonical_item_id": "F27",
+      "canonical_item_ids": [
+        "F27"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R024",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F27",
+      "source_figure_number": "27",
+      "pdf_page_1based": 25,
+      "canonical_item_id": "F28",
+      "canonical_item_ids": [
+        "F28"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R025",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F28",
+      "source_figure_number": "28",
+      "pdf_page_1based": 26,
+      "canonical_item_id": "F29",
+      "canonical_item_ids": [
+        "F29"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R026",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F29",
+      "source_figure_number": "29",
+      "pdf_page_1based": 27,
+      "canonical_item_id": "F30",
+      "canonical_item_ids": [
+        "F30"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R027",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F30",
+      "source_figure_number": "30",
+      "pdf_page_1based": 28,
+      "canonical_item_id": "F31",
+      "canonical_item_ids": [
+        "F31"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R028",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F31",
+      "source_figure_number": "31",
+      "pdf_page_1based": 29,
+      "canonical_item_id": "F32",
+      "canonical_item_ids": [
+        "F32"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R029",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F32",
+      "source_figure_number": "32",
+      "pdf_page_1based": 30,
+      "canonical_item_id": "F33",
+      "canonical_item_ids": [
+        "F33"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R030",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    },
+    {
+      "source_id": "formal_supplement",
+      "source_pdf_sha256": "25877525ffb6d94d88c503a84428866e872db5b492d280c444d864535caecea5",
+      "source_label": "F33",
+      "source_figure_number": "33",
+      "pdf_page_1based": 31,
+      "canonical_item_id": "F34",
+      "canonical_item_ids": [
+        "F34"
+      ],
+      "analysis_file": "analysis.md",
+      "analysis_json": "analysis.json",
+      "actual_view_event": "P037-formal_supplement-R031",
+      "identity_relation": "source occurrence mapped by full-page visual and text reading"
+    }
+  ],
+  "counts_granted": 0,
+  "use_rule": "Look up by exact source PDF SHA256 and local figure label; then use canonical_item_ids for scientific-object deduplication. Also retain source label/version for captions and traceability. Full selected-source scope still requires visual review."
+}

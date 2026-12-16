@@ -1,0 +1,645 @@
+{
+  "case_id": "M06",
+  "style": "handdrawn",
+  "canvas_mm": [
+    83,
+    103
+  ],
+  "nodes": [
+    {
+      "id": "loss",
+      "center_mm": [
+        41.5,
+        10
+      ],
+      "size_mm": [
+        44,
+        11
+      ],
+      "label_tex": "Contrastive loss",
+      "kind": "model",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "q",
+      "center_mm": [
+        14,
+        34
+      ],
+      "size_mm": [
+        9,
+        9
+      ],
+      "label_tex": "$q$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "key0",
+      "center_mm": [
+        36,
+        35.5
+      ],
+      "size_mm": [
+        9,
+        13
+      ],
+      "label_tex": "$k_1$",
+      "kind": "document",
+      "color": "teal",
+      "fill": "white"
+    },
+    {
+      "id": "key1",
+      "center_mm": [
+        47,
+        35.5
+      ],
+      "size_mm": [
+        9,
+        13
+      ],
+      "label_tex": "$k_2$",
+      "kind": "document",
+      "color": "teal",
+      "fill": "white"
+    },
+    {
+      "id": "key2",
+      "center_mm": [
+        68,
+        35.5
+      ],
+      "size_mm": [
+        9,
+        13
+      ],
+      "label_tex": "$k_K$",
+      "kind": "document",
+      "color": "teal",
+      "fill": "white"
+    },
+    {
+      "id": "dictionary",
+      "center_mm": [
+        54.5,
+        36.5
+      ],
+      "size_mm": [
+        47,
+        21
+      ],
+      "kind": "fifo_queue",
+      "label_tex": "",
+      "ordered_records": [
+        "key0",
+        "key1",
+        "key2"
+      ]
+    },
+    {
+      "id": "old",
+      "center_mm": [
+        24,
+        53
+      ],
+      "size_mm": [
+        9,
+        12
+      ],
+      "label_tex": "$k_{\\rm old}$",
+      "kind": "document",
+      "color": "muted",
+      "fill": "paper"
+    },
+    {
+      "id": "query_encoder",
+      "center_mm": [
+        17,
+        72
+      ],
+      "size_mm": [
+        28,
+        16
+      ],
+      "label_tex": "Query\\\\encoder",
+      "kind": "model",
+      "color": "ink",
+      "fill": "paper"
+    },
+    {
+      "id": "key_encoder",
+      "center_mm": [
+        64,
+        72
+      ],
+      "size_mm": [
+        31,
+        16
+      ],
+      "label_tex": "Momentum\\\\encoder",
+      "kind": "model",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "positive",
+      "center_mm": [
+        64,
+        55
+      ],
+      "size_mm": [
+        9,
+        8
+      ],
+      "label_tex": "$k^+$",
+      "kind": "circle",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "query",
+      "center_mm": [
+        17,
+        94
+      ],
+      "size_mm": [
+        28,
+        13
+      ],
+      "label_tex": "Query view\\\\$x^{\\mathrm{query}}$",
+      "kind": "document",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "keys",
+      "center_mm": [
+        64,
+        94
+      ],
+      "size_mm": [
+        31,
+        13
+      ],
+      "label_tex": "Key views\\\\$x_i^{\\mathrm{key}}$",
+      "kind": "document",
+      "color": "ink",
+      "fill": "white"
+    }
+  ],
+  "edges": [
+    {
+      "source": "query",
+      "target": "query_encoder",
+      "points_mm": [
+        [
+          17,
+          87.5
+        ],
+        [
+          17,
+          80.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "keys",
+      "target": "key_encoder",
+      "points_mm": [
+        [
+          64,
+          87.5
+        ],
+        [
+          64,
+          80.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "query_encoder",
+      "target": "q",
+      "points_mm": [
+        [
+          17,
+          64.0
+        ],
+        [
+          14,
+          38.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "key_encoder",
+      "target": "positive",
+      "points_mm": [
+        [
+          64,
+          64.0
+        ],
+        [
+          64,
+          59.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "positive",
+      "target": "key2",
+      "points_mm": [
+        [
+          64,
+          51.0
+        ],
+        [
+          68,
+          42.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "q",
+      "target": "loss",
+      "points_mm": [
+        [
+          14,
+          29.5
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          19.5,
+          10
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "dictionary",
+      "target": "loss",
+      "points_mm": [
+        [
+          31.0,
+          36.5
+        ],
+        [
+          27,
+          36.5
+        ],
+        [
+          27,
+          18
+        ],
+        [
+          41.5,
+          18
+        ],
+        [
+          41.5,
+          15.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "s",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "positive",
+      "target": "loss",
+      "points_mm": [
+        [
+          68.5,
+          55
+        ],
+        [
+          81,
+          55
+        ],
+        [
+          81,
+          10
+        ],
+        [
+          63.5,
+          10
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "e",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "query_encoder",
+      "target": "key_encoder",
+      "points_mm": [
+        [
+          31.0,
+          72
+        ],
+        [
+          48.5,
+          72
+        ]
+      ],
+      "kind": "ema",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "key0",
+      "target": "old",
+      "points_mm": [
+        [
+          36,
+          42.0
+        ],
+        [
+          36,
+          53
+        ],
+        [
+          28.5,
+          53
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "e",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        41.5,
+        10
+      ],
+      "text_tex": "Contrastive loss",
+      "role": "label",
+      "width_mm": 40.8
+    },
+    {
+      "position_mm": [
+        14,
+        34
+      ],
+      "text_tex": "$q$",
+      "role": "label",
+      "width_mm": 7.8
+    },
+    {
+      "position_mm": [
+        36,
+        35.5
+      ],
+      "text_tex": "$k_1$",
+      "role": "small",
+      "width_mm": 5.8
+    },
+    {
+      "position_mm": [
+        47,
+        35.5
+      ],
+      "text_tex": "$k_2$",
+      "role": "small",
+      "width_mm": 5.8
+    },
+    {
+      "position_mm": [
+        68,
+        35.5
+      ],
+      "text_tex": "$k_K$",
+      "role": "small",
+      "width_mm": 5.8
+    },
+    {
+      "position_mm": [
+        57,
+        35.5
+      ],
+      "text_tex": "$\\cdots$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        54,
+        22
+      ],
+      "text_tex": "FIFO key queue",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        24,
+        53
+      ],
+      "text_tex": "$k_{\\rm old}$",
+      "role": "small",
+      "width_mm": 5.8
+    },
+    {
+      "position_mm": [
+        17,
+        72
+      ],
+      "text_tex": "Query\\\\encoder",
+      "role": "label",
+      "width_mm": 24.8
+    },
+    {
+      "position_mm": [
+        64,
+        72
+      ],
+      "text_tex": "Momentum\\\\encoder",
+      "role": "label",
+      "width_mm": 27.8
+    },
+    {
+      "position_mm": [
+        64,
+        55
+      ],
+      "text_tex": "$k^+$",
+      "role": "label",
+      "width_mm": 7.8
+    },
+    {
+      "position_mm": [
+        17,
+        94
+      ],
+      "text_tex": "Query view\\\\$x^{\\mathrm{query}}$",
+      "role": "label",
+      "width_mm": 24.8
+    },
+    {
+      "position_mm": [
+        64,
+        94
+      ],
+      "text_tex": "Key views\\\\$x_i^{\\mathrm{key}}$",
+      "role": "label",
+      "width_mm": 27.8
+    },
+    {
+      "position_mm": [
+        40.5,
+        67
+      ],
+      "text_tex": "EMA",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        43,
+        56
+      ],
+      "text_tex": "dequeue",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        53,
+        49
+      ],
+      "text_tex": "enqueue",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [],
+  "assets": [],
+  "model_port_marks": [
+    {
+      "node": "query_encoder",
+      "side": "s",
+      "position_mm": [
+        17,
+        80.0
+      ]
+    },
+    {
+      "node": "key_encoder",
+      "side": "s",
+      "position_mm": [
+        64,
+        80.0
+      ]
+    },
+    {
+      "node": "query_encoder",
+      "side": "n",
+      "position_mm": [
+        17,
+        64.0
+      ]
+    },
+    {
+      "node": "key_encoder",
+      "side": "n",
+      "position_mm": [
+        64,
+        64.0
+      ]
+    },
+    {
+      "node": "loss",
+      "side": "w",
+      "position_mm": [
+        19.5,
+        10
+      ]
+    },
+    {
+      "node": "loss",
+      "side": "s",
+      "position_mm": [
+        41.5,
+        15.5
+      ]
+    },
+    {
+      "node": "loss",
+      "side": "e",
+      "position_mm": [
+        63.5,
+        10
+      ]
+    },
+    {
+      "node": "query_encoder",
+      "side": "e",
+      "position_mm": [
+        31.0,
+        72
+      ]
+    },
+    {
+      "node": "key_encoder",
+      "side": "w",
+      "position_mm": [
+        48.5,
+        72
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A21",
+    "source_url": "https://doi.org/10.1007/s42113-019-00058-7",
+    "pdf_url": "https://cogtoolslab.github.io/pdf/fan_cbb_2019.pdf",
+    "version": "作者实验室公开的已发表版 PDF。",
+    "pdf_sha256": "b2201ed20ea23f031d1df1c5455023a59fbef01895185950de25ac9fe5df893a",
+    "pdf_bytes": 1056522,
+    "pdf_pages": 16
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 5,
+    "numbered_tables": 1,
+    "total_items": 6,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P082",
+  "title": "Pragmatic Inference and Visual Abstraction Enable Contextual Flexibility During Visual Communication",
+  "reviewer": "reader-857500",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "section_coverage": [
+    "Complete introduction results model comparison discussion",
+    "Complete methods including preprocessing visual-encoder architectures and Bayesian modeling",
+    "All references and code/data availability"
+  ],
+  "text_read_method": "All 16 PDF-page texts fully read; all 5 figures and 1 table actually displayed.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P082-V003"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P082-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P082-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P082-V005"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P082-V006"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P082-V007"
+    }
+  ],
+  "core_150_eligible": true,
+  "supplement_check": {
+    "official_landing_page": "https://link.springer.com/article/10.1007/s42113-019-00058-7",
+    "finding": "No separate formal supplementary document linked; complete methods are in fixed PDF."
+  },
+  "additional_source_checks": [
+    {
+      "url": "https://raw.githubusercontent.com/judithfan/visual-modules-for-sketch-communication-public/master/visual_module/train.py",
+      "sha256": "a39aa0ea136c9f521f46beed3dfc5cb62f681fc2059506df0a445d972895e7f1",
+      "scope": "Cross entropy function and loss scaling lines read, not execution"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "5417d6d68b4b67a1eae4b01342255e583a7f4e18cfdba31f836645c711f44972",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P082-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "b2201ed20ea23f031d1df1c5455023a59fbef01895185950de25ac9fe5df893a",
+      "render_dpi": 135,
+      "render_sha256": "54b96bfa7390be466409fc2c3613264d73405d9104b9ce8a4c5abebd969cc321",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P082-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "b2201ed20ea23f031d1df1c5455023a59fbef01895185950de25ac9fe5df893a",
+      "render_dpi": 135,
+      "render_sha256": "1cbb5e44238f9ea52b925de52ffe9bf256fc4780c3fe3719fce092f0d0633921",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P082-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "b2201ed20ea23f031d1df1c5455023a59fbef01895185950de25ac9fe5df893a",
+      "render_dpi": 135,
+      "render_sha256": "542b11e19f39f175bd4822e2b0ea0cc76dbf239e6407d88df784a72ecb436160",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P082-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "b2201ed20ea23f031d1df1c5455023a59fbef01895185950de25ac9fe5df893a",
+      "render_dpi": 135,
+      "render_sha256": "4df796c53fc95fc5fef83bfc7d3a5808be9d8c7272065733139bef0517beaa7c",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P082-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "b2201ed20ea23f031d1df1c5455023a59fbef01895185950de25ac9fe5df893a",
+      "render_dpi": 135,
+      "render_sha256": "7ba53328c0da3af912b34211d55d847da097b1c3620cb85e2bd38a3f2d3c6fe0",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

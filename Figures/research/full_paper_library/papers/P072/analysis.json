@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A11",
+    "source_url": "https://doi.org/10.1145/3290607.3299043",
+    "pdf_url": "https://benjbach.github.io/papers/wang2019teaching.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "1ac032dcc27b158125328dfed8c010256a6a6746f5edc22712d7502c0abee73e",
+    "pdf_bytes": 36791277,
+    "pdf_pages": 9
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 9,
+    "total_items": 9,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P072",
+  "title": "Teaching Data Visualization and Storytelling with Data Comic Workshops",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "section_coverage": [
+    "Abstract/introduction and two prior workshop sidebars",
+    "All three course sessions, timings and actual execution",
+    "Results and all reflection subsections",
+    "Conclusion and all 19 references"
+  ],
+  "text_read_method": "All nine page texts read fully; all figure pages actually displayed; F6-F9 images additionally displayed at 400 dpi.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P072-V004"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P072-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P072-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P072-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P072-V005"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P072-V006"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P072-V006"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P072-V007"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P072-V007"
+    }
+  ],
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P072/pages/page6_image1_400dpi.png",
+      "sha256": "6cda8e1d0d8b03d23069f834e62014a2a49a509dc6a69ec330dc8d9ba0c4eaff",
+      "actual_display": "tools.view_image",
+      "dpi": 400
+    },
+    {
+      "image": "research/full_paper_library/P072/pages/page6_image2_400dpi.png",
+      "sha256": "f01e0969fb7e9b4a3785efd6dcef93e8c8814079f59fa4b8153e5af7aef40773",
+      "actual_display": "tools.view_image",
+      "dpi": 400
+    },
+    {
+      "image": "research/full_paper_library/P072/pages/page7_image1_400dpi.png",
+      "sha256": "70f3890f660c1a40f07e17841393a107d53571a8b0300be5e61cce96bef6307d",
+      "actual_display": "tools.view_image",
+      "dpi": 400
+    },
+    {
+      "image": "research/full_paper_library/P072/pages/page7_image2_400dpi.png",
+      "sha256": "21a4c047ac1d96e1d8c6fbbb1883dd421300c6f1795d0aa60fe46eef77f17bfe",
+      "actual_display": "tools.view_image",
+      "dpi": 400
+    },
+    {
+      "image": "research/full_paper_library/P072/pages/page7_image3_400dpi.png",
+      "sha256": "f307808a9c26c996430f1197010107a7bc46bc8aea0e2ec9d009b8db61579733",
+      "actual_display": "tools.view_image",
+      "dpi": 400
+    }
+  ],
+  "supplement_check": {
+    "main_pdf_has_appendix": false,
+    "formal_separate_supplement_pdf_listed": false,
+    "official_acm_listing": "cs26p.mp4, 3.20 MB preview video; not claimed viewed",
+    "course_page_checked": "https://datacomics925658343.wordpress.com/illustration-workshop/",
+    "external_material_scope": "External full workshop gallery and lecture slides are not claimed read; all published-paper figures and text are reviewed."
+  },
+  "verification_notes": [
+    "This is qualitative workshop reflection, not a controlled effect-size study.",
+    "Movable-card and pattern exercises are proposed improvements, not completed evidence.",
+    "F8 public-comic narration and stylized example charts should not be copied as research caption tone or numerical evidence.",
+    "Object/data coupling is assessed separately from presence of characters and hand lettering."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "19c78d9b313303e89651145fda708b0b11e741faa7659da9b57942379be238fe",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P072-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "1ac032dcc27b158125328dfed8c010256a6a6746f5edc22712d7502c0abee73e",
+      "render_dpi": 135,
+      "render_sha256": "8008e2940de1c48021104be6e94bca4ae95a809335040790352f2402ecf01aa0",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P072-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "1ac032dcc27b158125328dfed8c010256a6a6746f5edc22712d7502c0abee73e",
+      "render_dpi": 135,
+      "render_sha256": "0cad7a784340d1171561b7eb761041dbb4205155591025a518770b40c3178b02",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P072-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "1ac032dcc27b158125328dfed8c010256a6a6746f5edc22712d7502c0abee73e",
+      "render_dpi": 135,
+      "render_sha256": "2312f37dbcb55d8997c338ca42398cb222fec36bc801082c95c0902f02099ba3",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P072-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "1ac032dcc27b158125328dfed8c010256a6a6746f5edc22712d7502c0abee73e",
+      "render_dpi": 135,
+      "render_sha256": "200cbbef7ae7d77d748815fffa1f80b311a8043ac7e6e57644a0b923335978e7",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

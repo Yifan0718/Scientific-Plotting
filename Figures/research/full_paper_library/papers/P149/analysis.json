@@ -1,0 +1,602 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V33",
+    "source_url": "https://arxiv.org/abs/2406.09414v1",
+    "pdf_url": "https://arxiv.org/pdf/2406.09414v1",
+    "version": "2406.09414v1",
+    "pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+    "pdf_bytes": 47748436,
+    "pdf_pages": 30
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 19,
+    "numbered_tables": 15,
+    "total_items": 34,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P149",
+  "title": "Depth Anything V2",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Revisiting labeled data",
+    "3 Synthetic transfer challenges",
+    "4 Unlabeled real bridge",
+    "5.1 Three-stage framework",
+    "5.2 Loss and confidence masking",
+    "6.1 Existing benchmark diagnosis",
+    "6.2 DA-2K construction",
+    "7.1 Training details",
+    "7.2 Relative depth and DA-2K",
+    "7.3 Two kinds of metric fine-tuning",
+    "7.4 Pseudo-label ablations",
+    "8 Related work",
+    "9 Conclusion",
+    "Appendix A Training sources",
+    "Appendix B.1 Semantic segmentation",
+    "B.2 Labeled sources",
+    "B.3 Unlabeled sources",
+    "B.4 Equal-iteration diversity",
+    "B.5 Transparent surfaces",
+    "B.6 Pretrained encoders",
+    "B.7 Gradient matching",
+    "B.8 Resolution scaling",
+    "B.9 Real labels",
+    "B.10 V1 comparison",
+    "B.11 Marigold comparison",
+    "B.12 Metric comparisons",
+    "B.13 Small-model unlabeled bridge",
+    "B.14 Pseudo-label gallery",
+    "B.15 Benchmarks",
+    "C.1 Per-scenario accuracy",
+    "C.2 DIW comparison",
+    "C.3 Annotation details",
+    "C.4 Visualization",
+    "D Limitations",
+    "References 1–101"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "F1具体观察、迁移与核验",
+      "actual_view_event": "P149-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "analysis_heading": "F2具体观察、迁移与核验",
+      "actual_view_event": "P149-V002"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "analysis_heading": "F3具体观察、迁移与核验",
+      "actual_view_event": "P149-V003"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "F4具体观察、迁移与核验",
+      "actual_view_event": "P149-V004"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "F5具体观察、迁移与核验",
+      "actual_view_event": "P149-V005"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "F6具体观察、迁移与核验",
+      "actual_view_event": "P149-V005"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "F7具体观察、迁移与核验",
+      "actual_view_event": "P149-V006"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "F8具体观察、迁移与核验",
+      "actual_view_event": "P149-V007"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "F9具体观察、迁移与核验",
+      "actual_view_event": "P149-V007"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "F10具体观察、迁移与核验",
+      "actual_view_event": "P149-V014"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "F11具体观察、迁移与核验",
+      "actual_view_event": "P149-V015"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "F12具体观察、迁移与核验",
+      "actual_view_event": "P149-V015"
+    },
+    {
+      "item_id": "F13",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "analysis_heading": "F13具体观察、迁移与核验",
+      "actual_view_event": "P149-V018"
+    },
+    {
+      "item_id": "F14",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "analysis_heading": "F14具体观察、迁移与核验",
+      "actual_view_event": "P149-V019"
+    },
+    {
+      "item_id": "F15",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "analysis_heading": "F15具体观察、迁移与核验",
+      "actual_view_event": "P149-V020"
+    },
+    {
+      "item_id": "F16",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 21,
+      "analysis_heading": "F16具体观察、迁移与核验",
+      "actual_view_event": "P149-V021"
+    },
+    {
+      "item_id": "F17",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 22,
+      "analysis_heading": "F17具体观察、迁移与核验",
+      "actual_view_event": "P149-V022"
+    },
+    {
+      "item_id": "F18",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 23,
+      "analysis_heading": "F18具体观察、迁移与核验",
+      "actual_view_event": "P149-V023"
+    },
+    {
+      "item_id": "F19",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 24,
+      "analysis_heading": "F19具体观察、迁移与核验",
+      "actual_view_event": "P149-V024"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "analysis_heading": "T1具体观察、迁移与核验",
+      "actual_view_event": "P149-V002"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T2具体观察、迁移与核验",
+      "actual_view_event": "P149-V008"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T3具体观察、迁移与核验",
+      "actual_view_event": "P149-V008"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "T4具体观察、迁移与核验",
+      "actual_view_event": "P149-V009"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "T5具体观察、迁移与核验",
+      "actual_view_event": "P149-V009"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "T6具体观察、迁移与核验",
+      "actual_view_event": "P149-V010"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "T7具体观察、迁移与核验",
+      "actual_view_event": "P149-V012"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "T8具体观察、迁移与核验",
+      "actual_view_event": "P149-V012"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "T9具体观察、迁移与核验",
+      "actual_view_event": "P149-V012"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "T10具体观察、迁移与核验",
+      "actual_view_event": "P149-V013"
+    },
+    {
+      "item_id": "T11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "T11具体观察、迁移与核验",
+      "actual_view_event": "P149-V013"
+    },
+    {
+      "item_id": "T12",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "T12具体观察、迁移与核验",
+      "actual_view_event": "P149-V013"
+    },
+    {
+      "item_id": "T13",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "T13具体观察、迁移与核验",
+      "actual_view_event": "P149-V014"
+    },
+    {
+      "item_id": "T14",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "T14具体观察、迁移与核验",
+      "actual_view_event": "P149-V016"
+    },
+    {
+      "item_id": "T15",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "T15具体观察、迁移与核验",
+      "actual_view_event": "P149-V017"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Lihe Yang",
+      "Bingyi Kang",
+      "Zilong Huang",
+      "Zhen Zhao",
+      "Xiaogang Xu",
+      "Jiashi Feng",
+      "Hengshuang Zhao"
+    ],
+    "venue": "NeurIPS 2024",
+    "year": 2024,
+    "arxiv_version": "2406.09414v1"
+  },
+  "bibliographic_crosscheck": {
+    "project": "https://depth-anything-v2.github.io/",
+    "official_code": "https://github.com/DepthAnything/Depth-Anything-V2",
+    "tool_references": [
+      "turn168336213view0",
+      "turn168336213view1"
+    ]
+  },
+  "reading_completed_utc": "2026-12-08T20:27:42.143448+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "69234181770a5c869fa30a909f519ca60c73a40e4196c37a143457fd5e7ebf58",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P149-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "95be21c90f8b93e9edf6e4e229429c9807ea2e811b441166814eee515ae70c8f",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "b5e8b631a0901ff80e96566179beb84962ff33ad92d29cad6e36262fa817537a",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "9bb0a6a2c4b70e5163032a97581381e08c2c9b2b4910d5ccc0edaae1baaeb750",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "288acfec5884a4e52b457704dc0c1547f1ccf4cd671e57285a8590443ac94c0f",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "4440a3cf9e3d186b6c200f221e87253595bb52f71eb9199639242f3ac7bb5ce7",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "fa21a762813092725ecadaf598da6d1957e5e2f913ff21fe3def24fa4774212c",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "ca18dc772014c56fb270475aef0279e463971c19a22f17e5f271b6bf5fecfb77",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "a276c97e4a4731ec423cc8ea64111346ab51191cd15a818b105203bafc78ccca",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "2e8a16c38b1daac78453c4f8d9ccffb9a7ac8ccea9da2e3794341df9db2c91bb",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "277681032601381a3711cdfe5fd76f0df67062f2bfde753c374600b7fc59386f",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "4ab0c09fa9a9310be4229b8aac3e9f3d183535af3c5ccd9d6a4b74da0dc12558",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "3b58159a657bc440465ad175391b1473bfdb67e4e678e552cb4741c29c127f54",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "a0df8b9386d2806a05e209b42751177bad5c16fbde714ad3e15b823bbb8926a4",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "5f755c3dbc0c3ca3a4e35bedb2349fb67f1f5f818e9bf1cc7e19587f3252a685",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "798ee6f5733c7f5c51a6bd9900c7267386bcb8a07c363ad1eb6a52149d09527f",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "42ef3b39cf008e148e8d3bea63386e4a01695a65642a1c389e95831136e690d4",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V018",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "0993883ef5f436232474adebc697ce435c2cd2c236e353d5261bac14c842eea2",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V019",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "1632bdb239ad994676b75e2fab91082b7326be037b26962e9139c162bcc3f764",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V020",
+      "pdf_page_1based": 20,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "37b93255b6809ee803dfd14c6da5a201b3bfe419fb02519c8b6e848d69aed5f3",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V021",
+      "pdf_page_1based": 21,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "a1b37c4b2868a660015175dc191e123720fd17ceecd29f92af17663c1a46b9aa",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V022",
+      "pdf_page_1based": 22,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "7c2cc9f4fe0e695ac8021052096a949f5adfd46b4fdde5ce320468aaed90c8b3",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V023",
+      "pdf_page_1based": 23,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "b82f9fcd17b30ec6f736096440a69bbf44f470f3e78f14bce3ae1f3533de9f0c",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P149-V024",
+      "pdf_page_1based": 24,
+      "source_pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+      "render_dpi": 135,
+      "render_sha256": "1c0f05285ebc691f546d6c35ffd14722d2156e24df9718b2f38b0b279a7c4d78",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

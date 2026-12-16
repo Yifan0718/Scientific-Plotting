@@ -1,0 +1,332 @@
+{
+  "size_mm": [
+    180,
+    126
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 1,
+      "y": 5.5,
+      "text": "Image 1",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row0",
+      "file": "assets/col0_row0.png",
+      "x": 25.0,
+      "y": 1.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row0",
+      "file": "assets/col1_row0.png",
+      "x": 63.5,
+      "y": 1.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row0",
+      "file": "assets/col2_row0.png",
+      "x": 102.0,
+      "y": 1.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row0",
+      "file": "assets/col3_row0.png",
+      "x": 140.5,
+      "y": 1.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 23.3,
+      "text": "Image 2",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row1",
+      "file": "assets/col0_row1.png",
+      "x": 25.0,
+      "y": 18.8,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row1",
+      "file": "assets/col1_row1.png",
+      "x": 63.5,
+      "y": 18.8,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row1",
+      "file": "assets/col2_row1.png",
+      "x": 102.0,
+      "y": 18.8,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row1",
+      "file": "assets/col3_row1.png",
+      "x": 140.5,
+      "y": 18.8,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 41.1,
+      "text": "GT flow",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row2",
+      "file": "assets/col0_row2.png",
+      "x": 25.0,
+      "y": 36.6,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row2",
+      "file": "assets/col1_row2.png",
+      "x": 63.5,
+      "y": 36.6,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row2",
+      "file": "assets/col2_row2.png",
+      "x": 102.0,
+      "y": 36.6,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row2",
+      "file": "assets/col3_row2.png",
+      "x": 140.5,
+      "y": 36.6,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 58.900000000000006,
+      "text": "Flow\nno propagation",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row3",
+      "file": "assets/col0_row3.png",
+      "x": 25.0,
+      "y": 54.400000000000006,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row3",
+      "file": "assets/col1_row3.png",
+      "x": 63.5,
+      "y": 54.400000000000006,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row3",
+      "file": "assets/col2_row3.png",
+      "x": 102.0,
+      "y": 54.400000000000006,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row3",
+      "file": "assets/col3_row3.png",
+      "x": 140.5,
+      "y": 54.400000000000006,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 76.7,
+      "text": "Flow\nwith propagation",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row4",
+      "file": "assets/col0_row4.png",
+      "x": 25.0,
+      "y": 72.2,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row4",
+      "file": "assets/col1_row4.png",
+      "x": 63.5,
+      "y": 72.2,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row4",
+      "file": "assets/col2_row4.png",
+      "x": 102.0,
+      "y": 72.2,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row4",
+      "file": "assets/col3_row4.png",
+      "x": 140.5,
+      "y": 72.2,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 94.5,
+      "text": "Error\nno propagation",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row5",
+      "file": "assets/col0_row5.png",
+      "x": 25.0,
+      "y": 90.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row5",
+      "file": "assets/col1_row5.png",
+      "x": 63.5,
+      "y": 90.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row5",
+      "file": "assets/col2_row5.png",
+      "x": 102.0,
+      "y": 90.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row5",
+      "file": "assets/col3_row5.png",
+      "x": 140.5,
+      "y": 90.0,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 112.30000000000001,
+      "text": "Error\nwith propagation",
+      "size": 8.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "col0_row6",
+      "file": "assets/col0_row6.png",
+      "x": 25.0,
+      "y": 107.80000000000001,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col1_row6",
+      "file": "assets/col1_row6.png",
+      "x": 63.5,
+      "y": 107.80000000000001,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col2_row6",
+      "file": "assets/col2_row6.png",
+      "x": 102.0,
+      "y": 107.80000000000001,
+      "w": 37.5,
+      "h": 17.1
+    },
+    {
+      "type": "image",
+      "asset": "col3_row6",
+      "file": "assets/col3_row6.png",
+      "x": 140.5,
+      "y": 107.80000000000001,
+      "w": 37.5,
+      "h": 17.1
+    }
+  ]
+}

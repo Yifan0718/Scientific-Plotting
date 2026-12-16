@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_b:B13",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2022/html/Ma_Towards_Layer-Wise_Image_Vectorization_CVPR_2022_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Ma_Towards_Layer-Wise_Image_Vectorization_CVPR_2022_paper.pdf",
+    "version": "Official CVPR 2022 open-access proceedings PDF.",
+    "pdf_sha256": "3adf90d18e5ecc6134e3561ab6b5559fd5b416c39d3c58edeb1234fa745ae047",
+    "pdf_bytes": 6480298,
+    "pdf_pages": 10
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 12,
+    "numbered_algorithms": 1,
+    "total_items": 13,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P102",
+  "title": "Towards Layer-wise Image Vectorization",
+  "reviewer": "reader-857500",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "section_coverage": [
+    "All main sections, discussion, conclusions, references",
+    "Separate9page formal CVF supplement complete text and all visual pages",
+    "Official author README checked; GIF speed rescaling distinguished from runtime evidence"
+  ],
+  "text_read_method": "Full10main and9supp pages read, all12main and4supp figures plus12unnumbered supplemental comparison grids individually reviewed.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P102-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P102-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P102-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P102-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P102-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P102-V006"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P102-V006"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P102-V007"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P102-V007"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P102-V007"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P102-V008"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P102-V008"
+    },
+    {
+      "item_id": "A1",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P102-V003"
+    }
+  ],
+  "core_150_eligible": true,
+  "formal_materials_status": "SEPARATELY_FULLY_READ",
+  "supplement_check": {
+    "main_pdf_has_appendix": false,
+    "formal_separate_text_appendix_identified": true,
+    "official_pages_checked": [
+      "https://openaccess.thecvf.com/content/CVPR2022/html/Ma_Towards_Layer-Wise_Image_Vectorization_CVPR_2022_paper.html",
+      "https://github.com/Picsart-AI-Research/LIVE-Layerwise-Image-Vectorization"
+    ],
+    "finding": "Official9page supplemental PDF downloaded and read entirely with all figures displayed."
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "bd42fed29e95053a5ea523a6dafd5d5729804e114a60c7ba8c7424d121b3b6ad",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P102-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "3adf90d18e5ecc6134e3561ab6b5559fd5b416c39d3c58edeb1234fa745ae047",
+      "render_dpi": 135,
+      "render_sha256": "2b41853b40f71ea8c429de038d69b2bd8bac63f1987440c13bad94f52ab5cdd0",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P102-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "3adf90d18e5ecc6134e3561ab6b5559fd5b416c39d3c58edeb1234fa745ae047",
+      "render_dpi": 135,
+      "render_sha256": "7b41a40637783c524aaa91d93b58b777e22c098ce578a5a2d6e3cc46416abd83",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P102-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "3adf90d18e5ecc6134e3561ab6b5559fd5b416c39d3c58edeb1234fa745ae047",
+      "render_dpi": 135,
+      "render_sha256": "89d4c4528713f9539bbef67ea60f31c2ad4d319262b21e8e1a0194a4c79e032c",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P102-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "3adf90d18e5ecc6134e3561ab6b5559fd5b416c39d3c58edeb1234fa745ae047",
+      "render_dpi": 135,
+      "render_sha256": "1fc67f5984dcf4e134f08bb262ba82cc7ae15e156ae645f0e30d33be3b69f6d1",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P102-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "3adf90d18e5ecc6134e3561ab6b5559fd5b416c39d3c58edeb1234fa745ae047",
+      "render_dpi": 135,
+      "render_sha256": "23282e791a60a156b43dc23fe6de4c1a73e3f01a07fd2d889ddd32cd0e4b6f17",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P102-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "3adf90d18e5ecc6134e3561ab6b5559fd5b416c39d3c58edeb1234fa745ae047",
+      "render_dpi": 135,
+      "render_sha256": "ef67b78715b9b9dee0b41389f5a47e9117999e04e14c2ae978013d603bdd6555",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P102-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "3adf90d18e5ecc6134e3561ab6b5559fd5b416c39d3c58edeb1234fa745ae047",
+      "render_dpi": 135,
+      "render_sha256": "1420b299b161b49a319911b9f0aaee348207f88cc155a3b27ba974871dd35dba",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ],
+  "supplementary_reading": {
+    "formal_materials_status": "SEPARATELY_FULLY_READ",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2022/supplemental/Ma_Towards_Layer-Wise_Image_CVPR_2022_supplemental.pdf",
+    "source_pdf_sha256": "0e58b7a68c21405d5d43a4e6f182598ca6e8c5fde89a3e953e7d208ad4dfe503",
+    "pdf_pages": 9,
+    "text_read_pages_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "confirmed_inventory": {
+      "numbered_figures": 4,
+      "unnumbered_figures": 12,
+      "total_items": 16
+    },
+    "items": [
+      {
+        "item_id": "SF1",
+        "kind": "figure",
+        "numbered": true,
+        "pdf_page_1based": 1,
+        "actual_view_event": "P102-SV001"
+      },
+      {
+        "item_id": "SF2",
+        "kind": "figure",
+        "numbered": true,
+        "pdf_page_1based": 2,
+        "actual_view_event": "P102-SV002"
+      },
+      {
+        "item_id": "SF3",
+        "kind": "figure",
+        "numbered": true,
+        "pdf_page_1based": 2,
+        "actual_view_event": "P102-SV002"
+      },
+      {
+        "item_id": "SF4",
+        "kind": "figure",
+        "numbered": true,
+        "pdf_page_1based": 3,
+        "actual_view_event": "P102-SV003"
+      },
+      {
+        "item_id": "SU1",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 3,
+        "actual_view_event": "P102-SV003"
+      },
+      {
+        "item_id": "SU2",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 4,
+        "actual_view_event": "P102-SV004"
+      },
+      {
+        "item_id": "SU3",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 4,
+        "actual_view_event": "P102-SV004"
+      },
+      {
+        "item_id": "SU4",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 5,
+        "actual_view_event": "P102-SV005"
+      },
+      {
+        "item_id": "SU5",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 5,
+        "actual_view_event": "P102-SV005"
+      },
+      {
+        "item_id": "SU6",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 6,
+        "actual_view_event": "P102-SV006"
+      },
+      {
+        "item_id": "SU7",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 6,
+        "actual_view_event": "P102-SV006"
+      },
+      {
+        "item_id": "SU8",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 7,
+        "actual_view_event": "P102-SV007"
+      },
+      {
+        "item_id": "SU9",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 7,
+        "actual_view_event": "P102-SV007"
+      },
+      {
+        "item_id": "SU10",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 8,
+        "actual_view_event": "P102-SV008"
+      },
+      {
+        "item_id": "SU11",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 8,
+        "actual_view_event": "P102-SV008"
+      },
+      {
+        "item_id": "SU12",
+        "kind": "figure",
+        "numbered": false,
+        "pdf_page_1based": 9,
+        "actual_view_event": "P102-SV009"
+      }
+    ],
+    "visual_events": [
+      {
+        "event_id": "P102-SV001",
+        "pdf_page_1based": 1,
+        "render_dpi": 135,
+        "render_sha256": "433a7a15f7ae91e860824e37a8b13540c02e08a4569cb9dc0671caf3ec8098f7",
+        "source_pdf_sha256": "0e58b7a68c21405d5d43a4e6f182598ca6e8c5fde89a3e953e7d208ad4dfe503",
+        "actual_display_confirmed_by": "reader-857500"
+      },
+      {
+        "event_id": "P102-SV002",
+        "pdf_page_1based": 2,
+        "render_dpi": 135,
+        "render_sha256": "e1fd2bd3382937916bc65b57495507981f22cfd73b7897fa714913d8f3f7cecf",
+        "source_pdf_sha256": "0e58b7a68c21405d5d43a4e6f182598ca6e8c5fde89a3e953e7d208ad4dfe503",
+        "actual_display_confirmed_by": "reader-857500"
+      },
+      {
+        "event_id": "P102-SV003",
+        "pdf_page_1based": 3,
+        "render_dpi": 135,
+        "render_sha256": "13aa36605763972272760feea9803de53123a03cb52ef74ea41827323c8bb3e9",
+        "source_pdf_sha256": "0e58b7a68c21405d5d43a4e6f182598ca6e8c5fde89a3e953e7d208ad4dfe503",
+        "actual_display_confirmed_by": "reader-857500"
+      },
+      {
+        "event_id": "P102-SV004",
+        "pdf_page_1based": 4,
+        "render_dpi": 135,
+        "render_sha256": "69937ae6c47509320df73a2353d710edfd1bd0177cec27280933e1049a8a0a17",
+        "source_pdf_sha256": "0e58b7a68c21405d5d43a4e6f182598ca6e8c5fde89a3e953e7d208ad4dfe503",
+        "actual_display_confirmed_by": "reader-857500"
+      },
+      {
+        "event_id": "P102-SV005",
+        "pdf_page_1based": 5,
+        "render_dpi": 135,
+        "render_sha256": "11b98e0263eaf0f8dd13c7f99b0f2dea24d06b89780aaee63188058cbfaaa0b8",
+        "source_pdf_sha256": "0e58b7a68c21405d5d43a4e6f182598ca6e8c5fde89a3e953e7d208ad4dfe503",
+        "actual_display_confirmed_by": "reader-857500"
+      },
+      {
+        "event_id": "P102-SV006",
+        "pdf_page_1based": 6,
+        "render_dpi": 135,
+        "render_sha256": "19f129ab581a8eb5cc1559fa342eb19d20cc5070f43b227f75c516e8d562d5d9",
+        "source_pdf_sha256": "0e58b7a68c21405d5d43a4e6f182598ca6e8c5fde89a3e953e7d208ad4dfe503",
+        "actual_display_confirmed_by": "reader-857500"
+      },
+      {
+        "event_id": "P102-SV007",
+        "pdf_page_1based": 7,
+        "render_dpi": 135,
+        "render_sha256": "5557c1f4a5f9c757b06ddfcb325bad129401ded8cb70d3ef193f77e4767a8166",
+        "source_pdf_sha256": "0e58b7a68c21405d5d43a4e6f182598ca6e8c5fde89a3e953e7d208ad4dfe503",
+        "actual_display_confirmed_by": "reader-857500"
+      },
+      {
+        "event_id": "P102-SV008",
+        "pdf_page_1based": 8,
+        "render_dpi": 135,
+        "render_sha256": "b2c2352461bb8d639512d5e9e2a0e87f13b6b00a09a9a1db24718621aae9d9a8",
+        "source_pdf_sha256": "0e58b7a68c21405d5d43a4e6f182598ca6e8c5fde89a3e953e7d208ad4dfe503",
+        "actual_display_confirmed_by": "reader-857500"
+      },
+      {
+        "event_id": "P102-SV009",
+        "pdf_page_1based": 9,
+        "render_dpi": 135,
+        "render_sha256": "7d3dd14dfd55f248e27bbd1a767cb862f89582c36eb04e9fab791a487d678d28",
+        "source_pdf_sha256": "0e58b7a68c21405d5d43a4e6f182598ca6e8c5fde89a3e953e7d208ad4dfe503",
+        "actual_display_confirmed_by": "reader-857500"
+      }
+    ],
+    "reproduction_count_contribution": 0
+  },
+  "implementation_checks": {
+    "official_tree_sha": "679e1d16c5809367f2d2db3e403a8548c5419258",
+    "resolved_differences": [
+      "NCHW initializer squared RGB distance vs prose L1; implementation recorded without rewriting history",
+      "Per-frame min-max plot normalization cannot establish cross-time absolute loss magnitude"
+    ]
+  }
+}

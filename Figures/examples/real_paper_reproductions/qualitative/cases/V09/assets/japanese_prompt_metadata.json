@@ -1,0 +1,35 @@
+{
+  "text": "自転車",
+  "pages": 1,
+  "rect_pdf_pt": [
+    0.0,
+    0.0,
+    25.399999618530273,
+    8.119999885559082
+  ],
+  "fonts": [
+    {
+      "name": "CNNQJY+NotoSerifCJKjp-Regular-Identity-H",
+      "type": "Type0",
+      "embedded_bytes": 2541
+    }
+  ],
+  "pdf_sha256": "424197900f52a828c14fee37567e7367e37f331b9a3b528723e951020c4bbc39",
+  "font_file_sha256": "5d9c31a059600193c9d7968a998bde886ccdc77e934006ad243b41794c496a7d",
+  "quality_approval": false,
+  "schema_version": "1.5-native-author-prompt-text-1",
+  "exact_source_text": "自転車",
+  "source_pdf_sha256": "297122a09d0d365f3a6abe6495467875261b42daa0203ac5661522ac0c07c39a",
+  "source_pdf_page_1based": 1,
+  "source_figure": "1",
+  "native_engine": "XeLaTeX + fontspec",
+  "font_family": "Noto Serif CJK JP",
+  "font_license": "SIL Open Font License 1.1",
+  "tex_source": "japanese_prompt.tex",
+  "tex_sha256": "530ca87573816838570c9e3f33a096816e4486872ccfc45189cc5351c2808a26",
+  "preview_dpi": 600,
+  "preview_sha256": "61dc6dfe27b3b1476145334006055d69b161766f71d092b73caccf7ea5493303",
+  "rebuild": "xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error japanese_prompt.tex",
+  "normal_offline_case_build": "Uses this frozen embedded-font PDF. XeLaTeX is needed only when changing the exact prompt text asset. The main case still builds with pdfLaTeX.",
+  "prompt_semantics": "Exact original author input; the original next-line English gloss (bicycle) remains a separate native TeX label."
+}

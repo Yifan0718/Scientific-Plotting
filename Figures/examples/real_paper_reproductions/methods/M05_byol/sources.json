@@ -1,0 +1,27 @@
+{
+  "case_id": "M05",
+  "slug": "byol",
+  "version": "2006.07733v3",
+  "paper_title": "Bootstrap your own latent: A new approach to self-supervised Learning",
+  "source_url": "https://arxiv.org/abs/2006.07733v3",
+  "pdf_url": "https://arxiv.org/pdf/2006.07733v3",
+  "original_figure": 2,
+  "pdf_sha256": "873e7b74d58e1e17806cf7a3cf6b80ead914559f36ed19313c749672eed0aa94",
+  "bytes": 4837213,
+  "pages": 35,
+  "acquired_utc": "2026-12-08T17:04:12.576298+00:00",
+  "authors": "Grill et al.",
+  "year": 2020,
+  "pdf_page_1based": 4,
+  "original_crop_pdf_bp": [
+    78,
+    7,
+    534,
+    182
+  ],
+  "source_kind": "original_figure",
+  "style": "lineart",
+  "original_reference_sha256": "69b2a33b5a6b2227df975920642c0a3d7f7337e848ff65c1749d6a24020991b7",
+  "attribution": "Reconstruction study of Grill et al. (2020), Figure 2; source figure excerpt retained for comparison.",
+  "source_assets": []
+}

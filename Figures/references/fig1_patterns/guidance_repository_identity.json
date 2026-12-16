@@ -1,0 +1,81 @@
+[
+  {
+    "repo": "cvpr-org/author-kit",
+    "url": "https://github.com/cvpr-org/author-kit",
+    "commit_sha": "7f4a6a18cf2f4b283560fb92aced3137af65bc9f",
+    "commit_date": "2026-11-27T19:50:59Z",
+    "snapshots": [
+      {
+        "path": "README.md",
+        "url": "https://raw.githubusercontent.com/cvpr-org/author-kit/7f4a6a18cf2f4b283560fb92aced3137af65bc9f/README.md",
+        "local_path": "source_snapshots/cvpr-org__author-kit/README.md",
+        "sha256": "34428771054a4c40e9a47488cc156b3b5777155bcc193406368b7ab8f3982db3",
+        "bytes": 2045
+      },
+      {
+        "path": "sec/2_formatting.tex",
+        "url": "https://raw.githubusercontent.com/cvpr-org/author-kit/7f4a6a18cf2f4b283560fb92aced3137af65bc9f/sec/2_formatting.tex",
+        "local_path": "source_snapshots/cvpr-org__author-kit/sec/2_formatting.tex",
+        "sha256": "72b0eb3b2b255c0dd67f3ee295f5e52f3bbbe4a2aa29c7dd790c69a5954a5994",
+        "bytes": 7805
+      },
+      {
+        "path": "preamble.tex",
+        "url": "https://raw.githubusercontent.com/cvpr-org/author-kit/7f4a6a18cf2f4b283560fb92aced3137af65bc9f/preamble.tex",
+        "local_path": "source_snapshots/cvpr-org__author-kit/preamble.tex",
+        "sha256": "53ace45a58e36492de5035d5703d9538536e0b27e7bdef65f67df7ca2f20f3ec",
+        "bytes": 2751
+      },
+      {
+        "path": "fig/teaser.tex",
+        "url": "https://raw.githubusercontent.com/cvpr-org/author-kit/7f4a6a18cf2f4b283560fb92aced3137af65bc9f/fig/teaser.tex",
+        "local_path": "source_snapshots/cvpr-org__author-kit/fig/teaser.tex",
+        "sha256": "17a5bd63167d6fab7c2ad2c678b9522fac199bee19b782018ceefffed32ac3ca",
+        "bytes": 471
+      }
+    ]
+  },
+  {
+    "repo": "garrettj403/SciencePlots",
+    "url": "https://github.com/garrettj403/SciencePlots",
+    "commit_sha": "b9b16959570bd2fbc9ff5118bacc423c3bddd592",
+    "commit_date": "2026-06-23T07:44:37Z",
+    "snapshots": [
+      {
+        "path": "README.md",
+        "url": "https://raw.githubusercontent.com/garrettj403/SciencePlots/b9b16959570bd2fbc9ff5118bacc423c3bddd592/README.md",
+        "local_path": "source_snapshots/garrettj403__SciencePlots/README.md",
+        "sha256": "915a3942c4b999f12cf4b708fa3b29a07e1d1717397b3425c1c7a7888ecccc22",
+        "bytes": 13039
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://raw.githubusercontent.com/garrettj403/SciencePlots/b9b16959570bd2fbc9ff5118bacc423c3bddd592/LICENSE",
+        "local_path": "source_snapshots/garrettj403__SciencePlots/LICENSE",
+        "sha256": "9e5d935909270a14c3e9dc5ede0bcfc73a69fc3411f70ddd9e05065602a46cdb",
+        "bytes": 1068
+      },
+      {
+        "path": "src/scienceplots/styles/science.mplstyle",
+        "url": "https://raw.githubusercontent.com/garrettj403/SciencePlots/b9b16959570bd2fbc9ff5118bacc423c3bddd592/src/scienceplots/styles/science.mplstyle",
+        "local_path": "source_snapshots/garrettj403__SciencePlots/src/scienceplots/styles/science.mplstyle",
+        "sha256": "b7ab81c1d1bc762f389a0c50c895a3f6346cbb1dfce53778d6f443a319aa9fa1",
+        "bytes": 1110
+      },
+      {
+        "path": "src/scienceplots/styles/journals/ieee.mplstyle",
+        "url": "https://raw.githubusercontent.com/garrettj403/SciencePlots/b9b16959570bd2fbc9ff5118bacc423c3bddd592/src/scienceplots/styles/journals/ieee.mplstyle",
+        "local_path": "source_snapshots/garrettj403__SciencePlots/src/scienceplots/styles/journals/ieee.mplstyle",
+        "sha256": "36f0c2a97b0fc3d3867fd602a08413573ba0598310cea668779afa23a6f1044a",
+        "bytes": 393
+      },
+      {
+        "path": "src/scienceplots/styles/journals/nature.mplstyle",
+        "url": "https://raw.githubusercontent.com/garrettj403/SciencePlots/b9b16959570bd2fbc9ff5118bacc423c3bddd592/src/scienceplots/styles/journals/nature.mplstyle",
+        "local_path": "source_snapshots/garrettj403__SciencePlots/src/scienceplots/styles/journals/nature.mplstyle",
+        "sha256": "1d39b7974b71da2b92349f7f95d2e17f94dc83b335a0e1c18dfab522b363b0e2",
+        "bytes": 906
+      }
+    ]
+  }
+]

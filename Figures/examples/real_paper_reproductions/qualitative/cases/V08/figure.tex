@@ -1,0 +1,44 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,69);
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{9}{10.35}\selectfont \bfseries ] at (1,1) {Scene examples};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (1,6) {Input};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (1,33.5) {Sketch};
+\node[anchor=north west,inner sep=0pt] at (1.0,11) {\includegraphics[width=21mm,height=21mm]{assets/photo_0.png}};
+\node[anchor=north west,inner sep=0pt] at (1.0,38.5) {\includegraphics[width=21mm,height=21mm]{assets/sketch_0.png}};
+\node[anchor=north west,inner sep=0pt] at (23.5,11) {\includegraphics[width=21mm,height=21mm]{assets/photo_1.png}};
+\node[anchor=north west,inner sep=0pt] at (23.5,38.5) {\includegraphics[width=21mm,height=21mm]{assets/sketch_1.png}};
+\node[anchor=north west,inner sep=0pt] at (46.0,11) {\includegraphics[width=21mm,height=21mm]{assets/photo_2.png}};
+\node[anchor=north west,inner sep=0pt] at (46.0,38.5) {\includegraphics[width=21mm,height=21mm]{assets/sketch_2.png}};
+\node[anchor=north west,inner sep=0pt] at (68.5,11) {\includegraphics[width=21mm,height=21mm]{assets/photo_3.png}};
+\node[anchor=north west,inner sep=0pt] at (68.5,38.5) {\includegraphics[width=21mm,height=21mm]{assets/sketch_3.png}};
+\node[anchor=north west,inner sep=0pt] at (91.0,11) {\includegraphics[width=21mm,height=21mm]{assets/photo_4.png}};
+\node[anchor=north west,inner sep=0pt] at (91.0,38.5) {\includegraphics[width=21mm,height=21mm]{assets/sketch_4.png}};
+\node[anchor=north west,inner sep=0pt] at (127,14) {\includegraphics[width=16mm,height=16mm]{assets/matrix_0_0.png}};
+\node[anchor=north west,inner sep=0pt] at (145,14) {\includegraphics[width=16mm,height=16mm]{assets/matrix_0_1.png}};
+\node[anchor=north west,inner sep=0pt] at (163,14) {\includegraphics[width=16mm,height=16mm]{assets/matrix_0_2.png}};
+\node[anchor=north west,inner sep=0pt] at (127,32) {\includegraphics[width=16mm,height=16mm]{assets/matrix_1_0.png}};
+\node[anchor=north west,inner sep=0pt] at (145,32) {\includegraphics[width=16mm,height=16mm]{assets/matrix_1_1.png}};
+\node[anchor=north west,inner sep=0pt] at (163,32) {\includegraphics[width=16mm,height=16mm]{assets/matrix_1_2.png}};
+\node[anchor=north west,inner sep=0pt] at (127,50) {\includegraphics[width=16mm,height=16mm]{assets/matrix_2_0.png}};
+\node[anchor=north west,inner sep=0pt] at (145,50) {\includegraphics[width=16mm,height=16mm]{assets/matrix_2_1.png}};
+\node[anchor=north west,inner sep=0pt] at (163,50) {\includegraphics[width=16mm,height=16mm]{assets/matrix_2_2.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont \bfseries ] at (153,1) {Fidelity};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont ] at (135,6) {Precise};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont ] at (171,6) {Loose};
+\draw[-{Stealth[length=1.6mm,width=1.2mm]},draw={rgb,255:red,174;green,181;blue,189},line width=0.18mm] (144,8) -- (162,8);
+\draw[draw={rgb,255:red,116;green,164;blue,200},line width=0.2mm] (91,38.5) rectangle (112,59.5);
+\draw[draw={rgb,255:red,116;green,164;blue,200},line width=0.2mm] (145,32) rectangle (161,48);
+\node[anchor=north east,inner sep=0pt,align=right,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.4}{8.51}\selectfont ] at (124,15) {More\\strokes};
+\node[anchor=north east,inner sep=0pt,align=right,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.4}{8.51}\selectfont ] at (124,55) {Fewer\\strokes};
+\draw[-{Stealth[length=1.6mm,width=1.2mm]},draw={rgb,255:red,174;green,181;blue,189},line width=0.18mm] (121,27) -- (121,51);
+\end{tikzpicture}
+\end{document}

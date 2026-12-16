@@ -1,0 +1,2539 @@
+{
+  "method": "PyMuPDF extraction of font name and rendered PDF point size within manually scoped figure/caption/body rectangles; full rendered pages individually visually opened. Text from embedded bitmap figures is not assigned an exact font from appearance. No full article text is included in this evidence.",
+  "size_units": "PDF points (72 points/inch), not TeX points; figures have already been placed at publisher size. Extracted font sizes are measurements of the published sample, not universal size recommendations.",
+  "source_papers": {
+    "restormer": {
+      "name": "restormer",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Zamir_Restormer_Efficient_Transformer_for_High-Resolution_Image_Restoration_CVPR_2022_paper.pdf",
+      "bytes": 7635953,
+      "sha256": "dd4e58b67d5a1628f7a140b1132c8b80e5a188153adea268b94c85fee039ddf8"
+    },
+    "coscientist": {
+      "name": "coscientist",
+      "url": "https://www.nature.com/articles/s41586-023-06792-0.pdf",
+      "bytes": 8869905,
+      "sha256": "09cfaa1ccf4c951eebc347bab909e1e495d6701be38d3808c38016dff35dbd4e"
+    },
+    "alphafold3": {
+      "name": "alphafold3",
+      "url": "https://www.nature.com/articles/s41586-024-07487-w.pdf",
+      "bytes": 8602339,
+      "sha256": "aba3109f2892454c9512570001598a069aaf422adb5aa0f3879414cb29a258fb"
+    },
+    "sam": {
+      "id": "sam",
+      "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Kirillov_Segment_Anything_ICCV_2023_paper.pdf",
+      "path": "archive/v13_work/font_research/sam.pdf",
+      "bytes": 10985226,
+      "sha256": "77992e7a518edcaf5200a750299b98f99de051066f7c1dac357e6baf8ce068bb"
+    },
+    "dit": {
+      "id": "dit",
+      "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Peebles_Scalable_Diffusion_Models_with_Transformers_ICCV_2023_paper.pdf",
+      "path": "archive/v13_work/font_research/dit.pdf",
+      "bytes": 6422951,
+      "sha256": "29cc26d5497bb7d40ff2d02fdf6e6c9cdebd1167a8b7c3b1ecf012336768a6bf"
+    },
+    "attention": {
+      "id": "attention",
+      "url": "https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "path": "archive/v13_work/font_research/attention.pdf",
+      "bytes": 569417,
+      "sha256": "d87d482d5ae7960e2e43d7dd6d21377e60e73e8fce1bf2a01aff7aca8a08c537"
+    }
+  },
+  "observations": [
+    {
+      "paper": "sam",
+      "figure": "Figure 1",
+      "pdf_page_1based": 1,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Kirillov_Segment_Anything_ICCV_2023_paper.pdf",
+      "pdf_path": "archive/v13_work/font_research/sam.pdf",
+      "pdf_sha256": "77992e7a518edcaf5200a750299b98f99de051066f7c1dac357e6baf8ce068bb",
+      "pdf_bytes": 10985226,
+      "page_size_pdf_points": [
+        612.0,
+        792.0
+      ],
+      "regions": [
+        {
+          "role": "figure",
+          "crop_bbox_pdf_points": [
+            50,
+            190,
+            545,
+            318
+          ],
+          "extractable_span_count": 40,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Reg",
+              "pdf_points": 6.479,
+              "span_count": 19,
+              "character_count": 187
+            },
+            {
+              "font_name": "NimbusRomNo9L-Reg",
+              "pdf_points": 8.246,
+              "span_count": 7,
+              "character_count": 102
+            },
+            {
+              "font_name": "NimbusRomNo9L-Reg",
+              "pdf_points": 7.068,
+              "span_count": 2,
+              "character_count": 23
+            },
+            {
+              "font_name": "NimbusRomNo9L-Reg",
+              "pdf_points": 5.301,
+              "span_count": 2,
+              "character_count": 18
+            },
+            {
+              "font_name": "NimbusRomNo9L-Med",
+              "pdf_points": 6.479,
+              "span_count": 1,
+              "character_count": 17
+            },
+            {
+              "font_name": "NimbusRomNo9L-Med",
+              "pdf_points": 8.246,
+              "span_count": 4,
+              "character_count": 16
+            },
+            {
+              "font_name": "NimbusRomNo9L-Med",
+              "pdf_points": 7.068,
+              "span_count": 1,
+              "character_count": 5
+            },
+            {
+              "font_name": "ArialMT",
+              "pdf_points": 6.479,
+              "span_count": 4,
+              "character_count": 4
+            }
+          ]
+        },
+        {
+          "role": "caption",
+          "crop_bbox_pdf_points": [
+            50,
+            320,
+            545,
+            357
+          ],
+          "extractable_span_count": 9,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 6,
+              "character_count": 332
+            },
+            {
+              "font_name": "NimbusRomNo9L-ReguItal",
+              "pdf_points": 9.963,
+              "span_count": 3,
+              "character_count": 16
+            }
+          ]
+        },
+        {
+          "role": "body",
+          "crop_bbox_pdf_points": [
+            50,
+            373,
+            545,
+            720
+          ],
+          "extractable_span_count": 100,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 67,
+              "character_count": 2017
+            },
+            {
+              "font_name": "NimbusRomNo9L-ReguItal",
+              "pdf_points": 9.963,
+              "span_count": 21,
+              "character_count": 825
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 9.963,
+              "span_count": 9,
+              "character_count": 95
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 11.955,
+              "span_count": 2,
+              "character_count": 23
+            },
+            {
+              "font_name": "NimbusRomNo9L-MediItal",
+              "pdf_points": 9.963,
+              "span_count": 1,
+              "character_count": 8
+            }
+          ]
+        }
+      ],
+      "raster_images_in_figure": [
+        {
+          "bbox": [
+            166.36590576171875,
+            272.898193359375,
+            196.8657684326172,
+            295.8056945800781
+          ],
+          "pixel_size": [
+            235,
+            176
+          ]
+        },
+        {
+          "bbox": [
+            107.43659973144531,
+            205.0478057861328,
+            140.50535583496094,
+            229.88519287109375
+          ],
+          "pixel_size": [
+            348,
+            261
+          ]
+        },
+        {
+          "bbox": [
+            468.7567138671875,
+            269.44207763671875,
+            509.12164306640625,
+            299.6791076660156
+          ],
+          "pixel_size": [
+            554,
+            415
+          ]
+        },
+        {
+          "bbox": [
+            469.4908142089844,
+            270.3033447265625,
+            510.0235595703125,
+            299.2030029296875
+          ],
+          "pixel_size": [
+            554,
+            395
+          ]
+        },
+        {
+          "bbox": [
+            470.3136901855469,
+            271.01263427734375,
+            510.84649658203125,
+            297.95208740234375
+          ],
+          "pixel_size": [
+            492,
+            327
+          ]
+        }
+      ],
+      "visual_inspection": {
+        "actually_opened_individually": true,
+        "sequence": 1,
+        "path": "archive/v13_work/font_research/sam_p1_144dpi.png",
+        "sha256": "86a8b747d0543a1d60cb686cdddd3cb4674f11ab660f999a818027edf8fdaa65",
+        "dpi": 144,
+        "recorded_at_utc": "2026-12-08T08:08:49.046756+00:00",
+        "timing_note": "Actual display preceded this evidence serialization; the timestamp identifies record writing, not a fabricated display time."
+      }
+    },
+    {
+      "paper": "sam",
+      "figure": "Figure 4",
+      "pdf_page_1based": 5,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Kirillov_Segment_Anything_ICCV_2023_paper.pdf",
+      "pdf_path": "archive/v13_work/font_research/sam.pdf",
+      "pdf_sha256": "77992e7a518edcaf5200a750299b98f99de051066f7c1dac357e6baf8ce068bb",
+      "pdf_bytes": 10985226,
+      "page_size_pdf_points": [
+        612.0,
+        792.0
+      ],
+      "regions": [
+        {
+          "role": "figure",
+          "crop_bbox_pdf_points": [
+            50,
+            50,
+            545,
+            173
+          ],
+          "extractable_span_count": 19,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Reg",
+              "pdf_points": 8.067,
+              "span_count": 16,
+              "character_count": 105
+            },
+            {
+              "font_name": "NimbusRomNo9L-Reg",
+              "pdf_points": 7.12,
+              "span_count": 3,
+              "character_count": 3
+            }
+          ]
+        },
+        {
+          "role": "caption",
+          "crop_bbox_pdf_points": [
+            50,
+            175,
+            545,
+            212
+          ],
+          "extractable_span_count": 3,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 3,
+              "character_count": 351
+            }
+          ]
+        },
+        {
+          "role": "body",
+          "crop_bbox_pdf_points": [
+            50,
+            230,
+            545,
+            720
+          ],
+          "extractable_span_count": 148,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 132,
+              "character_count": 3993
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 9.963,
+              "span_count": 7,
+              "character_count": 114
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 11.955,
+              "span_count": 2,
+              "character_count": 56
+            },
+            {
+              "font_name": "NimbusRomNo9L-ReguItal",
+              "pdf_points": 9.963,
+              "span_count": 5,
+              "character_count": 23
+            },
+            {
+              "font_name": "CMSY7",
+              "pdf_points": 6.974,
+              "span_count": 2,
+              "character_count": 2
+            }
+          ]
+        }
+      ],
+      "raster_images_in_figure": [
+        {
+          "bbox": [
+            469.8019104003906,
+            118.22238159179688,
+            525.5372314453125,
+            160.17962646484375
+          ],
+          "pixel_size": [
+            230,
+            173
+          ]
+        },
+        {
+          "bbox": [
+            469.8019104003906,
+            88.59426879882812,
+            525.5372314453125,
+            130.551513671875
+          ],
+          "pixel_size": [
+            230,
+            173
+          ]
+        },
+        {
+          "bbox": [
+            469.69000244140625,
+            59.09366226196289,
+            525.4253540039062,
+            101.0509033203125
+          ],
+          "pixel_size": [
+            230,
+            173
+          ]
+        },
+        {
+          "bbox": [
+            35.38182830810547,
+            31.795486450195312,
+            176.72222900390625,
+            173.65118408203125
+          ],
+          "pixel_size": [
+            720,
+            720
+          ]
+        }
+      ],
+      "visual_inspection": {
+        "actually_opened_individually": true,
+        "sequence": 2,
+        "path": "archive/v13_work/font_research/sam_model_p5_144dpi.png",
+        "sha256": "b7a82f5073bbf94ef725e18082372a5442e26f17c4c55dbf2f8cd2fcbbf7cc73",
+        "dpi": 144,
+        "recorded_at_utc": "2026-12-08T08:08:49.181412+00:00",
+        "timing_note": "Actual display preceded this evidence serialization; the timestamp identifies record writing, not a fabricated display time."
+      }
+    },
+    {
+      "paper": "restormer",
+      "figure": "Figure 2",
+      "pdf_page_1based": 3,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Zamir_Restormer_Efficient_Transformer_for_High-Resolution_Image_Restoration_CVPR_2022_paper.pdf",
+      "pdf_path": "archive/v12_work/references/restormer.pdf",
+      "pdf_sha256": "dd4e58b67d5a1628f7a140b1132c8b80e5a188153adea268b94c85fee039ddf8",
+      "pdf_bytes": 7635953,
+      "page_size_pdf_points": [
+        612.0,
+        792.0
+      ],
+      "regions": [
+        {
+          "role": "figure",
+          "crop_bbox_pdf_points": [
+            50,
+            39,
+            545,
+            258
+          ],
+          "extractable_span_count": 142,
+          "font_runs": [
+            {
+              "font_name": "FreeSans",
+              "pdf_points": 5.27,
+              "span_count": 58,
+              "character_count": 307
+            },
+            {
+              "font_name": "FreeSans",
+              "pdf_points": 6.022,
+              "span_count": 17,
+              "character_count": 248
+            },
+            {
+              "font_name": "FreeSans",
+              "pdf_points": 6.775,
+              "span_count": 40,
+              "character_count": 230
+            },
+            {
+              "font_name": "DejaVuSans",
+              "pdf_points": 5.27,
+              "span_count": 7,
+              "character_count": 21
+            },
+            {
+              "font_name": "DejaVuSans",
+              "pdf_points": 6.022,
+              "span_count": 7,
+              "character_count": 7
+            },
+            {
+              "font_name": "DejaVuSans-Bold",
+              "pdf_points": 6.022,
+              "span_count": 2,
+              "character_count": 6
+            },
+            {
+              "font_name": "DejaVuSans",
+              "pdf_points": 6.748,
+              "span_count": 5,
+              "character_count": 5
+            },
+            {
+              "font_name": "DejaVuSans",
+              "pdf_points": 9.034,
+              "span_count": 4,
+              "character_count": 4
+            },
+            {
+              "font_name": "FreeSans",
+              "pdf_points": 7.528,
+              "span_count": 1,
+              "character_count": 3
+            },
+            {
+              "font_name": "FreeSans",
+              "pdf_points": 6.772,
+              "span_count": 1,
+              "character_count": 3
+            }
+          ]
+        },
+        {
+          "role": "caption",
+          "crop_bbox_pdf_points": [
+            50,
+            263,
+            545,
+            306
+          ],
+          "extractable_span_count": 14,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 8.966,
+              "span_count": 9,
+              "character_count": 509
+            },
+            {
+              "font_name": "NimbusRomNo9L-ReguItal",
+              "pdf_points": 8.966,
+              "span_count": 3,
+              "character_count": 13
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 8.966,
+              "span_count": 2,
+              "character_count": 8
+            }
+          ]
+        },
+        {
+          "role": "body",
+          "crop_bbox_pdf_points": [
+            50,
+            319,
+            545,
+            742
+          ],
+          "extractable_span_count": 183,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 99,
+              "character_count": 3304
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 10.959,
+              "span_count": 1,
+              "character_count": 42
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 9.963,
+              "span_count": 3,
+              "character_count": 25
+            },
+            {
+              "font_name": "CMBX10",
+              "pdf_points": 9.963,
+              "span_count": 12,
+              "character_count": 20
+            },
+            {
+              "font_name": "CMSY7",
+              "pdf_points": 6.974,
+              "span_count": 12,
+              "character_count": 16
+            },
+            {
+              "font_name": "CMSY10",
+              "pdf_points": 9.963,
+              "span_count": 9,
+              "character_count": 15
+            },
+            {
+              "font_name": "CMMI7",
+              "pdf_points": 6.974,
+              "span_count": 12,
+              "character_count": 12
+            },
+            {
+              "font_name": "CMMI10",
+              "pdf_points": 9.963,
+              "span_count": 7,
+              "character_count": 10
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 11.955,
+              "span_count": 1,
+              "character_count": 9
+            },
+            {
+              "font_name": "CMR10",
+              "pdf_points": 9.963,
+              "span_count": 6,
+              "character_count": 9
+            },
+            {
+              "font_name": "CMR7",
+              "pdf_points": 6.974,
+              "span_count": 7,
+              "character_count": 7
+            },
+            {
+              "font_name": "MSBM10",
+              "pdf_points": 9.963,
+              "span_count": 5,
+              "character_count": 5
+            },
+            {
+              "font_name": "CMBX7",
+              "pdf_points": 6.974,
+              "span_count": 4,
+              "character_count": 4
+            },
+            {
+              "font_name": "NimbusRomNo9L-ReguItal",
+              "pdf_points": 9.963,
+              "span_count": 1,
+              "character_count": 4
+            },
+            {
+              "font_name": "CMMI5",
+              "pdf_points": 4.981,
+              "span_count": 2,
+              "character_count": 3
+            },
+            {
+              "font_name": "CMR5",
+              "pdf_points": 4.981,
+              "span_count": 2,
+              "character_count": 2
+            }
+          ]
+        }
+      ],
+      "raster_images_in_figure": [
+        {
+          "bbox": [
+            58.742671966552734,
+            72.0791244506836,
+            110.51145935058594,
+            105.27867126464844
+          ],
+          "pixel_size": [
+            1380,
+            885
+          ]
+        },
+        {
+          "bbox": [
+            450.5738830566406,
+            72.0797348022461,
+            502.3426513671875,
+            105.27928161621094
+          ],
+          "pixel_size": [
+            1380,
+            885
+          ]
+        }
+      ],
+      "visual_inspection": {
+        "actually_opened_individually": true,
+        "sequence": 3,
+        "path": "archive/v13_work/font_research/restormer_p3_144dpi.png",
+        "sha256": "6bf3f2cdffc8babaa4f97c6eac4cfc272d267ae477773614fd1a4033d2b92a1b",
+        "dpi": 144,
+        "recorded_at_utc": "2026-12-08T08:08:49.219104+00:00",
+        "timing_note": "Actual display preceded this evidence serialization; the timestamp identifies record writing, not a fabricated display time."
+      }
+    },
+    {
+      "paper": "alphafold3",
+      "figure": "Figure 2",
+      "pdf_page_1based": 3,
+      "source_url": "https://www.nature.com/articles/s41586-024-07487-w.pdf",
+      "pdf_path": "archive/v12_work/references/alphafold3.pdf",
+      "pdf_sha256": "aba3109f2892454c9512570001598a069aaf422adb5aa0f3879414cb29a258fb",
+      "pdf_bytes": 8602339,
+      "page_size_pdf_points": [
+        595.2760009765625,
+        790.8660278320312
+      ],
+      "regions": [
+        {
+          "role": "figure",
+          "crop_bbox_pdf_points": [
+            40,
+            45,
+            562,
+            483
+          ],
+          "extractable_span_count": 149,
+          "font_runs": [
+            {
+              "font_name": "HelveticaNeueLTStd-Roman",
+              "pdf_points": 6.0,
+              "span_count": 120,
+              "character_count": 791
+            },
+            {
+              "font_name": "HelveticaNeueLTStd-Roman",
+              "pdf_points": 4.0,
+              "span_count": 3,
+              "character_count": 12
+            },
+            {
+              "font_name": "HelveticaNeueLTStd-It",
+              "pdf_points": 6.0,
+              "span_count": 10,
+              "character_count": 10
+            },
+            {
+              "font_name": "HelveticaNeueLTStd-Roman",
+              "pdf_points": 6.895,
+              "span_count": 5,
+              "character_count": 5
+            },
+            {
+              "font_name": "HelveticaNeueLTStd-Blk",
+              "pdf_points": 8.0,
+              "span_count": 4,
+              "character_count": 4
+            },
+            {
+              "font_name": "HelveticaNeueLTStd-Roman",
+              "pdf_points": 5.0,
+              "span_count": 4,
+              "character_count": 4
+            },
+            {
+              "font_name": "HelveticaNeueLTStd-Roman",
+              "pdf_points": 7.984,
+              "span_count": 2,
+              "character_count": 2
+            },
+            {
+              "font_name": "HelveticaNeueLTStd-Roman",
+              "pdf_points": 4.286,
+              "span_count": 1,
+              "character_count": 1
+            }
+          ]
+        },
+        {
+          "role": "caption",
+          "crop_bbox_pdf_points": [
+            40,
+            490,
+            562,
+            590
+          ],
+          "extractable_span_count": 43,
+          "font_runs": [
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 7.0,
+              "span_count": 31,
+              "character_count": 1475
+            },
+            {
+              "font_name": "HardingText-Bold",
+              "pdf_points": 7.0,
+              "span_count": 5,
+              "character_count": 48
+            },
+            {
+              "font_name": "HardingText-RegularItalic",
+              "pdf_points": 7.0,
+              "span_count": 7,
+              "character_count": 7
+            }
+          ]
+        },
+        {
+          "role": "body",
+          "crop_bbox_pdf_points": [
+            40,
+            617,
+            562,
+            745
+          ],
+          "extractable_span_count": 28,
+          "font_runs": [
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.25,
+              "span_count": 4,
+              "character_count": 280
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.22,
+              "span_count": 2,
+              "character_count": 139
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.162,
+              "span_count": 1,
+              "character_count": 74
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.158,
+              "span_count": 1,
+              "character_count": 73
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.217,
+              "span_count": 1,
+              "character_count": 72
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.276,
+              "span_count": 1,
+              "character_count": 71
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.219,
+              "span_count": 2,
+              "character_count": 70
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.272,
+              "span_count": 1,
+              "character_count": 70
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.206,
+              "span_count": 1,
+              "character_count": 70
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.224,
+              "span_count": 1,
+              "character_count": 69
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.307,
+              "span_count": 1,
+              "character_count": 69
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.342,
+              "span_count": 1,
+              "character_count": 69
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.225,
+              "span_count": 1,
+              "character_count": 69
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.266,
+              "span_count": 1,
+              "character_count": 68
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.289,
+              "span_count": 1,
+              "character_count": 68
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.33,
+              "span_count": 1,
+              "character_count": 67
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.355,
+              "span_count": 1,
+              "character_count": 67
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.347,
+              "span_count": 2,
+              "character_count": 67
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.14,
+              "span_count": 1,
+              "character_count": 66
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.349,
+              "span_count": 1,
+              "character_count": 65
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 4.932,
+              "span_count": 1,
+              "character_count": 2
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 5.008,
+              "span_count": 1,
+              "character_count": 2
+            }
+          ]
+        }
+      ],
+      "raster_images_in_figure": [
+        {
+          "bbox": [
+            54.936859130859375,
+            77.06802368164062,
+            95.7608871459961,
+            117.89202880859375
+          ],
+          "pixel_size": [
+            192,
+            192
+          ]
+        },
+        {
+          "bbox": [
+            505.29693603515625,
+            77.06802368164062,
+            546.2409057617188,
+            117.89202880859375
+          ],
+          "pixel_size": [
+            192,
+            192
+          ]
+        },
+        {
+          "bbox": [
+            54.936859130859375,
+            138.86805725097656,
+            95.76087951660156,
+            145.7320556640625
+          ],
+          "pixel_size": [
+            192,
+            32
+          ]
+        },
+        {
+          "bbox": [
+            54.696868896484375,
+            138.8680419921875,
+            96.00091552734375,
+            145.9720458984375
+          ],
+          "pixel_size": [
+            194,
+            33
+          ]
+        },
+        {
+          "bbox": [
+            95.37686157226562,
+            142.22804260253906,
+            96.24088287353516,
+            142.9720458984375
+          ],
+          "pixel_size": [
+            3,
+            3
+          ]
+        },
+        {
+          "bbox": [
+            505.2969055175781,
+            138.62799072265625,
+            546.2409057617188,
+            145.61199951171875
+          ],
+          "pixel_size": [
+            192,
+            32
+          ]
+        },
+        {
+          "bbox": [
+            505.1769104003906,
+            138.62799072265625,
+            546.4808959960938,
+            145.85198974609375
+          ],
+          "pixel_size": [
+            194,
+            33
+          ]
+        },
+        {
+          "bbox": [
+            505.1769104003906,
+            142.10804748535156,
+            505.9208984375,
+            142.85205078125
+          ],
+          "pixel_size": [
+            3,
+            3
+          ]
+        },
+        {
+          "bbox": [
+            265.1768798828125,
+            261.748046875,
+            306.0008850097656,
+            304.6120300292969
+          ],
+          "pixel_size": [
+            256,
+            268
+          ]
+        },
+        {
+          "bbox": [
+            45.696868896484375,
+            265.5881042480469,
+            85.680908203125,
+            305.57208251953125
+          ],
+          "pixel_size": [
+            250,
+            250
+          ]
+        },
+        {
+          "bbox": [
+            265.1768798828125,
+            285.1480712890625,
+            272.2808837890625,
+            285.53204345703125
+          ],
+          "pixel_size": [
+            98,
+            3
+          ]
+        },
+        {
+          "bbox": [
+            55.536865234375,
+            196.10800170898438,
+            78.48090362548828,
+            219.052001953125
+          ],
+          "pixel_size": [
+            144,
+            144
+          ]
+        },
+        {
+          "bbox": [
+            55.536895751953125,
+            221.6680450439453,
+            78.48092651367188,
+            225.65203857421875
+          ],
+          "pixel_size": [
+            144,
+            25
+          ]
+        },
+        {
+          "bbox": [
+            55.536895751953125,
+            189.50794982910156,
+            78.48092651367188,
+            193.491943359375
+          ],
+          "pixel_size": [
+            144,
+            25
+          ]
+        },
+        {
+          "bbox": [
+            114.69688415527344,
+            224.1880340576172,
+            137.40089416503906,
+            246.89202880859375
+          ],
+          "pixel_size": [
+            142,
+            142
+          ]
+        },
+        {
+          "bbox": [
+            114.57687377929688,
+            247.94802856445312,
+            137.5208740234375,
+            250.01202392578125
+          ],
+          "pixel_size": [
+            144,
+            13
+          ]
+        },
+        {
+          "bbox": [
+            114.69688415527344,
+            187.2279815673828,
+            129.00086975097656,
+            201.531982421875
+          ],
+          "pixel_size": [
+            90,
+            90
+          ]
+        },
+        {
+          "bbox": [
+            114.69688415527344,
+            203.0679931640625,
+            129.00088500976562,
+            205.61199951171875
+          ],
+          "pixel_size": [
+            90,
+            16
+          ]
+        },
+        {
+          "bbox": [
+            153.57687377929688,
+            280.1080627441406,
+            176.5208740234375,
+            282.17205810546875
+          ],
+          "pixel_size": [
+            144,
+            13
+          ]
+        },
+        {
+          "bbox": [
+            153.57688903808594,
+            306.9880065917969,
+            167.88088989257812,
+            309.5320129394531
+          ],
+          "pixel_size": [
+            90,
+            16
+          ]
+        },
+        {
+          "bbox": [
+            55.536865234375,
+            251.42799377441406,
+            78.48089599609375,
+            253.49200439453125
+          ],
+          "pixel_size": [
+            144,
+            13
+          ]
+        },
+        {
+          "bbox": [
+            104.49687194824219,
+            411.8680419921875,
+            138.24087524414062,
+            446.0920715332031
+          ],
+          "pixel_size": [
+            211,
+            214
+          ]
+        },
+        {
+          "bbox": [
+            138.21688842773438,
+            378.1480407714844,
+            160.80088806152344,
+            400.7320556640625
+          ],
+          "pixel_size": [
+            142,
+            142
+          ]
+        },
+        {
+          "bbox": [
+            160.056884765625,
+            388.9480285644531,
+            160.80088806152344,
+            389.572021484375
+          ],
+          "pixel_size": [
+            5,
+            4
+          ]
+        },
+        {
+          "bbox": [
+            228.69688415527344,
+            377.78802490234375,
+            254.2808837890625,
+            403.612060546875
+          ],
+          "pixel_size": [
+            160,
+            162
+          ]
+        },
+        {
+          "bbox": [
+            228.576904296875,
+            377.7880859375,
+            228.96090698242188,
+            403.49212646484375
+          ],
+          "pixel_size": [
+            3,
+            161
+          ]
+        },
+        {
+          "bbox": [
+            239.73684692382812,
+            401.42803955078125,
+            240.36083984375,
+            402.652099609375
+          ],
+          "pixel_size": [
+            4,
+            8
+          ]
+        },
+        {
+          "bbox": [
+            239.97689819335938,
+            400.4679870605469,
+            240.1208953857422,
+            403.4920349121094
+          ],
+          "pixel_size": [
+            1,
+            19
+          ]
+        },
+        {
+          "bbox": [
+            427.0569152832031,
+            454.3480529785156,
+            438.6009216308594,
+            465.8920593261719
+          ],
+          "pixel_size": [
+            73,
+            73
+          ]
+        },
+        {
+          "bbox": [
+            137.8568878173828,
+            352.3480224609375,
+            152.2808837890625,
+            366.6520690917969
+          ],
+          "pixel_size": [
+            91,
+            90
+          ]
+        },
+        {
+          "bbox": [
+            137.8568878173828,
+            369.3880310058594,
+            152.2808837890625,
+            372.29205322265625
+          ],
+          "pixel_size": [
+            91,
+            19
+          ]
+        },
+        {
+          "bbox": [
+            137.8568878173828,
+            346.7080383300781,
+            152.2808837890625,
+            349.612060546875
+          ],
+          "pixel_size": [
+            91,
+            19
+          ]
+        },
+        {
+          "bbox": [
+            322.5368957519531,
+            400.1080322265625,
+            323.6408996582031,
+            400.7320861816406
+          ],
+          "pixel_size": [
+            7,
+            4
+          ]
+        },
+        {
+          "bbox": [
+            323.61688232421875,
+            400.1080322265625,
+            345.0008850097656,
+            400.7320556640625
+          ],
+          "pixel_size": [
+            134,
+            4
+          ]
+        },
+        {
+          "bbox": [
+            323.3768615722656,
+            400.1080322265625,
+            323.880859375,
+            400.7320556640625
+          ],
+          "pixel_size": [
+            4,
+            4
+          ]
+        },
+        {
+          "bbox": [
+            322.4169006347656,
+            378.1480407714844,
+            345.00091552734375,
+            400.0120544433594
+          ],
+          "pixel_size": [
+            142,
+            137
+          ]
+        },
+        {
+          "bbox": [
+            322.5368957519531,
+            399.86798095703125,
+            345.0008850097656,
+            400.25201416015625
+          ],
+          "pixel_size": [
+            141,
+            3
+          ]
+        },
+        {
+          "bbox": [
+            441.21685791015625,
+            400.1080322265625,
+            443.4008483886719,
+            400.7320556640625
+          ],
+          "pixel_size": [
+            14,
+            4
+          ]
+        },
+        {
+          "bbox": [
+            443.49688720703125,
+            400.1080322265625,
+            464.0408935546875,
+            400.7320556640625
+          ],
+          "pixel_size": [
+            129,
+            4
+          ]
+        },
+        {
+          "bbox": [
+            443.2569274902344,
+            400.1080322265625,
+            443.64093017578125,
+            400.7320556640625
+          ],
+          "pixel_size": [
+            3,
+            4
+          ]
+        },
+        {
+          "bbox": [
+            441.21685791015625,
+            377.7880554199219,
+            464.0408630371094,
+            378.1720886230469
+          ],
+          "pixel_size": [
+            143,
+            3
+          ]
+        },
+        {
+          "bbox": [
+            441.21685791015625,
+            378.26806640625,
+            464.0408630371094,
+            400.0120849609375
+          ],
+          "pixel_size": [
+            143,
+            136
+          ]
+        },
+        {
+          "bbox": [
+            441.2168884277344,
+            378.028076171875,
+            464.0408935546875,
+            400.2520751953125
+          ],
+          "pixel_size": [
+            143,
+            139
+          ]
+        }
+      ],
+      "visual_inspection": {
+        "actually_opened_individually": true,
+        "sequence": 4,
+        "path": "archive/v13_work/font_research/alphafold3_p3_144dpi.png",
+        "sha256": "27e72cfd8936a6acf8bad49c3fd2b9bcda8ce63e81aae0e783023c8e86244230",
+        "dpi": 144,
+        "recorded_at_utc": "2026-12-08T08:08:49.288831+00:00",
+        "timing_note": "Actual display preceded this evidence serialization; the timestamp identifies record writing, not a fabricated display time."
+      }
+    },
+    {
+      "paper": "coscientist",
+      "figure": "Figure 1",
+      "pdf_page_1based": 2,
+      "source_url": "https://www.nature.com/articles/s41586-023-06792-0.pdf",
+      "pdf_path": "archive/v12_work/references/coscientist.pdf",
+      "pdf_sha256": "09cfaa1ccf4c951eebc347bab909e1e495d6701be38d3808c38016dff35dbd4e",
+      "pdf_bytes": 8869905,
+      "page_size_pdf_points": [
+        595.2760009765625,
+        790.8660278320312
+      ],
+      "regions": [
+        {
+          "role": "figure",
+          "crop_bbox_pdf_points": [
+            40,
+            45,
+            562,
+            380
+          ],
+          "extractable_span_count": 67,
+          "font_runs": [
+            {
+              "font_name": "HelveticaNeueLTStd-Roman2",
+              "pdf_points": 7.0,
+              "span_count": 37,
+              "character_count": 388
+            },
+            {
+              "font_name": "HelveticaNeueLTStd-Roman",
+              "pdf_points": 7.0,
+              "span_count": 22,
+              "character_count": 306
+            },
+            {
+              "font_name": "HelveticaNeueLTStd-Bd",
+              "pdf_points": 7.0,
+              "span_count": 5,
+              "character_count": 74
+            },
+            {
+              "font_name": "HelveticaNeueLTStd-Blk",
+              "pdf_points": 8.0,
+              "span_count": 3,
+              "character_count": 3
+            }
+          ]
+        },
+        {
+          "role": "caption",
+          "crop_bbox_pdf_points": [
+            40,
+            384,
+            562,
+            425
+          ],
+          "extractable_span_count": 14,
+          "font_runs": [
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 7.0,
+              "span_count": 10,
+              "character_count": 446
+            },
+            {
+              "font_name": "HardingText-Bold",
+              "pdf_points": 7.0,
+              "span_count": 4,
+              "character_count": 38
+            }
+          ]
+        },
+        {
+          "role": "body",
+          "crop_bbox_pdf_points": [
+            40,
+            445,
+            562,
+            745
+          ],
+          "extractable_span_count": 67,
+          "font_runs": [
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.373,
+              "span_count": 11,
+              "character_count": 683
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.25,
+              "span_count": 17,
+              "character_count": 660
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.17,
+              "span_count": 2,
+              "character_count": 138
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.314,
+              "span_count": 1,
+              "character_count": 71
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.243,
+              "span_count": 1,
+              "character_count": 70
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.198,
+              "span_count": 1,
+              "character_count": 70
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.146,
+              "span_count": 1,
+              "character_count": 70
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.291,
+              "span_count": 1,
+              "character_count": 70
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.184,
+              "span_count": 1,
+              "character_count": 69
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.287,
+              "span_count": 1,
+              "character_count": 68
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.286,
+              "span_count": 1,
+              "character_count": 68
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.179,
+              "span_count": 1,
+              "character_count": 67
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.219,
+              "span_count": 1,
+              "character_count": 67
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.303,
+              "span_count": 1,
+              "character_count": 67
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.279,
+              "span_count": 1,
+              "character_count": 67
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.302,
+              "span_count": 1,
+              "character_count": 67
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.361,
+              "span_count": 1,
+              "character_count": 66
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.348,
+              "span_count": 1,
+              "character_count": 66
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.268,
+              "span_count": 1,
+              "character_count": 66
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.125,
+              "span_count": 1,
+              "character_count": 66
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.214,
+              "span_count": 1,
+              "character_count": 65
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.304,
+              "span_count": 1,
+              "character_count": 65
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.365,
+              "span_count": 1,
+              "character_count": 65
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.148,
+              "span_count": 1,
+              "character_count": 64
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.217,
+              "span_count": 1,
+              "character_count": 64
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.352,
+              "span_count": 3,
+              "character_count": 62
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.332,
+              "span_count": 1,
+              "character_count": 61
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 8.236,
+              "span_count": 1,
+              "character_count": 61
+            },
+            {
+              "font_name": "HardingText-Bold",
+              "pdf_points": 9.75,
+              "span_count": 1,
+              "character_count": 17
+            },
+            {
+              "font_name": "HardingText-Regular2",
+              "pdf_points": 8.25,
+              "span_count": 6,
+              "character_count": 12
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 5.011,
+              "span_count": 2,
+              "character_count": 4
+            },
+            {
+              "font_name": "HardingText-Regular",
+              "pdf_points": 4.95,
+              "span_count": 1,
+              "character_count": 2
+            }
+          ]
+        }
+      ],
+      "raster_images_in_figure": [
+        {
+          "bbox": [
+            270.83160400390625,
+            77.38980865478516,
+            316.81561279296875,
+            95.7738037109375
+          ],
+          "pixel_size": [
+            191,
+            76
+          ]
+        },
+        {
+          "bbox": [
+            270.83160400390625,
+            78.58979034423828,
+            316.81561279296875,
+            93.1337890625
+          ],
+          "pixel_size": [
+            191,
+            60
+          ]
+        },
+        {
+          "bbox": [
+            255.4716339111328,
+            98.74977111816406,
+            328.09564208984375,
+            129.853759765625
+          ],
+          "pixel_size": [
+            302,
+            129
+          ]
+        },
+        {
+          "bbox": [
+            186.3516082763672,
+            250.4297637939453,
+            219.01559448242188,
+            377.7738037109375
+          ],
+          "pixel_size": [
+            271,
+            1061
+          ]
+        },
+        {
+          "bbox": [
+            250.91162109375,
+            250.42977905273438,
+            348.255615234375,
+            345.97381591796875
+          ],
+          "pixel_size": [
+            810,
+            796
+          ]
+        },
+        {
+          "bbox": [
+            347.8716125488281,
+            250.4297637939453,
+            380.5356140136719,
+            377.7738037109375
+          ],
+          "pixel_size": [
+            271,
+            1061
+          ]
+        },
+        {
+          "bbox": [
+            218.63160705566406,
+            345.70977783203125,
+            348.255615234375,
+            377.7738037109375
+          ],
+          "pixel_size": [
+            1079,
+            267
+          ]
+        },
+        {
+          "bbox": [
+            186.59161376953125,
+            249.94981384277344,
+            253.81561279296875,
+            251.0538330078125
+          ],
+          "pixel_size": [
+            280,
+            4
+          ]
+        },
+        {
+          "bbox": [
+            186.7116241455078,
+            250.5498046875,
+            253.57562255859375,
+            377.5338134765625
+          ],
+          "pixel_size": [
+            556,
+            1058
+          ]
+        },
+        {
+          "bbox": [
+            331.1916198730469,
+            249.94981384277344,
+            380.5356140136719,
+            251.0538330078125
+          ],
+          "pixel_size": [
+            205,
+            4
+          ]
+        },
+        {
+          "bbox": [
+            331.4316101074219,
+            250.54977416992188,
+            380.2956237792969,
+            377.5338134765625
+          ],
+          "pixel_size": [
+            406,
+            1058
+          ]
+        }
+      ],
+      "visual_inspection": {
+        "actually_opened_individually": true,
+        "sequence": 5,
+        "path": "archive/v13_work/font_research/coscientist_p2_144dpi.png",
+        "sha256": "9f1dfae55f8fdd24c156dfcd66e83cde72120e92814ec3a1b37db533ec9186d4",
+        "dpi": 144,
+        "recorded_at_utc": "2026-12-08T08:08:49.320726+00:00",
+        "timing_note": "Actual display preceded this evidence serialization; the timestamp identifies record writing, not a fabricated display time."
+      }
+    },
+    {
+      "paper": "dit",
+      "figure": "Figure 3",
+      "pdf_page_1based": 3,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Peebles_Scalable_Diffusion_Models_with_Transformers_ICCV_2023_paper.pdf",
+      "pdf_path": "archive/v13_work/font_research/dit.pdf",
+      "pdf_sha256": "29cc26d5497bb7d40ff2d02fdf6e6c9cdebd1167a8b7c3b1ecf012336768a6bf",
+      "pdf_bytes": 6422951,
+      "page_size_pdf_points": [
+        612.0,
+        792.0
+      ],
+      "regions": [
+        {
+          "role": "figure",
+          "crop_bbox_pdf_points": [
+            50,
+            55,
+            545,
+            282
+          ],
+          "extractable_span_count": 77,
+          "font_runs": [
+            {
+              "font_name": "ArialMT",
+              "pdf_points": 5.38,
+              "span_count": 23,
+              "character_count": 244
+            },
+            {
+              "font_name": "Helvetica",
+              "pdf_points": 7.174,
+              "span_count": 6,
+              "character_count": 123
+            },
+            {
+              "font_name": "Helvetica",
+              "pdf_points": 5.38,
+              "span_count": 12,
+              "character_count": 121
+            },
+            {
+              "font_name": "Helvetica",
+              "pdf_points": 8.369,
+              "span_count": 8,
+              "character_count": 68
+            },
+            {
+              "font_name": "Avenir-Book",
+              "pdf_points": 5.38,
+              "span_count": 3,
+              "character_count": 33
+            },
+            {
+              "font_name": "ArialMT",
+              "pdf_points": 5.081,
+              "span_count": 2,
+              "character_count": 26
+            },
+            {
+              "font_name": "CambriaMath",
+              "pdf_points": 5.38,
+              "span_count": 8,
+              "character_count": 8
+            },
+            {
+              "font_name": "Helvetica",
+              "pdf_points": 9.565,
+              "span_count": 7,
+              "character_count": 7
+            },
+            {
+              "font_name": "CambriaMath",
+              "pdf_points": 7.174,
+              "span_count": 6,
+              "character_count": 6
+            },
+            {
+              "font_name": "Avenir-Book",
+              "pdf_points": 10.76,
+              "span_count": 1,
+              "character_count": 3
+            },
+            {
+              "font_name": "CambriaMath",
+              "pdf_points": 11.956,
+              "span_count": 1,
+              "character_count": 1
+            }
+          ]
+        },
+        {
+          "role": "caption",
+          "crop_bbox_pdf_points": [
+            50,
+            285,
+            545,
+            334
+          ],
+          "extractable_span_count": 9,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 6,
+              "character_count": 340
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 9.963,
+              "span_count": 1,
+              "character_count": 46
+            },
+            {
+              "font_name": "NimbusRomNo9L-ReguItal",
+              "pdf_points": 9.963,
+              "span_count": 2,
+              "character_count": 13
+            }
+          ]
+        },
+        {
+          "role": "body",
+          "crop_bbox_pdf_points": [
+            50,
+            340,
+            545,
+            720
+          ],
+          "extractable_span_count": 333,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 126,
+              "character_count": 2788
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 9.963,
+              "span_count": 3,
+              "character_count": 95
+            },
+            {
+              "font_name": "CMMI10",
+              "pdf_points": 9.963,
+              "span_count": 54,
+              "character_count": 70
+            },
+            {
+              "font_name": "CMR10",
+              "pdf_points": 9.963,
+              "span_count": 46,
+              "character_count": 68
+            },
+            {
+              "font_name": "CMMI7",
+              "pdf_points": 6.974,
+              "span_count": 45,
+              "character_count": 57
+            },
+            {
+              "font_name": "CMSY10",
+              "pdf_points": 9.963,
+              "span_count": 31,
+              "character_count": 48
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 11.955,
+              "span_count": 1,
+              "character_count": 25
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 10.959,
+              "span_count": 1,
+              "character_count": 18
+            },
+            {
+              "font_name": "CMR7",
+              "pdf_points": 6.974,
+              "span_count": 15,
+              "character_count": 15
+            },
+            {
+              "font_name": "CMSY7",
+              "pdf_points": 6.974,
+              "span_count": 6,
+              "character_count": 6
+            },
+            {
+              "font_name": "CMBX10",
+              "pdf_points": 9.963,
+              "span_count": 3,
+              "character_count": 5
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 4.981,
+              "span_count": 1,
+              "character_count": 3
+            },
+            {
+              "font_name": "CMEX10",
+              "pdf_points": 9.963,
+              "span_count": 1,
+              "character_count": 1
+            }
+          ]
+        }
+      ],
+      "raster_images_in_figure": [],
+      "visual_inspection": {
+        "actually_opened_individually": true,
+        "sequence": 6,
+        "path": "archive/v13_work/font_research/dit_p3_144dpi.png",
+        "sha256": "e269a07629bcfff18d98de4e5c553b868daac3f6e6543ad33ebc583c06316a54",
+        "dpi": 144,
+        "recorded_at_utc": "2026-12-08T08:08:49.355754+00:00",
+        "timing_note": "Actual display preceded this evidence serialization; the timestamp identifies record writing, not a fabricated display time."
+      }
+    },
+    {
+      "paper": "attention",
+      "figure": "Figure 1",
+      "pdf_page_1based": 3,
+      "source_url": "https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "pdf_path": "archive/v13_work/font_research/attention.pdf",
+      "pdf_sha256": "d87d482d5ae7960e2e43d7dd6d21377e60e73e8fce1bf2a01aff7aca8a08c537",
+      "pdf_bytes": 569417,
+      "page_size_pdf_points": [
+        612.0,
+        792.0
+      ],
+      "regions": [
+        {
+          "role": "figure",
+          "crop_bbox_pdf_points": [
+            180,
+            50,
+            435,
+            399
+          ],
+          "extractable_span_count": 0,
+          "font_runs": []
+        },
+        {
+          "role": "caption",
+          "crop_bbox_pdf_points": [
+            107,
+            403,
+            505,
+            419
+          ],
+          "extractable_span_count": 1,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 1,
+              "character_count": 47
+            }
+          ]
+        },
+        {
+          "role": "body",
+          "crop_bbox_pdf_points": [
+            107,
+            439,
+            505,
+            744
+          ],
+          "extractable_span_count": 53,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 10.062,
+              "span_count": 8,
+              "character_count": 536
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 9,
+              "character_count": 261
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.953,
+              "span_count": 2,
+              "character_count": 199
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.862,
+              "span_count": 3,
+              "character_count": 185
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.868,
+              "span_count": 1,
+              "character_count": 101
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.938,
+              "span_count": 1,
+              "character_count": 99
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 10.042,
+              "span_count": 2,
+              "character_count": 92
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.973,
+              "span_count": 3,
+              "character_count": 90
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 9.963,
+              "span_count": 5,
+              "character_count": 53
+            },
+            {
+              "font_name": "CMR10",
+              "pdf_points": 9.963,
+              "span_count": 7,
+              "character_count": 45
+            },
+            {
+              "font_name": "CMMI10",
+              "pdf_points": 9.963,
+              "span_count": 9,
+              "character_count": 15
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 6.974,
+              "span_count": 1,
+              "character_count": 5
+            },
+            {
+              "font_name": "CMMI7",
+              "pdf_points": 6.974,
+              "span_count": 2,
+              "character_count": 2
+            }
+          ]
+        }
+      ],
+      "raster_images_in_figure": [
+        {
+          "bbox": [
+            196.5590057373047,
+            72.00198364257812,
+            415.43902587890625,
+            394.4179992675781
+          ],
+          "pixel_size": [
+            1520,
+            2239
+          ]
+        }
+      ],
+      "visual_inspection": {
+        "actually_opened_individually": true,
+        "sequence": 7,
+        "path": "archive/v13_work/font_research/attention_p3_144dpi.png",
+        "sha256": "dfc8bb74eabe828f3e5810dcdccbc456d0fd4ee41ca009b75a3950295e1cab3d",
+        "dpi": 144,
+        "recorded_at_utc": "2026-12-08T08:08:49.511205+00:00",
+        "timing_note": "Actual display preceded this evidence serialization; the timestamp identifies record writing, not a fabricated display time."
+      }
+    },
+    {
+      "paper": "attention",
+      "figure": "Figure 2",
+      "pdf_page_1based": 4,
+      "source_url": "https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "pdf_path": "archive/v13_work/font_research/attention.pdf",
+      "pdf_sha256": "d87d482d5ae7960e2e43d7dd6d21377e60e73e8fce1bf2a01aff7aca8a08c537",
+      "pdf_bytes": 569417,
+      "page_size_pdf_points": [
+        612.0,
+        792.0
+      ],
+      "regions": [
+        {
+          "role": "figure",
+          "crop_bbox_pdf_points": [
+            140,
+            60,
+            470,
+            254
+          ],
+          "extractable_span_count": 2,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 2,
+              "character_count": 48
+            }
+          ]
+        },
+        {
+          "role": "caption",
+          "crop_bbox_pdf_points": [
+            107,
+            273,
+            505,
+            297
+          ],
+          "extractable_span_count": 2,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 10.062,
+              "span_count": 1,
+              "character_count": 95
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 1,
+              "character_count": 37
+            }
+          ]
+        },
+        {
+          "role": "body",
+          "crop_bbox_pdf_points": [
+            107,
+            316,
+            505,
+            716
+          ],
+          "extractable_span_count": 97,
+          "font_runs": [
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 10.062,
+              "span_count": 3,
+              "character_count": 294
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.963,
+              "span_count": 11,
+              "character_count": 257
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.987,
+              "span_count": 5,
+              "character_count": 195
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.983,
+              "span_count": 5,
+              "character_count": 191
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.973,
+              "span_count": 1,
+              "character_count": 104
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 8.876,
+              "span_count": 3,
+              "character_count": 102
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.958,
+              "span_count": 2,
+              "character_count": 100
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.888,
+              "span_count": 1,
+              "character_count": 99
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.893,
+              "span_count": 1,
+              "character_count": 98
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.948,
+              "span_count": 2,
+              "character_count": 97
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.997,
+              "span_count": 2,
+              "character_count": 94
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.992,
+              "span_count": 2,
+              "character_count": 94
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 10.007,
+              "span_count": 2,
+              "character_count": 93
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 10.037,
+              "span_count": 2,
+              "character_count": 92
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 9.978,
+              "span_count": 4,
+              "character_count": 90
+            },
+            {
+              "font_name": "CMMI10",
+              "pdf_points": 9.963,
+              "span_count": 17,
+              "character_count": 35
+            },
+            {
+              "font_name": "NimbusRomNo9L-Medi",
+              "pdf_points": 9.963,
+              "span_count": 2,
+              "character_count": 25
+            },
+            {
+              "font_name": "CMR10",
+              "pdf_points": 9.963,
+              "span_count": 3,
+              "character_count": 24
+            },
+            {
+              "font_name": "CMMI7",
+              "pdf_points": 6.974,
+              "span_count": 12,
+              "character_count": 12
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 6.974,
+              "span_count": 3,
+              "character_count": 7
+            },
+            {
+              "font_name": "CMMI9",
+              "pdf_points": 8.966,
+              "span_count": 2,
+              "character_count": 4
+            },
+            {
+              "font_name": "CMSY10",
+              "pdf_points": 9.963,
+              "span_count": 3,
+              "character_count": 3
+            },
+            {
+              "font_name": "CMMI5",
+              "pdf_points": 4.981,
+              "span_count": 3,
+              "character_count": 3
+            },
+            {
+              "font_name": "CMR7",
+              "pdf_points": 6.974,
+              "span_count": 2,
+              "character_count": 2
+            },
+            {
+              "font_name": "CMSY7",
+              "pdf_points": 6.974,
+              "span_count": 2,
+              "character_count": 2
+            },
+            {
+              "font_name": "NimbusRomNo9L-Regu",
+              "pdf_points": 5.978,
+              "span_count": 1,
+              "character_count": 1
+            },
+            {
+              "font_name": "CMMI6",
+              "pdf_points": 5.978,
+              "span_count": 1,
+              "character_count": 1
+            }
+          ]
+        }
+      ],
+      "raster_images_in_figure": [
+        {
+          "bbox": [
+            174.9600067138672,
+            94.02497863769531,
+            239.04000854492188,
+            221.32098388671875
+          ],
+          "pixel_size": [
+            445,
+            884
+          ]
+        },
+        {
+          "bbox": [
+            346.7720031738281,
+            82.68698120117188,
+            467.0119934082031,
+            267.29498291015625
+          ],
+          "pixel_size": [
+            835,
+            1282
+          ]
+        }
+      ],
+      "visual_inspection": {
+        "actually_opened_individually": true,
+        "sequence": 8,
+        "path": "archive/v13_work/font_research/attention_detail_p4_144dpi.png",
+        "sha256": "49142e13b9f54aea090324c9578b8f4e97058022d97af3552cd39d9cfdee3d46",
+        "dpi": 144,
+        "recorded_at_utc": "2026-12-08T08:08:49.590310+00:00",
+        "timing_note": "Actual display preceded this evidence serialization; the timestamp identifies record writing, not a fabricated display time."
+      }
+    }
+  ],
+  "secondary_primary_docs": [
+    {
+      "url": "https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/",
+      "web_ref": "turn898665942search1"
+    },
+    {
+      "url": "https://ctan.org/pkg/mathptmx",
+      "web_ref": "turn898665942search3"
+    },
+    {
+      "url": "https://ctan.org/pkg/newtx",
+      "web_ref": "turn898665942search5"
+    },
+    {
+      "url": "https://matplotlib.org/stable/users/explain/text/pgf.html",
+      "web_ref": "turn898665942search7"
+    }
+  ]
+}

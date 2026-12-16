@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "research_date": "2026-12-08",
+  "pattern_count": 10,
+  "patterns": [
+    {
+      "id": "P01",
+      "title": "结果主导 teaser",
+      "layout_grammar_and_role": "主要结果占主区域，少量次级结果构成规则网格；适合生成、重建、编辑、感知能力展示。参照 DiT / DDPM 首图。",
+      "visual_focus": "最能体现本文能力的实际输出；可用一个同步 ROI 强调核心恢复细节。",
+      "figure_vs_tex_responsibility": "图内保留识别结果所需的短标签；caption 首句给贡献主张，后续给数据/设置/面板解释；算法放方法节。",
+      "anti_patterns": "图内再加整段标题；给所有样本不同大小却暗示可比；用无关插画遮住实际结果。",
+      "acceptance_checks": "每张结果有源文件与样本 ID；比较组共享裁切坐标和显示变换；最终列宽下关键细节可辨；结果像素来自真实实验输出。",
+      "status": "research-derived workflow rule; not a conference mandate"
+    },
+    {
+      "id": "P02",
+      "title": "任务–机制–支撑三联",
+      "layout_grammar_and_role": "三块按一个阅读方向连接，分别交代任务、核心机制、数据/评测支撑；适合多贡献基础模型。参照 SAM Fig.1。",
+      "visual_focus": "中间关键机制与最右支撑事实之间的因果叙事。",
+      "figure_vs_tex_responsibility": "图内用语义对象及短角色名；贡献之间的逻辑、规模数字的定义和引用由 caption / 正文承担。",
+      "anti_patterns": "三张互不相干的小海报；每块均放多个大标题；机械强行做三栏。",
+      "acceptance_checks": "独立读者能复述三块各自作用；读图顺序唯一；跨块同一符号/颜色含义一致；每块对同一主张提供信息。",
+      "status": "research-derived workflow rule; not a conference mandate"
+    },
+    {
+      "id": "P03",
+      "title": "对象状态变化",
+      "layout_grammar_and_role": "输入对象→中间表示→输出对象；通过数量、遮挡、尺度、排列变化说明操作；适合 masked modeling、压缩、蒸馏、token 化。参照 MAE Fig.1。",
+      "visual_focus": "本文独有的状态转换或处理位置。",
+      "figure_vs_tex_responsibility": "图内给对象、操作和必要符号；采样比例、训练目标、部署处理与完整定义进入 TeX。",
+      "anti_patterns": "只画 Encoder→Decoder 等普通方块，完全看不见变换了什么；把 latent 画成最终像素。",
+      "acceptance_checks": "每个对象类型在语义表中有定义；输入/输出状态对应真实算法；数量变化与维度检查一致；加入或丢弃的对象都有确切位置。",
+      "status": "research-derived workflow rule; not a conference mandate"
+    },
+    {
+      "id": "P04",
+      "title": "对齐的双路径",
+      "layout_grammar_and_role": "两条泳道按相同阶段对齐；公共部分复用视觉语言，不同部分明确突出；适合 online–target、teacher–student、双模态。参照 BYOL / I-JEPA。",
+      "visual_focus": "真正的不对称：predictor、目标构造、条件位置、梯度处理等。",
+      "figure_vs_tex_responsibility": "图内显示关键差异与必要 sg / EMA 关系；更新公式和全部优化细节在 TeX。",
+      "anti_patterns": "画得完全对称导致创新消失；用装饰锁把 EMA target 误画成冻结；上下路径名称和实际参数混用。",
+      "acceptance_checks": "每个分支逐节点对照实现；共享权重、EMA、stop-gradient、loss target 分别核查；各阶段列对齐；同一输入派生关系可追踪。",
+      "status": "research-derived workflow rule; not a conference mandate"
+    },
+    {
+      "id": "P05",
+      "title": "训练–推理分区",
+      "layout_grammar_and_role": "共用模块用同一 ID；训练与部署分别成清晰区域或两个小面板，必要时只在 caption 说明移除组件。参照 MAE / BYOL 的图文分工及 DDPM 算法。",
+      "visual_focus": "本文训练机制如何变成部署能力或效率收益。",
+      "figure_vs_tex_responsibility": "图内只留决定读图的 train / inference 差别；完整训练循环、采样循环、优化器和推导保留在 TeX。",
+      "anti_patterns": "同一箭头被读成数据流又被读成参数更新；把所有训练超参塞进 Fig.1；推理路径仍残留训练专用分支。",
+      "acceptance_checks": "从推理输入独立遍历至输出，不能经过训练专用节点；共享模块参数身份一致；端点、时间下标与代码匹配；部署差异与正文一致。",
+      "status": "research-derived workflow rule; not a conference mandate"
+    },
+    {
+      "id": "P06",
+      "title": "多尺度折返主干",
+      "layout_grammar_and_role": "单调下采样–瓶颈–单调上采样，skip 走独立通道；小面板展开创新 block。参照 Restormer Fig.2。",
+      "visual_focus": "本文 block 与多尺度信息如何交互。",
+      "figure_vs_tex_responsibility": "图内可显示尺度/通道、融合操作和模块简称；层数表、算子定义及复杂度证明留在 TeX。",
+      "anti_patterns": "所有层画成立体砖块；skip 线穿过节点；为了整齐更改真实融合位置。",
+      "acceptance_checks": "每条 skip 的源/目标尺度相符；concat/add 等融合含义单独核查；所有端口可辨；主干与展开模块的名称、符号、次数一致。",
+      "status": "research-derived workflow rule; not a conference mandate"
+    },
+    {
+      "id": "P07",
+      "title": "总览＋创新局部展开",
+      "layout_grammar_and_role": "上/左是整体流程，下/右是 1–3 个核心模块放大；用对应标记建立定位，绝不把细节重复塞回主干。参照 Restormer / DiT。",
+      "visual_focus": "本文区别于通用 backbone 的局部。",
+      "figure_vs_tex_responsibility": "总览保留角色；局部保留决定性操作；完整公式、推导和变体设置由 TeX 负责。",
+      "anti_patterns": "把普通部分比创新部分画得更大更亮；局部与主干连接对不上；所有细节平铺造成几十节点无层级。",
+      "acceptance_checks": "每个 inset 有明确来源节点；每条局部输入/输出可映射到总览端口；不同层次有清楚尺度差；最终缩印后细节仍可读。",
+      "status": "research-derived workflow rule; not a conference mandate"
+    },
+    {
+      "id": "P08",
+      "title": "推理–行动–观察闭环",
+      "layout_grammar_and_role": "环路或折返泳道表达下一轮输入来自前一轮观察；旁边放一个决定性真实轨迹片段。由 ReAct 的方法与 Fig.1 轨迹归纳。",
+      "visual_focus": "本文利用新观察改变下一步动作并完成任务的能力。",
+      "figure_vs_tex_responsibility": "图内保留角色、状态对象和决定性证据；完整 prompts / 轨迹 / 终止判据在 TeX 与附录。",
+      "anti_patterns": "机器人/脑图标取代方法语义；把开放环装成闭环；箭头回到错误状态；长文本占满首图。",
+      "acceptance_checks": "对一条真实轨迹逐步重放；每条反馈边指向真实更新位置；停止/输出可定位；动作与观察不可互换；成功片段可追溯。",
+      "status": "research-derived workflow rule; not a conference mandate"
+    },
+    {
+      "id": "P09",
+      "title": "同题问题–方案比较",
+      "layout_grammar_and_role": "基线与本文共享输入、阶段和空间锚点；在真实发生差异的部位对照，而不是各画一套不同世界。参照 ReAct Fig.1 与 I-JEPA Fig.2 的对齐思想。",
+      "visual_focus": "本文补上的机制与可见改进。",
+      "figure_vs_tex_responsibility": "图内标出结构差异或证据细节；caption 正面陈述本文机制与收益，正文解释原因。",
+      "anti_patterns": "给基线低分辨率/不同裁切；虚构基线失败；为了“平衡”取消本文视觉焦点。",
+      "acceptance_checks": "对照条件一致；差异注释逐项有证据；baseline 仍完整可识别；本文优势一眼可见；结论与正文主张同向。",
+      "status": "research-derived workflow rule; not a conference mandate"
+    },
+    {
+      "id": "P10",
+      "title": "效率–质量优势锚点",
+      "layout_grammar_and_role": "精简 Pareto / trade-off 图，直接标注方法名；Ours 使用统一强调编码，相关基线保留可读性。参照 I-JEPA / BYOL / Restormer 首图。",
+      "visual_focus": "本文占据的性能–资源位置及已核实的收益。",
+      "figure_vs_tex_responsibility": "图内用直接 gain / speedup 标注、单位、必要图例；实验定义、测量设置与统计说明在 caption / 正文。",
+      "anti_patterns": "所有点同等视觉权重；为了克制取消 Ours；用装饰“better”箭头代替真实可读数据；不一致横轴成本口径。",
+      "acceptance_checks": "所有值由数据重建；收益宏与表/正文同源；方向标记与坐标含义一致；标签无覆盖；灰度也能识别 Ours。",
+      "status": "research-derived workflow rule; not a conference mandate"
+    }
+  ]
+}

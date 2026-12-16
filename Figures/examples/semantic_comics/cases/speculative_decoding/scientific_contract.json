@@ -1,0 +1,20 @@
+{
+  "mechanism": "exact speculative sampling with first-rejection correction",
+  "inputs": [
+    "prefix",
+    "draft distributions q",
+    "target distributions p"
+  ],
+  "outputs": [
+    "accepted prefix plus residual correction OR all accepted plus one target token"
+  ],
+  "state_invariants": [
+    "retain longest accepted prefix",
+    "discard suffix after first rejection",
+    "all-accepted branch samples extra target token"
+  ],
+  "focus": "one parallel target pass verifies a multi-token proposal",
+  "illustrated_rejection_position": 3,
+  "illustrated_accepted_prefix": 2,
+  "draft_k": 4
+}

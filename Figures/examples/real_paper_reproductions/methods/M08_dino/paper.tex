@@ -1,0 +1,25 @@
+\documentclass[10pt,twocolumn,a4paper]{article}
+\usepackage[textwidth=174mm,top=17mm,bottom=20mm,columnsep=8mm]{geometry}
+\input{paper_fonts.tex}
+\input{preamble.tex}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage{caption,catchfile,multicol}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+\CatchFileDef{\SFWCurrentCaption}{caption.tex}{\endlinechar=32}
+\newsavebox{\SFWCurrentFigure}
+\AtBeginDocument{\sbox{\SFWCurrentFigure}{\input{figure.tex}\unskip}
+\ifdim\wd\SFWCurrentFigure>\columnwidth
+\PackageError{real-paper-reproduction}{Native figure exceeds manuscript width}{Reflow the source.}\fi}
+\brokenpenalty=10000\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\section*{\input{title.tex}}
+\begin{center}
+\usebox{\SFWCurrentFigure}
+\captionof{figure}{\SFWCurrentCaption}\label{fig:reconstructed}
+\end{center}
+
+\input{body.tex}
+
+\end{document}

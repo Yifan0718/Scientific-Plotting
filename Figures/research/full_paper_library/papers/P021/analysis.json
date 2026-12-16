@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:B01",
+    "source_url": "https://proceedings.mlr.press/v139/jia21b.html",
+    "pdf_url": "https://proceedings.mlr.press/v139/jia21b/jia21b.pdf",
+    "version": "PMLR v139 ICML 2021 publisher PDF; retrieved bytes pinned by SHA256",
+    "pdf_sha256": "48d142eb9424e93b48dcf852305c18f660a487f735c133ec790430cc6696c469",
+    "pdf_bytes": 1918271,
+    "pdf_pages": 13
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 5,
+    "numbered_tables": 12,
+    "total_items": 17,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P021",
+  "title": "Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision",
+  "reviewer": "reader-faa3a1",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P021-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P021-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P021-V008"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P021-V008"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P021-V008"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P021-V005"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P021-V005"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P021-V005"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P021-V005"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P021-V006"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P021-V006"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P021-V006"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P021-V007"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P021-V007"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P021-V008"
+    },
+    {
+      "item_id": "T11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P021-V009"
+    },
+    {
+      "item_id": "SuppT1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "a956778dc04875f9b3ea1626c529c58be450c547a18efbf595bd968cb2d41450",
+      "actual_view_event": "P021-SV001"
+    }
+  ],
+  "section_coverage": [
+    "1 Introduction",
+    "2 Related Work",
+    "3 Large-scale noisy image-text dataset",
+    "4 Pre-training and Task Transfer",
+    "5 Experimental Results",
+    "6 Ablation Study",
+    "7 Analysis of Learned Embeddings",
+    "8 Multilingual ALIGN",
+    "9 Conclusion",
+    "10 Social Impacts",
+    "Acknowledgments",
+    "References",
+    "Supplement 1 Remove Near-Duplicate Test Images",
+    "Supplement 2 SimLex-999",
+    "Supplement References"
+  ],
+  "formal_materials_status": "SEPARATELY_FULLY_READ",
+  "supplement_check": {
+    "status": "SEPARATELY_FULLY_READ",
+    "evidence_urls": [
+      "https://proceedings.mlr.press/v139/jia21b.html",
+      "https://proceedings.mlr.press/v139/jia21b/jia21b-supp.pdf"
+    ],
+    "finding": "Official separate 2-page supplement fully read, all one table displayed; no separate additional formal artifact linked."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "1.8B weakly filtered, not unfiltered; dual encoder contrastive model.",
+    "F4/F5 are retrieval from a separate 160M index, not generated or edited images.",
+    "F5 seven rows all displayed in enlarged view.",
+    "ImageNet zero-shot, frozen and full-finetuning results have distinct protocols.",
+    "Supplement SimLex uses pre-projection CLS; auxiliary dedup model is separately supervised."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "6da07bfef1dd456df3977c558122c95fbb7b7eaadc16f88e99bd5cfafada4195",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P021-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "48d142eb9424e93b48dcf852305c18f660a487f735c133ec790430cc6696c469",
+      "render_dpi": 135,
+      "render_sha256": "5f29716514474f32cf89ac1e037ba03fe447d550e743bb6f2303970eb15db589",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P021-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "48d142eb9424e93b48dcf852305c18f660a487f735c133ec790430cc6696c469",
+      "render_dpi": 135,
+      "render_sha256": "59c776d24913265388e3d645ee51f57e606701297ed3f372ff97767506dddb4f",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P021-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "48d142eb9424e93b48dcf852305c18f660a487f735c133ec790430cc6696c469",
+      "render_dpi": 135,
+      "render_sha256": "27e5c785da7c1369f3ba214ec3aea3981f99168cc687c4216027fceea1584ef6",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P021-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "48d142eb9424e93b48dcf852305c18f660a487f735c133ec790430cc6696c469",
+      "render_dpi": 135,
+      "render_sha256": "9c67cc9342ad1e6ee577b1181702a7012df1fe026482996fe01676b6a3e420a5",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P021-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "48d142eb9424e93b48dcf852305c18f660a487f735c133ec790430cc6696c469",
+      "render_dpi": 135,
+      "render_sha256": "aed99941d84bd11bd5e81edaa7d32397bfe2ecb3635904c3764f09bd4e0fcc6e",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P021-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "48d142eb9424e93b48dcf852305c18f660a487f735c133ec790430cc6696c469",
+      "render_dpi": 135,
+      "render_sha256": "4cae2f4bf538bb042444af2e1a87b2814958c20b3f36de3ec26f50244b9c80a1",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P021-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "48d142eb9424e93b48dcf852305c18f660a487f735c133ec790430cc6696c469",
+      "render_dpi": 135,
+      "render_sha256": "1c5f4071f00af25cd1dadebbd87f68838551aa49fbc2ba458cefef3ae145ed80",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P021-SV001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "a956778dc04875f9b3ea1626c529c58be450c547a18efbf595bd968cb2d41450",
+      "render_dpi": 135,
+      "render_sha256": "aa829183497872cf9b8e0e55d528a57d6565d48be43dc986da23762ec13ed2d2",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole supplementary page, single table fully assessed",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "supplementary_sources": [
+    {
+      "source_id": "P021-supplement",
+      "source_url": "https://proceedings.mlr.press/v139/jia21b/jia21b-supp.pdf",
+      "pdf_sha256": "a956778dc04875f9b3ea1626c529c58be450c547a18efbf595bd968cb2d41450",
+      "pdf_pages": 2,
+      "path_base": "recovered_project_root",
+      "text_read_pages_1based": [
+        1,
+        2
+      ],
+      "reviewer": "reader-faa3a1"
+    }
+  ],
+  "source_reading_coverage": [
+    {
+      "source_pdf_sha256": "48d142eb9424e93b48dcf852305c18f660a487f735c133ec790430cc6696c469",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "reviewer": "reader-faa3a1"
+    },
+    {
+      "source_id": "P021-supplement",
+      "source_url": "https://proceedings.mlr.press/v139/jia21b/jia21b-supp.pdf",
+      "pdf_sha256": "a956778dc04875f9b3ea1626c529c58be450c547a18efbf595bd968cb2d41450",
+      "pdf_pages": 2,
+      "path_base": "recovered_project_root",
+      "text_read_pages_1based": [
+        1,
+        2
+      ],
+      "reviewer": "reader-faa3a1"
+    }
+  ],
+  "detail_views": [
+    {
+      "item_id": "F4",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "48d142eb9424e93b48dcf852305c18f660a487f735c133ec790430cc6696c469",
+      "render_sha256": "8c56aa251ddf8590a936fca09366433fda93065176fd904129da975d5dc3e1b3",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "entire figure at enlarged resolution, all panels"
+    },
+    {
+      "item_id": "F5",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "48d142eb9424e93b48dcf852305c18f660a487f735c133ec790430cc6696c469",
+      "render_sha256": "16c06862512975d8cb6a5f8156801c21f64635825563bc20ab2e1523cf062196",
+      "path_base": "recovered_project_root",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "entire figure at enlarged resolution, all panels"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "source": {
+    "title": "Instant Neural Graphics Primitives with a Multiresolution Hash Encoding",
+    "authors": [
+      "Thomas Müller",
+      "Alex Evans",
+      "Christoph Schied",
+      "Alexander Keller"
+    ],
+    "year": 2022,
+    "venue": "ACM Transactions on Graphics 41(4), SIGGRAPH 2022",
+    "url": "https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf",
+    "figure": "9",
+    "page_1based": 8,
+    "pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+    "figure_bbox_pdf_pt": [
+      51.5,
+      498,
+      561,
+      644
+    ],
+    "examined_version": "Author-hosted TOG 41(4) 2022 manuscript (mueller2022instant.pdf); SHA256 pinned"
+  },
+  "assets": [
+    {
+      "id": "nrc_0_0",
+      "file": "nrc_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 32,
+        "crop_px": [
+          393,
+          0,
+          1120,
+          1080
+        ]
+      }
+    },
+    {
+      "id": "nrc_0_1",
+      "file": "nrc_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 34,
+        "crop_px": [
+          601,
+          0,
+          1324,
+          1080
+        ]
+      }
+    },
+    {
+      "id": "nrc_0_2",
+      "file": "nrc_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 35,
+        "crop_px": [
+          603,
+          0,
+          1325,
+          1080
+        ]
+      }
+    },
+    {
+      "id": "nrc_inset_0",
+      "file": "nrc_inset_0.png",
+      "selector": {
+        "type": "native",
+        "index": 33,
+        "crop_px": [
+          489,
+          520,
+          642,
+          586
+        ]
+      }
+    },
+    {
+      "id": "nrc_1_0",
+      "file": "nrc_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 36,
+        "crop_px": [
+          395,
+          0,
+          1121,
+          1080
+        ]
+      }
+    },
+    {
+      "id": "nrc_1_1",
+      "file": "nrc_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 38,
+        "crop_px": [
+          604,
+          0,
+          1325,
+          1080
+        ]
+      }
+    },
+    {
+      "id": "nrc_1_2",
+      "file": "nrc_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 39,
+        "crop_px": [
+          605,
+          0,
+          1335,
+          1080
+        ]
+      }
+    },
+    {
+      "id": "nrc_inset_1",
+      "file": "nrc_inset_1.png",
+      "selector": {
+        "type": "native",
+        "index": 37,
+        "crop_px": [
+          490,
+          520,
+          643,
+          586
+        ]
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

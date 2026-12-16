@@ -1,0 +1,393 @@
+{
+  "paper_id": "P112",
+  "title": "A Neural Representation of Sketch Drawings",
+  "reviewer": "reader-bc0300",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "actual_view_event": "P112-main-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P112-main-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P112-main-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P112-main-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P112-main-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P112-main-V007"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P112-main-V007"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "actual_view_event": "P112-main-V008"
+    },
+    {
+      "item_id": "SuppF1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 10,
+      "actual_view_event": "P112-main-V010"
+    },
+    {
+      "item_id": "SuppF2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 10,
+      "actual_view_event": "P112-main-V010"
+    },
+    {
+      "item_id": "SuppF3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 12,
+      "actual_view_event": "P112-main-V012"
+    },
+    {
+      "item_id": "SuppF4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 12,
+      "actual_view_event": "P112-main-V012"
+    },
+    {
+      "item_id": "SuppF5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 13,
+      "actual_view_event": "P112-main-V013"
+    },
+    {
+      "item_id": "SuppF6",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 13,
+      "actual_view_event": "P112-main-V013"
+    },
+    {
+      "item_id": "SuppF7",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 14,
+      "actual_view_event": "P112-main-V014"
+    },
+    {
+      "item_id": "SuppF8",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 14,
+      "actual_view_event": "P112-main-V014"
+    },
+    {
+      "item_id": "SuppF9",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 15,
+      "actual_view_event": "P112-main-V015"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P112-main-V006"
+    },
+    {
+      "item_id": "SuppT1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 10,
+      "actual_view_event": "P112-main-V010"
+    }
+  ],
+  "section_coverage": [
+    "Main1–6",
+    "MainReferences",
+    "Supplement1Dataset",
+    "Supplement2Training",
+    "Supplement3ModelConfiguration",
+    "Supplement4Limitations",
+    "Supplement5MultiSketchInterpolation",
+    "Supplement6LossAndCoherency",
+    "Supplement7AcknowledgementsAndReferences"
+  ],
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "supplement_check": {
+    "status": "IN_MAIN_DOCUMENT",
+    "evidence_urls": [
+      "https://arxiv.org/pdf/1704.03477v4",
+      "https://research.google/pubs/a-neural-representation-of-sketch-drawings/"
+    ],
+    "finding": "Selected author v4 explicitly includes complete Supplementary Material pp10–15 sections1–7; all read/displayed. Earlier20page Google download not counted as read; acceptedOpenreview PDF not asserted identical."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "MainT1 prose misnames KL term LR",
+    "MainF3 color encodes temperature; SuppF7/8 colors added for visual effect",
+    "SuppF5 row-major1D interpolation distinct from four-cornerF6–8",
+    "Conditional reconstruction likelihood can improve while semantic coherence drops",
+    "Decoder-only completion uses hidden state not latent encoding of full sketch",
+    "v4 selected as fixed author version, complete official supplement embedded"
+  ],
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_id": "main",
+    "pdf_url": "https://arxiv.org/pdf/1704.03477v4",
+    "version": "Author arXiv v4 dated 2017-05-19, 15 pages including complete supplementary material; not asserted identical to ICLR2018 accepted PDF",
+    "pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+    "pdf_pages": 15,
+    "path_base": "recovered_project_root"
+  },
+  "supplementary_sources": [],
+  "source_reading_coverage": [
+    {
+      "source_id": "main",
+      "pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 17,
+    "numbered_tables": 2,
+    "total_items": 19,
+    "checked_against_full_text_and_pages": true
+  },
+  "visual_events": [
+    {
+      "event_id": "P112-main-V001",
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "2aee86d334de4259cea72979b89590de4bc55a64ea1df089a273693262c30d2f",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V002",
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "9ffc00c849cbc1135d2cee867f800f6b66c8823b3912e0c59122c494b2927140",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V003",
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "fe65aaa34124f2c65bec511319e6d9820fb4897b5360d7a2072af310a9d6a78b",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V004",
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "336fbd379ec486806a0d08ef7c01867040144e34fbba785f5193aa58c7727287",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V005",
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "6b73b32bd1280f655f7f105a22e2e4c024d84c04f7fcd05ac81ec62acab6e036",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V006",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "493aa91a924e47fef42193b1ef2ec46d3e93dd66b1d03c72b900a51ec17689d1",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V007",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "1f3196a7e78f654e829f1fb48d3aab9ce814c672743899ca970458d4d192097f",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V008",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "9f2accbdcd243778fd9e3f631764b5400c98ae1728b9c6073a8d5e13333aa25b",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V010",
+      "source_id": "main",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "925907fe2f563cb3b9ef55c08a7a64f87a0c859fe528d67b29568a9ea8ddeb44",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V012",
+      "source_id": "main",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "49cc418678fcee6e0dd33560f42782b87e4364a96a5d64f21d5d16f9d006bdd6",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V013",
+      "source_id": "main",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "6192942ff92f05e51a59b1f94e2cc267c90aff5274a4d2e9bf3871f0b078e9c9",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V014",
+      "source_id": "main",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "32c39336fd48b9428d3e8311e0c9b7886b3875e06cfa631b74f40ab095578359",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P112-main-V015",
+      "source_id": "main",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "render_dpi": 135,
+      "render_sha256": "24864623206cef50ab811f7cc8504d3d3fa2b081774c733d8c8b4196e0dce829",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "0de10ab69adf3870d8ea65c919eaab079519c902d88fff64f8e8f75a4610bfe5",
+  "reproduction_count_contribution": 0
+}

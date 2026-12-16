@@ -1,0 +1,215 @@
+\begingroup%
+\definecolor{SFWMink}{HTML}{233841}%
+\definecolor{SFWMmuted}{HTML}{63747C}%
+\definecolor{SFWMrule}{HTML}{CBD4D7}%
+\definecolor{SFWMpaper}{HTML}{FBF8F0}%
+\definecolor{SFWMteal}{HTML}{176C74}%
+\definecolor{SFWMtealsoft}{HTML}{E4F0EF}%
+\definecolor{SFWMblue}{HTML}{3E6996}%
+\definecolor{SFWMbluesoft}{HTML}{E9F0F8}%
+\definecolor{SFWMamber}{HTML}{AB6A13}%
+\definecolor{SFWMambersoft}{HTML}{FAE9C8}%
+\definecolor{SFWMrose}{HTML}{A34F64}%
+\definecolor{SFWMrosesoft}{HTML}{F5E7EC}%
+\definecolor{SFWMviolet}{HTML}{765590}%
+\definecolor{SFWMvioletsoft}{HTML}{EFE8F4}%
+\definecolor{SFWMwhite}{HTML}{FFFFFF}%
+\definecolor{SFWMgraysoft}{HTML}{F2F4F5}%
+\begin{tikzpicture}[x=1mm,y=-1mm,font=\FigLabelFont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (174,108);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (0,3) {Task and observation tokens};
+\node[anchor=west,align=left,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=30mm] at (9,10) {Put the knife\\on the plate};
+\begin{scope}[shift={(20,21)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft,rounded corners=.65mm] (-18.5,-3.5) rectangle (18.5,3.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=33.8mm] at (20,21) {Language encoder};
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (20,14) -- (20,17.5);
+\draw[draw=SFWMrule,line width=0.35pt,line join=round,line cap=round,fill=SFWMwhite] (1.8,27.2) rectangle (34.199999999999996,31.799999999999997);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (3,28) rectangle (9,31);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (11,28) rectangle (17,31);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (19,28) rectangle (25,31);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (27,28) rectangle (33,31);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (20,24.5) -- (20,27.2);
+\begin{scope}[shift={(20,36)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (2.5 and 2.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=3.8mm] at (20,36) {$+$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (8,36) {$p$};
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (20,31.8) -- (20,33.5);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (10,36) -- (17.5,36);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (20,38.5) -- (20,40.2);
+\draw[draw=SFWMrule,line width=0.35pt,line join=round,line cap=round,fill=SFWMwhite] (1.8,40.2) rectangle (34.199999999999996,44.800000000000004);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (3,41) rectangle (9,44);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (11,41) rectangle (17,44);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (19,41) rectangle (25,44);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (27,41) rectangle (33,44);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (38.5,42.5) {$\mathcal T_T$};
+\node[inner sep=0pt] at (20,61) {\includegraphics[width=27mm,height=27mm,keepaspectratio]{\detokenize{assets/robot_observation.png}}};
+\draw[draw=SFWMwhite,line width=0.65pt,line join=round,line cap=round] (15.5,47.5) -- (15.5,74.5);
+\draw[draw=SFWMwhite,line width=0.65pt,line join=round,line cap=round] (24.5,47.5) -- (24.5,74.5);
+\draw[draw=SFWMwhite,line width=0.65pt,line join=round,line cap=round] (6.5,56.5) -- (33.5,56.5);
+\draw[draw=SFWMwhite,line width=0.65pt,line join=round,line cap=round] (6.5,65.5) -- (33.5,65.5);
+\begin{scope}[shift={(20,80)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft] (-13.0,-3.5) -- (13.0,-1.9250000000000003) -- (13.0,1.9250000000000003) -- (-13.0,3.5) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=22.8mm] at (20,80) {CNN};
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (20,74.5) -- (20,77.2875);
+\draw[draw=SFWMrule,line width=0.35pt,line join=round,line cap=round,fill=SFWMwhite] (1.8,85.2) rectangle (34.199999999999996,89.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (3,86) rectangle (9,89);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (11,86) rectangle (17,89);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (19,86) rectangle (25,89);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (27,86) rectangle (33,89);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (20,82.7125) -- (20,85.2);
+\begin{scope}[shift={(20,95)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (2.5 and 2.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=3.8mm] at (20,95) {$+$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (8,95) {$p$};
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (10,95) -- (17.5,95);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (20,97.5) -- (20,99.2);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (20,89.8) -- (20,92.5);
+\draw[draw=SFWMrule,line width=0.35pt,line join=round,line cap=round,fill=SFWMwhite] (1.8,99.2) rectangle (34.199999999999996,103.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (3,100) rectangle (9,103);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (11,100) rectangle (17,103);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (19,100) rectangle (25,103);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (27,100) rectangle (33,103);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (38.5,101.5) {$\mathcal T_o$};
+\draw[draw=SFWMrule,line width=0.45pt,line join=round,line cap=round] (43,5) -- (43,104);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (47,4) {Pre-training};
+\draw[draw=SFWMteal,line width=0.5pt,line join=round,line cap=round,fill=SFWMtealsoft] (49,14) rectangle (72,39);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (50.8,16) rectangle (54.75,18.8);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (55.949999999999996,16) rectangle (59.9,18.8);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (61.099999999999994,16) rectangle (65.05,18.8);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (66.25,16) rectangle (70.2,18.8);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (50.8,34) rectangle (54.75,36.8);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (55.949999999999996,34) rectangle (59.9,36.8);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (61.099999999999994,34) rectangle (65.05,36.8);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (66.25,34) rectangle (70.2,36.8);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=25mm] at (60.5,10) {Task};
+\draw[draw=SFWMblue,line width=0.5pt,line join=round,line cap=round,fill=SFWMbluesoft] (74,14) rectangle (99,39);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (75.8,16) rectangle (80.25,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (81.45,16) rectangle (85.9,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (87.1,16) rectangle (91.55,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (92.75,16) rectangle (97.2,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (75.8,34) rectangle (80.25,36.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (81.45,34) rectangle (85.9,36.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (87.1,34) rectangle (91.55,36.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (92.75,34) rectangle (97.2,36.8);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=27mm] at (86.5,10) {Observation};
+\draw[draw=SFWMviolet,line width=0.5pt,line join=round,line cap=round,fill=SFWMvioletsoft] (101,14) rectangle (110,39);
+\draw[draw=SFWMviolet,line width=0.45pt,line join=round,line cap=round,fill=SFWMvioletsoft] (102.8,16) rectangle (108.2,18.8);
+\draw[draw=SFWMviolet,line width=0.45pt,line join=round,line cap=round,fill=SFWMvioletsoft] (102.8,34) rectangle (108.2,36.8);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=11mm] at (105.5,10) {Readout};
+\draw[draw=SFWMblue,line width=0.5pt,line join=round,line cap=round,fill=SFWMbluesoft] (112,14) rectangle (137,39);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (113.8,16) rectangle (118.25,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (119.45,16) rectangle (123.9,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (125.1,16) rectangle (129.54999999999998,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (130.75,16) rectangle (135.2,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (113.8,34) rectangle (118.25,36.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (119.45,34) rectangle (123.9,36.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (125.1,34) rectangle (129.54999999999998,36.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (130.75,34) rectangle (135.2,36.8);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=27mm] at (124.5,10) {Observation};
+\draw[draw=SFWMviolet,line width=0.5pt,line join=round,line cap=round,fill=SFWMvioletsoft] (139,14) rectangle (148,39);
+\draw[draw=SFWMviolet,line width=0.45pt,line join=round,line cap=round,fill=SFWMvioletsoft] (140.8,16) rectangle (146.20000000000002,18.8);
+\draw[draw=SFWMviolet,line width=0.45pt,line join=round,line cap=round,fill=SFWMvioletsoft] (140.8,34) rectangle (146.20000000000002,36.8);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=11mm] at (143.5,10) {Readout};
+\draw[draw=SFWMblue,line width=0.5pt,line join=round,line cap=round,fill=SFWMbluesoft] (150,14) rectangle (172,39);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (151.8,16) rectangle (155.5,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (156.70000000000002,16) rectangle (160.4,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (161.60000000000002,16) rectangle (165.3,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (166.5,16) rectangle (170.2,18.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (151.8,34) rectangle (155.5,36.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (156.70000000000002,34) rectangle (160.4,36.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (161.60000000000002,34) rectangle (165.3,36.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (166.5,34) rectangle (170.2,36.8);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=24mm] at (161,10) {Observation};
+\begin{scope}[shift={(110.5,26.5)}]
+\draw[draw=SFWMink,line width=0.85pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-62.0,-5.0) rectangle (62.0,5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont\bfseries},text width=120.8mm] at (110.5,26.5) {Octo transformer};
+\begin{scope}[shift={(113.5,46)}]
+\draw[draw=SFWMviolet,line width=0.6pt,line join=round,line cap=round,fill=SFWMvioletsoft,rounded corners=.65mm] (-13.0,-3.5) rectangle (13.0,3.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=22.8mm] at (113.5,46) {Action head};
+\draw[draw=SFWMviolet,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (105.5,39) -- (105.5,42.5);
+\draw[draw=SFWMviolet,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (126.5,46) -- (130.5,46);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (132.5,46) {$a$};
+\begin{scope}[shift={(151.5,46)}]
+\draw[draw=SFWMviolet,line width=0.6pt,line join=round,line cap=round,fill=SFWMvioletsoft,rounded corners=.65mm] (-13.0,-3.5) rectangle (13.0,3.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=22.8mm] at (151.5,46) {Action head};
+\draw[draw=SFWMviolet,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (143.5,39) -- (143.5,42.5);
+\draw[draw=SFWMviolet,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (164.5,46) -- (168.5,46);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (170.5,46) {$a$};
+\draw[draw=SFWMrule,line width=0.45pt,line join=round,line cap=round] (47,53) -- (173,53);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (47,57) {Finetuning};
+\begin{scope}[shift={(103,60)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft,rounded corners=.65mm] (-17.0,-3.5) rectangle (17.0,3.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=30.8mm] at (103,60) {New observation};
+\begin{scope}[shift={(145,67)}]
+\draw[draw=SFWMviolet,line width=0.6pt,line join=round,line cap=round,fill=SFWMvioletsoft,rounded corners=.65mm] (-19.5,-3.5) rectangle (19.5,3.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=35.8mm] at (145,67) {New action space};
+\draw[draw=SFWMrule,line width=0.4pt,line join=round,line cap=round,fill=SFWMgraysoft] (49,74) rectangle (72,96);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (50.5,76) rectangle (54.6,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (55.8,76) rectangle (59.9,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (61.1,76) rectangle (65.2,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (66.4,76) rectangle (70.5,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (50.5,91) rectangle (54.6,93.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (55.8,91) rectangle (59.9,93.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (61.1,91) rectangle (65.2,93.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (66.4,91) rectangle (70.5,93.8);
+\draw[draw=SFWMrule,line width=0.4pt,line join=round,line cap=round,fill=SFWMgraysoft] (74,74) rectangle (99,96);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (75.5,76) rectangle (80.1,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (81.3,76) rectangle (85.89999999999999,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (87.1,76) rectangle (91.69999999999999,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (92.9,76) rectangle (97.5,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (75.5,91) rectangle (80.1,93.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (81.3,91) rectangle (85.89999999999999,93.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (87.1,91) rectangle (91.69999999999999,93.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (92.9,91) rectangle (97.5,93.8);
+\draw[draw=SFWMblue,line width=0.7pt,line join=round,line cap=round,fill=SFWMbluesoft,dashed] (101,74) rectangle (114,96);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (102.5,76) rectangle (106.9,78.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (108.1,76) rectangle (112.5,78.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (102.5,91) rectangle (106.9,93.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (108.1,91) rectangle (112.5,93.8);
+\draw[draw=SFWMrule,line width=0.4pt,line join=round,line cap=round,fill=SFWMgraysoft] (116,74) rectangle (125,96);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (117.5,76) rectangle (123.5,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (117.5,91) rectangle (123.5,93.8);
+\draw[draw=SFWMviolet,line width=0.7pt,line join=round,line cap=round,fill=SFWMvioletsoft,dashed] (127,74) rectangle (137,96);
+\draw[draw=SFWMviolet,line width=0.45pt,line join=round,line cap=round,fill=SFWMvioletsoft] (128.5,76) rectangle (135.5,78.8);
+\draw[draw=SFWMviolet,line width=0.45pt,line join=round,line cap=round,fill=SFWMvioletsoft] (128.5,91) rectangle (135.5,93.8);
+\draw[draw=SFWMrule,line width=0.4pt,line join=round,line cap=round,fill=SFWMgraysoft] (139,74) rectangle (156,96);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (140.5,76) rectangle (143.1,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (144.3,76) rectangle (146.9,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (148.1,76) rectangle (150.7,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (151.9,76) rectangle (154.5,78.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (140.5,91) rectangle (143.1,93.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (144.3,91) rectangle (146.9,93.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (148.1,91) rectangle (150.7,93.8);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (151.9,91) rectangle (154.5,93.8);
+\draw[draw=SFWMblue,line width=0.7pt,line join=round,line cap=round,fill=SFWMbluesoft,dashed] (158,74) rectangle (172,96);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (159.5,76) rectangle (164.4,78.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (165.6,76) rectangle (170.5,78.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (159.5,91) rectangle (164.4,93.8);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (165.6,91) rectangle (170.5,93.8);
+\begin{scope}[shift={(110.5,84.5)}]
+\draw[draw=SFWMink,line width=0.85pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-62.0,-5.0) rectangle (62.0,5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont\bfseries},text width=120.8mm] at (110.5,84.5) {Octo transformer};
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (103,63.5) -- (103,74);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (120,60) -- (165.5,60) -- (165.5,74);
+\draw[draw=SFWMviolet,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (145,70.5) -- (132,70.5) -- (132,74);
+\begin{scope}[dashed]
+\begin{scope}[shift={(146,103)}]
+\draw[draw=SFWMviolet,line width=0.6pt,line join=round,line cap=round,fill=SFWMvioletsoft,rounded corners=.65mm] (-19.0,-3.5) rectangle (19.0,3.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=34.8mm] at (146,103) {New action head};
+\end{scope}
+\draw[draw=SFWMviolet,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (132,96) -- (132,99.5);
+\draw[draw=SFWMviolet,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (165,103) -- (169,103);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (172,103) {$a$};
+\end{tikzpicture}%
+\endgroup%

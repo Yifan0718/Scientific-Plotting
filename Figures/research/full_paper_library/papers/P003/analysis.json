@@ -1,0 +1,459 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:A03",
+    "source_url": "https://arxiv.org/abs/2302.04761",
+    "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/d842425e4bf79ba039352da0f658a906-Paper-Conference.pdf",
+    "version": "official conference PDF",
+    "pdf_sha256": "391845b5f4f7f5e7c04a34e5280f031c17a5fbf868f53e1c5af3e25b0179fb1c",
+    "pdf_bytes": 471033,
+    "pdf_pages": 13
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 4,
+    "numbered_tables": 13,
+    "unnumbered_listings": 5,
+    "total_items": 22,
+    "checked_against_full_text_and_pages": true,
+    "main_and_formal_supplement_both_complete": true
+  },
+  "paper_id": "P003",
+  "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+  "reviewer": "reader-50f78e",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "source_id": "main",
+      "actual_view_event": "P003-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "source_id": "main",
+      "actual_view_event": "P003-V002"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "source_id": "main",
+      "actual_view_event": "P003-V003"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "source_id": "main",
+      "actual_view_event": "P003-V008"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_id": "main",
+      "actual_view_event": "P003-V004"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "source_id": "main",
+      "actual_view_event": "P003-V005"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "source_id": "main",
+      "actual_view_event": "P003-V006"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "source_id": "main",
+      "actual_view_event": "P003-V007"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "source_id": "main",
+      "actual_view_event": "P003-V007"
+    },
+    {
+      "item_id": "ST1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV004"
+    },
+    {
+      "item_id": "ST2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV004"
+    },
+    {
+      "item_id": "ST3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV005"
+    },
+    {
+      "item_id": "ST4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV006"
+    },
+    {
+      "item_id": "ST5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV007"
+    },
+    {
+      "item_id": "ST6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV008"
+    },
+    {
+      "item_id": "ST7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV009"
+    },
+    {
+      "item_id": "ST8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV009"
+    },
+    {
+      "item_id": "U1",
+      "kind": "listing",
+      "numbered": false,
+      "pdf_page_1based": 1,
+      "all_pdf_pages_1based": [
+        1,
+        2
+      ],
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV001"
+    },
+    {
+      "item_id": "U2",
+      "kind": "listing",
+      "numbered": false,
+      "pdf_page_1based": 2,
+      "all_pdf_pages_1based": [
+        2
+      ],
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV002"
+    },
+    {
+      "item_id": "U3",
+      "kind": "listing",
+      "numbered": false,
+      "pdf_page_1based": 2,
+      "all_pdf_pages_1based": [
+        2
+      ],
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV002"
+    },
+    {
+      "item_id": "U4",
+      "kind": "listing",
+      "numbered": false,
+      "pdf_page_1based": 3,
+      "all_pdf_pages_1based": [
+        3
+      ],
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV003"
+    },
+    {
+      "item_id": "U5",
+      "kind": "listing",
+      "numbered": false,
+      "pdf_page_1based": 3,
+      "all_pdf_pages_1based": [
+        3
+      ],
+      "source_id": "supplement",
+      "actual_view_event": "P003-SV003"
+    }
+  ],
+  "section_coverage": [
+    "Main abstract and Sections 1–7, all equations and footnotes",
+    "All main references",
+    "Supplement A API details and full prompts",
+    "Supplement B training",
+    "Supplement C all five zero-shot prompt variants",
+    "Supplement D DATESET",
+    "Supplement E decoding and data quality",
+    "Supplement F all failure-mode analysis",
+    "Supplement G.1–G.5 LLaMA experiments, generator/scorer distinction, failed calculator exploration",
+    "All supplementary references"
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "921f5fd4c4111efbb6ad32051c12853c02559e636b2d7c861b1eceabf7461b61",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P003-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "391845b5f4f7f5e7c04a34e5280f031c17a5fbf868f53e1c5af3e25b0179fb1c",
+      "render_dpi": 135,
+      "render_sha256": "68ee7013bc9b8469c37074f994067a69311d0b4817528e278b04cba0116f0018",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P003-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "391845b5f4f7f5e7c04a34e5280f031c17a5fbf868f53e1c5af3e25b0179fb1c",
+      "render_dpi": 135,
+      "render_sha256": "d9fca9a9615eb8589023018107ea45081837dddd02054d1ccd30420ccea89dcf",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P003-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "391845b5f4f7f5e7c04a34e5280f031c17a5fbf868f53e1c5af3e25b0179fb1c",
+      "render_dpi": 135,
+      "render_sha256": "598b682ac092d6e88447dec89e76ce982117257927dc68083b8f144834dc2bdd",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P003-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "391845b5f4f7f5e7c04a34e5280f031c17a5fbf868f53e1c5af3e25b0179fb1c",
+      "render_dpi": 135,
+      "render_sha256": "6a7f274806ee6a04a81ae67a861fe23104169f6003cbbb9e7bd22e1054f88c98",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P003-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "391845b5f4f7f5e7c04a34e5280f031c17a5fbf868f53e1c5af3e25b0179fb1c",
+      "render_dpi": 135,
+      "render_sha256": "dd54e7165518d69c24159a45ca83dfff6c75f8effd8455de3ca2700834570e82",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P003-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "391845b5f4f7f5e7c04a34e5280f031c17a5fbf868f53e1c5af3e25b0179fb1c",
+      "render_dpi": 135,
+      "render_sha256": "5d8514a7c543a31d5794066f070bbc11944a22edd5945744bb36b131b2206bcd",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P003-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "391845b5f4f7f5e7c04a34e5280f031c17a5fbf868f53e1c5af3e25b0179fb1c",
+      "render_dpi": 135,
+      "render_sha256": "5414192828c76e9c6228d99c335c4ebe90ca1b5f94e6d16de17a5f1a3869db32",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P003-SV001",
+      "source_id": "supplement",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "a54b40a9e52cfe260fdab898f5f59afc8a571c59ee5f479152af4eced46d0502",
+      "render_dpi": 135,
+      "render_sha256": "b60e3554840c529187b3947ab596c8a80c2ff2bf6db2678e92b98f644fabf00a",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; all tables and prompts assessed"
+    },
+    {
+      "event_id": "P003-SV002",
+      "source_id": "supplement",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "a54b40a9e52cfe260fdab898f5f59afc8a571c59ee5f479152af4eced46d0502",
+      "render_dpi": 135,
+      "render_sha256": "87c2fb7bc49a1d981b115dcf8ffb8823277d0a62f5765e3adeac2d1666eb9404",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; all tables and prompts assessed"
+    },
+    {
+      "event_id": "P003-SV003",
+      "source_id": "supplement",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "a54b40a9e52cfe260fdab898f5f59afc8a571c59ee5f479152af4eced46d0502",
+      "render_dpi": 135,
+      "render_sha256": "e21a0b2798f5ec66f87ffc5bf3a33c3a6ec40f99f3d408764e1cdd44bf99f6a5",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; all tables and prompts assessed"
+    },
+    {
+      "event_id": "P003-SV004",
+      "source_id": "supplement",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "a54b40a9e52cfe260fdab898f5f59afc8a571c59ee5f479152af4eced46d0502",
+      "render_dpi": 135,
+      "render_sha256": "f3b31d5521561abd072edfdaff5eec4301bb97e0e533690a865a0f3632f7c5f9",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; all tables and prompts assessed"
+    },
+    {
+      "event_id": "P003-SV005",
+      "source_id": "supplement",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "a54b40a9e52cfe260fdab898f5f59afc8a571c59ee5f479152af4eced46d0502",
+      "render_dpi": 135,
+      "render_sha256": "2d2db8195435432a0dc4858889b8ee67c788ba014fc4420c51bf821f210e1bee",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; all tables and prompts assessed"
+    },
+    {
+      "event_id": "P003-SV006",
+      "source_id": "supplement",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "a54b40a9e52cfe260fdab898f5f59afc8a571c59ee5f479152af4eced46d0502",
+      "render_dpi": 135,
+      "render_sha256": "921477a6b7b82e8e01fd436c2f9cd2cde814fd088c11ddbc3b0577c4ae99fea8",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; all tables and prompts assessed"
+    },
+    {
+      "event_id": "P003-SV007",
+      "source_id": "supplement",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "a54b40a9e52cfe260fdab898f5f59afc8a571c59ee5f479152af4eced46d0502",
+      "render_dpi": 135,
+      "render_sha256": "3265be5c1202082317b2e9429feafc3f5884d5dd61fc2e7607149425e1600d73",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; all tables and prompts assessed"
+    },
+    {
+      "event_id": "P003-SV008",
+      "source_id": "supplement",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "a54b40a9e52cfe260fdab898f5f59afc8a571c59ee5f479152af4eced46d0502",
+      "render_dpi": 135,
+      "render_sha256": "ac0c04ade33867e17ecf1c42fd69187ee3b46490df160e42902e6ab452bf6178",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; all tables and prompts assessed"
+    },
+    {
+      "event_id": "P003-SV009",
+      "source_id": "supplement",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "a54b40a9e52cfe260fdab898f5f59afc8a571c59ee5f479152af4eced46d0502",
+      "render_dpi": 135,
+      "render_sha256": "a6ea9ef0f1391a8612b887729f23ce67f7425d7281fd3e4fe090cf1c3ee83414",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; all tables and prompts assessed"
+    }
+  ],
+  "supplementary_sources": [
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/d842425e4bf79ba039352da0f658a906-Supplemental-Conference.pdf",
+      "sha256": "a54b40a9e52cfe260fdab898f5f59afc8a571c59ee5f479152af4eced46d0502",
+      "pages": 10,
+      "reading_status": "full_text_read_and_all_items_analyzed",
+      "source_id": "supplement",
+      "formal_publisher_supplement": true
+    }
+  ],
+  "source_reading_coverage": [
+    {
+      "source_id": "main",
+      "pdf_sha256": "391845b5f4f7f5e7c04a34e5280f031c17a5fbf868f53e1c5af3e25b0179fb1c",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "source_id": "supplement",
+      "pdf_sha256": "a54b40a9e52cfe260fdab898f5f59afc8a571c59ee5f479152af4eced46d0502",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "total_text_read_pages": 23,
+  "source_specific_notes": [
+    "Publisher main has 13 pages; independently linked formal supplement has 10 pages and was fully read.",
+    "Figure 4 uses three-tool scaling experiments; its values are not replaced by averages from the five-tool tables.",
+    "Main Table 4 labels the QA group LAMA; corrected semantic name is QA Benchmarks and source wording is retained in audit.",
+    "Supplement Table 7 parenthetical scores denote a changed prompt, not uncertainty.",
+    "Supplement Table 8 caption mentions Calculator but has no math columns; no values were inferred.",
+    "Exact font identities include Roboto-Light/RobotoSerif-Light in figures and NimbusRomNo9L in body."
+  ]
+}

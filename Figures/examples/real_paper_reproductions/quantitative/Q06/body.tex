@@ -1,0 +1,3 @@
+All three mechanisms benefit from larger dictionaries. At small $K$, end-to-end training performs similarly to MoCo, but its dictionary size is bounded by the mini-batch size. MoCo uses a queue and a momentum encoder to keep a large, consistent dictionary. At $K=65{,}536$, MoCo reaches $60.6\%$ versus $58.0\%$ for the memory bank. This 2.6-point gap supports the authors' hypothesis that memory-bank keys from past encoder states are less consistent.
+
+\textbf{Source.} Momentum Contrast for Unsupervised Visual Representation Learning (2020), Figure 3, PDF page 5. \href{https://openaccess.thecvf.com/content_CVPR_2020/html/He_Momentum_Contrast_for_Unsupervised_Visual_Representation_Learning_CVPR_2020_paper.html}{Primary paper}.

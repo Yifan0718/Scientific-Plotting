@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_MAIN_AND_AUTHOR_GUIDES_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A27",
+    "source_url": "https://doi.org/10.1145/3313831.3376271",
+    "pdf_url": "https://visualizationcheatsheets.github.io/Wang2020cheatsheets.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "e46d90af0f0a027d3ba7bf4595a46d284814d7b58c967cba44e9a0c5f6a4e54c",
+    "pdf_bytes": 25068574,
+    "pdf_pages": 13
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 9,
+    "unnumbered_figures": 3,
+    "total_items": 12,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P088",
+  "reviewer": "root-fullpaper-reading",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "section_coverage": [
+    "All 13 main-paper pages, 9 numbered figures, 3 inline distributions",
+    "Seven author guideline sheets fully read visually; source font extraction corruptions do not count as reading"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "pdf_page_1based": 1,
+      "actual_view_event": "P088-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P088-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P088-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P088-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P088-V005"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P088-V006"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P088-V006"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P088-V007"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "pdf_page_1based": 8,
+      "actual_view_event": "P088-V008"
+    },
+    {
+      "item_id": "U1",
+      "kind": "figure",
+      "pdf_page_1based": 8,
+      "numbered": false,
+      "actual_view_event": "P088-V008"
+    },
+    {
+      "item_id": "U2",
+      "kind": "figure",
+      "pdf_page_1based": 8,
+      "numbered": false,
+      "actual_view_event": "P088-V008"
+    },
+    {
+      "item_id": "U3",
+      "kind": "figure",
+      "pdf_page_1based": 8,
+      "numbered": false,
+      "actual_view_event": "P088-V008"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "2ca7058231d5557925dc8fdaa21aeefd7c0778cc7b2a15689b942709ba1df991",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P088-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "e46d90af0f0a027d3ba7bf4595a46d284814d7b58c967cba44e9a0c5f6a4e54c",
+      "render_dpi": 135,
+      "render_sha256": "908227ac43137f602dc478d899f22d9760250e3a672657c1f78e112f5cc14f52",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P088-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "e46d90af0f0a027d3ba7bf4595a46d284814d7b58c967cba44e9a0c5f6a4e54c",
+      "render_dpi": 135,
+      "render_sha256": "9a8bda600edbfaf4040ccae5555fb267ebc966c5b18a8c36029f6faeb00f4c72",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P088-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "e46d90af0f0a027d3ba7bf4595a46d284814d7b58c967cba44e9a0c5f6a4e54c",
+      "render_dpi": 135,
+      "render_sha256": "3d0d0b7fd05aaffb0a52dfc75a3afd7c06f171d8b87d053c76d642c12d5e52d4",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P088-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "e46d90af0f0a027d3ba7bf4595a46d284814d7b58c967cba44e9a0c5f6a4e54c",
+      "render_dpi": 135,
+      "render_sha256": "fd98a9918fd095147a188e92816b41e5fb84c79bea8451914391d19450ed5e5f",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P088-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "e46d90af0f0a027d3ba7bf4595a46d284814d7b58c967cba44e9a0c5f6a4e54c",
+      "render_dpi": 135,
+      "render_sha256": "d0c53f30a18530a5ea03087658f0bbdbee4dececd0899d82c829514ff7cdf10e",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P088-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "e46d90af0f0a027d3ba7bf4595a46d284814d7b58c967cba44e9a0c5f6a4e54c",
+      "render_dpi": 135,
+      "render_sha256": "41fb46966537c2d62c52a6c96646cfd762a22abe3082c4ae9f068f07b2556a7b",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ],
+  "core_150_eligible": false,
+  "selection_decision": "Excluded from core full-supplement corpus: publisher ZIP not retrieved; author guidelines do not substitute for it.",
+  "author_guideline_events": [
+    {
+      "name": "General-guidelines",
+      "pdf_sha256": "06593438c97eba863e8a144bdc44a15a505335620d7ac4406e5008150c8fb01e",
+      "render_sha256": "b1fa5f2adb93f1b24af1cfd5aa0d3b58debc80a0cec7460c7192e3e7c7ee2421",
+      "pages_actually_read": [
+        1
+      ],
+      "actual_display_confirmed_by": "root-fullpaper-reading"
+    },
+    {
+      "name": "Instruction_Anatomy",
+      "pdf_sha256": "cfa45342fcdb90e1df209ffb3d82496e5572e1d356a940dd9698d0f0832540e7",
+      "render_sha256": "5dcaf1851a1c8071128db8c07f1623bbf79d270e8ceb0be9b7e4aa2d1c12e124",
+      "pages_actually_read": [
+        1
+      ],
+      "actual_display_confirmed_by": "root-fullpaper-reading"
+    },
+    {
+      "name": "Instruction_FalseFriends",
+      "pdf_sha256": "23b0150355e0ea41db4bc8cb304f80718bc0d5c66b05d6a346956e4af0fa4191",
+      "render_sha256": "9777ff884d8496c0fb40bc3fee09cd09281fa70adb099656b66f6187c53eaef5",
+      "pages_actually_read": [
+        1
+      ],
+      "actual_display_confirmed_by": "root-fullpaper-reading"
+    },
+    {
+      "name": "Instruction_construction",
+      "pdf_sha256": "77605fb697442c3be6b8457879711f1d7e61ad4ad778c6910b44208820c229a6",
+      "render_sha256": "329a46a71c1ee9d4b385397910b4ce251de78172095252c41bb13174220c38ee",
+      "pages_actually_read": [
+        1
+      ],
+      "actual_display_confirmed_by": "root-fullpaper-reading"
+    },
+    {
+      "name": "Instruction_patterns",
+      "pdf_sha256": "573f98f01d1c662b9b6040691a86c394f7ae551b7f59b216f9bc734f7b0661dd",
+      "render_sha256": "c45a313c9369a7337054da3d39a4d19afa4c1a8be2c206c0d0f329e043f12a2f",
+      "pages_actually_read": [
+        1
+      ],
+      "actual_display_confirmed_by": "root-fullpaper-reading"
+    },
+    {
+      "name": "Instruction_pitfalls",
+      "pdf_sha256": "6ec5aef3ce723efe52d01a2279c64e02b7c4b3bd0002bf0e3dbdcf95c4bbd583",
+      "render_sha256": "a8ec5fcc3b3ba9443986e36fd7b6ab8976c98cf50850f00191b0795556a63f76",
+      "pages_actually_read": [
+        1
+      ],
+      "actual_display_confirmed_by": "root-fullpaper-reading"
+    },
+    {
+      "name": "Instruction_wellKnownRelative",
+      "pdf_sha256": "672b05ffce09a2c3b92851ea00311c6d0eb3a1ba12ce26244faeb1ce668a40da",
+      "render_sha256": "1f506f7df790402e232e69f78d901386f7722e595102c771a1730c1a8d9fd43b",
+      "pages_actually_read": [
+        1
+      ],
+      "actual_display_confirmed_by": "root-fullpaper-reading"
+    }
+  ],
+  "additional_visual_events": [
+    {
+      "figure": "F8",
+      "render_dpi": 240,
+      "render_sha256": "4bff4b59663ae1a4fa8918b94320220caff3bacf9d711f2eafd3bd35e6dd1989",
+      "actual_display_confirmed_by": "root-fullpaper-reading"
+    }
+  ]
+}

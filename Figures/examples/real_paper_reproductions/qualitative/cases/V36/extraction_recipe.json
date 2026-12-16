@@ -1,0 +1,69 @@
+{
+  "source": {
+    "title": "Dynamic 3D Gaussians: Tracking by Persistent Dynamic View Synthesis",
+    "authors": [
+      "Jonathon Luiten",
+      "Georgios Kopanas",
+      "Bastian Leibe",
+      "Deva Ramanan"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint arXiv:2308.09713v1",
+    "url": "https://arxiv.org/pdf/2308.09713v1",
+    "figure": "3",
+    "page_1based": 4,
+    "pdf_sha256": "54eb0093cf68b92812d038a17c57e38b002a23f680d43aa15419c2520c251571",
+    "figure_bbox_pdf_pt": [
+      308.86,
+      72,
+      545.11,
+      209.63
+    ],
+    "examined_version": "2308.09713v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "assets": [
+    {
+      "id": "orientation_0",
+      "file": "orientation_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          0,
+          0,
+          313,
+          547
+        ]
+      }
+    },
+    {
+      "id": "orientation_1",
+      "file": "orientation_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          313,
+          0,
+          626,
+          547
+        ]
+      }
+    },
+    {
+      "id": "orientation_2",
+      "file": "orientation_2.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          626,
+          0,
+          939,
+          547
+        ]
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

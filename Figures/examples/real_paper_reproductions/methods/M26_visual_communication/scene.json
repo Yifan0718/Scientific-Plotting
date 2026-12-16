@@ -1,0 +1,726 @@
+{
+  "case_id": "M26",
+  "style": "handdrawn",
+  "canvas_mm": [
+    174,
+    77
+  ],
+  "nodes": [
+    {
+      "id": "inferred_viewer",
+      "kind": "human_actor",
+      "center_mm": [
+        40.8025,
+        19.9
+      ],
+      "size_mm": [
+        8.395,
+        13.8
+      ],
+      "ports_mm": {
+        "gaze": [
+          41.136,
+          14.702
+        ],
+        "hand": [
+          41.136,
+          16.082
+        ]
+      },
+      "scientific_role": "The sketcher models the viewer interpreting the sketch",
+      "persistent_identity": "inferred_viewer",
+      "pose": "think",
+      "facing": -1
+    },
+    {
+      "id": "inferred_sketch",
+      "kind": "card",
+      "center_mm": [
+        29.35,
+        21.4
+      ],
+      "size_mm": [
+        8.7,
+        10.8
+      ],
+      "ports_mm": {
+        "left": [
+          25.2,
+          21.4
+        ],
+        "right": [
+          33.7,
+          21.4
+        ],
+        "top": [
+          29.35,
+          16.07
+        ],
+        "bottom": [
+          29.35,
+          26.88
+        ]
+      },
+      "scientific_role": "The communicated sketch as seen by the modeled viewer",
+      "persistent_identity": "same sparse bird sketch"
+    },
+    {
+      "id": "considered_dog",
+      "kind": "candidate_stimulus",
+      "center_mm": [
+        8.5,
+        16.8
+      ],
+      "size_mm": [
+        8,
+        7
+      ],
+      "ports_mm": {},
+      "scientific_role": "One of the four original candidate objects considered by the inferred viewer",
+      "persistent_identity": "dog"
+    },
+    {
+      "id": "considered_car",
+      "kind": "candidate_stimulus",
+      "center_mm": [
+        17.5,
+        15.4
+      ],
+      "size_mm": [
+        8,
+        7
+      ],
+      "ports_mm": {},
+      "scientific_role": "One of the four original candidate objects considered by the inferred viewer",
+      "persistent_identity": "car"
+    },
+    {
+      "id": "considered_target_bird",
+      "kind": "candidate_stimulus",
+      "center_mm": [
+        17.7,
+        28.0
+      ],
+      "size_mm": [
+        8,
+        7
+      ],
+      "ports_mm": {},
+      "scientific_role": "One of the four original candidate objects considered by the inferred viewer",
+      "persistent_identity": "target_bird"
+    },
+    {
+      "id": "considered_chair",
+      "kind": "candidate_stimulus",
+      "center_mm": [
+        8.0,
+        27.0
+      ],
+      "size_mm": [
+        8,
+        7
+      ],
+      "ports_mm": {},
+      "scientific_role": "One of the four original candidate objects considered by the inferred viewer",
+      "persistent_identity": "chair"
+    },
+    {
+      "id": "sketcher",
+      "kind": "human_actor",
+      "center_mm": [
+        10.125,
+        48.0
+      ],
+      "size_mm": [
+        18.25,
+        30.0
+      ],
+      "ports_mm": {
+        "gaze": [
+          9.4,
+          36.7
+        ],
+        "hand": [
+          16.5,
+          41.7
+        ]
+      },
+      "scientific_role": "Draws a marked target for the partner",
+      "persistent_identity": "sketcher",
+      "pose": "draw",
+      "facing": 1
+    },
+    {
+      "id": "viewer",
+      "kind": "human_actor",
+      "center_mm": [
+        46.075,
+        48.0
+      ],
+      "size_mm": [
+        18.25,
+        30.0
+      ],
+      "ports_mm": {
+        "gaze": [
+          46.800000000000004,
+          36.7
+        ],
+        "hand": [
+          46.800000000000004,
+          39.7
+        ]
+      },
+      "scientific_role": "Infers the target from the sketch and alternatives",
+      "persistent_identity": "viewer",
+      "pose": "think",
+      "facing": -1
+    },
+    {
+      "id": "drawing_canvas",
+      "kind": "card",
+      "center_mm": [
+        25.6,
+        46.4
+      ],
+      "size_mm": [
+        10.2,
+        12.8
+      ],
+      "ports_mm": {
+        "left": [
+          20.7,
+          46.4
+        ],
+        "right": [
+          30.7,
+          46.4
+        ],
+        "top": [
+          25.6,
+          40.07
+        ],
+        "bottom": [
+          25.6,
+          52.879999999999995
+        ]
+      },
+      "scientific_role": "Shared drawing canvas",
+      "persistent_identity": "same sparse bird sketch"
+    },
+    {
+      "id": "received_canvas",
+      "kind": "card",
+      "center_mm": [
+        38.2,
+        46.4
+      ],
+      "size_mm": [
+        10.2,
+        12.8
+      ],
+      "ports_mm": {
+        "left": [
+          33.300000000000004,
+          46.4
+        ],
+        "right": [
+          43.3,
+          46.4
+        ],
+        "top": [
+          38.2,
+          40.07
+        ],
+        "bottom": [
+          38.2,
+          52.879999999999995
+        ]
+      },
+      "scientific_role": "Shared drawing canvas",
+      "persistent_identity": "same sparse bird sketch"
+    },
+    {
+      "id": "sketcher_context",
+      "kind": "four_object_set",
+      "center_mm": [
+        13.899999999999999,
+        67.3
+      ],
+      "size_mm": [
+        25.4,
+        8
+      ],
+      "ports_mm": {},
+      "scientific_role": "Same four object identities; target marked only for the sketcher",
+      "persistent_identity": null
+    },
+    {
+      "id": "viewer_context",
+      "kind": "four_object_set",
+      "center_mm": [
+        41.0,
+        67.25
+      ],
+      "size_mm": [
+        23.4,
+        6.5
+      ],
+      "ports_mm": {},
+      "scientific_role": "Same objects in an independently permuted order; target is not revealed",
+      "persistent_identity": null
+    },
+    {
+      "id": "close_context",
+      "kind": "source_observation",
+      "center_mm": [
+        75.5,
+        27.4
+      ],
+      "size_mm": [
+        33,
+        28.8
+      ],
+      "ports_mm": {},
+      "scientific_role": "Target bird among three other birds; retain its diagnostic drawing detail",
+      "persistent_identity": "same target bird"
+    },
+    {
+      "id": "far_context",
+      "kind": "source_observation",
+      "center_mm": [
+        75.5,
+        61.4
+      ],
+      "size_mm": [
+        33,
+        28.8
+      ],
+      "ports_mm": {},
+      "scientific_role": "Same target bird among dog, car, and chair; preserve the actual sparse drawing",
+      "persistent_identity": "same target bird"
+    },
+    {
+      "id": "naive_viewer",
+      "kind": "human_actor",
+      "center_mm": [
+        166.24375,
+        47.75
+      ],
+      "size_mm": [
+        15.5125,
+        25.5
+      ],
+      "ports_mm": {
+        "gaze": [
+          166.86,
+          38.145
+        ],
+        "hand": [
+          159.55,
+          43.84
+        ]
+      },
+      "scientific_role": "A new participant selects among all 32 objects",
+      "persistent_identity": "naive_viewer",
+      "pose": "point",
+      "facing": -1
+    },
+    {
+      "id": "recognition_array",
+      "kind": "source_observation",
+      "center_mm": [
+        131.4,
+        43.9
+      ],
+      "size_mm": [
+        56.8,
+        56.8
+      ],
+      "ports_mm": {},
+      "scientific_role": "Independent recognition task, all 32 objects; original sketch and stimulus pixels",
+      "persistent_identity": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "drawing_canvas",
+      "source_port": "right",
+      "target": "received_canvas",
+      "target_port": "left",
+      "source_xy_mm": [
+        30.7,
+        46.4
+      ],
+      "target_xy_mm": [
+        33.300000000000004,
+        46.4
+      ],
+      "path": "M30.7,46.4 L33.300000000000004,46.4",
+      "kind": "data",
+      "endpoint_check": "PASS",
+      "color_role": "muted"
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        2,
+        4
+      ],
+      "text_tex": "a  Communication",
+      "font_size_tex_pt": 8.7,
+      "role": "native_label",
+      "anchor": "west"
+    },
+    {
+      "position_mm": [
+        59,
+        4
+      ],
+      "text_tex": "b  Context",
+      "font_size_tex_pt": 8.7,
+      "role": "native_label",
+      "anchor": "west"
+    },
+    {
+      "position_mm": [
+        103,
+        4
+      ],
+      "text_tex": "c  Recognition",
+      "font_size_tex_pt": 8.7,
+      "role": "native_label",
+      "anchor": "west"
+    },
+    {
+      "position_mm": [
+        11,
+        74
+      ],
+      "text_tex": "Sketcher",
+      "font_size_tex_pt": 8.0,
+      "role": "native_label",
+      "anchor": "center"
+    },
+    {
+      "position_mm": [
+        43,
+        74
+      ],
+      "text_tex": "Viewer",
+      "font_size_tex_pt": 8.0,
+      "role": "native_label",
+      "anchor": "center"
+    },
+    {
+      "position_mm": [
+        76,
+        10
+      ],
+      "text_tex": "Close",
+      "font_size_tex_pt": 8.0,
+      "role": "native_label",
+      "anchor": "center"
+    },
+    {
+      "position_mm": [
+        76,
+        44.5
+      ],
+      "text_tex": "Far",
+      "font_size_tex_pt": 8.0,
+      "role": "native_label",
+      "anchor": "center"
+    },
+    {
+      "position_mm": [
+        137,
+        11
+      ],
+      "text_tex": "32 objects",
+      "font_size_tex_pt": 8.0,
+      "role": "native_label",
+      "anchor": "center"
+    },
+    {
+      "position_mm": [
+        163,
+        74.4
+      ],
+      "text_tex": "Naive viewer",
+      "font_size_tex_pt": 8.0,
+      "role": "native_label",
+      "anchor": "center"
+    }
+  ],
+  "groups": [
+    {
+      "panel_id": "a",
+      "role": "paired communication",
+      "box_mm": [
+        1,
+        8,
+        53,
+        68
+      ]
+    },
+    {
+      "panel_id": "b",
+      "role": "two context conditions",
+      "box_mm": [
+        59,
+        8,
+        34,
+        69
+      ]
+    },
+    {
+      "panel_id": "c",
+      "role": "independent recognition experiment",
+      "box_mm": [
+        103,
+        8,
+        71,
+        69
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/sparse_sketch.png",
+      "position_mm": [
+        25.7,
+        17.8374251497006
+      ],
+      "size_mm": [
+        7.299999999999999,
+        7.125149700598802
+      ],
+      "identity": "sparse_sketch",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/dog.png",
+      "position_mm": [
+        5.630434782608695,
+        13.8
+      ],
+      "size_mm": [
+        5.739130434782608,
+        6.0
+      ],
+      "identity": "dog",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/car.png",
+      "position_mm": [
+        14.0,
+        13.238235294117647
+      ],
+      "size_mm": [
+        7.0,
+        4.323529411764706
+      ],
+      "identity": "car",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/target_bird.png",
+      "position_mm": [
+        14.2,
+        25.057971014492754
+      ],
+      "size_mm": [
+        7.0,
+        5.884057971014493
+      ],
+      "identity": "target_bird",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/chair.png",
+      "position_mm": [
+        5.896103896103896,
+        24.0
+      ],
+      "size_mm": [
+        4.207792207792208,
+        6.0
+      ],
+      "identity": "chair",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/sparse_sketch.png",
+      "position_mm": [
+        21.3,
+        42.202994011976045
+      ],
+      "size_mm": [
+        8.6,
+        8.394011976047905
+      ],
+      "identity": "sparse_sketch",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/sparse_sketch.png",
+      "position_mm": [
+        33.9,
+        42.202994011976045
+      ],
+      "size_mm": [
+        8.6,
+        8.394011976047905
+      ],
+      "identity": "sparse_sketch",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/dog.png",
+      "position_mm": [
+        1.5,
+        64.27045454545454
+      ],
+      "size_mm": [
+        5.7,
+        5.959090909090909
+      ],
+      "identity": "dog",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/car.png",
+      "position_mm": [
+        7.85,
+        65.48970588235294
+      ],
+      "size_mm": [
+        5.7,
+        3.520588235294118
+      ],
+      "identity": "car",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/target_bird.png",
+      "position_mm": [
+        14.2,
+        64.85434782608695
+      ],
+      "size_mm": [
+        5.7,
+        4.791304347826087
+      ],
+      "identity": "target_bird",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/chair.png",
+      "position_mm": [
+        21.12077922077922,
+        64.0
+      ],
+      "size_mm": [
+        4.558441558441558,
+        6.5
+      ],
+      "identity": "chair",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/target_bird.png",
+      "position_mm": [
+        29.3,
+        64.9804347826087
+      ],
+      "size_mm": [
+        5.4,
+        4.539130434782609
+      ],
+      "identity": "target_bird",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/chair.png",
+      "position_mm": [
+        35.72077922077922,
+        64.0
+      ],
+      "size_mm": [
+        4.558441558441558,
+        6.5
+      ],
+      "identity": "chair",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/dog.png",
+      "position_mm": [
+        41.3,
+        64.42727272727272
+      ],
+      "size_mm": [
+        5.4,
+        5.6454545454545455
+      ],
+      "identity": "dog",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/car.png",
+      "position_mm": [
+        47.3,
+        65.58235294117647
+      ],
+      "size_mm": [
+        5.4,
+        3.3352941176470594
+      ],
+      "identity": "car",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/close_context.png",
+      "position_mm": [
+        59.0,
+        13.0
+      ],
+      "size_mm": [
+        33.0,
+        28.79813664596273
+      ],
+      "identity": "close_context",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/far_context.png",
+      "position_mm": [
+        59.0,
+        47.0
+      ],
+      "size_mm": [
+        33.0,
+        28.79813664596273
+      ],
+      "identity": "far_context",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    },
+    {
+      "path": "assets/recognition_board.png",
+      "position_mm": [
+        103.0,
+        15.500000000000004
+      ],
+      "size_mm": [
+        56.79999999999999,
+        56.79999999999999
+      ],
+      "identity": "recognition_board",
+      "transform": "uniform scale only; exact source crop bytes unchanged"
+    }
+  ],
+  "model_port_marks": []
+}

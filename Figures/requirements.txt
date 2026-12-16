@@ -1,0 +1,5 @@
+# Recommended Python 3.12; pinned packages require Python >=3.11.
+numpy==2.3.5
+matplotlib==3.10.8
+Pillow==13.0.0
+PyMuPDF==1.26.6

@@ -1,0 +1,345 @@
+{
+  "size_mm": [
+    180,
+    96
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "image",
+      "asset": "cloud_0_0",
+      "file": "assets/cloud_0_0.png",
+      "x": 37,
+      "y": 6,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 37,
+      "y": 6,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 106,
+      "y": 6.6,
+      "text": "$<0.1\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cloud_0_1",
+      "file": "assets/cloud_0_1.png",
+      "x": 109,
+      "y": 6,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 109,
+      "y": 6,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 178,
+      "y": 6.6,
+      "text": "$<0.1\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cloud_1_0",
+      "file": "assets/cloud_1_0.png",
+      "x": 37,
+      "y": 36,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 37,
+      "y": 36,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 106,
+      "y": 36.6,
+      "text": "$<0.1\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cloud_1_1",
+      "file": "assets/cloud_1_1.png",
+      "x": 109,
+      "y": 36,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 109,
+      "y": 36,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 178,
+      "y": 36.6,
+      "text": "$<0.1\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cloud_2_0",
+      "file": "assets/cloud_2_0.png",
+      "x": 37,
+      "y": 66,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 37,
+      "y": 66,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 106,
+      "y": 66.6,
+      "text": "$<0.6\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cloud_2_1",
+      "file": "assets/cloud_2_1.png",
+      "x": 109,
+      "y": 66,
+      "w": 70,
+      "h": 27.4
+    },
+    {
+      "type": "rect",
+      "x": 109,
+      "y": 66,
+      "w": 70,
+      "h": 27.4,
+      "color": "#9B9B9B",
+      "width": 0.12,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 178,
+      "y": 66.6,
+      "text": "$>200\\,s$",
+      "size": 7.6,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 18,
+      "y": 1,
+      "text": "Input",
+      "size": 8.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 1,
+      "text": "VGGT",
+      "size": 8.8,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 144,
+      "y": 1,
+      "text": "DUSt3R",
+      "size": 8.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "input_painting",
+      "file": "assets/input_painting.png",
+      "x": 1,
+      "y": 8,
+      "w": 33.5,
+      "h": 21.87
+    },
+    {
+      "type": "text",
+      "x": 17.75,
+      "y": 30.5,
+      "text": "Single view",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "input_pair_0",
+      "file": "assets/input_pair_0.png",
+      "x": 1,
+      "y": 41,
+      "w": 16.5,
+      "h": 12.39
+    },
+    {
+      "type": "image",
+      "asset": "input_pair_1",
+      "file": "assets/input_pair_1.png",
+      "x": 18,
+      "y": 41,
+      "w": 16.5,
+      "h": 12.39
+    },
+    {
+      "type": "text",
+      "x": 17.75,
+      "y": 55.5,
+      "text": "Two views",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "input_32_0_0",
+      "file": "assets/input_32_0_0.png",
+      "x": 1,
+      "y": 66.0,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "image",
+      "asset": "input_32_0_1",
+      "file": "assets/input_32_0_1.png",
+      "x": 13,
+      "y": 66.0,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "image",
+      "asset": "input_32_0_2",
+      "file": "assets/input_32_0_2.png",
+      "x": 25,
+      "y": 66.0,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "text",
+      "x": 23.65,
+      "y": 70.0,
+      "text": "...",
+      "size": 7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "input_32_1_0",
+      "file": "assets/input_32_1_0.png",
+      "x": 1,
+      "y": 78.1,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "image",
+      "asset": "input_32_1_1",
+      "file": "assets/input_32_1_1.png",
+      "x": 13,
+      "y": 78.1,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "image",
+      "asset": "input_32_1_2",
+      "file": "assets/input_32_1_2.png",
+      "x": 25,
+      "y": 78.1,
+      "w": 9.3,
+      "h": 11.66
+    },
+    {
+      "type": "text",
+      "x": 23.65,
+      "y": 82.1,
+      "text": "...",
+      "size": 7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 17.75,
+      "y": 91,
+      "text": "32 views",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

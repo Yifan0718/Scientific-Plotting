@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A14",
+    "source_url": "https://doi.org/10.1145/3173574.3173797",
+    "pdf_url": "https://datainkresearch.github.io/dataink.pdf",
+    "version": "DataInk 项目作者 PDF（全文论文，不是另一个 demo 摘要 DOI）。",
+    "pdf_sha256": "c165ad1393ab564bcc00d0ecb0c5b50f8df2d8c851909aebad3c7118669ef68d",
+    "pdf_bytes": 8993150,
+    "pdf_pages": 13
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 12,
+    "total_items": 12,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P075",
+  "title": "DataInk: Direct and Creative Data-Oriented Drawing",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "section_coverage": [
+    "Abstract and full related work",
+    "Five design decisions and complete workflow",
+    "All UI components and interaction mechanisms",
+    "Complete user study procedure, observations and ratings",
+    "Discussion, future capabilities, conclusion and all 62 references",
+    "Entire author supplemental web-page text and eight paired SVG study outputs"
+  ],
+  "text_read_method": "All 13 page texts read fully; 12 numbered figures actually displayed; four enlarged figure crops and all 16 study SVGs in eight pairs viewed.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P075-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P075-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P075-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P075-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P075-V005"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P075-V006"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P075-V006"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P075-V007"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P075-V007"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P075-V007"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P075-V009"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P075-V010"
+    }
+  ],
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P075/details/F11_300dpi.png",
+      "sha256": "5eb2397cc87683928305f863864d465477d43dcc471b8b0acea9fdd7a39f2cf0",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P075/details/F12_300dpi.png",
+      "sha256": "256a7df7263158b07d0d5e11f0898c4fc117a9581414738746f21405b7af9304",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P075/details/F4_300dpi.png",
+      "sha256": "01f43d1298c2c15c1bdc50d45b9d73db897a4125cd6665721d65b80e763a3a8c",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P075/details/F7_300dpi.png",
+      "sha256": "90bf0ada85b1ec8e3d6ce7583c692c2ca1f792d6ab9aa97b040f24b36097f1e3",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P075/companion/d1_pair.png",
+      "sha256": "9663ed2e1a9197364a794d5eb612cf13a79be7a85ce584b6cf2cce56c84d6a56",
+      "actual_display": "tools.view_image",
+      "scope": "complete participant output plus encoding panel; original SVG sources in study_assets.json"
+    },
+    {
+      "image": "research/full_paper_library/P075/companion/d2_pair.png",
+      "sha256": "80af64d511ea40288756ac29dc154d5a86d740b9034f0eda460b12b572d04bf9",
+      "actual_display": "tools.view_image",
+      "scope": "complete participant output plus encoding panel; original SVG sources in study_assets.json"
+    },
+    {
+      "image": "research/full_paper_library/P075/companion/d3_pair.png",
+      "sha256": "fea40558e8916ce532697ccdfc51e27c3e78661d0f42455f745e68cea5fccb24",
+      "actual_display": "tools.view_image",
+      "scope": "complete participant output plus encoding panel; original SVG sources in study_assets.json"
+    },
+    {
+      "image": "research/full_paper_library/P075/companion/d4_pair.png",
+      "sha256": "fefad8de6adb6ba436aee9ef800c00541ab892adf4c66bebba806eaeeb868356",
+      "actual_display": "tools.view_image",
+      "scope": "complete participant output plus encoding panel; original SVG sources in study_assets.json"
+    },
+    {
+      "image": "research/full_paper_library/P075/companion/p1_pair.png",
+      "sha256": "b1c825e5af9baffc10d5193cfe1faa9108e1e0a0a406012adc32d6da1a6f325c",
+      "actual_display": "tools.view_image",
+      "scope": "complete participant output plus encoding panel; original SVG sources in study_assets.json"
+    },
+    {
+      "image": "research/full_paper_library/P075/companion/p2_pair.png",
+      "sha256": "dc767913b2b5338f3091faee29c17a4a60417f5c5e1c95a6e331bbb6edd21c05",
+      "actual_display": "tools.view_image",
+      "scope": "complete participant output plus encoding panel; original SVG sources in study_assets.json"
+    },
+    {
+      "image": "research/full_paper_library/P075/companion/p3_pair.png",
+      "sha256": "583fea018dad554cf289c4b4bc73b5d44c44c9f8266376aa1847c55f0168467c",
+      "actual_display": "tools.view_image",
+      "scope": "complete participant output plus encoding panel; original SVG sources in study_assets.json"
+    },
+    {
+      "image": "research/full_paper_library/P075/companion/p4_pair.png",
+      "sha256": "9a4163d1a4e5acf4b85a6210219669b1d484da5107c0e2c79775f750570ba1ed",
+      "actual_display": "tools.view_image",
+      "scope": "complete participant output plus encoding panel; original SVG sources in study_assets.json"
+    },
+    {
+      "image": "research/full_paper_library/P075/pages/references_11_13_inventory.png",
+      "sha256": "57db2fa409db1c7046aa03a5332279e59347e30e891493a511a2ce23c0d0b351",
+      "actual_display": "tools.view_image",
+      "scope": "reference-only pages 11–13 inventory; full text read separately"
+    }
+  ],
+  "supplement_check": {
+    "main_pdf_has_appendix": false,
+    "formal_separate_text_appendix_identified": false,
+    "official_pages_checked": [
+      "https://datainkresearch.github.io/",
+      "https://www.microsoft.com/en-us/research/publication/dataink-direct-creative-data-oriented-drawing-2/",
+      "https://dl.acm.org/doi/10.1145/3173574.3173797"
+    ],
+    "official_page_notes": "Author supplemental page text read in full. ACM inaccessible; MSR identity cross-checked. Main paper refers to scenario video, not a formal text appendix.",
+    "static_study_assets": 16,
+    "static_study_source_manifest": "research/full_paper_library/P075/companion/study_assets.json",
+    "video_scope": "No video watched; six accelerated demonstrations and scenario video are not claimed as read. Additional UI workflow snapshots substantially duplicate main content and are not claimed separately inspected."
+  },
+  "verification_notes": [
+    "F12 future capability examples are not implemented system output.",
+    "F12 caption a–d lacks matching visible labels.",
+    "SVG export whitespace and tiny legends are source defects to improve, not a target density.",
+    "Study ratings have denominator eight and do not establish subgroup equivalence."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "c1969a26839e7e6e3f9376c3f875d5ec811db2a3db5729649cefba0ca430d78e",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P075-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "c165ad1393ab564bcc00d0ecb0c5b50f8df2d8c851909aebad3c7118669ef68d",
+      "render_dpi": 135,
+      "render_sha256": "6ca5f0d813d091fcbfee9dd6656f702ae6ff29ceff5e0c56b9a11d08546b8e31",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P075-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "c165ad1393ab564bcc00d0ecb0c5b50f8df2d8c851909aebad3c7118669ef68d",
+      "render_dpi": 135,
+      "render_sha256": "4627961665ce1519636a18b15e90cd4eb51e5f996d56d086f7e7f1a91588167e",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P075-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "c165ad1393ab564bcc00d0ecb0c5b50f8df2d8c851909aebad3c7118669ef68d",
+      "render_dpi": 135,
+      "render_sha256": "9d6e294caae38de86e8d7ec3a21f7307606d4ce2480c73a10bba9de1fb9c2ec3",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P075-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "c165ad1393ab564bcc00d0ecb0c5b50f8df2d8c851909aebad3c7118669ef68d",
+      "render_dpi": 135,
+      "render_sha256": "01b6674553132cc3f55b33575c0bfc723947a577376b6c2191efa559d2dd4202",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P075-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "c165ad1393ab564bcc00d0ecb0c5b50f8df2d8c851909aebad3c7118669ef68d",
+      "render_dpi": 135,
+      "render_sha256": "b56b70e2a1fbff62046cd24b8001e8f3780274411575595ceed41e05b537e625",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P075-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "c165ad1393ab564bcc00d0ecb0c5b50f8df2d8c851909aebad3c7118669ef68d",
+      "render_dpi": 135,
+      "render_sha256": "02ea7a118886017ca2b74405c1c882f081a6561724b8f71a5ae103a3430f3f6c",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P075-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "c165ad1393ab564bcc00d0ecb0c5b50f8df2d8c851909aebad3c7118669ef68d",
+      "render_dpi": 135,
+      "render_sha256": "29cea5c98733ae1d98256c909412e74b7478d9ad2ccba90245851f14248564d7",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P075-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "c165ad1393ab564bcc00d0ecb0c5b50f8df2d8c851909aebad3c7118669ef68d",
+      "render_dpi": 135,
+      "render_sha256": "68bf401e9c2e9b4c31fccec0629c6b094c5ab7b6340404fe37597ea4001d67c0",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

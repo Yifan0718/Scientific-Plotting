@@ -1,0 +1,439 @@
+{
+  "source_pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+  "source_page_1based": 9,
+  "generated_utc": "2026-12-08T19:23:22.075298+00:00",
+  "assets": [
+    {
+      "asset_id": "track_0_0",
+      "file": "assets/track_0_0.png",
+      "meaning": "PIPs, displayed time sample 1",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "extraction": {
+        "pdf_image_index": 4,
+        "xref": 970,
+        "source_bbox_pdf_pt": [
+          118.46817779541016,
+          73.42292022705078,
+          213.1613311767578,
+          126.64624786376953
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "9be7d15c3da38ee77744af34117d296dcff537acca8345baeb75cfaad2912401",
+      "asset_pixel_sha256": "9be7d15c3da38ee77744af34117d296dcff537acca8345baeb75cfaad2912401",
+      "asset_file_sha256": "f28806a71114f72cd3575aea1d1e4aa9948d872741f9fc69ae58ebbce85bfac7",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "track_0_1",
+      "file": "assets/track_0_1.png",
+      "meaning": "PIPs, displayed time sample 2",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "extraction": {
+        "pdf_image_index": 5,
+        "xref": 971,
+        "source_bbox_pdf_pt": [
+          215.30149841308594,
+          73.42292022705078,
+          309.9946594238281,
+          126.64624786376953
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "0ecbe06594545d89dda2ec8eb68b829569212bdffc43a7fc438d9903c64b1fe0",
+      "asset_pixel_sha256": "0ecbe06594545d89dda2ec8eb68b829569212bdffc43a7fc438d9903c64b1fe0",
+      "asset_file_sha256": "08b14b1e688cf5a20fb2cd88b62c19c970d1e1925b71e90f38d8c3cebaae5d88",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "track_0_2",
+      "file": "assets/track_0_2.png",
+      "meaning": "PIPs, displayed time sample 3",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "extraction": {
+        "pdf_image_index": 6,
+        "xref": 972,
+        "source_bbox_pdf_pt": [
+          312.00628662109375,
+          73.42292022705078,
+          406.6994323730469,
+          126.64624786376953
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "e9374d4352d451356006d1064eb007d22f4f38917dfe3e6f89ecb8772757e4a6",
+      "asset_pixel_sha256": "e9374d4352d451356006d1064eb007d22f4f38917dfe3e6f89ecb8772757e4a6",
+      "asset_file_sha256": "08475ac7e2d60788532d20427e7ea4ebad4f9a3736a1a1b43674b94cd91dda58",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "track_0_3",
+      "file": "assets/track_0_3.png",
+      "meaning": "PIPs, displayed time sample 4",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "extraction": {
+        "pdf_image_index": 7,
+        "xref": 973,
+        "source_bbox_pdf_pt": [
+          408.71099853515625,
+          73.42292022705078,
+          503.4041442871094,
+          126.64624786376953
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "7404c19fba888633618ce7793c9d4556b2497d17147643d53d39d24cfe580847",
+      "asset_pixel_sha256": "7404c19fba888633618ce7793c9d4556b2497d17147643d53d39d24cfe580847",
+      "asset_file_sha256": "b995d6ca5d2f48e63d3188c2a30f649b37881b325f5dbd514df80522229a3bea",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "track_1_0",
+      "file": "assets/track_1_0.png",
+      "meaning": "RAFT, displayed time sample 1",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "extraction": {
+        "pdf_image_index": 8,
+        "xref": 974,
+        "source_bbox_pdf_pt": [
+          118.46817779541016,
+          131.15411376953125,
+          213.1613311767578,
+          184.37744140625
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "774f2f5bc369265fbda5ef5d9c166a5349982efefdc3fef8c8ebefc059add730",
+      "asset_pixel_sha256": "774f2f5bc369265fbda5ef5d9c166a5349982efefdc3fef8c8ebefc059add730",
+      "asset_file_sha256": "f96682951e58a0638f6f075924934413bab774eaa457ed394b095e3597c0889b",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "track_1_1",
+      "file": "assets/track_1_1.png",
+      "meaning": "RAFT, displayed time sample 2",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "extraction": {
+        "pdf_image_index": 9,
+        "xref": 975,
+        "source_bbox_pdf_pt": [
+          215.1729278564453,
+          131.15411376953125,
+          309.8660888671875,
+          184.37744140625
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "54c50cdc7691c8738e6a1a9aad431de83534272ed177c664d4f5be7b554829d9",
+      "asset_pixel_sha256": "54c50cdc7691c8738e6a1a9aad431de83534272ed177c664d4f5be7b554829d9",
+      "asset_file_sha256": "6dfa0d35c59fce6fb45c2201c9ac52f6c0338867e434926e7c9f15de37e3b36f",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "track_1_2",
+      "file": "assets/track_1_2.png",
+      "meaning": "RAFT, displayed time sample 3",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "extraction": {
+        "pdf_image_index": 10,
+        "xref": 976,
+        "source_bbox_pdf_pt": [
+          312.00628662109375,
+          131.15411376953125,
+          406.6994323730469,
+          184.37744140625
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "3325c27f63cb111d94d36e64d8fd43b38dcc5f84d571d1ed588c91d7cd275937",
+      "asset_pixel_sha256": "3325c27f63cb111d94d36e64d8fd43b38dcc5f84d571d1ed588c91d7cd275937",
+      "asset_file_sha256": "9b307c4a30c7c985255c5ff7f3a83d860211d79f6b94aac8260bdfe41d181f3d",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "track_1_3",
+      "file": "assets/track_1_3.png",
+      "meaning": "RAFT, displayed time sample 4",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "extraction": {
+        "pdf_image_index": 11,
+        "xref": 977,
+        "source_bbox_pdf_pt": [
+          408.7109069824219,
+          131.15411376953125,
+          503.40411376953125,
+          184.37744140625
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "ca1910b022ccf32b7552345b16ac58f55cda09eb08fd061f9532ace7ff29751a",
+      "asset_pixel_sha256": "ca1910b022ccf32b7552345b16ac58f55cda09eb08fd061f9532ace7ff29751a",
+      "asset_file_sha256": "597854dc7462834118976c111e1d2aa1509fb4e8b7b459f6bbf787752445b5e9",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "track_2_0",
+      "file": "assets/track_2_0.png",
+      "meaning": "CoTracker, displayed time sample 1",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 966,
+        "source_bbox_pdf_pt": [
+          118.59674835205078,
+          188.8853302001953,
+          213.28990173339844,
+          242.10865783691406
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "414c44a6d77d8a331d7b897318eb742a979c6c6860fa7f063561c1d389b23346",
+      "asset_pixel_sha256": "414c44a6d77d8a331d7b897318eb742a979c6c6860fa7f063561c1d389b23346",
+      "asset_file_sha256": "7dd679c764e37ce022cc28996bbee05ad644706623760f1c5f67eb8b14ae5f25",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "track_2_1",
+      "file": "assets/track_2_1.png",
+      "meaning": "CoTracker, displayed time sample 2",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 967,
+        "source_bbox_pdf_pt": [
+          215.30149841308594,
+          188.8852996826172,
+          309.9946594238281,
+          242.10862731933594
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "93aa212f413bc672cbbd10b59030fe61ed2f77a638b4141ec198d4ae7113698d",
+      "asset_pixel_sha256": "93aa212f413bc672cbbd10b59030fe61ed2f77a638b4141ec198d4ae7113698d",
+      "asset_file_sha256": "7140a66c8f529699f88397c5fd1e2012c5fab864fc92c68e3e2df1a1fa1f46b9",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "track_2_2",
+      "file": "assets/track_2_2.png",
+      "meaning": "CoTracker, displayed time sample 3",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "extraction": {
+        "pdf_image_index": 2,
+        "xref": 968,
+        "source_bbox_pdf_pt": [
+          312.00628662109375,
+          188.88526916503906,
+          406.6994323730469,
+          242.1085968017578
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "aa5194d00e53a659e1532ea23d076ded1ca69852c39688f574468e6fd8e1ae4d",
+      "asset_pixel_sha256": "aa5194d00e53a659e1532ea23d076ded1ca69852c39688f574468e6fd8e1ae4d",
+      "asset_file_sha256": "f0cd9a507546d2588828b5c390a26540d49507e91ce2563f403a61b1f8804749",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "track_2_3",
+      "file": "assets/track_2_3.png",
+      "meaning": "CoTracker, displayed time sample 4",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "extraction": {
+        "pdf_image_index": 3,
+        "xref": 969,
+        "source_bbox_pdf_pt": [
+          408.7110595703125,
+          188.88523864746094,
+          503.4042053222656,
+          242.1085662841797
+        ],
+        "native_dimensions": [
+          854,
+          480
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "9b816a26afdd497af22bba8b9b1fdda07eaded387855bf8803317f603105166f",
+      "asset_pixel_sha256": "9b816a26afdd497af22bba8b9b1fdda07eaded387855bf8803317f603105166f",
+      "asset_file_sha256": "502fe2a1bcf6ee502761476ced8966638d69e6ad3a175f99c9e0e094f5345ce7",
+      "dimensions": [
+        854,
+        480
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "294afa273b59d4454b0d4ad0d27167a8f37c7486b68bf61dfa6ad9fa15db81ad",
+    "bbox_pdf_pt": [
+      107.8,
+      73.3,
+      503.5,
+      242.6
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "usage": "Comparison only; never used as a reconstructed figure panel"
+  }
+}

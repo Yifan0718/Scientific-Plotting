@@ -1,0 +1,21 @@
+[
+  {
+    "path": "assets/atari_frame.jpeg",
+    "pdf_xref": 170,
+    "pdf_page_1based": 1,
+    "dimensions_px": [
+      480,
+      360
+    ],
+    "sha256": "a201c41bd8f059f3be440f8ff67157a8b2675f273c51ae0a49254c7db7eda8cc",
+    "extraction": "PyMuPDF Document.extract_image; embedded image bytes, no crop, no recoloring, no generative operation",
+    "placements_pdf_bp": [
+      [
+        318.391357421875,
+        588.29345703125,
+        375.9615173339844,
+        623.8168334960938
+      ]
+    ]
+  }
+]

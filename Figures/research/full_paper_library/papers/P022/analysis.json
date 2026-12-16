@@ -1,0 +1,276 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:B02",
+    "source_url": "https://proceedings.mlr.press/v202/li23q.html",
+    "pdf_url": "https://proceedings.mlr.press/v202/li23q/li23q.pdf",
+    "version": "official publisher/author PDF, SHA256 pinned",
+    "pdf_sha256": "d59913d16edf1dc7e661ca3510c6efaa2b001146840d2e464a7fde980d088dd2",
+    "pdf_bytes": 6663910,
+    "pdf_pages": 13
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "numbered_tables": 9,
+    "total_items": 16,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P022",
+  "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+  "reviewer": "reader-faa3a1",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P022-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P022-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P022-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P022-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P022-V007"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "actual_view_event": "P022-V012"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "actual_view_event": "P022-V013"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P022-V006"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P022-V006"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P022-V007"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P022-V007"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P022-V008"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P022-V008"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "actual_view_event": "P022-V012"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "actual_view_event": "P022-V012"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "actual_view_event": "P022-V012"
+    }
+  ],
+  "section_coverage": [
+    "1 Introduction",
+    "2 Related Work",
+    "3 Method 3.1-3.4",
+    "4 Experiments 4.1-4.4",
+    "5 Limitation",
+    "6 Conclusion",
+    "References 9-11",
+    "Appendix hyperparameters T7-T9",
+    "Appendix F6 failures and F7 VQA architecture"
+  ],
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "supplement_check": {
+    "status": "IN_MAIN_DOCUMENT",
+    "evidence_urls": [
+      "https://proceedings.mlr.press/v202/li23q.html",
+      "https://proceedings.mlr.press/v202/li23q/li23q.pdf"
+    ],
+    "finding": "Official 13-page complete PDF includes appendix on pages12-13; formal entry lists PDF and OpenReview, no separate supplemental material."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "F7 frozen image encoder icon conflicts with section4.3 explicit image encoder finetuning; record conflict, do not silently propagate.",
+    "F2 all three attention masks checked: gray masked, white unmasked; shared self-attention.",
+    "F3 actual pixels prefix a cat, suffix wearing sunglasses; extraction ordering is misleading.",
+    "Pretraining188M, generation103-108M and task finetuning1.1-1.2B are different parameter scopes.",
+    "T1 NoCaps/Flickr zero-shot is transfer after COCO task finetuning.",
+    "Limitation refers to Fig7 for failures, actual caption is Fig6.",
+    "Main AdamW beta1 repeated is source typo; do not make duplicate configuration key."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "e911feb6c654176f11b90326d785ede1bfa69801666dd37df40e97ee071b60a7",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P022-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "d59913d16edf1dc7e661ca3510c6efaa2b001146840d2e464a7fde980d088dd2",
+      "render_dpi": 135,
+      "render_sha256": "a8731e1d9d36f6f2b5dac4a8e9cb219bac1b432b5e6f527cdf039d6d9813d041",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P022-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "d59913d16edf1dc7e661ca3510c6efaa2b001146840d2e464a7fde980d088dd2",
+      "render_dpi": 135,
+      "render_sha256": "bc219e1bc188bbff095ebd8d7749fce3605c3b53d7a90239ae05bccbd3e63920",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P022-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "d59913d16edf1dc7e661ca3510c6efaa2b001146840d2e464a7fde980d088dd2",
+      "render_dpi": 135,
+      "render_sha256": "69e81e2c80c36036b14b6130194e4e6f319337c5aad76da56b5d3192478a1390",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P022-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "d59913d16edf1dc7e661ca3510c6efaa2b001146840d2e464a7fde980d088dd2",
+      "render_dpi": 135,
+      "render_sha256": "a9523f5ca52f4b9f4ab28c6bf61af5e7c1567ae1377528051fc39f957e78edd5",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P022-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "d59913d16edf1dc7e661ca3510c6efaa2b001146840d2e464a7fde980d088dd2",
+      "render_dpi": 135,
+      "render_sha256": "709d549ab931ef1ba41ee4ebd0245af7308ccd1ae58906b2aa448877fcf5be46",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P022-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "d59913d16edf1dc7e661ca3510c6efaa2b001146840d2e464a7fde980d088dd2",
+      "render_dpi": 135,
+      "render_sha256": "214932ed522fb9bb3b2e01b677ce7263af3fff6db1d1ab00f830ec35b8375ba7",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P022-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "d59913d16edf1dc7e661ca3510c6efaa2b001146840d2e464a7fde980d088dd2",
+      "render_dpi": 135,
+      "render_sha256": "2e4b2fc1564778e31cda0c16f5c4e9fc093445ab70065ad678f27cc4e9c7122c",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P022-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "d59913d16edf1dc7e661ca3510c6efaa2b001146840d2e464a7fde980d088dd2",
+      "render_dpi": 135,
+      "render_sha256": "fefb54dc2c1f648f04f9d2eee7075330c3fb9745da17dc1b178e11c69bdb2ad9",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P022-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "d59913d16edf1dc7e661ca3510c6efaa2b001146840d2e464a7fde980d088dd2",
+      "render_dpi": 135,
+      "render_sha256": "99bf5c732d640ec0e93bd6dc0f9833f5fad052112808206ca9a79f275d7c9b37",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    }
+  ]
+}

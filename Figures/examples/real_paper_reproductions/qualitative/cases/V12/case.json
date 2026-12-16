@@ -1,0 +1,298 @@
+{
+  "id": "V12",
+  "title": "Aspect ratio: squeeze versus conditioned output",
+  "style": "native_aspect_ratio_ablation",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+    "authors": [
+      "Sagi Polaczek",
+      "Yuval Alaluf",
+      "Elad Richardson",
+      "Yael Vinker",
+      "Daniel Cohen-Or"
+    ],
+    "year": 2025,
+    "venue": "ICCV 2025",
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf",
+    "figure": "12",
+    "page_1based": 8,
+    "pdf_sha256": "ef100728dba43a834b055047f0e50f15a7e232290f0d8b89cdd632c24b2ed435",
+    "figure_bbox_pdf_pt": [
+      330,
+      70,
+      535,
+      233
+    ],
+    "examined_version": "Official ICCV 2025 open-access proceedings PDF; conference metadata verified separately from the arXiv record."
+  },
+  "scientific_brief": {
+    "question": "What changes when a square vector graphic is squeezed versus generated for a wide aspect ratio?",
+    "method_mechanism": "The learned representation is conditioned on the requested aspect ratio.",
+    "source_result_interpretation": "Both dog and sports-car examples compare a square source, a naive 4:1 squeeze and a learned 4:1 output.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Sagi Polaczek; Yuval Alaluf; Elad Richardson; Yael Vinker; Daniel Cohen-Or. NeuralSVG: An Implicit Representation for Text-to-Vector Generation. ICCV 2025, 2025. Figure 12.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf"
+  },
+  "size_mm": [
+    180,
+    146
+  ],
+  "assets": [
+    {
+      "id": "aspect_0_0",
+      "file": "aspect_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 20
+      },
+      "meaning": "Dog square source",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "3ec121257e3e7edf224a871ebfc419b8aef90c4f96d42f80bc6385009a2f63a1",
+      "png_sha256": "9ea07a69547abb62e521cd19ab29dba1160f471ea2e4ded3a6ebccd521a3ced1"
+    },
+    {
+      "id": "aspect_0_1",
+      "file": "aspect_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 21
+      },
+      "meaning": "Dog naive squeeze",
+      "size_hint": [
+        512,
+        128
+      ],
+      "pixel_dimensions": [
+        512,
+        128
+      ],
+      "pixel_sha256": "521a50fbd7c0d4fb156d5b9147d54661556ec5382bf712288b189783772d7e90",
+      "png_sha256": "a804df45af54266a9ade0dccc9173aff30170db6f904e4afe8014cb4a55eda55"
+    },
+    {
+      "id": "aspect_0_2",
+      "file": "aspect_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 22
+      },
+      "meaning": "Dog conditioned 4:1",
+      "size_hint": [
+        512,
+        128
+      ],
+      "pixel_dimensions": [
+        512,
+        128
+      ],
+      "pixel_sha256": "cd25e26f2fbbff607d113f7aa99f401e9b130d3732f9df1a919a71f85b907307",
+      "png_sha256": "2649a60e1bd0cdd0db6627fef51e0deea936821ca6304eeab2f1a11ee3600a84"
+    },
+    {
+      "id": "aspect_1_0",
+      "file": "aspect_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 23
+      },
+      "meaning": "Sports car square source",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "79dbccae1c8fc8590d39d095ba8958a3dbd597c9b3151070e4525938a1efaa74",
+      "png_sha256": "bf76f0490c0de9fcaa2080d71f1b8ec4acfa34f6c90a63385646a7a13e21144a"
+    },
+    {
+      "id": "aspect_1_1",
+      "file": "aspect_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 24
+      },
+      "meaning": "Sports car naive squeeze",
+      "size_hint": [
+        512,
+        128
+      ],
+      "pixel_dimensions": [
+        512,
+        128
+      ],
+      "pixel_sha256": "4c7bceffca226ac0f734ddbe17c6af1d7cd43d94b5d0eef0bc5051730c4115e4",
+      "png_sha256": "563cb0d722ff32ec8eb55866f241119f1948548ec970458b4be1baef1e942a5d"
+    },
+    {
+      "id": "aspect_1_2",
+      "file": "aspect_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 25
+      },
+      "meaning": "Sports car conditioned 4:1",
+      "size_hint": [
+        512,
+        128
+      ],
+      "pixel_dimensions": [
+        512,
+        128
+      ],
+      "pixel_sha256": "eaad7238762d030948dc158668f0e288fa4aa6f9fa77e30dfd1a76e43fe3f193",
+      "png_sha256": "f8c492cca776ac2164fab597e0fff336cd75105dae8a64a62e5877ba7e169af7"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 1,
+      "y": 1,
+      "s": "\"a dog\"",
+      "size": 9,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_0_0",
+      "x": 1,
+      "y": 12.5,
+      "w": 52,
+      "h": 52
+    },
+    {
+      "type": "text",
+      "x": 27,
+      "y": 66.5,
+      "s": "Square source",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_0_1",
+      "x": 67,
+      "y": 9,
+      "w": 112,
+      "h": 28
+    },
+    {
+      "type": "text",
+      "x": 59.5,
+      "y": 16,
+      "s": "Naive\n4:1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_0_2",
+      "x": 67,
+      "y": 40,
+      "w": 112,
+      "h": 28
+    },
+    {
+      "type": "text",
+      "x": 59.5,
+      "y": 47,
+      "s": "Learned\n4:1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 74,
+      "s": "\"a sports car\"",
+      "size": 9,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_1_0",
+      "x": 1,
+      "y": 85.5,
+      "w": 52,
+      "h": 52
+    },
+    {
+      "type": "text",
+      "x": 27,
+      "y": 139.5,
+      "s": "Square source",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_1_1",
+      "x": 67,
+      "y": 82,
+      "w": 112,
+      "h": 28
+    },
+    {
+      "type": "text",
+      "x": 59.5,
+      "y": 89,
+      "s": "Naive\n4:1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_1_2",
+      "x": 67,
+      "y": 113,
+      "w": 112,
+      "h": 28
+    },
+    {
+      "type": "text",
+      "x": 59.5,
+      "y": 120,
+      "s": "Learned\n4:1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "new22",
+  "reconstruction_notes": [
+    "Keep the source square/wide juxtaposition and native 1:1/4:1 geometry.",
+    "Place short condition labels locally in the inter-column gap instead of adding height to every image."
+  ]
+}

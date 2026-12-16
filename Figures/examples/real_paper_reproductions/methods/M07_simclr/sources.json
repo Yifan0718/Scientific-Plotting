@@ -1,0 +1,27 @@
+{
+  "case_id": "M07",
+  "slug": "simclr",
+  "version": "2002.05709v3",
+  "paper_title": "A Simple Framework for Contrastive Learning of Visual Representations",
+  "source_url": "https://arxiv.org/abs/2002.05709v3",
+  "pdf_url": "https://arxiv.org/pdf/2002.05709v3",
+  "original_figure": 2,
+  "pdf_sha256": "e1b10db76adeb0d21a014b9abcf42f6a6af928540c223f010fa1d8c293d9d105",
+  "bytes": 6564895,
+  "pages": 20,
+  "acquired_utc": "2026-12-08T17:04:12.550396+00:00",
+  "authors": "Chen et al.",
+  "year": 2020,
+  "pdf_page_1based": 2,
+  "original_crop_pdf_bp": [
+    324,
+    68,
+    535,
+    211
+  ],
+  "source_kind": "original_figure",
+  "style": "lineart",
+  "original_reference_sha256": "59420f4bcaf198554926699b45f1bc5016831d2865a854fa50d4e3369b868fa8",
+  "attribution": "Reconstruction study of Chen et al. (2020), Figure 2; source figure excerpt retained for comparison.",
+  "source_assets": []
+}

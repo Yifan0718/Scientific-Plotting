@@ -1,0 +1,148 @@
+{
+  "paper": {
+    "key": "real_v27",
+    "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
+    "authors": [
+      "Zachary Teed",
+      "Jia Deng"
+    ],
+    "year": 2020,
+    "venue": "arXiv preprint arXiv:2003.12039v3",
+    "url": "https://arxiv.org/pdf/2003.12039v3"
+  },
+  "examined_version": "2003.12039v3; fixed PDF bytes, SHA-256 pinned",
+  "figure_number": "9",
+  "pdf_page_1based": 20,
+  "source_pdf_url": "https://arxiv.org/pdf/2003.12039v3",
+  "source_pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+  "original_figure_bbox_pdf_pt": [
+    34.02,
+    232.53,
+    379.85,
+    317.57
+  ],
+  "original_figure_complete": true,
+  "style": "optical_flow_ablation_pair",
+  "license": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Zachary Teed; Jia Deng. RAFT: Recurrent All-Pairs Field Transforms for Optical Flow. 2003.12039v3. Figure 9.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2003.12039v3"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "flow_0",
+      "file": "assets/flow_0.png",
+      "meaning": "Bilinear upsampling flow field",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          0,
+          34,
+          520,
+          256
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 699,
+        "source_bbox_pdf_pt": [
+          34.01599884033203,
+          232.52622985839844,
+          379.84661865234375,
+          317.5719909667969
+        ],
+        "native_dimensions": [
+          1041,
+          256
+        ],
+        "soft_mask_xref": 717,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          0,
+          34,
+          520,
+          256
+        ]
+      },
+      "decoded_source_pixel_sha256": "c5a768eddf59d7a49239727ec76a4fc8c7b08aa832bda99786bf044f8525ff96",
+      "asset_pixel_sha256": "29ad135a159ca623eec559b39496a4e8d6ab8996c3ee0a582abd0598c6699580",
+      "asset_file_sha256": "5518af0d94774b9556338bd8aa95fcc783534e4804e6cc942a5726ebf67f09aa",
+      "dimensions": [
+        520,
+        222
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "flow_1",
+      "file": "assets/flow_1.png",
+      "meaning": "Learned convex upsampling flow field",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          520,
+          34,
+          1041,
+          256
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 699,
+        "source_bbox_pdf_pt": [
+          34.01599884033203,
+          232.52622985839844,
+          379.84661865234375,
+          317.5719909667969
+        ],
+        "native_dimensions": [
+          1041,
+          256
+        ],
+        "soft_mask_xref": 717,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          520,
+          34,
+          1041,
+          256
+        ]
+      },
+      "decoded_source_pixel_sha256": "c5a768eddf59d7a49239727ec76a4fc8c7b08aa832bda99786bf044f8525ff96",
+      "asset_pixel_sha256": "332068187e3167b41e23aab46ed396f614d14ee741ea6fd062950abaf6aacff8",
+      "asset_file_sha256": "0940df23632fd9ba50dec07306036eaa049ac18c843ca1b25604c72c1f7ff7bb",
+      "dimensions": [
+        521,
+        222
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "cd805a0cc139595358ac5c38b002d70b86f6ca695c33f84b4ee01b00088a6cd7",
+    "bbox_pdf_pt": [
+      34.02,
+      232.53,
+      379.85,
+      317.57
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "usage": "Comparison only; never used as a reconstructed figure panel"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "native_author_prompt_text_assets": [],
+  "reconstruction_notes": [
+    "Retain the original tight side-by-side flow-field strip at almost the same width and height.",
+    "Replace embedded raster condition titles with independent TeX text.",
+    "Mark the same bird window in both panels without creating a second row of enlargements."
+  ]
+}

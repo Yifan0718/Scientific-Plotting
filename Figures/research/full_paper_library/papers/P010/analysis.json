@@ -1,0 +1,368 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:A10",
+    "source_url": "https://arxiv.org/abs/2305.14992",
+    "pdf_url": "https://arxiv.org/pdf/2305.14992v2",
+    "version": "arXiv:2305.14992v2",
+    "pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+    "pdf_bytes": 873191,
+    "pdf_pages": 20
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 5,
+    "numbered_tables": 6,
+    "numbered_algorithms": 1,
+    "unnumbered_listings": 4,
+    "total_items": 16,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P010",
+  "title": "Reasoning with Language Model is Planning with World Model",
+  "reviewer": "reader-98073c",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "pdf_page_1based": 2,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P010-V002"
+    },
+    {
+      "item_id": "F2",
+      "pdf_page_1based": 3,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P010-V003"
+    },
+    {
+      "item_id": "F3",
+      "pdf_page_1based": 5,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P010-V005"
+    },
+    {
+      "item_id": "F4",
+      "pdf_page_1based": 7,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P010-V007"
+    },
+    {
+      "item_id": "F5",
+      "pdf_page_1based": 8,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P010-V008"
+    },
+    {
+      "item_id": "T1",
+      "pdf_page_1based": 7,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P010-V007"
+    },
+    {
+      "item_id": "T2",
+      "pdf_page_1based": 8,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P010-V008"
+    },
+    {
+      "item_id": "T3",
+      "pdf_page_1based": 8,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P010-V008"
+    },
+    {
+      "item_id": "T4",
+      "pdf_page_1based": 9,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P010-V009"
+    },
+    {
+      "item_id": "T5",
+      "pdf_page_1based": 19,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P010-V019"
+    },
+    {
+      "item_id": "T6",
+      "pdf_page_1based": 19,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P010-V019"
+    },
+    {
+      "item_id": "A1",
+      "pdf_page_1based": 14,
+      "kind": "algorithm",
+      "numbered": true,
+      "actual_view_event": "P010-V014"
+    },
+    {
+      "item_id": "U1",
+      "pdf_page_1based": 13,
+      "spans_pages_1based": [
+        13,
+        14,
+        15
+      ],
+      "kind": "listing",
+      "numbered": false,
+      "actual_view_event": "P010-V013"
+    },
+    {
+      "item_id": "U2",
+      "pdf_page_1based": 15,
+      "spans_pages_1based": [
+        15,
+        16
+      ],
+      "kind": "listing",
+      "numbered": false,
+      "actual_view_event": "P010-V015"
+    },
+    {
+      "item_id": "U3",
+      "pdf_page_1based": 16,
+      "spans_pages_1based": [
+        16,
+        17
+      ],
+      "kind": "listing",
+      "numbered": false,
+      "actual_view_event": "P010-V016"
+    },
+    {
+      "item_id": "U4",
+      "pdf_page_1based": 17,
+      "spans_pages_1based": [
+        17,
+        18,
+        19
+      ],
+      "kind": "listing",
+      "numbered": false,
+      "actual_view_event": "P010-V017"
+    }
+  ],
+  "section_coverage": [
+    "abstract",
+    "introduction and related work",
+    "sections3.1-3.4 complete mechanism",
+    "sections4.1-4.3 experiments",
+    "section5 analysis",
+    "conclusion limitations ethics",
+    "complete references",
+    "Appendix A MCTS",
+    "B experiment settings",
+    "C.1-C.3 all prompts",
+    "D related work",
+    "E adaptive prompting",
+    "F reward choice"
+  ],
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "supplement_check": {
+    "status": "IN_MAIN_DOCUMENT",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2305.14992v2",
+      "https://aclanthology.org/2023.emnlp-main.507/"
+    ],
+    "finding": "Selected20-pagePDFincludesAppendicesA-F;officialACLlanding lists PDF and video, no separate written supplement.",
+    "appendix_text_read_pages_1based": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "appendix_visual_pages_1based": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "additional_actual_visual_events": [
+    {
+      "item_id": "F2",
+      "pdf_page_1based": 3,
+      "clip_bp": [
+        68,
+        62,
+        527,
+        252
+      ],
+      "render_dpi": 288,
+      "render_sha256": "4e40ed005818304321a210c28072faebe8fc68ab374558e2f30e791b4e4b9776",
+      "actual_display_confirmed_by": "reader-98073c"
+    }
+  ],
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "F1 is a semantically integrated imagination inset plus standard search diagram, not wholly hand-drawn comic.",
+    "Table2 fixesRAP10=48.6 for source-valued redraw; prose48.8 not merged.",
+    "F3 Pickup on stacked block corrected to Unstack using C.1 action definitions.",
+    "Algorithm1 excluded as executable implementation benchmark because indexing/cache/visit updates are underspecified.",
+    "F5 samples versus iterations not equal FLOPs or latency; midpoints not fabricated.",
+    "T5/T6 reuse reward R symbols with different definitions; require local semantic labels.",
+    "Four multiline prompt listings span pages but each counted once."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "004ea8de377dec1da151ed9dbdd1b16c869f4e685ae3b2f540da829d998f1e00",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P010-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "3bbcf762d57c6d31b29d40c11bfe08019ab6bb53637355e8c6e5c93a8caf8a06",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "f6abd19adeb19eb1e2dff3fb305636c5c249dfbe6f1148f6186c5e4f20be0651",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "6341459912d472d05f697913b1f0a4c7eaf8234aed8748a247d71c1c5c038ef2",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "04be7c587b6487da91b65e4844f3a5539b79feb495a7388bb02ed718ea318463",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "a9bf5731cb4699c9b4506afd0e2aa335f8fe36dd32e6795bc6bb17902bceb54c",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "19bcdf1cdfa1cfd979d349afe071c91b29d4940a33f6bb87f50280f52b74814e",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "73c9e9964ca2ea5f3fa2092e50b86e6dce036890162621c95cdd1dfc63bbe51e",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "91f1615a063683e7c9dd46fdf2d3c93af96b5d901c3bb0bce08ec72081f3e36e",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "8af45d0c543df30b8276ce3ef57aecd50ce0c10a52e7a928d53c25e4374694a6",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "94e971bc33906d85cfbc6ac5e3de23bcd6ecf3839a4c52bc1edf7b87f40f726b",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "923a0a458d46a3911f0e3f27715d6eea45ad18672b068dbcec8682d25f257d66",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V018",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "a03d9f54d0e571bf6c5a2eddc087d75fcccd4306956fea6d010c72c489495659",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P010-V019",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "3babff1eb4eb47d19dd9eb5a5bb11d433c34370e308c0be9ad75ea7d8ab76dfe",
+      "render_dpi": 135,
+      "render_sha256": "d1ba8b6a5bfeeb0dbd1d2d5260f219fae24f5efa9a95e14def903741d2364f0e",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

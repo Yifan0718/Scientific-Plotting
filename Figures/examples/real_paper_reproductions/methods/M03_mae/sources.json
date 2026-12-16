@@ -1,0 +1,118 @@
+{
+  "case_id": "M03",
+  "slug": "mae",
+  "version": "2111.06377v3",
+  "paper_title": "Masked Autoencoders Are Scalable Vision Learners",
+  "source_url": "https://arxiv.org/abs/2111.06377v3",
+  "pdf_url": "https://arxiv.org/pdf/2111.06377v3",
+  "original_figure": 1,
+  "pdf_sha256": "1b490443925c72a2b7c770f90dd797e248729ae34a57e1abfe9ed36751c4cc5b",
+  "bytes": 7445748,
+  "pages": 14,
+  "acquired_utc": "2026-12-08T17:04:06.878914+00:00",
+  "authors": "He et al.",
+  "year": 2021,
+  "pdf_page_1based": 1,
+  "original_crop_pdf_bp": [
+    308,
+    199,
+    546,
+    337
+  ],
+  "source_kind": "original_figure",
+  "style": "handdrawn",
+  "original_reference_sha256": "d7e2b47cb26b560fcd2239ad60ad0ffb4bcbc626e2ab4b151cfce5b7e3c18541",
+  "attribution": "Reconstruction study of He et al. (2021), Figure 1; source figure excerpt retained for comparison.",
+  "source_assets": [
+    {
+      "path": "assets/source_xref_49.png",
+      "source_pdf_xref": 49,
+      "sha256": "c4110b81b4c41c2e38b97a2a52ab62a062cb2a30b5acbcadffde79c0f394ba77",
+      "width_px": 305,
+      "height_px": 305,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_50.png",
+      "source_pdf_xref": 50,
+      "sha256": "875b5d23cd4fafe87fc1b4459f9f2283a1d2f3e726cb0198a6732192de05b584",
+      "width_px": 305,
+      "height_px": 305,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_51.jpeg",
+      "source_pdf_xref": 51,
+      "sha256": "93507ce129eccb9a679e76883ec6f6354e04225e45f962ffda8cb36398da596a",
+      "width_px": 55,
+      "height_px": 55,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_52.jpeg",
+      "source_pdf_xref": 52,
+      "sha256": "3bde324296dbd6fa6ee2dd26057bbdd4758145a4e97fabe8b0920d7b260e3860",
+      "width_px": 55,
+      "height_px": 55,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_53.jpeg",
+      "source_pdf_xref": 53,
+      "sha256": "bf042dc5a9efaf8b0044552077dac4e24097926105c7cbe6f3e72f33d888833f",
+      "width_px": 55,
+      "height_px": 55,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_54.jpeg",
+      "source_pdf_xref": 54,
+      "sha256": "d53247df9bc9bf6c8b86d0189cb53dfce804bd8684afe684dc1bdd239b770af7",
+      "width_px": 55,
+      "height_px": 55,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_55.jpeg",
+      "source_pdf_xref": 55,
+      "sha256": "493e0379de7ad70841fe005a868769117fb8eb51e77fbab022479f74f8eb9007",
+      "width_px": 55,
+      "height_px": 55,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_56.jpeg",
+      "source_pdf_xref": 56,
+      "sha256": "38deae4775258fd6c11fd5d8d5aff9a72f6fbf53425feb73a0ce5cf45761abe7",
+      "width_px": 55,
+      "height_px": 55,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_57.jpeg",
+      "source_pdf_xref": 57,
+      "sha256": "77728bb74741aa8e468cdc92e0605715c42b9a1ea8dda0a417ac069c0f5bbec8",
+      "width_px": 55,
+      "height_px": 55,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    },
+    {
+      "path": "assets/source_xref_58.jpeg",
+      "source_pdf_xref": 58,
+      "sha256": "d890e415ce7596e86237f4f7a2d52d405f6e3643589f8b1c56d26b88f6b17805",
+      "width_px": 55,
+      "height_px": 55,
+      "transform": "none; exact PDF embedded image bytes",
+      "role": "source scientific object / illustrative input"
+    }
+  ]
+}

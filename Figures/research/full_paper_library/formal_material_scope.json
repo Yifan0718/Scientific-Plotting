@@ -1,0 +1,2345 @@
+{
+  "schema_version": "1",
+  "author_fidelity": "The workflow expresses the author-approved scientific claims. Internal source/version/numeric checks are not automatic peer-review verdicts or caption edits.",
+  "strict_count_scope": "Complete selected source version and all formal textual appendices/supplements; scientific figure/table coverage; separately declared multimedia/code coverage.",
+  "papers": {
+    "P001": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A architecture optimizations",
+        "Appendix B all 25 interview questions and example answers"
+      ],
+      "analysis_record_sha256": "e240b706a41ebcf203427716cfbe8d3efe375c84fa09d207c58bcb15f84a46ba",
+      "analysis_file": "papers/P001/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P002": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A.1 pseudocode",
+        "Appendix B.1 environment, B.2 adapted baselines, B.3 all ablations"
+      ],
+      "analysis_record_sha256": "1bc621a9c8cbb8e969f5d0a49edcf6280abab983bacd5f01e85d4082efb5b5de",
+      "analysis_file": "papers/P002/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P003": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "supplementary_sources",
+        "source_reading_coverage"
+      ],
+      "analysis_record_sha256": "b6318ee8dd65057f1b3b93b2c9249506883ed4dc30b4f7db146dba724f81ec58",
+      "analysis_file": "papers/P003/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P004": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A source links",
+        "Appendix B.1 zero-shot new tasks and complete prompt listing",
+        "Appendix B.2 GPT-3.5 and mixed generation/evaluation",
+        "Appendix B.3 full cost tables and discussion"
+      ],
+      "analysis_record_sha256": "3eacf3195449480e7ba449e5b98ad4ed066ef225220de6ecaf46ec6351e5b58f",
+      "analysis_file": "papers/P004/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P005": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A: positive score views of sorting and set intersection",
+        "Appendix B: complete sorting prompts and example trace",
+        "Appendix C: complete intersection prompts and example trace",
+        "Appendix D: complete keyword counting prompts and example trace",
+        "Appendix E: complete NDA inputs, five initial candidates, aggregation, ten refinements, scorer outputs and selected text",
+        "Appendix F: all seven configuration listings, including continuation"
+      ],
+      "analysis_record_sha256": "924bb7f596afdadae2c7f8324a42af0554fb458253e8c9531b74126c1b86f681",
+      "analysis_file": "papers/P005/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P006": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A additional starchat and HotpotQA model results",
+        "Appendix B full ALFWorld trace and WebShop analysis",
+        "Appendix C all code/signature blocks, actor/reflection prompts and both ablation schemas across pages 14–16",
+        "Appendix D complete ReAct, CoT, GT and episodic-memory reasoning traces"
+      ],
+      "analysis_record_sha256": "752c2c2031911ef169e3812e193ecc89931e48d2337ce8750149775ebc21289f",
+      "analysis_file": "papers/P006/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P007": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "formal_supplement_documents",
+        "supplement_check",
+        "supplementary_reading_file"
+      ],
+      "analysis_record_sha256": "b6a37f77bc43efa39873b7ec1233ed88479c7ee8c8d8168d4f00ae61629045b3",
+      "analysis_file": "papers/P007/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P008": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Ethical concerns, acknowledgments, every reference on pages 11–15 and appendix contents",
+        "Appendix A.1–A.3 complete token definitions, critic data, generator corpus, data creation algorithms, scoring and adaptive retrieval",
+        "Appendix B training and evaluation details including task-specific retrieval corpora and prompts",
+        "Appendix C memory reliance, human annotation examples, all three qualitative generation records",
+        "Appendix D all five GPT-4 annotation prompt tables including every demonstration"
+      ],
+      "analysis_record_sha256": "ed2286916356fa351650eb6311f0ede2cf99348909675399b1809636fdf4d674",
+      "analysis_file": "papers/P008/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "附录支持度公式的左侧误写 IsRel，下一公式检索分母有多余 `p(p(`；按定义应为 IsSup 与 yes/no 概率归一。已实际读取官方仓库 [`run_short_form.py`](https://github.com/AkariAsai/self-rag/blob/main/retrieval_lm/run_short_form.py) 的评分函数，以及 [`run_long_form_static.py`](https://github.com/AkariAsai/self-rag/blob/main/retrieval_lm/run_long_form_static.py) 的相关评分/初始检索分支。快照 SHA 分别为 `39bc137ec99c736b513e8da7eb16653a815088a6c89feb463ebd32adcefb51da` 与 `3bdaecd4dfc92b40b8541ade08ed1c053e22e965738e14ac5069ced851cc3acc`，仅作为已阅读代码证据，没有声称运行了模型实验。"
+      ]
+    },
+    "P009": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "cd3fd15f30f1da4f7c8e0aba7e4deb935ac9368e2f3c3c0520039346eec40fd5",
+      "analysis_file": "papers/P009/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "**复现规则。** 图中未逐点标数，不能凭目测编出精确坐标、置信区间或差值。需要精确再绘时先取得作者数据；仅做布局复现应记录读取曲线的方式及误差。明确降序横轴，若改成退化量必须同步变换数值与轴名。将 4.72 bp 的源图刻度提升到最终阅读尺寸要求，优先使用可用面积而不是扩大边界空白。"
+      ]
+    },
+    "P010": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "6fe931c14d217877159ae4b2dd81fde36c230744bb6a060bcc0d5dbbe91d187c",
+      "analysis_file": "papers/P010/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P011": {
+      "material_status": "NO_SEPARATE_FORMAL_MATERIAL",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "82f111c455da81c4cc597f5f6db1807e1295a71baf68a7bea413e41dff42f4a0",
+      "analysis_file": "papers/P011/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P012": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "97d844046adb2e75ff9b1b41ee509afd5b05c69b333bcc375de9a734faebfdb7",
+      "analysis_file": "papers/P012/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P013": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "d8995ecc334a2fddd01fdd1a02e6f7fabf31fd896ab15a3e2bb3c7e11a2a4e83",
+      "analysis_file": "papers/P013/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P014": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "286b712a4aace458194bf0ae6687ad9444b0a302a3416575e41cd83371f7e58c",
+      "analysis_file": "papers/P014/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P015": {
+      "material_status": "INCOMPLETE_EXCLUDED",
+      "strict_core_eligible": false,
+      "basis": "Main paper and integrated appendices read; external author annotation guidelines in Google Docs not accessed. Automatic approval review rejected further export. Not counted.",
+      "analysis_record_sha256": "d6ddb48e1af2073b3e79374e3a61541b6a34c8ea481a91bfc7ad715eaaae5d85",
+      "analysis_file": "papers/P015/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P016": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "29c3312557fce30f1f8f262cca4c04a5403c50cb897d2e3ffe8573d0ef9dc533",
+      "analysis_file": "papers/P016/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P017": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "d68e9c4af9c8a75be6ed6793c3a75b655f36b38377cfc5575b005dff53e62372",
+      "analysis_file": "papers/P017/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P018": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "e6811ae9d0243743a606786873bfd43ff10f91b6a48c417a0ce5657f4f99a6a0",
+      "analysis_file": "papers/P018/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P019": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage"
+      ],
+      "analysis_record_sha256": "e55e7258bc83350f6c34c8d717a9a630b265c333ed06d395b3daddca13b473a8",
+      "analysis_file": "papers/P019/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "来源：[作者机构论文页](https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/)；[完整正式稿 PDF](https://www.microsoft.com/en-us/research/wp-content/uploads/2023/08/LLM_agent.pdf)；[COLM 2024 录用论文目录](https://colmweb.org/2024/AcceptedPapers.html)。OpenReview 论坛入口在本次访问时出现浏览器验证页，因此没有声称读到了其受阻附件；作者机构的完整稿实际取得并逐页阅读。所读 PDF 包含 A–F 全部附录及伦理、可复现性声明；机构论文入口未列独立正式文字补充材料。",
+        "实际范围：1–46 页全文、参考文献及全部附录；18 幅编号图、18 张编号表、5 个编号代码清单，共 **41 个独立科学展示对象**。所有包含这些对象的 30 个页面均已实际显示并核对；Fig.13 的栅格长对话另显示左右两幅高分辨率裁片。表中的长对话、数学表达式、代码和终止状态也纳入阅读。代码清单是论文展示对象，不贡献图复现数量。本次没有声称执行全部 AutoGen 实验，也没有声称读完外链仓库全部代码。"
+      ]
+    },
+    "P020": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "0862054e249af07d7c69a1fd380ce15f91a5b55fda8d33914a3469e0583171de",
+      "analysis_file": "papers/P020/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "Section 4 uses HumanEval (164 tasks), MBPP (427 tasks), and SoftwareDev (70 tasks). The main SoftwareDev comparison selects seven tasks; the role ablation uses two; the backend/prompt studies select five. Pass@1, completion, human executability on a 1–4 ordinal scale, and human revisions are separate outcomes. “Productivity” is tokens divided by code lines, so lower is better. Lines of generated code are output size, not independent proof of functional quality. The cited GPT-4 baseline in F4 and the newly tested GPT-4-0613 conditions in T7 use different prompting/parsing protocols and cannot silently substitute for each other.",
+        "Three lifelines—main, ColorPicker and GUI—show instantiation, a user mouse event, RGB retrieval, return, and GUI label update. The yellow event note, solid call arrows, dotted return and self-loop differentiate interaction types. Preserve arrow endpoints and temporal order, including the source's GUI-to-main start() arrow; do not silently reverse it without labeling a corrected design. This is a color-meter sequence despite the Drawing App caption. Reuse the event→request→return→display pattern with enough horizontal space for signatures; the manuscript's p19 reference to F12 is inconsistent with this drawing-example sequence, which is F9."
+      ]
+    },
+    "P021": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "fb6b4f4b74f6ca8b38727dbe891b284ee0b14838960dfdcd55a5ba81f4eb1182",
+      "analysis_file": "papers/P021/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P022": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "0fd618dd3cb47853443fe9ee4ca25cb6d1e556d0fa328b5a838f0c5be05683e9",
+      "analysis_file": "papers/P022/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P023": {
+      "material_status": "FORMAL_SUPPLEMENT_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "0c81aaba645808707d4620cf5b84ea5d1137a298368455acb0b2c911d1b5885b",
+      "analysis_file": "papers/P023/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "The same input/output layout shows a blank phone screen prompting a hallucinated message, a food image paired with an irrelevant window question, and an unknowable texting recipient. The fixed layout makes differences in failure mechanism easy to compare. Preserve these as failures; do not silently “improve” the generated answers in a faithful reproduction. Reuse a trio of evidence-grounded cases labeled hallucination, irrelevant prompt and insufficient information, while keeping labels outside the quoted model output. These examples justify a concrete visual-grounding check in a workflow, rather than a generic warning unrelated to the task.",
+        "4. Bind normalization and aggregate calculations to source cells. Keep missing results, compute-normalized timing, model components and task metrics distinct. Source contradictions are documented, not silently repaired."
+      ]
+    },
+    "P024": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "b37f90aec0ca82de9742a7fceda3fb0e3ebf0a457b6aa4d1ebf7d565d4a1ac1c",
+      "analysis_file": "papers/P024/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "T1的展开版包含全部box和三类完整响应，不是新的独立原图。3个人、2背包、2箱、自行车与周围cars的归一化坐标提供文本教师空间线索；部分box几乎重合，数据来源类别和原坐标不能自动去重“修正”。生成推理包含打包装车的合理扩展，未逐句由像素证明。全文布局层次清楚，复用可用输入/输出大分区和蓝色小标题，不能把复杂reasoning误当现场真值。"
+      ]
+    },
+    "P025": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "a9e2c2630d58c505871b644cc7a074b3c1f10644db5b5323288ff9d67685f8c2",
+      "analysis_file": "papers/P025/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P026": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A Additional results",
+        "Appendix B Methodology comparison",
+        "Appendix C Projection head",
+        "Appendix D Additional ablations",
+        "Appendix E Multicrop",
+        "Appendix F Evaluation protocols",
+        "Appendix G Attention visualizations",
+        "Appendix H Class representation"
+      ],
+      "analysis_record_sha256": "6773f71403e9de9fbc1de684ddb7ddf4d22e48bc083ccff324cdf0d31f73fcf0",
+      "analysis_file": "papers/P026/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P027": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "A.1 Uncurated data"
+      ],
+      "analysis_record_sha256": "a8a47799105d4c763f0aa38fcb7d98b2f7528324ae4fb7c82c672641093fc113",
+      "analysis_file": "papers/P027/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P028": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "G.2 Self-attention visualization"
+      ],
+      "analysis_record_sha256": "826b3118c6b2fca037fd74a120a918bba8ec02a49941f2222329b3945e6e2c5f",
+      "analysis_file": "papers/P028/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P029": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "ed91cb794292df7ebd764aafcdb1c593b8ffb5c9d4793c709a4b4f32614f2815",
+      "analysis_file": "papers/P029/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P030": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "71d15e9cc091a5f931816e3162853b83a7dfe8fcfa29609e75ed8d6eedfd4082",
+      "analysis_file": "papers/P030/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P031": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "634251886371ed3f4bb94d1f238814c372faeb3e142cd7383a6f25599decac21",
+      "analysis_file": "papers/P031/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "固定来源为作者 15 页论文，SHA-256 `b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a`。逐页读完摘要、1–7 节、完整参考文献、附录 A–E；逐个查看 13 个编号图、3 个编号表、1 个无编号 SDF 渲染图、1 个无编号配置表，共 18 个对象。作者项目页 <https://nvlabs.github.io/instant-ngp/> 与 PDF <https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf> 交叉核对。附录已随 PDF 完整提供；项目另列演示视频，这里没有声称观看视频、运行训练或验证帧率。本文仅计全文学习，不计最终冻结复现。"
+      ]
+    },
+    "P032": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "868b3e63c31c9e80d92d804b15905ce3ceb1230aba518ef00d0d2e5c84580d62",
+      "analysis_file": "papers/P032/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P033": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "192e8318d509a0c2db49cbd1cc52c0cbc099132d2b5c901deed8c6960a502a02",
+      "analysis_file": "papers/P033/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P034": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "53151bcbc480a013d3538ddbb18be9c8f31ba734b017ebf3bb56265b7165c4e3",
+      "analysis_file": "papers/P034/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P035": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "section_coverage",
+        "supplementary_reading"
+      ],
+      "analysis_record_sha256": "6dec1052dbb4d680729f53580188a1221767b2524e173780f7740c23b4f5b58b",
+      "analysis_file": "papers/P035/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [],
+      "supplementary_reading_record": {
+        "file": "papers/P035/supplementary_reading.json",
+        "sha256": "92f936c71c0595e9912bda38a7ba6d3f42f74d53b09b67e88f217f8fe5503609",
+        "pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+        "pdf_pages": 5
+      }
+    },
+    "P036": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "8eabd9914a8b86c5bdedbc8233bc7c87fd0e1b0ea3d89e8793398174ed28b5c8",
+      "analysis_file": "papers/P036/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P037": {
+      "material_status": "COMPLETE_FORMAL_MAIN_AND_SUPPLEMENT_REVIEWED",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "additional_sources",
+        "source_version_boundary"
+      ],
+      "analysis_record_sha256": "20d68dea5abf26f232727afa04997e972af76fac1fc8990ec46ec0c51ba5ea9d",
+      "analysis_file": "papers/P037/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": "arxiv2112.10752v2andCVPR2022formalmain/supplement;noStableDiffusion/RDM/PLMSbackfill",
+      "reported_optional_or_unread_materials": []
+    },
+    "P038": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_version_boundary"
+      ],
+      "analysis_record_sha256": "84dd72630622dc9855d21be595a72d17866927501d3bbf2fb5b1299f5b2700f5",
+      "analysis_file": "papers/P038/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": "FixedICLR2025proceedingsPDF;currentrepoSAM2.1andnewcompilationbenchmarknotbackfilled.",
+      "reported_optional_or_unread_materials": []
+    },
+    "P039": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "f1b8505c3c59350ea80a7dd5fede370f8661dff79be5d7cab3de2e6c43913feb",
+      "analysis_file": "papers/P039/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P040": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "668e63a20c65574efb1134055ee42f1fa89d862cd0931bc6cf1864524dc236fe",
+      "analysis_file": "papers/P040/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "另实际检查项目页 DragGAN.mp4（62.7 秒、无音轨）的全时间轴 1 fps 故事板，共 63 帧、7 张联系表。0–14 秒犬的脚/口/耳和局部头部 mask；14–24 秒车辆姿态及车体；24–27 秒马步态；27–32 秒猫单眼；32–35 秒象足/鼻；35–44 秒人脸表情、头发及眼区 mask；44–54 秒人体手臂/腿和服饰轮廓；54–59 秒显微对象；59–62.7 秒风景树线/太阳。交互界面保留点、mask、优化步数和开始/停止，能解释用户如何连续调整。视频为加速剪辑，不能据此测量实时延迟；故事板是全时间范围采样审读，并非逐帧播放声明。项目页另有 11 个类别演示，未逐个观看，不计为额外实验或图表。"
+      ]
+    },
+    "P041": {
+      "material_status": "NO_SEPARATE_FORMAL_MATERIAL",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "8bf90915f643e7f9b8f7a703a82cf9fd0daf37d546282a4a254853e381d39ced",
+      "analysis_file": "papers/P041/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "本条完成的是论文与图表的阅读分析，最终复现计数为0；没有声称训练运行、图像复现或冻结后验收已经完成。"
+      ]
+    },
+    "P042": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "8badfe8fc123b6f8b7a6cfd7a776728b4d87c2f0cc78d77a0f35eb47aabe7ecb",
+      "analysis_file": "papers/P042/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P043": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "78156fc45dbc7f3ae3cecf1e3984845a77fb18279026cb48a7573dab02e589ca",
+      "analysis_file": "papers/P043/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "将GPU天、在线规划、增强、非均匀replay、额外超参数、分辨率、生命信息、早重置与独立评估列成二元矩阵。EfficientZero190/109高于Dreamer112/49，论文没有声称本基准绝对最优；优势是较简单协议与跨域一致学习目标。GPU天依据P100慢2倍/A100快2倍换成V100，是估计而非全方法同机计时。迁移保留假设，不将勾选越少机械等同更高科学价值。"
+      ]
+    },
+    "P044": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "bcb90535e94df08b11ff553b128393b747f5eb31ec073a7044b8c843807f688c",
+      "analysis_file": "papers/P044/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P045": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "f6c900159cbc8372dd907a3fb94931d1c08b1ef74518cda9661fee3b73f4c698",
+      "analysis_file": "papers/P045/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P046": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "9629d4cdcaa87f76ea59ba497ef6eecc0bf12d7b5bbbdee320e72d7930d5ba4b",
+      "analysis_file": "papers/P046/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P047": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "4016c2d4fa420ef2451c7b1bca2f427e40d1db5eb29060334711c93a505a3089",
+      "analysis_file": "papers/P047/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P048": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "46ea12785c0c8bafdc04bf940be4e8a5d7b674229899f2e21aec1bb274a53ed6",
+      "analysis_file": "papers/P048/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P049": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "4bf46bc97d29f7f61232aa6ccc80cabe699d6fdc7f521070be8094037433c56b",
+      "analysis_file": "papers/P049/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P050": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "4f1749925295c3f5217c12f21a326b1fe9cfd7b67b9d4ac962a162f97d0d1f5e",
+      "analysis_file": "papers/P050/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "正式材料核查：固定主 PDF 的附录 A 环境、B 全部 17 个任务、C 模型、D 训练、E 补充结果、F 扩展相关工作均已读；官方项目入口提供论文、代码、模型、数据、benchmark 和动态演示，未发现该固定版本另列的书面补充 PDF。没有声称播放项目视频、运行机器人或复现成功。本记录为全文研究及图表设计分析，不贡献最终复现图数量，也不是独立视觉验收。"
+      ]
+    },
+    "P051": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "1a7d688e0753acf377bbfff97972065fda7e45f96f31f22f47d4c63b619ca93e",
+      "analysis_file": "papers/P051/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "来源：[固定arXiv版本](https://arxiv.org/abs/2212.06817v1)、[官方项目](https://robotics-transformer1.github.io/)。项目列paper/video/blog/code/data和RT-2；固定PDF附录A作者贡献、B模型卡、C模型/数据、D实验为正式书面补充，已全部读取；未列另一个独立书面补充PDF。论文引用的长任务视频本次未播放，不将50步录像宣称为亲自验收。精读与复现独立视觉验收分开，后者为false。"
+      ]
+    },
+    "P052": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "a0ff1e9770dbeb60ca445f0941a0d44157a838f981b46445b3266fae06517349",
+      "analysis_file": "papers/P052/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P053": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "369a0c29f50f033b8260d397d8fad2a4dd8ef367ec89a43d405e5b7112d09ee4",
+      "analysis_file": "papers/P053/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P054": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "ef7255830f4528e2ad34d3581b7e3f1df8e768f8e1d3129aaa8b44d4bf4f3b71",
+      "analysis_file": "papers/P054/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P055": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "0954203aecbf38302ad5356d704d03f592aba6106f3f1c524d373086d39821b3",
+      "analysis_file": "papers/P055/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P056": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "a68e089dda04fc24a664bea798d0de4ed4fdb9bfb431172d6b500128f61e5a9f",
+      "analysis_file": "papers/P056/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P057": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "0cd4defdafe9c97e34287075ce8bee8d19e8da1eb5c0b6028e3e915b7ad50bd1",
+      "analysis_file": "papers/P057/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P058": {
+      "material_status": "NO_SEPARATE_FORMAL_MATERIAL",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "81f0cdc0a3ae5f620d79f04baa23b9ae4b3457afa1c98c526217072fb021c1bf",
+      "analysis_file": "papers/P058/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica，SOSP 2023，arXiv:2309.06180v1，https://arxiv.org/abs/2309.06180v1 ，会议 DOI 10.1145/3600006.3613165。固定 16 页版本从摘要到第 10 节及 64 条参考文献全部实际阅读；全部 19 图和 1 表所在页 1、2、4–13 实际显示。无附录页；官方所选版本页面仅列论文、源文件与项目代码，没有另列书面补材。也核对了作者项目入口；ACM DOI 页面本次不可访问，因此没有声称已检查到 ACM 的附件内容。范围结论针对固定的 arXiv v1。"
+      ]
+    },
+    "P059": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "02084988bae9cfb2f0015d41be8d47c68890bdc3304b17444717bd60692e6772",
+      "analysis_file": "papers/P059/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P060": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "2d1c22ffb04a63efe87cc99d32a0294ea764cc0d168d251767f647921f8ba2b8",
+      "analysis_file": "papers/P060/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P061": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "c9b35865882e531bc8ab4c09703e60827b67ef9ded96390f28dc6977c56b0e7f",
+      "analysis_file": "papers/P061/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P062": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "98d829ef756e0bc5a6964ffd3554b01f9dcda7de2bd67abbf9e7cd0582d47165",
+      "analysis_file": "papers/P062/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P063": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete 13-page Edinburgh author manuscript, including repository cover and references; no internal appendix. Companion design cards and source comics are not claimed wholly read.",
+      "analysis_record_sha256": "e753a636ba683500a9bc989141c82a85b5d7a55b6389293edbd1e85e1eec3279",
+      "analysis_file": "papers/P063/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P064": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete nine-page data-comics essay, including the visual narrative and all references; no independent textual appendix in the selected source.",
+      "analysis_record_sha256": "fc968a28779049fdd9baed922567a28c61df82950fb4e4ef2ccbca4926768473",
+      "analysis_file": "papers/P064/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P065": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full paper plus all declared companion guidelines and four gallery comics read; the structured supplement_check records scope. No separate formal PDF is declared.",
+      "analysis_record_sha256": "4e26882b53034a8d29b399a64a870d6321967996153e8a0a825f2a18af1224c3",
+      "analysis_file": "papers/P065/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P066": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full paper and WW1 comic read. Official 296.533-second video has six sampled frames at 10/60/120/180/240/290 s; this is limited sampling, not continuous or frame-complete review. No separate formal text PDF identified.",
+      "analysis_record_sha256": "693090d7977a33de0c2918ff3153e85d2323ab76bf653624c38162c99c001a62",
+      "analysis_file": "papers/P066/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P067": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full paper includes E1–E33 credited/coded corpus; complete independent source works are not claimed read. No separate formal text supplement identified.",
+      "analysis_record_sha256": "568174cf0a423c3a461d16ce3066b1b183be728c79451d2e236e771008bcf414",
+      "analysis_file": "papers/P067/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P068": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Author publication page lists the paper, images and Handy/Processing software, but no separate formal text PDF. Complete 10-page paper read.",
+      "analysis_record_sha256": "4318561f7a9ad61804cd656d7b459d4ad91593f3325bba2328dcf0b930f80860",
+      "analysis_file": "papers/P068/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P069": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full paper and 25 participant HTML forms plus README read; no separate formal supplement PDF. Raw responses are not treated as new papers.",
+      "analysis_record_sha256": "11fd33f2ee29d9546cda0bec46839cabb5b886a7c3a4b4d8df3878d8bbf5a1cc",
+      "analysis_file": "papers/P069/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P070": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete 13-page repository document read. Former datacomics.net raw stories, questionnaires, interview extracts and traces are unavailable and not claimed read. DOI/repository/author materials checks found no independent formal textual appendix.",
+      "analysis_record_sha256": "5686a791dbb9e98458198e9c1adffcaa17386f05b454444f4701a880ca2b8a86",
+      "analysis_file": "papers/P070/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P071": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full paper and official companion text, interview excerpts, final comics and symbol/study tables read. ACM preview video pn1736.mp4 is not claimed watched; no separate formal text PDF identified.",
+      "analysis_record_sha256": "3961bf5341c1799d278da0cfecadb94b01e059e827f7bfef66907c50786f28d2",
+      "analysis_file": "papers/P071/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P072": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full nine-page workshop/course paper read; official cs26p.mp4 preview (3.20 MB), full lecture slides and external workshop gallery not claimed viewed. No formal separate text supplement listed.",
+      "analysis_record_sha256": "397bd5bfda9910e339d17caadc231751c15ef4c5670a888329bc3e21db4bf7d9",
+      "analysis_file": "papers/P072/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P073": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full 15-page paper and complete credited sketchnote list read; external 103-work gallery and talk not claimed fully viewed. Author/repository pages identify no separate formal textual appendix.",
+      "analysis_record_sha256": "9dc2c6a967e8eacda7870d960f6e468dfba4ce27c03a62c234b726b5d51dae5e",
+      "analysis_file": "papers/P073/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "官方机构页、UCL 归档与项目页已检查，未找到单独正式文字附录。作者项目提供原始视觉笔记分类数据；本记录没有声称把外部 103 份完整原作品重新全部审读，也没有声称观看作者演讲视频。刊载在本文中的全部图、示意与文字清单均已覆盖。完整源是缺失图的正式来源补全，不是新的第 155 篇论文。"
+      ]
+    },
+    "P074": {
+      "material_status": "INCOMPLETE_EXCLUDED",
+      "strict_core_eligible": false,
+      "basis": "Main paper read; official Computer Graphics Forum supplemental archive unavailable. Not counted.",
+      "analysis_record_sha256": "793def70be2162ba23ec160f023b2dd8e73a167279f4fb37943fb97fbcc3e6c5",
+      "analysis_file": "papers/P074/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P075": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full paper plus all supplemental web-page text and 16 participant SVG outputs read; video scope remains as recorded, without a continuous-viewing claim.",
+      "analysis_record_sha256": "86b6bf6a5115253fa889673fb87e1860c4b2e4f9f999d57364c3257eb8e60df0",
+      "analysis_file": "papers/P075/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "[作者补充页面](https://datainkresearch.github.io/)的全部文字已读；另下载并实际查看八位研究参与者的 16 个 SVG（输出与编码面板），保留原字节和哈希。项目 UI 说明、三步工作流及研究流程与主文交叉核验。主文所指补充是场景视频；未发现另行分发的正式文字附录。页面的视频与六个加速演示未观看，不将静态图审读记为视频审读。MSR 官方论文页与作者页面交叉确认来源；ACM 页面本次不可直接读取。"
+      ]
+    },
+    "P076": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete 12-page paper; official project has no independent formal text supplement listed.",
+      "analysis_record_sha256": "4fbc838d5c9a6fef2a6f5eed0a6e08bdb5f6feb3f6d04571479edc2161b2996b",
+      "analysis_file": "papers/P076/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P077": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete 10-page paper; no formal text supplement identified. Unpublished/raw stimulus library is not claimed exhaustively reviewed.",
+      "analysis_record_sha256": "15385948549c7fe187cddc53b9c076f8a295feca41b8ed6ace7ec50de8863c66",
+      "analysis_file": "papers/P077/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P078": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "formal_supplement_documents",
+        "supplement_check"
+      ],
+      "analysis_record_sha256": "a0ae5fa7e27400dcdc8cfb6c7538673b7fa5189cc215fe845de98c12678714a5",
+      "analysis_file": "papers/P078/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P079": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "formal_supplement_documents",
+        "supplement_check"
+      ],
+      "analysis_record_sha256": "2d706f68871614789c3bf7959b3eb197ffef998ecb7b9ac5c9f15daf456c5bd8",
+      "analysis_file": "papers/P079/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P080": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full 12-page paper; publisher page and complete source cite no separate supplement. All published stimuli figures are read; unpublished stimulus library not claimed read.",
+      "analysis_record_sha256": "d7ecdd4eff2666af2767efec6d0df27e3b690a5e3e925bc7256d8f87828509ef",
+      "analysis_file": "papers/P080/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P081": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full 29-page paper; PMC official landing page lists no separate formal supplementary document. Code/data are separate resources.",
+      "analysis_record_sha256": "511b1ddc67786d836b3701390f20ad12f512a0c55bbeea0386f5c7f7279e7683",
+      "analysis_file": "papers/P081/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P082": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full 16-page paper including complete methods; Springer official page lists no separate formal supplementary document.",
+      "analysis_record_sha256": "73c42e55cee7b08debff78edc12a724b42e6878f191d5f0a5392f367fcd4bdbc",
+      "analysis_file": "papers/P082/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P083": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Full seven-page paper; official repository and author materials list no separate formal supplement. External implementation repository is not claimed audited in full.",
+      "analysis_record_sha256": "1474481f4d68d7d0b68ded9435e79b4cf722db204d3598530978a3aecf6b4d73",
+      "analysis_file": "papers/P083/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P084": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "supplement_check",
+        "supplementary_reading"
+      ],
+      "analysis_record_sha256": "e09174d48b0d9fe155e2836c198991199f3413b156efaee56f9c7b0f22a12268",
+      "analysis_file": "papers/P084/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P085": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Integrated supplementary CAD DSL system prompt and full API payload"
+      ],
+      "analysis_record_sha256": "323337ccc09238e58c1711613c034a0a9b258aeab2ae839d7fc68c542596ea54",
+      "analysis_file": "papers/P085/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P086": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "supplementary_reading_file",
+        "supplementary_reading"
+      ],
+      "analysis_record_sha256": "b5d911f9e033fbc1f81f8cabb2771a3cbe7919ae1aa5cbcb87f378074374d9e1",
+      "analysis_file": "papers/P086/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P087": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "supplementary_reading_file",
+        "supplementary_reading"
+      ],
+      "analysis_record_sha256": "775cb30b227e6fda0caeee6c331e8fcf7dac7bb691be510f2b15dd99f847b22b",
+      "analysis_file": "papers/P087/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P088": {
+      "material_status": "INCOMPLETE_EXCLUDED",
+      "strict_core_eligible": false,
+      "basis": "Main paper and seven author guides read; official ACM supplement archive unavailable. Not counted.",
+      "analysis_record_sha256": "02a943f940b27d1aaf6b84c0fa793ff1a3657a2ba99d6b54e4d659ed5729e188",
+      "analysis_file": "papers/P088/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P089": {
+      "material_status": "INCOMPLETE_EXCLUDED",
+      "strict_core_eligible": false,
+      "basis": "Main paper read; formal study supplement unavailable. Not counted.",
+      "analysis_record_sha256": "fae7577de9ab76b0e4b20ee6b8b71a64d4a30c4ba3840f969ca05b2efb91cb79",
+      "analysis_file": "papers/P089/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P090": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "supplementary_reading_file",
+        "supplementary_reading"
+      ],
+      "analysis_record_sha256": "1f9e5edab397045b06a491a5f0eb3c605a85b489aeec1b42d90ebccf4d9c82f2",
+      "analysis_file": "papers/P090/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P091": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete 11-page technical-report author version including A.1–A.3.5; no separate author supplement declared. SIGGRAPH pagination is not silently substituted.",
+      "analysis_record_sha256": "b5e667b61d7c5bad5f6db3601efc18212a88b65ddd70e1678d4719bfde0dc8fe",
+      "analysis_file": "papers/P091/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P092": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete six-page SIGGRAPH 1997 author paper, all figures; no separate formal text appendix identified on author page.",
+      "analysis_record_sha256": "9001850df659c4e7a1df9d3443e7a7e82c5ba1e6394f7c3d58007a0b20193cf5",
+      "analysis_file": "papers/P092/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P093": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete six-page SIGGRAPH 2001 paper, including inline scientific diagrams; author-page talk/animations and the later NPAR paper are not claimed read as this paper supplement.",
+      "analysis_record_sha256": "96a86776d73c420370d9f67f1890766af66c2fab63411d20e00c1cc24ff6a74a",
+      "analysis_file": "papers/P093/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "完整阅读作者固定 PDF 6 页并逐页显示，核对 5 幅编号图与 5 个行内示意（包括两种独立纸面风格）；没有表格。正文、公式、实现分支、结果、未来工作及参考文献均已读。[作者项目页](https://hhoppe.com/proj/hatching/)和[完整论文](https://hhoppe.com/hatching.pdf)对应 SIGGRAPH 2001 pp.581–586。项目页另列报告和后续 NPAR 2002 工作；后续方法不混写成本篇机制。这里评价静态完整图组，不将尚未观看的动画或演讲称作已验收的视频证据。"
+      ]
+    },
+    "P094": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete eight-page SIGGRAPH 2003 author paper including proofs and all figures; later temporal-coherence publication and code are distinct resources, not silently incorporated.",
+      "analysis_record_sha256": "9c9dcd3a122422187ad233a838de9b2398cc885b0fd9418aaabff950d81435c7",
+      "analysis_file": "papers/P094/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P095": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete seven-page author paper; project lists videos/slides/images/code/models, no independent formal text supplement. Videos/talk not claimed watched.",
+      "analysis_record_sha256": "f7269dd7b70270826fed9985b5920b2db57abfb1ac1a04b25393e401b3329ac0",
+      "analysis_file": "papers/P095/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P096": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "All ten pages including geometry, dual-space acceleration, visibility, cross-field optimization, detailed hatching style/placement/reduction, conclusions, Appendix A and 38 references",
+        "Author project page checked; formal Appendix A included in the main PDF"
+      ],
+      "analysis_record_sha256": "00917ca948dd3fd2ed6599efcd44721d56ae7bf21b8aa5deef2ebe8a07ac10be",
+      "analysis_file": "papers/P096/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P097": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete six-page 1998 author paper; no independent formal text supplement; additional author-page figure explanations and slides are not counted as another publication.",
+      "analysis_record_sha256": "d7790e2ffc5e7babab7e5a86deb93aca0091449fe673ae3173134bed40546eda",
+      "analysis_file": "papers/P097/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P098": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete 11-page author paper; project lists no separate formal text supplement. Author README read, both model versions distinguished; no model execution claimed.",
+      "analysis_record_sha256": "6dc3bd65a888d0a7f2ec0c0da95e0d511984c0e568b4d1cffedeebf2d9e6f75e",
+      "analysis_file": "papers/P098/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P099": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete 13-page author manuscript; official DOI used for bibliography, fixed-manuscript metrics retained. Author project has no separate formal text supplement.",
+      "analysis_record_sha256": "290145f2b036d73ceab3f56d107429c9d23a27c58523ad842ec115d81bde06e5",
+      "analysis_file": "papers/P099/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P100": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "supplementary_reading_file",
+        "supplementary_reading"
+      ],
+      "analysis_record_sha256": "6464909b0bdbf452ee4cb8c31fac4107b257b48fce5407bcc49cba6be6fa3bc3",
+      "analysis_file": "papers/P100/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P101": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "62dcc312b8b7fb11a37a45c1fabfcbb115b7c1e0d2d2021b208ffe2a5447b6cb",
+      "analysis_file": "papers/P101/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "独立网页补充下载158个唯一资产：124幅PNG/JPG/SVG静态图全部以13张联系表逐格实看；34个视频各看0、约33%、66%、末尾4帧，共136个抽帧，并额外看sculpt的10.4秒帧。没有声称完整播放34段动画。所有源文件、SHA、真实抽帧时间存在私有阅读记录。12个seam-carving SVG另用Inkscape交叉渲染，不能把已经渲染文件误计为已看，实际显示的是svg_crossrenderer.png。当前只计全文研究，不计冻结复现。"
+      ]
+    },
+    "P102": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "d2b757cb0b121be5cd038d7ec9d070f797aca164c707b25cd8dcddbee3cb9cec",
+      "analysis_file": "papers/P102/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P103": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "44d471ed84185d8596f47533df24ca0503881699b18a04e52f842aa94549985c",
+      "analysis_file": "papers/P103/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P104": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "a648c47853b139e4a647ade7e1c9026f77aafeb4791389f03c759d0adc65507c",
+      "analysis_file": "papers/P104/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "Vinker等，SIGGRAPH/TOG2022。固定arXiv2202.05822v1，共34页，SHA256 `f05b9a52870db0b89d0945f16fc6e581b3bf692de874b2b062f51ba8ae6bd53f`。全部正文、参考文献、A–H正式Supplementary Material（p11–34）逐页读完；51幅编号图与3张表逐项实际看完（p1–8、12–34）。正文网页 https://clipasso.github.io/clipasso/ 已阅读，并检查官方网页仓库文件树。作者站34页PDF https://clipasso.github.io/clipasso/static/source/paper_CLIPasso_Semantically_Aware_Object_Sketching.pdf 的SHA为 `182d521235f2de8ef759bcba369ffd6f3a8fc82091e8ae709f0d6ef0ffc88789`；对全部34页规范化连字、勾叉编码与arXiv戳后文本完全相同，每页全部嵌入栅格资产逐个SHA也相同。正式补充是同一文档p11–34，状态IN_MAIN_DOCUMENT。项目展示视频不属于另一个未读正式文字附录；本记录没有声称完整播放或逐帧审阅这些视频。"
+      ]
+    },
+    "P105": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "7f9c059f9f7f1ee20ab570997627642390eb5e4de77d41875ded752cfaed9ba8",
+      "analysis_file": "papers/P105/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P106": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage"
+      ],
+      "analysis_record_sha256": "d57e8318c1d6338cb86e86a053255c442166df65ddefcd16d82958e6e4324f8c",
+      "analysis_file": "papers/P106/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P107": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "a9df6a82caf9e3b541b6beb880924cea366059c3fe5a00a4240a257f74c64f9d",
+      "analysis_file": "papers/P107/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P108": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "e98db6ab3357e58e73c2d215bf4ebf45db9c9450cbd0422409dc79330950457d",
+      "analysis_file": "papers/P108/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P109": {
+      "material_status": "INCOMPLETE_EXCLUDED",
+      "strict_core_eligible": false,
+      "basis": "Both author versions read; official ACM Supplemental ZIP unavailable, author v4 not claimed equivalent. Not counted.",
+      "analysis_record_sha256": "26e411816de0afe866b7e0440064475b24a038809ecd110111d7734a7fe08bc2",
+      "analysis_file": "papers/P109/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P110": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "8dca7a92db2a599bda52fbf84b63d66826879022f8659784feb7efa6ea913ba9",
+      "analysis_file": "papers/P110/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P111": {
+      "material_status": "SEPARATELY_FULLY_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "65a208e190acd5c5ae7a6fca5498cd52274ae23573dfbd4ecec3cf8ce7daa9e7",
+      "analysis_file": "papers/P111/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P112": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "3ca1dba1a17c02055675b2f9a9d1ade263eed76cff5bc5e38c6ee4737bd9bc8c",
+      "analysis_file": "papers/P112/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P113": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "9a540a46145348668c8dfb41370c98ad0201e2e9ac29fac91f22749cb5c4be9c",
+      "analysis_file": "papers/P113/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P114": {
+      "material_status": "FORMAL_SUPPLEMENT_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "0b9905ebb5f3d835aa9007b05741e3656b6831a21c134b773f38994c7d21f636",
+      "analysis_file": "papers/P114/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "作者项目页实际重定向到 https://yael-vinker.github.io/sketch-agent/，主演示文件为该目录的 static/SketchAgent.mp4，136.302833 秒。已审看覆盖全时域的47帧：每90视频帧（约3.003秒）一帧，另加136.26秒结尾；8张带时间码故事板全部实际显示。此为抽样视觉检查，未连续观看、未审音轨；不宣称覆盖帧间每个笔触。开头0–12秒介绍系统，约15–48秒分三组展示科学概念、动物、地标逐步生成，51–78秒用绿/粉交替画兔，81–108秒展示机器人—加画笔和画布—在画布内再画机器人；111–120秒另画蝴蝶，123–132秒要求用CSS让其飞动，135秒后为结束致谢。顺序与论文三类任务一致；视频剪辑不能当真实延迟测量。主文正式CVF页面只列主PDF与补PDF，额外网页四个应用MOV及GIF画廊未逐个审，不计正式论文对象/独立复现。"
+      ]
+    },
+    "P115": {
+      "material_status": "INCOMPLETE_EXCLUDED",
+      "strict_core_eligible": false,
+      "basis": "Author PDFs downloaded/prepared only, not fully read; formal ACM 75.62 MB supplement unavailable, equivalence not established. Not counted.",
+      "analysis_record_sha256": null,
+      "analysis_file": null,
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim."
+    },
+    "P116": {
+      "material_status": "IN_MAIN_DOCUMENT",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "dd843b77013b7e6a10fd3f6c5a4006fe1330c035a01139b2351939daa024806e",
+      "analysis_file": "papers/P116/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P117": {
+      "material_status": "FORMAL_SUPPLEMENT_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "d45226f1ac4b6d9318bc47e12ed13c6c802806c80ae9e6282d2cb06cab9214a2",
+      "analysis_file": "papers/P117/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P118": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Attention Visualizations appendix Figures 3–5"
+      ],
+      "analysis_record_sha256": "a50421709ed714fe008aaa95234964f35972c00794f26f67f6c426df58d6db65",
+      "analysis_file": "papers/P118/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P119": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A",
+        "Appendix B.1 B.1.1 B.1.2",
+        "Appendix C",
+        "Appendix D.1–D.10"
+      ],
+      "analysis_record_sha256": "a7583c4aadca6b30b4c5283993cd76bd89a14066d92eda01b699fe28ecde26d7",
+      "analysis_file": "papers/P119/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P120": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A.1–A.5 including all recipes",
+        "Appendix B linear probing",
+        "Appendix C robustness"
+      ],
+      "analysis_record_sha256": "0113575f8750c8ea272e037e08a01458d52aa8b4343b3c2593edb5b04641b2b4",
+      "analysis_file": "papers/P120/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P121": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A architecture, pretraining and evaluation recipes",
+        "Appendix B related work",
+        "Appendix C all ablations",
+        "Appendix D full ImageNet fine-tuning",
+        "Appendix E and E.1 RCDM decoder and encoder visualizations"
+      ],
+      "analysis_record_sha256": "68137b5eb6048d5690be7d542edead8209429543cdbc4bc53431a8cebd29227f",
+      "analysis_file": "papers/P121/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P122": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A algorithm; B image augmentations",
+        "Appendix C.1/C.2 ImageNet evaluations",
+        "Appendix D.1–D.7 all transfer datasets and task protocols",
+        "Appendix E Places365 pretraining",
+        "Appendix F.1–F.6 all ablations",
+        "Appendix G small batch training; H derivation and envelope argument",
+        "Appendix I.1–I.2 predictor learning rate and closed-form predictor",
+        "Appendix J.1–J.5 all JAX pseudocode"
+      ],
+      "analysis_record_sha256": "1fa2aa80e175d8d08fd55d86ebc972f079603464aa267c688d0ed3bc17e1645f",
+      "analysis_file": "papers/P122/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P123": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A linear-probe data, all model families, validation selection and complete results",
+        "Appendix B zero-shot prediction",
+        "Appendix C duplicate detector and protocol",
+        "Appendix D equal-sized YFCC/WIT ablation",
+        "Appendix E retrieval, OCR, action, geolocation and shift protocols",
+        "Appendix F all hyperparameters"
+      ],
+      "analysis_record_sha256": "0807587e029c2ab85176ae3eb95b751d7636c4951d4dcf60c8929055e5690303",
+      "analysis_file": "papers/P123/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "- 一手代码：[openai/CLIP](https://github.com/openai/CLIP)，交叉检查 commit `d05afc436d78f1c48dc0dbf8e5980a9d471f35f6` 的 tokenizer、context length、EOS 特征、归一化与 logits 计算相关段落；没有声称运行训练或审阅整个仓库。"
+      ]
+    },
+    "P124": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete eight-page U-Net author paper; source_check records author-site teaser and code as distinct resources, no independent formal text appendix.",
+      "analysis_record_sha256": "900ff824ea299f27fa1ed07197a31cab595d2029eaa915040c905cf904080c15",
+      "analysis_file": "papers/P124/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P125": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A: architecture, volume bounds, training and rendering",
+        "Appendix B: baseline implementations and resolution protocol",
+        "Appendix C: complete NDC derivation (equations 7–26)",
+        "Appendix D: all additional results"
+      ],
+      "analysis_record_sha256": "76ea5d0744538cf3627770982353714d2fbe9ab61ad6197faa4545dc8edb9660",
+      "analysis_file": "papers/P125/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P126": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A.1-A.5",
+        "Appendix B.1",
+        "Appendix C.1-C.2"
+      ],
+      "analysis_record_sha256": "4b98c101835365d218301bbbadfe28d8351b0910760f0af5570c61fd57cadb58",
+      "analysis_file": "papers/P126/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P127": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A Object Detection Baselines",
+        "Appendix B Object Detection Improvements",
+        "Appendix C ImageNet Localization"
+      ],
+      "analysis_record_sha256": "d4eda31b8c3ca0b998fe190c58ae1af558abb1db405f8039862adca243e77dbe",
+      "analysis_file": "papers/P127/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P128": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "A1 Detailed Architectures",
+        "A2 Detailed Experimental Settings"
+      ],
+      "analysis_record_sha256": "7c98f1da5a430af5e4e27f92d88b38cbad4b8069e3aad25a28d60da50837aeb1",
+      "analysis_file": "papers/P128/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P129": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "A.1 Multi-head attention"
+      ],
+      "analysis_record_sha256": "ca4ca45a374956ae868a43442489bb58b559c3e0e4717c3d67fc9087ec4e1309",
+      "analysis_file": "papers/P129/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P130": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Supplement A Overview"
+      ],
+      "analysis_record_sha256": "8484683d7b36ccfa4a850ea22658ecb559ffee23e9e848d44a5775af422c9f2d",
+      "analysis_file": "papers/P130/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P131": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "sources",
+        "text_read_coverage"
+      ],
+      "analysis_record_sha256": "f105e51249ca8f69dd2c7a2a48743c554784166501ef2def32c4b90ef4975166",
+      "analysis_file": "papers/P131/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P132": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete ten-page official PMLR article; official source lists no independent supplement.",
+      "analysis_record_sha256": "376f396b1d40edb27cdda7586d1d5e3bddfbaf50008ed324193419272b925df4",
+      "analysis_file": "papers/P132/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P133": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "sources",
+        "text_read_coverage"
+      ],
+      "analysis_record_sha256": "417f24449a355bc430d9d7b1a3ad79ef9caa1c7d95e0a5e9881e585e699404ea",
+      "analysis_file": "papers/P133/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P134": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "6.1 Logistic regression",
+        "10.1 Convergence proof, definitions, lemmas and theorem"
+      ],
+      "analysis_record_sha256": "e0f965f5ceb114faaef46200da794819e6212eaf9095178ed8ce0552d1244817",
+      "analysis_file": "papers/P134/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P135": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A summary tables",
+        "Appendix B compute-efficient frontier derivations",
+        "Appendix C limitations",
+        "Appendix D.1–D.8 supplemental experiments"
+      ],
+      "analysis_record_sha256": "c23acd7ebee18bd8ccbf51ce628c063f7300b49d46b5a56704730981bc869850",
+      "analysis_file": "papers/P135/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P136": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete fixed arXiv v2 technical report, 12 pages; all text and references, eight figures and three tables. No separate formal text supplement is declared in the selected report.",
+      "analysis_record_sha256": "71a6365353b83b583adc9e0ab6660de32c3aec244fc79a17f2ad69352c56562e",
+      "analysis_file": "papers/P136/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P137": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete 11-page ICCV accepted-paper source. Official CVF landing rechecked in this continuation: PDF and YouTube conference video only, no supplemental document link. Video not claimed watched.",
+      "continuation_source_check": {
+        "file": "v15_work/full_paper_library/P137/formal_material_check/links.json",
+        "sha256": "e6ff717f9079fb1f04338ddcf344bc540611f9098ca176407059863846406f31",
+        "metadata": {
+          "url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html",
+          "sha256": "db30a31476a81152e65591473c998c627bf9dbdd42e1a15813331a99b9fddc26",
+          "links": [
+            "../../content_ICCV_2019/papers/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.pdf",
+            "https://www.youtube.com/watch?v=9Sx2qWKGzlc"
+          ]
+        }
+      },
+      "analysis_record_sha256": "28edfbc1fa16527f01f93d3d4721ccc04a8091ec302d649524f00e923147b615",
+      "analysis_file": "papers/P137/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "Andrew Howard, Mark Sandler, Grace Chu, Liang-Chieh Chen, Bo Chen, Mingxing Tan, Weijun Wang, Yukun Zhu, Ruoming Pang, Vijay Vasudevan, Quoc V. Le and Hartwig Adam, Searching for MobileNetV3, ICCV 2019, pages 1314–1324, DOI10.1109/ICCV.2019.00140. The fixed source is the11-page CVF accepted-paper PDF. All pages, including the three-page reference section, were read. All10figures and8tables were actually displayed; the two-panel Figure1, sequential Figure9 and complete segmentation Figure10 were additionally enlarged. This source is distinct from the later arXivv5 revision, whose headline accuracy/latency claims differ. The later revision was not silently substituted for the frozen CVF paper."
+      ]
+    },
+    "P138": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A: full timing and power tables"
+      ],
+      "analysis_record_sha256": "4abccc54746cc4bd937e1d8e8aeedd0a24169bfafbd4be3f8088f7075a77b194",
+      "analysis_file": "papers/P138/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P139": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A: all proofs",
+        "Appendix B.1 normalization and B.2 warm restarts",
+        "Appendix C schedule example",
+        "Appendix D and all six supplementary figures"
+      ],
+      "analysis_record_sha256": "85e2d4a4060523716ff51c13c5d7c199a14d946c35c1becf2a709348d602bc26",
+      "analysis_file": "papers/P139/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "There is a concrete source inconsistency in Proposition 3. Main-text Equation 2 prints λ′/(2α) times the weighted squared norm while also defining λ′=λ/α. The Appendix A proof instead uses λ′/2 and obtains the intended decay αλ′θ=λθ. The latter algebra is consistent with the desired update. Reproductions should not silently transcribe the extra α into a new derivation. The qualitative fixed-preconditioner result is that the equivalent weighted quadratic is proportional to Σ_i s_i θ_i². The paper itself notes that fixed-preconditioner intuition is not a direct theorem for Adam's changing preconditioner."
+      ]
+    },
+    "P140": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete eight-page PMLR article; publisher inventory checked: main PDF only.",
+      "analysis_record_sha256": "59a5822a19e4ae1dcc293a36646eb130a3f70d61eda0eb2d77d24c81176dd990",
+      "analysis_file": "papers/P140/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P141": {
+      "material_status": "SEPARATE_FORMAL_TEXT_OR_HTML_READ",
+      "strict_core_eligible": true,
+      "basis": "Existing specific supplementary reading records, sources, page coverage and item evidence; not inferred from main-paper status.",
+      "evidence_fields": [
+        "sources",
+        "text_read_coverage"
+      ],
+      "analysis_record_sha256": "87ba614598106341db08044854c217625c8703b1f14d958b9e3563998be59d60",
+      "analysis_file": "papers/P141/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P142": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete nine-page CVPR accepted source and official implementation README; official entry no separate supplement. Memory-efficient DenseNet is a separate later paper.",
+      "analysis_record_sha256": "01263e03634b0f9f5d298e760922481903451b5546c0935058d598a39704cf93",
+      "analysis_file": "papers/P142/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "The complete nine-page CVPR 2017 proceedings paper, pages 4700–4708, was read, including the complete reference list. Every numbered figure and table was displayed on its full source page. The publisher entry supplies the proceedings PDF and no separate formal supplement. The authors' DenseNet repository was also read to check implementation variants and availability of published models. Its later memory-efficient implementation report is a separate work; it is not silently treated as an appendix of this paper. The inventory is five figures and three tables."
+      ]
+    },
+    "P143": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A Network architecture",
+        "Appendix B Upsampling module",
+        "Appendix C Training: schedule, photometric, spatial, occlusion augmentation",
+        "Appendix D Timing, parameters, training iterations and convergence"
+      ],
+      "analysis_record_sha256": "dc52a537a1fb6db9379fd25491f64e43573a76d015738c5faada5666e6ff95dd",
+      "analysis_file": "papers/P143/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P144": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A More comparisons",
+        "Appendix B Complexity: global matching, Transformer and flow propagation",
+        "Appendix C More visual results",
+        "Appendix D Architecture and training implementation"
+      ],
+      "analysis_record_sha256": "76819b2a43e5f90a7cb947c860b6be0db2c9f64dc61798269e52312de2ad9c90",
+      "analysis_file": "papers/P144/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P145": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix B Qualitative results and supplementary video description",
+        "Appendix C Extended related work",
+        "Appendix D Additional pose results",
+        "Appendix E Unknown-intrinsic localization",
+        "Appendix F Ground-truth maps, datasets, augmentation, hyperparameters"
+      ],
+      "analysis_record_sha256": "b7a4ddf9ae66ec690c2dfbfb4cdda8e74e2640234d69bacac80fd02b069a3492",
+      "analysis_file": "papers/P145/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P146": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A Additional qualitative results",
+        "Appendix B.1 Convergence proof, assumptions and bound",
+        "Appendix B.2 Basin sampling performance",
+        "Appendix C Coarse-to-fine ablations",
+        "Appendix D Training settings"
+      ],
+      "analysis_record_sha256": "0080ab7bb9114539d1af873e25c1b6d9ff457209e12832b6172972f4e8796cf0",
+      "analysis_file": "papers/P146/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P147": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A Definitions of 3D annotations",
+        "Appendix B Training details",
+        "Appendix C Additional experiments",
+        "Appendix D Qualitative examples",
+        "Appendix E Related work"
+      ],
+      "analysis_record_sha256": "573985e425b69ded2b81a74d0d7e17d12f888e830fe3ea485c0130b9acd52038",
+      "analysis_file": "papers/P147/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P148": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Supplement 6 More implementation details",
+        "Supplement 7 Ablations on tolerance and loss location",
+        "Supplement 8 Limitations and future works",
+        "Supplement 9 All six qualitative galleries"
+      ],
+      "analysis_record_sha256": "cdae7dfbf51798866498fb87fc5a62299e9228f1fd935f8357d470f424d8a50a",
+      "analysis_file": "papers/P148/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "Lihe Yang、Bingyi Kang、Zilong Huang、Xiaogang Xu、Jiashi Feng、Hengshuang Zhao，CVPR 2024。实际精读固定版本 **2401.10891v1**，18 页，包括正文 1–8 页、补充材料 9–15 页、89 条参考文献。源 PDF SHA-256：`ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e`。逐页图像检查确认 **10 幅图、13 张表**；不存在把附录六张大阵列只按一个例子略读的情况。来源：[版本](https://arxiv.org/abs/2401.10891v1)、[作者项目页](https://depth-anything.github.io/)、[作者代码](https://github.com/LiheYoung/Depth-Anything)。正式会议身份从项目页和代码交叉核验，网页视频未播放，不计为观看证据。"
+      ]
+    },
+    "P149": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "6.1 Existing benchmark diagnosis",
+        "Appendix A Training sources",
+        "Appendix B.1 Semantic segmentation"
+      ],
+      "analysis_record_sha256": "8c857f52f7a61443e9336fb5a61a669ab0a5abbebe75d16b9732cfe9b28bc6b9",
+      "analysis_file": "papers/P149/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P150": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A CNN, windows, updates, training and augmentation",
+        "Appendix B Encoder, stride, training and inference windows",
+        "Appendix C Efficiency",
+        "Appendix D Impact"
+      ],
+      "analysis_record_sha256": "115fea162caa4603174ffc96eb36bf016e3c84db166d68a0770643b2cc76165c",
+      "analysis_file": "papers/P150/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P151": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [],
+      "analysis_record_sha256": "5044dcf13bcd1eef081b6ff40eddb62758ea43b42f5fd97b43e72c37718cb41f",
+      "analysis_file": "papers/P151/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P152": {
+      "material_status": "NO_SEPARATE_FORMAL_TEXT_IDENTIFIED_AT_SELECTED_SOURCE",
+      "strict_core_eligible": true,
+      "basis": "Complete explicitly fixed arXiv v1 11-page paper. Official author project rechecked: main PDF and result videos, no independent textual supplement. Website videos are not claimed all viewed.",
+      "continuation_source_check": {
+        "file": "v15_work/full_paper_library/P152/formal_material_check/links.json",
+        "sha256": "09075585ea3d4b556511b8f4f79a0e6b1409efa6d041de1216ef48dbcf55ea12",
+        "metadata": {
+          "url": "https://dynamic3dgaussians.github.io/",
+          "sha256": "b0b0e2d80192cd532b9c2a3fc3ecc6a9e3cbf2859b55a045868751bc3375a4ad",
+          "links": [
+            "https://arxiv.org/pdf/2308.09713.pdf",
+            "./vid_assets/0/juggle.mp4",
+            "./vid_assets/0/softball.mp4",
+            "./vid_assets/0/tennis.mp4",
+            "./vid_assets/0/football.mp4",
+            "./vid_assets/0/basketball.mp4",
+            "./vid_assets/0/handstand.mp4",
+            "./vid_assets/0/sway.mp4",
+            "./vid_assets/0/boxes.mp4",
+            "./vid_assets/0/lift.mp4",
+            "./vid_assets/1/juggle.mp4",
+            "./vid_assets/1/softball.mp4",
+            "./vid_assets/1/tennis.mp4",
+            "./vid_assets/1/football.mp4",
+            "./vid_assets/1/basketball.mp4",
+            "./vid_assets/1/handstand.mp4",
+            "./vid_assets/1/sway.mp4",
+            "./vid_assets/1/boxes.mp4",
+            "./vid_assets/1/lift.mp4",
+            "./vid_assets/2/juggle.mp4",
+            "./vid_assets/2/softball.mp4",
+            "./vid_assets/2/tennis.mp4",
+            "./vid_assets/2/football.mp4",
+            "./vid_assets/2/basketball.mp4",
+            "./vid_assets/2/handstand.mp4",
+            "./vid_assets/2/sway.mp4",
+            "./vid_assets/2/boxes.mp4",
+            "./vid_assets/2/lift.mp4",
+            "./vid_assets/3/juggle.mp4",
+            "./vid_assets/3/softball.mp4",
+            "./vid_assets/3/tennis.mp4",
+            "./vid_assets/3/football.mp4",
+            "./vid_assets/3/basketball.mp4",
+            "./vid_assets/3/boxes.mp4",
+            "./vid_assets/4/juggle.mp4",
+            "./vid_assets/4/softball.mp4",
+            "./vid_assets/4/tennis.mp4",
+            "./vid_assets/4/football.mp4",
+            "./vid_assets/4/basketball.mp4",
+            "./vid_assets/4/handstand.mp4",
+            "./vid_assets/4/sway.mp4",
+            "./vid_assets/4/boxes.mp4",
+            "./vid_assets/4/lift.mp4",
+            "./vid_assets/5/juggle.mp4",
+            "./vid_assets/5/softball.mp4",
+            "./vid_assets/5/tennis.mp4",
+            "./vid_assets/5/football.mp4",
+            "./vid_assets/5/basketball.mp4",
+            "./vid_assets/6/juggle.mp4",
+            "./vid_assets/6/basketball.mp4",
+            "./vid_assets/6/juggle.mp4",
+            "./vid_assets/6/basketball.mp4",
+            "./vid_assets/6/juggle.mp4",
+            "./vid_assets/6/basketball.mp4",
+            "./vid_assets/7/garden.mp4",
+            "./vid_assets/7/dining.mp4",
+            "./vid_assets/7/playroom.mp4",
+            "./vid_assets/7/garden.mp4",
+            "./vid_assets/7/dining.mp4",
+            "./vid_assets/7/playroom.mp4",
+            "./vid_assets/8/handstand.mp4",
+            "./vid_assets/8/juggle.mp4",
+            "./vid_assets/8/handstand_d.mp4",
+            "./vid_assets/8/juggle_d.mp4",
+            "./vid_assets/8/handstand.mp4",
+            "./vid_assets/8/juggle.mp4",
+            "./vid_assets/8/handstand_d.mp4",
+            "./vid_assets/8/juggle_d.mp4",
+            "./vid_assets/9/juggle.mp4",
+            "./vid_assets/9/softball.mp4",
+            "./vid_assets/9/juggle.mp4",
+            "./vid_assets/9/softball.mp4",
+            "./vid_assets/9/juggle.mp4",
+            "./vid_assets/9/softball.mp4"
+          ]
+        }
+      },
+      "analysis_record_sha256": "e10858ddf9032cff817aaec42a07b689a519869c2a33fd20772ef5abda2b2d91",
+      "analysis_file": "papers/P152/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "Jonathon Luiten、Georgios Kopanas、Bastian Leibe、Deva Ramanan，3DV 2024。本次精读固定版本**2308.09713v1**（2023-08-18），11页全部正文及48条参考文献；该PDF没有独立文字附录，7幅图和3张表均实际显示并逐项核验。PDF SHA-256：`54eb0093cf68b92812d038a17c57e38b002a23f680d43aa15419c2520c251571`。[固定版本](https://arxiv.org/abs/2308.09713v1)、[作者项目](https://dynamic3dgaussians.github.io/)、[作者官方代码](https://github.com/JonathonLuiten/Dynamic3DGaussians)、[IEEE记录](https://doi.org/10.1109/3DV62453.2024.00044)。项目与出版记录交叉确认3DV2024。论文链接的视频未在本次播放，不以链接存在冒充视频审阅。冻结后复现贡献为0。"
+      ]
+    },
+    "P153": {
+      "material_status": "FORMAL_SUPPLEMENT_READ",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "af4b0b7d89e6a274e8d4e1a106c3eca6eeffc9da189baaf3426cc1dd25e85170",
+      "analysis_file": "papers/P153/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": [
+        "本轮升级为 CVPR 2024 正式 11 页正文（论文页 20310–20320）加同一官方入口的 5 页正式补充材料。两份 PDF 的所有文字、公式、参考文献均实际读取；正文 Figure 1–9、Table 1–4 和补充 Figure 1–7、Table 1–4 共 24 个对象逐页实际显示并分别分析。补充 ZIP 内唯一演示视频亦完成全时间范围的离散视觉采样：视频轨 150.990099 秒、4575 帧，实际查看每 61 帧取一帧以及最后一帧，共 76 帧、13 幅故事板；采样间隔约 2.013 秒。没有声称连续播放或审听音轨。旧 arXiv v1 的 11 页、14 项阅读保存在 analysis_arxiv_v1.md/json；其数值和图号不混入正式版，本篇仍只计一篇。",
+        "视频 0–约 17 秒为三个速度比较画面，直接注明 Speed up 2X/5X；约 18–53 秒用静态 3D-GS 花园和动态场景差别引题，约 54–71 秒展示 Gaussian 形变与投影，约 72–105 秒按模块逐步展开 F3，106–137 秒放 Mutant、厨房、Broom/Chicken/3DPrinter 的方法对比，138–145 秒为四组编辑结果，最后为标题结束页。13 张故事板的每一张均实际查看。开头的动画播放倍速是展示设置，不能直接拿 MP4 播放速率重测模型 FPS；全范围采样也不足以宣布没有短暂闪烁。音轨未审听。",
+        "正式 ZIP 的代码资产已全部列名和 SHA-256 留存；静态全文读取了 deformation.py、hexplane.py 以及 D-NeRF、DyNeRF、HyperNeRF 三个默认配置文件。六平面乘积/跨尺度拼接和附加颜色/opacity head 与文本机制对应。配置与 PDF 不完全一致：D-NeRF 配置 grid learning rate 0.0016→0.000016、deformation 0.00016→0.0000016；DyNeRF 默认 15000 iterations，HyperNeRF 默认 14000、batch 2、width 128；补充文字另写若干不同值及一个相同起止学习率。它们作为版本差异保存，不擅自选一个代替作者实验参数。剩余源码、notebook 输出和二进制未逐项审读或执行；本记录不称完成代码复现，复现计数贡献为 0。正式文字补材与全部科学图表已完整阅读。"
+      ]
+    },
+    "P154": {
+      "material_status": "INTEGRATED_APPENDICES_READ_AT_FIXED_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Restored reader record explicitly lists integrated appendix sections; complete page coverage and figure events are checked. This does not assert equivalence to every later revision.",
+      "appendix_evidence": [
+        "Appendix A TartanAir trajectories",
+        "Appendix B Camera model and Jacobians",
+        "Appendix C Network architecture"
+      ],
+      "analysis_record_sha256": "1113d63e698b1b8654b3f17ac85273f82fdfa2af3b249df4ce98547a9c60d40e",
+      "analysis_file": "papers/P154/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P155": {
+      "material_status": "DECLARED_AUTHOR_SUPPORTING_CODE_READ_NO_SEPARATE_SI",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources"
+      ],
+      "analysis_record_sha256": "4f16331356b817051f9e71efadf0bbaf30fc9fe24cd367f6cd0a23ddfa4efb46",
+      "analysis_file": "papers/P155/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": null,
+      "reported_optional_or_unread_materials": []
+    },
+    "P156": {
+      "material_status": "NO_SEPARATE_SUPPLEMENT_DECLARED_FOR_COMPLETE_AUTHOR_VERSION",
+      "strict_core_eligible": true,
+      "basis": "Explicit reader scope in analysis.json; full version-qualified paper and material checks retained.",
+      "reader_scope_fields": [
+        "formal_materials_status",
+        "supplement_check",
+        "section_coverage",
+        "source_reading_coverage",
+        "supplementary_sources",
+        "reading_scope_qualification"
+      ],
+      "analysis_record_sha256": "3d93e2a1dcf716be59467e13baf15aaa0da77ada883e03eaf83cfc1cde49098a",
+      "analysis_file": "papers/P156/analysis.md",
+      "scope_policy": "Complete selected full-paper text, integrated appendices, separate formal textual material and all scientific figure/table objects. Multimedia/code/raw-data coverage is explicitly bounded in per-paper records; no blanket continuous-video or all-repository claim.",
+      "source_qualification": "Full distinct paper at explicitly identified official-project author version; not every revision",
+      "reported_optional_or_unread_materials": [
+        "最后的开放问题仍是如何选择降复杂度算法、如何表达高阶对象、如何组合几何/交互与外部工具。对本流程的具体决策是：科学语义先验收，再选布局；过滤步骤必须记录保留的关系；样式、标签与 ID 分离；字体/导出渲染另验。公开作者稿及所有实际声明的材料范围已闭环；没有声称所有 Graphviz 源码、历史软件、53 条参考文献或另一个出版版本已阅读。"
+      ]
+    }
+  }
+}

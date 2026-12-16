@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.4-technical-sources-1",
+  "scope": "Official project/author documentation used by the three font studies, plus an explicitly labelled unofficial units reference. No long quotations or extracted source text.",
+  "sources": [
+    {
+      "title": "Matplotlib: Text rendering with LaTeX",
+      "url": "https://matplotlib.org/stable/users/explain/text/usetex.html",
+      "research_reference_ids": [
+        "A-TECH-01"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": "usetex使用LaTeX，支持的标准字体家族和数学配套有明确限制；通用sans选择不等于所有数学自动转为sans。"
+    },
+    {
+      "title": "Matplotlib: Text rendering with XeLaTeX/LuaLaTeX via the pgf backend",
+      "url": "https://matplotlib.org/stable/users/explain/text/pgf.html",
+      "research_reference_ids": [
+        "A-TECH-02",
+        "B-TECH-06",
+        "C-TECH-03"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": "PGF后端可指定TeX引擎和preamble；pgf.rcfonts决定是否由rcParams生成字体设置。"
+    },
+    {
+      "title": "Matplotlib: Fonts in Matplotlib",
+      "url": "https://matplotlib.org/stable/users/explain/fonts.html",
+      "research_reference_ids": [
+        "A-TECH-03"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": "PDF字体嵌入及SVG文本/轮廓输出有不同属性；SVG文字依赖观看端字体，路径则失去原文本表示。"
+    },
+    {
+      "title": "fontspec package manual",
+      "url": "https://mirrors.ctan.org/macros/unicodetex/latex/fontspec/fontspec.pdf",
+      "research_reference_ids": [
+        "A-TECH-04"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": "XeTeX/LuaTeX下分别设置main/sans/mono，并可通过字体特征、字体文件和Scale协调实际字面尺寸。"
+    },
+    {
+      "title": "PyMuPDF: Grounding and coordinates",
+      "url": "https://pymupdf.readthedocs.io/en/latest/grounding.html",
+      "research_reference_ids": [
+        "A-TECH-05"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": "坐标与字体测量使用1/72英寸的point，PyMuPDF原点为页面左上；不可不加转换当作TeX pt。"
+    },
+    {
+      "title": "Donald Knuth: TeX source (tex.web)",
+      "url": "https://cs.stanford.edu/content/contacting-donald-knuth/programs/tex.web",
+      "research_reference_ids": [
+        "A-TECH-06"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": "TeX point为1/72.27英寸，源码明确inch及bp的换算。"
+    },
+    {
+      "title": "LaTeX Project: graphics package source documentation",
+      "url": "https://mirrors.ctan.org/macros/latex/required/graphics/graphics.pdf",
+      "research_reference_ids": [
+        "A-TECH-07"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": "图形边界单位bp、缩放与图形包含由graphics实现；单位换算与尺寸计算独立于图内既有字形。"
+    },
+    {
+      "title": "PyMuPDF: TextPage span properties",
+      "url": "https://pymupdf.readthedocs.io/en/latest/textpage.html",
+      "research_reference_ids": [
+        "A-TECH-08",
+        "B-TECH-07",
+        "C-TECH-05"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": "span暴露font、size和样式flags；字体bbox不等于可见墨迹，提取器字体标志不是源设计文件。"
+    },
+    {
+      "title": "LaTeX Project font selection guide",
+      "url": "https://latex-project.org/help/documentation/fntguide.pdf",
+      "research_reference_ids": [
+        "B-TECH-01"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": null
+    },
+    {
+      "title": "fontspec author manual",
+      "url": "https://ctan.mirror.norbert-ruehl.de/macros/unicodetex/latex/fontspec/fontspec.pdf",
+      "research_reference_ids": [
+        "B-TECH-02"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": null
+    },
+    {
+      "title": "Latin Modern author README",
+      "url": "https://ctan.org/texarchive/fonts/lm",
+      "research_reference_ids": [
+        "B-TECH-03"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": null
+    },
+    {
+      "title": "unicode-math official CTAN page",
+      "url": "https://ctan.org/pkg/unicode-math",
+      "research_reference_ids": [
+        "B-TECH-04",
+        "C-TECH-02"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": null
+    },
+    {
+      "title": "LaTeX Project graphics bundle guide",
+      "url": "https://mirrors.ctan.org/macros/latex/required/graphics/grfguide.pdf",
+      "research_reference_ids": [
+        "B-TECH-05"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": null
+    },
+    {
+      "title": "LaTeX2e unofficial reference manual, maintained at TUG/CTAN",
+      "url": "https://tug.ctan.org/info/latex2e-help-texinfo/latex2e.html#Units-of-length",
+      "research_reference_ids": [
+        "B-TECH-08",
+        "C-TECH-06"
+      ],
+      "source_role": "unofficial reference manual hosted by TUG/CTAN",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": null
+    },
+    {
+      "title": "fontspec (official CTAN)",
+      "url": "https://ctan.org/pkg/fontspec",
+      "research_reference_ids": [
+        "C-TECH-01"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": null
+    },
+    {
+      "title": "PyMuPDF Appendix 3: coordinates",
+      "url": "https://pymupdf.readthedocs.io/en/latest/app3.html",
+      "research_reference_ids": [
+        "C-TECH-04"
+      ],
+      "source_role": "project or author technical documentation",
+      "accessed_as_recorded": "2026-12-08",
+      "original_summary_zh": null
+    }
+  ]
+}

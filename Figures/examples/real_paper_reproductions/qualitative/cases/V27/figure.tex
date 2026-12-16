@@ -1,0 +1,19 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,44);
+\node[anchor=north west,inner sep=0pt] at (1,6) {\includegraphics[width=88mm,height=37.57mm]{assets/flow_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{9}{10.35}\selectfont ] at (45,1) {Bilinear upsampling};
+\draw[draw={rgb,255:red,83;green,92;blue,102},line width=0.22mm] (56.84615384615385,6) rectangle (83.07692307692308,21.23108108108108);
+\node[anchor=north west,inner sep=0pt] at (91,6) {\includegraphics[width=88mm,height=37.57mm]{assets/flow_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{9}{10.35}\selectfont \bfseries ] at (135,1) {Convex upsampling};
+\draw[draw={rgb,255:red,83;green,92;blue,102},line width=0.22mm] (146.73896353166987,6) rectangle (172.9193857965451,21.23108108108108);
+\end{tikzpicture}
+\end{document}

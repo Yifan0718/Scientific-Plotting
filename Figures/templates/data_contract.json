@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "status": "DRAFT_UNREVIEWED",
+  "figure_id": null,
+  "data_kind": "REAL_OR_SYNTHETIC_MUST_SPECIFY",
+  "record_unit": null,
+  "independent_unit": null,
+  "independent_n_by_group": {},
+  "columns": [],
+  "groups": [],
+  "paired": null,
+  "pair_id": null,
+  "aggregation": {
+    "estimator": null,
+    "order_of_operations": null,
+    "levels": []
+  },
+  "uncertainty": {
+    "type": null,
+    "level": null,
+    "method": null,
+    "resampling_unit": null,
+    "seed_if_used": null,
+    "estimand": null,
+    "coverage_scope": null,
+    "dependence_preserved": null,
+    "joint_method_if_applicable": null
+  },
+  "analysis_transforms": {
+    "filters": [],
+    "excluded_count": null,
+    "missingness": null,
+    "smoothing": null,
+    "interpolation": null,
+    "normalization": null,
+    "binning_or_bandwidth": null
+  },
+  "axes": {
+    "x_variable": null,
+    "x_unit": null,
+    "x_scale": null,
+    "y_variable": null,
+    "y_unit": null,
+    "y_scale": null,
+    "range_rationale": null
+  },
+  "key_values_to_recompute": [],
+  "image_processing": [],
+  "synthetic_data_notice": null,
+  "evidence_boundaries": [],
+  "verification_scope": {
+    "mode": null,
+    "upstream_input_kind": null,
+    "raw_observations_available": null,
+    "validated_claims": [],
+    "unverified_underlying_claims": [],
+    "analysis_plan_status": null,
+    "exploratory_changes": []
+  },
+  "panel_id": null,
+  "upstream_sources": [
+    {
+      "path": null,
+      "sha256": null,
+      "source_locator": null,
+      "version": null,
+      "input_role": null,
+      "source_kind": null,
+      "source_selector": null,
+      "provenance_evidence_paths": []
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A02",
+    "source_url": "https://doi.org/10.1109/MCG.2017.33",
+    "pdf_url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/37021583/g3art_proof5_1.pdf",
+    "version": "作者校样 g3art_proof5_1.pdf，含 Edinburgh repository 封面。",
+    "pdf_sha256": "b62b2ff2228a2470df46811dfd52d1adc1ee4c8f6a789d8d952de787ac684358",
+    "pdf_bytes": 10417592,
+    "pdf_pages": 9
+  },
+  "confirmed_inventory": {
+    "unnumbered_figures": 7,
+    "total_items": 7,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P064",
+  "title": "The Emerging Genre of Data Comics",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "section_coverage": [
+    "Repository version cover",
+    "Motivation and genre introduction",
+    "Definition and four components",
+    "Visualization spectrum",
+    "Flow and all seven panel-transition categories",
+    "Narration, context and focal hierarchy",
+    "Words and pictures",
+    "Open questions and conclusion including genre footnote",
+    "All twenty references, editor note, biographies and non-scientific page furniture; no appendix in fixed PDF"
+  ],
+  "text_read_method": "Every PDF page displayed individually at 135 dpi and all rasterized comic text read directly; sparse extractable text for all nine pages also displayed in one untruncated output.",
+  "items": [
+    {
+      "item_id": "U1",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 2,
+      "description": "Full-page motivation comic",
+      "actual_view_event": "P064-V002"
+    },
+    {
+      "item_id": "U2",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 3,
+      "description": "Definition and four components comic",
+      "actual_view_event": "P064-V003"
+    },
+    {
+      "item_id": "U3",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 4,
+      "description": "Visualization spectrum comic",
+      "actual_view_event": "P064-V004"
+    },
+    {
+      "item_id": "U4",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 5,
+      "description": "Flow and seven transition types comic",
+      "actual_view_event": "P064-V005"
+    },
+    {
+      "item_id": "U5",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 6,
+      "description": "Narration comic",
+      "actual_view_event": "P064-V006"
+    },
+    {
+      "item_id": "U6",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 7,
+      "description": "Words and pictures comic",
+      "actual_view_event": "P064-V007"
+    },
+    {
+      "item_id": "U7",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 8,
+      "description": "Research agenda and conclusion comic",
+      "actual_view_event": "P064-V008"
+    }
+  ],
+  "verification_notes": [
+    "The text extractor misses almost the entire illustrated article; actual page images are the reading basis.",
+    "Seven complete comic pages are seven inventory items; every subpanel is analyzed within its page, not counted as separate reproduced figures.",
+    "The final comic footnote explicitly distinguishes this conceptual comic from a story about data.",
+    "No numbered figures, tables, algorithms or appendix in this fixed PDF.",
+    "Repository cover metadata reports volume 38; publication page footers say May/June 2017. DOI and fixed source hash are retained.",
+    "Scanned artwork font identity cannot be inferred from fonts of page furniture."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "0ae1e42abbaca9e65bdc6b6acefc81eb8454b499faf4e9305ed49974eb7b7a3a",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P064-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "b62b2ff2228a2470df46811dfd52d1adc1ee4c8f6a789d8d952de787ac684358",
+      "render_dpi": 135,
+      "render_sha256": "dbb6409348d3c360e30354c1435df2776cd3fd5ff2f0b730cdb5aa891f91e371",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P064-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "b62b2ff2228a2470df46811dfd52d1adc1ee4c8f6a789d8d952de787ac684358",
+      "render_dpi": 135,
+      "render_sha256": "41198d8a994d4d9ca6d0405874f25cac7a9f5f63ab1338b06c90e94e3b583813",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P064-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "b62b2ff2228a2470df46811dfd52d1adc1ee4c8f6a789d8d952de787ac684358",
+      "render_dpi": 135,
+      "render_sha256": "62af99d5338e8549066ab6b974160a71d86d7804eeba42c940541474b1dff23c",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P064-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "b62b2ff2228a2470df46811dfd52d1adc1ee4c8f6a789d8d952de787ac684358",
+      "render_dpi": 135,
+      "render_sha256": "ce1b8fb66af8071a28f4df93de984892ed1f6138ebb872554cc15d4237d71b87",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P064-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "b62b2ff2228a2470df46811dfd52d1adc1ee4c8f6a789d8d952de787ac684358",
+      "render_dpi": 135,
+      "render_sha256": "5c70b31353a11c461e1fb7a3e862dbbaed922200aab1e264d4f61223f773fc4a",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P064-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "b62b2ff2228a2470df46811dfd52d1adc1ee4c8f6a789d8d952de787ac684358",
+      "render_dpi": 135,
+      "render_sha256": "57f7a6d952de1c98cc03724e3cfc6c0d90cc793b6db8db91de97565b4082419b",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P064-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "b62b2ff2228a2470df46811dfd52d1adc1ee4c8f6a789d8d952de787ac684358",
+      "render_dpi": 135,
+      "render_sha256": "e6cc957cc734bf8396078042008bdf26e138f0eb52014442a0b9fce3f7bfdae3",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P064-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "b62b2ff2228a2470df46811dfd52d1adc1ee4c8f6a789d8d952de787ac684358",
+      "render_dpi": 135,
+      "render_sha256": "a53a146dd2497a16a29211a543622e8ac0dd3bc10a1916518bc2d84c345e8916",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P064-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "b62b2ff2228a2470df46811dfd52d1adc1ee4c8f6a789d8d952de787ac684358",
+      "render_dpi": 135,
+      "render_sha256": "bf60ab8e2ee73fe3eb1bb1f4dfcc1c22f363c23d9541da488329710d19319b0b",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A23",
+    "source_url": "https://doi.org/10.1038/s41467-023-37737-w",
+    "pdf_url": "https://cogtoolslab.github.io/pdf/hawkins_natcomms_2023.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "419321ba19d5f7c9a53b0a1fafa214f34fea9c222ab8cd82319748af113c7d4f",
+    "pdf_bytes": 3611150,
+    "pdf_pages": 13
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 8,
+    "total_items": 8,
+    "checked_against_full_text_and_pages": true,
+    "supplement_numbered_figures": 4,
+    "supplement_unnumbered_listings": 1,
+    "total_items_including_supplement": 13
+  },
+  "paper_id": "P084",
+  "title": "Visual resemblance and interaction history jointly constrain pictorial meaning",
+  "reviewer": "reader-857500",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "section_coverage": [
+    "All main text methods results discussion acknowledgments and all 84 references",
+    "Formal supplementary 12 pages full text and all four figures",
+    "Scanned reporting summary both pages visually read",
+    "Official implementation and BIS dataset source contradictions checked"
+  ],
+  "text_read_method": "Main all13 text pages read; figures displayed p2-8; formal12p supplement read and four figure pages displayed; 2p scanned report visually read.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P084-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P084-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P084-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P084-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P084-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P084-V007"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P084-V008"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P084-V008"
+    }
+  ],
+  "core_150_eligible": true,
+  "supplement_check": {
+    "formal_separate_text_appendix_identified": true,
+    "official_landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110538/",
+    "successful_archive_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10110538/supplementaryFiles",
+    "supplementary_reading_completed": true
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "b2e9615ca7e637832ad773506a633ae6f5b8cdbfbc345f3cb14644a095dfa197",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P084-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "419321ba19d5f7c9a53b0a1fafa214f34fea9c222ab8cd82319748af113c7d4f",
+      "render_dpi": 135,
+      "render_sha256": "ae9af1424fdf9918f1d60ecb3cb1e0935460922cc63ab13bdf79a815bdf32163",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P084-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "419321ba19d5f7c9a53b0a1fafa214f34fea9c222ab8cd82319748af113c7d4f",
+      "render_dpi": 135,
+      "render_sha256": "cc53f6b219fb533629176872485857dc9840529ae1b5b6f58e93fdaca3cdc09a",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P084-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "419321ba19d5f7c9a53b0a1fafa214f34fea9c222ab8cd82319748af113c7d4f",
+      "render_dpi": 135,
+      "render_sha256": "b9cc4e60afedb3d0f68a32a7396e4b8af035c396df2e56a5f8cacaedac29862f",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P084-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "419321ba19d5f7c9a53b0a1fafa214f34fea9c222ab8cd82319748af113c7d4f",
+      "render_dpi": 135,
+      "render_sha256": "c3aae8bcbcf9536930e4b14d7ff90661d6fb5a6e7fa9f43b22ec2e52274579cd",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P084-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "419321ba19d5f7c9a53b0a1fafa214f34fea9c222ab8cd82319748af113c7d4f",
+      "render_dpi": 135,
+      "render_sha256": "b78e72684b1955e001eb3fbbc8fcf0fd1131397b47284629eca2a15d469147d2",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P084-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "419321ba19d5f7c9a53b0a1fafa214f34fea9c222ab8cd82319748af113c7d4f",
+      "render_dpi": 135,
+      "render_sha256": "f87e84775e56981fc6ae3b4f418676bb6ddf692584f644adf1ff84075130ade1",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P084-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "419321ba19d5f7c9a53b0a1fafa214f34fea9c222ab8cd82319748af113c7d4f",
+      "render_dpi": 135,
+      "render_sha256": "39b1435f688a039505bc625dcc332c814ec03b4cb720a5d1b4cf8a9d0301ec2d",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ],
+  "supplementary_reading": [
+    {
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/10110538/bin/41467_2023_37737_MOESM1_ESM.pdf",
+      "retrieved_via": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10110538/supplementaryFiles",
+      "source_sha256": "3e2dc57913727b982696747629019be36fb52713476a5f02571fb454d2ec997e",
+      "pdf_pages": 12,
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "items": [
+        {
+          "item_id": "SF1",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 2
+        },
+        {
+          "item_id": "SF2",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 3
+        },
+        {
+          "item_id": "SF3",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 4
+        },
+        {
+          "item_id": "SF4",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 5
+        }
+      ],
+      "visual_events": [
+        {
+          "pdf_page_1based": 2,
+          "render_dpi": 108,
+          "render_sha256": "fd32fb285e0ad806e03a97edf7ad00b136b89e349f0e4cf261770e2f23a778da",
+          "actual_display_confirmed_by": "reader-857500"
+        },
+        {
+          "pdf_page_1based": 3,
+          "render_dpi": 108,
+          "render_sha256": "9f599abf7f6d0dcd4574f0c64f633634b1b211be8942ae57bb9076276b21787d",
+          "actual_display_confirmed_by": "reader-857500"
+        },
+        {
+          "pdf_page_1based": 4,
+          "render_dpi": 108,
+          "render_sha256": "23d206f67f3a7fb6380dd66b1f3820e63411e06ea379367b4c1ac8ee82b341dd",
+          "actual_display_confirmed_by": "reader-857500"
+        },
+        {
+          "pdf_page_1based": 5,
+          "render_dpi": 108,
+          "render_sha256": "7721803f5b94fbd2eefc87bf0197f48e84f0334f82b6b80a519ccbd21c625d8d",
+          "actual_display_confirmed_by": "reader-857500"
+        }
+      ]
+    },
+    {
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/10110538/bin/41467_2023_37737_MOESM2_ESM.pdf",
+      "retrieved_via": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10110538/supplementaryFiles",
+      "source_sha256": "caac7e95c191766b57080d1acaeb1c28c7d7204c9424dcf1a274d79a11f3837e",
+      "pdf_pages": 2,
+      "text_read_pages_1based": [
+        1,
+        2
+      ],
+      "items": [
+        {
+          "item_id": "U1",
+          "kind": "listing",
+          "numbered": false,
+          "pdf_page_1based": [
+            1,
+            2
+          ]
+        }
+      ],
+      "visual_events": [
+        {
+          "pdf_page_1based": 1,
+          "render_dpi": 108,
+          "render_sha256": "0b6221edb958fcf133d0f35896fd2bae7010ed28c64e3180e70df9fe3b35674c",
+          "actual_display_confirmed_by": "reader-857500"
+        },
+        {
+          "pdf_page_1based": 2,
+          "render_dpi": 108,
+          "render_sha256": "0f2f8173f1b34a7b9185c5c0f87cd03e38fc5aa895e9787cbccdd30ccc2c6a7f",
+          "actual_display_confirmed_by": "reader-857500"
+        }
+      ]
+    }
+  ],
+  "implementation_crosscheck": [
+    {
+      "path": "research/full_paper_library/P084/code_context/BIS_2.0.csv",
+      "sha256": "84e5994b3d34d8d8c5f221beffaf906953cbf73545dcbca1755f2f5fd4de4ed9",
+      "purpose": "Source implementation and analysis sample counts inspected; full model not executed"
+    },
+    {
+      "path": "research/full_paper_library/P084/code_context/generate_refgame_dataframe.py",
+      "sha256": "85a541e4a393942a78d7cddb8d6797e9db3666b3a0ef05b9361678e3bc9807a4",
+      "purpose": "Source implementation and analysis sample counts inspected; full model not executed"
+    },
+    {
+      "path": "research/full_paper_library/P084/code_context/extract_features.py",
+      "sha256": "a3fa5cfd14f44eee8c810993823d072475d563b694a8024eb576704c6e306483",
+      "purpose": "Source implementation and analysis sample counts inspected; full model not executed"
+    },
+    {
+      "path": "research/full_paper_library/P084/code_context/embeddings.py",
+      "sha256": "5735c5b2ae2332c7f2b7bbde0f426602a852376c06bb3d5f394d5356d8fc4d63",
+      "purpose": "Source implementation and analysis sample counts inspected; full model not executed"
+    },
+    {
+      "path": "research/full_paper_library/P084/code_context/analysis.Rmd",
+      "sha256": "7f0558fc61f04c80bf8d4aafc97fa5c4c27ad0493bb29d5aa1461daaea7d335e",
+      "purpose": "Source implementation and analysis sample counts inspected; full model not executed"
+    },
+    {
+      "path": "research/full_paper_library/P084/code_context/BIS_1.2.csv",
+      "sha256": "961f4dcb52ad4ba6103ea7f663baf7f2f016cb4c82587b97aceb19cbccc4e50d",
+      "purpose": "Source implementation and analysis sample counts inspected; full model not executed"
+    }
+  ]
+}

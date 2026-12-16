@@ -1,0 +1,20 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,69);
+\node[anchor=north west,inner sep=0pt] at (1.1357285429141726,5.0) {\includegraphics[width=47.728542914171655mm,height=61.0mm]{assets/street_input.png}};
+\node[anchor=north west,inner sep=0pt] at (50.0,5.019133574007224) {\includegraphics[width=48.0mm,height=60.96173285198555mm]{assets/street_clean.png}};
+\node[anchor=north west,inner sep=0pt] at (101.59825493171472,5.0000000000000036) {\includegraphics[width=37.30349013657056mm,height=60.99999999999999mm]{assets/horse_input.png}};
+\node[anchor=north west,inner sep=0pt] at (141.023450824332,4.9999999999999964) {\includegraphics[width=37.453098351335996mm,height=61.00000000000001mm]{assets/horse_clean.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont \bfseries ] at (49,1) {Street scene: rough / clean};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont \bfseries ] at (140,1) {Girl and horse: rough / clean};
+\draw[draw={rgb,255:red,174;green,181;blue,189},line width=0.18mm] (99.5,5) -- (99.5,66);
+\end{tikzpicture}
+\end{document}

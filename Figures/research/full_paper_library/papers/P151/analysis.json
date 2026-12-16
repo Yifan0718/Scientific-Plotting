@@ -1,0 +1,304 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V35",
+    "source_url": "https://arxiv.org/abs/2306.08637v1",
+    "pdf_url": "https://arxiv.org/pdf/2306.08637v1",
+    "version": "2306.08637v1",
+    "pdf_sha256": "f28cb0969f59b6566610b89feca5aede848cdcf5eac964d17b1564bf6c2e2299",
+    "pdf_bytes": 2488727,
+    "pdf_pages": 16
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 4,
+    "numbered_tables": 13,
+    "total_items": 17,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P151",
+  "title": "TAPIR: Tracking Any Point with per-frame Initialization and temporal Refinement",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related work",
+    "3 TAPIR",
+    "3.1 Initialization and uncertainty",
+    "3.2 Iterative refinement and comparison",
+    "3.3 Training data",
+    "3.4 High-resolution extension",
+    "4 Training setup",
+    "4.1 Strided, First and runtime",
+    "4.2 High-resolution results",
+    "4.3 Model and iteration ablations",
+    "4.4 Open-source tuned configuration",
+    "5 Conclusion",
+    "Acknowledgements",
+    "References 1–73",
+    "A Runtime analysis",
+    "B.1 RNN with and without gating",
+    "B.2 Dense and depthwise convolution",
+    "B.3 Pyramid levels",
+    "B.4 Time-shifting",
+    "C.1 Detailed model and training",
+    "C.2 Panning data generation"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "F1具体观察、迁移与核验",
+      "actual_view_event": "P151-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "analysis_heading": "F2具体观察、迁移与核验",
+      "actual_view_event": "P151-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "F3具体观察、迁移与核验",
+      "actual_view_event": "P151-V006"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "F4具体观察、迁移与核验",
+      "actual_view_event": "P151-V008"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "analysis_heading": "T1具体观察、迁移与核验",
+      "actual_view_event": "P151-V003"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T2具体观察、迁移与核验",
+      "actual_view_event": "P151-V007"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T3具体观察、迁移与核验",
+      "actual_view_event": "P151-V007"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T4具体观察、迁移与核验",
+      "actual_view_event": "P151-V007"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T5具体观察、迁移与核验",
+      "actual_view_event": "P151-V008"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T6具体观察、迁移与核验",
+      "actual_view_event": "P151-V008"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "T7具体观察、迁移与核验",
+      "actual_view_event": "P151-V009"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "T8具体观察、迁移与核验",
+      "actual_view_event": "P151-V009"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "T9具体观察、迁移与核验",
+      "actual_view_event": "P151-V013"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "T10具体观察、迁移与核验",
+      "actual_view_event": "P151-V013"
+    },
+    {
+      "item_id": "T11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "T11具体观察、迁移与核验",
+      "actual_view_event": "P151-V014"
+    },
+    {
+      "item_id": "T12",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "T12具体观察、迁移与核验",
+      "actual_view_event": "P151-V014"
+    },
+    {
+      "item_id": "T13",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "T13具体观察、迁移与核验",
+      "actual_view_event": "P151-V014"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Carl Doersch",
+      "Yi Yang",
+      "Mel Vecerik",
+      "Dilara Gokay",
+      "Ankush Gupta",
+      "Yusuf Aytar",
+      "Joao Carreira",
+      "Andrew Zisserman"
+    ],
+    "venue": "ICCV 2023",
+    "year": 2023,
+    "arxiv_version": "2306.08637v1"
+  },
+  "bibliographic_crosscheck": {
+    "project": "https://deepmind-tapir.github.io/",
+    "official_code": "https://github.com/google-deepmind/tapnet",
+    "tool_references": [
+      "turn299979432view0",
+      "turn299979432view1"
+    ]
+  },
+  "reading_completed_utc": "2026-12-08T20:36:55.376974+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "d225e3b992bdb5c9886f0f0a63afbbaed8ccab1193f5cec5f150b265e552beb7",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P151-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "f28cb0969f59b6566610b89feca5aede848cdcf5eac964d17b1564bf6c2e2299",
+      "render_dpi": 135,
+      "render_sha256": "0a5b1801f8199eb83bf14b5f3177ff2f95fbae412991a440a3bf86dcb438e6c2",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P151-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "f28cb0969f59b6566610b89feca5aede848cdcf5eac964d17b1564bf6c2e2299",
+      "render_dpi": 135,
+      "render_sha256": "758c78024c673bef164195095c897298cd71485418e6d55945073d655a38c2ba",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P151-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "f28cb0969f59b6566610b89feca5aede848cdcf5eac964d17b1564bf6c2e2299",
+      "render_dpi": 135,
+      "render_sha256": "8e18fb971f5e6de82536c6c0ab42732c10805cbbae17167e5d4a5484e6968359",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P151-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "f28cb0969f59b6566610b89feca5aede848cdcf5eac964d17b1564bf6c2e2299",
+      "render_dpi": 135,
+      "render_sha256": "b84435b5915542f15a6b1401be9877901237774fd22d523ec1ae07729a54c0a5",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P151-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "f28cb0969f59b6566610b89feca5aede848cdcf5eac964d17b1564bf6c2e2299",
+      "render_dpi": 135,
+      "render_sha256": "784b40cf2f9ba0991f14367c1ffd1ad910debcdf42968514199746752f14e205",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P151-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "f28cb0969f59b6566610b89feca5aede848cdcf5eac964d17b1564bf6c2e2299",
+      "render_dpi": 135,
+      "render_sha256": "2721fe03cea363650c553ac3d72024e2f232c2ac2f2d4f14b9faa6f9c238eb50",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P151-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "f28cb0969f59b6566610b89feca5aede848cdcf5eac964d17b1564bf6c2e2299",
+      "render_dpi": 135,
+      "render_sha256": "7be6c527a56dccfc4e1d2ed54f3a890638a7fe39c59bcb4058fd7c36e6982802",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P151-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "f28cb0969f59b6566610b89feca5aede848cdcf5eac964d17b1564bf6c2e2299",
+      "render_dpi": 135,
+      "render_sha256": "46ccc95e6246a786f79b3a2c7eb2cd6a115c8dfd0eb85f05d65fd35f50a503d0",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

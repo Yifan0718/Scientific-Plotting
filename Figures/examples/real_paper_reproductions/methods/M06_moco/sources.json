@@ -1,0 +1,27 @@
+{
+  "case_id": "M06",
+  "slug": "moco",
+  "version": "1911.05722v3",
+  "paper_title": "Momentum Contrast for Unsupervised Visual Representation Learning",
+  "source_url": "https://arxiv.org/abs/1911.05722v3",
+  "pdf_url": "https://arxiv.org/pdf/1911.05722v3",
+  "original_figure": 1,
+  "pdf_sha256": "ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe",
+  "bytes": 593470,
+  "pages": 12,
+  "acquired_utc": "2026-12-08T17:04:11.921443+00:00",
+  "authors": "He et al.",
+  "year": 2020,
+  "pdf_page_1based": 1,
+  "original_crop_pdf_bp": [
+    348,
+    216,
+    513,
+    340
+  ],
+  "source_kind": "original_figure",
+  "style": "handdrawn",
+  "original_reference_sha256": "e9cf9c261e1fc8694e9a3e5c4dfee36ce443634ded45b43f4517aa725dd2eef4",
+  "attribution": "Reconstruction study of He et al. (2020), Figure 1; source figure excerpt retained for comparison.",
+  "source_assets": []
+}

@@ -1,0 +1,160 @@
+{
+  "size_mm": [
+    180,
+    94
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "image",
+      "asset": "input_roundabout",
+      "file": "assets/input_roundabout.png",
+      "x": 23.4,
+      "y": 6,
+      "w": 42.8,
+      "h": 25.8
+    },
+    {
+      "type": "text",
+      "x": 44.8,
+      "y": 1,
+      "text": "Roundabout input",
+      "size": 8.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "input_graffiti",
+      "file": "assets/input_graffiti.png",
+      "x": 113.4,
+      "y": 6,
+      "w": 42.8,
+      "h": 25.8
+    },
+    {
+      "type": "text",
+      "x": 134.8,
+      "y": 1,
+      "text": "Graffiti input",
+      "size": 8.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 22.4,
+      "y": 34.3,
+      "text": "Depth Anything",
+      "size": 8.1,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "depth_round_0",
+      "file": "assets/depth_round_0.png",
+      "x": 1,
+      "y": 39,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "image",
+      "asset": "generated_0",
+      "file": "assets/generated_0.png",
+      "x": 1,
+      "y": 67,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "text",
+      "x": 67.4,
+      "y": 34.3,
+      "text": "MiDaS",
+      "size": 8.1,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "depth_round_1",
+      "file": "assets/depth_round_1.png",
+      "x": 46,
+      "y": 39,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "image",
+      "asset": "generated_1",
+      "file": "assets/generated_1.png",
+      "x": 46,
+      "y": 67,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "text",
+      "x": 112.4,
+      "y": 34.3,
+      "text": "Depth Anything",
+      "size": 8.1,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "depth_wall_0",
+      "file": "assets/depth_wall_0.png",
+      "x": 91,
+      "y": 39,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "image",
+      "asset": "generated_2",
+      "file": "assets/generated_2.png",
+      "x": 91,
+      "y": 67,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "text",
+      "x": 157.4,
+      "y": 34.3,
+      "text": "MiDaS",
+      "size": 8.1,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "depth_wall_1",
+      "file": "assets/depth_wall_1.png",
+      "x": 136,
+      "y": 39,
+      "w": 42.8,
+      "h": 26.31
+    },
+    {
+      "type": "image",
+      "asset": "generated_3",
+      "file": "assets/generated_3.png",
+      "x": 136,
+      "y": 67,
+      "w": 42.8,
+      "h": 26.31
+    }
+  ]
+}

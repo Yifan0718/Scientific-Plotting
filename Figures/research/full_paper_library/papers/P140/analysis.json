@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.5-full-paper-analysis-multisource-1",
+  "paper_id": "P140",
+  "title": "Understanding the difficulty of training deep feedforward neural networks",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "reader-50f78e",
+  "source": {
+    "source_id": "main",
+    "source_url": "https://proceedings.mlr.press/v9/glorot10a.html",
+    "pdf_url": "https://proceedings.mlr.press/v9/glorot10a/glorot10a.pdf",
+    "version": "AISTATS 2010; PMLR 9:249–256",
+    "pdf_sha256": "6730d9803b376c61f0924930f74b3c38186b2570c2f8d88a4381730a3d8bde21",
+    "pdf_pages": 8
+  },
+  "sources": [
+    {
+      "source_id": "main",
+      "source_url": "https://proceedings.mlr.press/v9/glorot10a.html",
+      "pdf_url": "https://proceedings.mlr.press/v9/glorot10a/glorot10a.pdf",
+      "version": "AISTATS 2010; PMLR 9:249–256",
+      "pdf_sha256": "6730d9803b376c61f0924930f74b3c38186b2570c2f8d88a4381730a3d8bde21",
+      "pdf_pages": 8
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "text_read_coverage": [
+    {
+      "source_id": "main",
+      "pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "method": "Complete fixed-version local PDF text actually displayed and read; truncated segments reopened separately."
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Deep Neural Networks",
+    "2 Experimental Setting and Datasets",
+    "3 Activation Functions and Saturation",
+    "4 Gradients and Propagation, all derivations",
+    "5 Error Curves and Conclusions",
+    "References",
+    "Publisher supplement inventory checked: main PDF only"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 12,
+    "numbered_tables": 1,
+    "numbered_algorithms": 0,
+    "unnumbered_figures": 0,
+    "unnumbered_tables": 0,
+    "total_items": 13,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "analysis_heading": "Figure 1",
+      "actual_view_event": "P140-glorot2010_full_p02"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "analysis_heading": "Figure 2",
+      "actual_view_event": "P140-glorot2010_full_p03"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Figure 3",
+      "actual_view_event": "P140-glorot2010_full_p04"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Figure 4",
+      "actual_view_event": "P140-glorot2010_full_p04"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "analysis_heading": "Figure 5",
+      "actual_view_event": "P140-glorot2010_full_p05"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Figure 6",
+      "actual_view_event": "P140-glorot2010_full_p06"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Figure 7",
+      "actual_view_event": "P140-glorot2010_full_p06"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 8",
+      "actual_view_event": "P140-glorot2010_full_p07"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 9",
+      "actual_view_event": "P140-glorot2010_full_p07"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 10",
+      "actual_view_event": "P140-glorot2010_full_p07"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 11",
+      "actual_view_event": "P140-glorot2010_full_p08"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 12",
+      "actual_view_event": "P140-glorot2010_full_p08"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Table 1",
+      "actual_view_event": "P140-glorot2010_full_p07"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P140-glorot2010_full_p02",
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "6730d9803b376c61f0924930f74b3c38186b2570c2f8d88a4381730a3d8bde21",
+      "render_dpi": 165,
+      "render_sha256": "e9d3d496830fc55cde20b395c22a177433164ca4480a1dde4f8cfd4b8e5df8a2",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page, all figures/tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P140-glorot2010_full_p03",
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "6730d9803b376c61f0924930f74b3c38186b2570c2f8d88a4381730a3d8bde21",
+      "render_dpi": 165,
+      "render_sha256": "bb7d894fbb4e3bdfaf4c74c9c956fd1de8c3ea08acbfd9a665630c67d811cf4b",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page, all figures/tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P140-glorot2010_full_p04",
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "6730d9803b376c61f0924930f74b3c38186b2570c2f8d88a4381730a3d8bde21",
+      "render_dpi": 165,
+      "render_sha256": "42d256055e20a098df2973b34446fc46992caa3ffe8548c0a575096701584508",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page, all figures/tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P140-glorot2010_full_p05",
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "6730d9803b376c61f0924930f74b3c38186b2570c2f8d88a4381730a3d8bde21",
+      "render_dpi": 165,
+      "render_sha256": "8a94d7b039f826b982cbfb676632feedf742f067ad5a3c1c58b475cffaefa90b",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page, all figures/tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P140-glorot2010_full_p06",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "6730d9803b376c61f0924930f74b3c38186b2570c2f8d88a4381730a3d8bde21",
+      "render_dpi": 165,
+      "render_sha256": "6a72371615303466fda75ebd71bbfbea447f0e6277f53e4b589361f4abc07622",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page, all figures/tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P140-glorot2010_full_p07",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "6730d9803b376c61f0924930f74b3c38186b2570c2f8d88a4381730a3d8bde21",
+      "render_dpi": 165,
+      "render_sha256": "c9f4c925fc81af0f182708ad969789341f9add8adc4e7d66e9d2db3e982130ea",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page, all figures/tables visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P140-glorot2010_full_p08",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "6730d9803b376c61f0924930f74b3c38186b2570c2f8d88a4381730a3d8bde21",
+      "render_dpi": 165,
+      "render_sha256": "3ca3270999eeb19856ba4114a0c944baaded20b476eae9a5f32750d54adc81f3",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page, all figures/tables visible",
+      "complete_display_success": true
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "5baaba7a0c4769257e2cec6c65d1cd2ebc5f2a61ad8fb66b685968d5cb4d0273",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Xavier Glorot",
+      "Yoshua Bengio"
+    ],
+    "year": 2010,
+    "venue": "AISTATS 2010; PMLR 9:249–256",
+    "primary_metadata_url": "https://proceedings.mlr.press/v9/glorot10a.html"
+  },
+  "source_specific_notes": [
+    "12figures+1table; all actually displayed.",
+    "No separate formal supplement linked by publisher.",
+    "Q38reassigned to exact-data P138Figure9; no raster recoloring/relabeling counted as quantitative reproduction."
+  ]
+}

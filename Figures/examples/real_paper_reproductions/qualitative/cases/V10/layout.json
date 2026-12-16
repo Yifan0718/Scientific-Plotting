@@ -1,0 +1,240 @@
+{
+  "size_mm": [
+    180,
+    75
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 1,
+      "y": 12,
+      "text": "SIVE",
+      "size": 9,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 17,
+      "text": "Components",
+      "size": 8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 50,
+      "text": "LIVE",
+      "size": 9,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 55,
+      "text": "GlyphControl\ninput",
+      "size": 7.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_0_0",
+      "file": "assets/decomp_0_0.png",
+      "x": 26.0,
+      "y": 1.072704714640194,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 40.65,
+      "y": 31.3,
+      "text": "Composite",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_0_1",
+      "file": "assets/decomp_0_1.png",
+      "x": 56.4,
+      "y": 1.072704714640194,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 71.05,
+      "y": 31.3,
+      "text": "Background",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_0_2",
+      "file": "assets/decomp_0_2.png",
+      "x": 86.8,
+      "y": 1.072704714640194,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 101.44999999999999,
+      "y": 31.3,
+      "text": "Foreground 1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_0_3",
+      "file": "assets/decomp_0_3.png",
+      "x": 117.19999999999999,
+      "y": 1.072704714640194,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 131.85,
+      "y": 31.3,
+      "text": "Foreground 2",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_0_4",
+      "file": "assets/decomp_0_4.png",
+      "x": 147.6,
+      "y": 1.0727047146401851,
+      "w": 29.3,
+      "h": 29.15459057071963
+    },
+    {
+      "type": "text",
+      "x": 162.25,
+      "y": 31.3,
+      "text": "Manual glyph",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_1_0",
+      "file": "assets/decomp_1_0.png",
+      "x": 26.0,
+      "y": 39.072704714640196,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 40.65,
+      "y": 69.3,
+      "text": "Raster input",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_1_1",
+      "file": "assets/decomp_1_1.png",
+      "x": 56.4,
+      "y": 39.072704714640196,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 71.05,
+      "y": 69.3,
+      "text": "Layer 1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_1_2",
+      "file": "assets/decomp_1_2.png",
+      "x": 86.8,
+      "y": 39.072704714640196,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 101.44999999999999,
+      "y": 69.3,
+      "text": "Layers 1-2",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_1_3",
+      "file": "assets/decomp_1_3.png",
+      "x": 117.19999999999999,
+      "y": 39.072704714640196,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 131.85,
+      "y": 69.3,
+      "text": "Layers 1-3",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_1_4",
+      "file": "assets/decomp_1_4.png",
+      "x": 147.6,
+      "y": 39.07270471464018,
+      "w": 29.3,
+      "h": 29.15459057071963
+    },
+    {
+      "type": "text",
+      "x": 162.25,
+      "y": 69.3,
+      "text": "Layers 1-4",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

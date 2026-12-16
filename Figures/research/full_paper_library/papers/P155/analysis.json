@@ -1,0 +1,202 @@
+{
+  "paper_id": "P155",
+  "title": "Ten Simple Rules for Better Figures",
+  "document_type": "Editorial; peer-reviewed journal figure-design guidance, notempiricalbenchmark",
+  "reviewer": "reader-bc0300",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "actual_view_event": "P155-main-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P155-main-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P155-main-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P155-main-V004"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P155-main-V005"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P155-main-V005"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P155-main-V006"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P155-main-V006"
+    }
+  ],
+  "section_coverage": [
+    "All10rules",
+    "All8figurecaptions",
+    "Notesandallreferences",
+    "All16authorrepositorysupportingfilesatfixedcommit"
+  ],
+  "formal_materials_status": "DECLARED_AUTHOR_SUPPORTING_CODE_READ_NO_SEPARATE_SI",
+  "supplement_check": {
+    "status": "DECLARED_AUTHOR_SUPPORTING_CODE_READ_NO_SEPARATE_SI",
+    "evidence_urls": [
+      "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833",
+      "https://github.com/rougier/ten-rules/tree/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8"
+    ],
+    "finding": "OfficialarticlelistsnoadditionalSI;Notesdeclares16-fileauthorrepositoryallreviewed;notrun"
+  },
+  "additional_evidence": [
+    {
+      "path": "author_code_reading.json",
+      "sha256": "966dae698eef2b7c7762d9ab0b1ea07ba470ae558799ea9081132441c09b9c38"
+    }
+  ],
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "F1prostate220000clippedbyxlim200000",
+    "F7grayrangeactual±1.3125vscaption±1",
+    "F6barcodetransformdoesnotliteralcaptionrange",
+    "F5slicesdifferentynotidenticalposition",
+    "F2checkerboardandF8analyticcurveexplicitlysynthetic",
+    "Allsourcefilesstaticreviewnotreplication"
+  ],
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_id": "main",
+    "pdf_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1003833&type=printable",
+    "version": "OfficialPLOS2014CC0publication7pages",
+    "pdf_sha256": "95b6714aa1ce1e058475c9a807fa85e058bdaa5c3261e792dc5e8dfd9ae83ad6",
+    "pdf_pages": 7,
+    "path_base": "recovered_project_root"
+  },
+  "supplementary_sources": [],
+  "source_reading_coverage": [
+    {
+      "source_id": "main",
+      "pdf_sha256": "95b6714aa1ce1e058475c9a807fa85e058bdaa5c3261e792dc5e8dfd9ae83ad6",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 8,
+    "total_items": 8,
+    "checked_against_full_text_and_pages": true
+  },
+  "visual_events": [
+    {
+      "event_id": "P155-main-V002",
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "95b6714aa1ce1e058475c9a807fa85e058bdaa5c3261e792dc5e8dfd9ae83ad6",
+      "render_dpi": 135,
+      "render_sha256": "84f548aeff8afaaaac8a7236a771d835afae00ae3eda27bf834dd72b38d95f3e",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P155-main-V003",
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "95b6714aa1ce1e058475c9a807fa85e058bdaa5c3261e792dc5e8dfd9ae83ad6",
+      "render_dpi": 135,
+      "render_sha256": "051c939685ac66d8a02fc86327bd4a6f202382fcd5a35dce98fef11bde184da8",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P155-main-V004",
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "95b6714aa1ce1e058475c9a807fa85e058bdaa5c3261e792dc5e8dfd9ae83ad6",
+      "render_dpi": 135,
+      "render_sha256": "b76b57d19255e650acac35cd4be942483a0d3363e840048b5e36b058aaea108b",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P155-main-V005",
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "95b6714aa1ce1e058475c9a807fa85e058bdaa5c3261e792dc5e8dfd9ae83ad6",
+      "render_dpi": 135,
+      "render_sha256": "fb39a628c2416d7ef9737231c201404afbba620b3e2277674b44ede805994fba",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P155-main-V006",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "95b6714aa1ce1e058475c9a807fa85e058bdaa5c3261e792dc5e8dfd9ae83ad6",
+      "render_dpi": 135,
+      "render_sha256": "91e5777e4d3245b02f30fafd718b33be3a219f24f0cc1fa227edc8588da0cbcc",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "9798725dc173770da772d6c3e9575c67aac77b52763851dab6d5fbf24b634f30",
+  "reproduction_count_contribution": 0
+}

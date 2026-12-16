@@ -1,0 +1,49 @@
+{
+  "case_id": "Q39",
+  "paper_title": "Focal Loss for Dense Object Detection",
+  "authors": [
+    "Tsung-Yi Lin",
+    "Priya Goyal",
+    "Ross Girshick",
+    "Kaiming He",
+    "Piotr Doll\u00e1r"
+  ],
+  "year": 2017,
+  "venue": "ICCV 2017 proceedings, pages2980\u20132988",
+  "source_url": "https://openaccess.thecvf.com/content_iccv_2017/html/Lin_Focal_Loss_for_ICCV_2017_paper.html",
+  "pdf_url": "https://openaccess.thecvf.com/content_ICCV_2017/papers/Lin_Focal_Loss_for_ICCV_2017_paper.pdf",
+  "pdf_sha256": "957060a5139b26ff4a41af8af84ad6be57495f11e349b805f48a1ecbdfc8cc6f",
+  "version": "ICCV 2017 proceedings, pages2980\u20132988; exact fixed bytes identified by SHA256",
+  "original_figure": "Figure 1",
+  "pdf_page_1based": 1,
+  "original_crop_pdf_bp": [
+    51,
+    196,
+    288,
+    342
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "Focal loss concentrates the learning signal on hard examples",
+  "chart_type": "Complete five-curve analytic loss comparison with a supported gain anchor",
+  "method_context": [
+    "Section3defines the ground-truth probability pt and focal exponent gamma.",
+    "Figure1plots the unweighted analytic loss for gamma0,.5,1,2,5.",
+    "Section3.2gives the100\u00d7loss reduction at pt=.9 for gamma2.",
+    "Experimental RetinaNet training additionally uses alpha-balanced loss."
+  ],
+  "original_full_figure_included": true,
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "All recovered scientific values and original graphical elements"
+    },
+    {
+      "path": "extraction.json",
+      "role": "Exact source vector commands, axis calibration and printed text evidence"
+    }
+  ],
+  "attribution": "Reconstruction of complete Figure 1 in Focal Loss for Dense Object Detection. Scientific data and comparison belong to the original study; plotting source and TeX layout are newly authored.",
+  "full_read_library_record": "P141; see full paper and all figure/table analysis"
+}

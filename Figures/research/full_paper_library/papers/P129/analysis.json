@@ -1,0 +1,367 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "addition:detr",
+    "source_url": "https://arxiv.org/abs/2005.12872v3",
+    "pdf_url": "https://arxiv.org/pdf/2005.12872v3",
+    "version": "2005.12872v3",
+    "pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+    "pdf_bytes": 7634041,
+    "pdf_pages": 26
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 12,
+    "numbered_tables": 5,
+    "numbered_listings": 1,
+    "total_items": 18,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P129",
+  "title": "End-to-End Object Detection with Transformers",
+  "reviewer": "root",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2.1 Set Prediction",
+    "2.2 Transformers and Parallel Decoding",
+    "2.3 Object detection",
+    "3.1 Set prediction loss",
+    "3.2 Architecture",
+    "4 Experiments and dataset",
+    "4.1 Faster R-CNN comparison",
+    "4.2 Ablations",
+    "4.3 Analysis",
+    "4.4 Panoptic segmentation",
+    "5 Conclusion",
+    "6 Acknowledgements",
+    "References",
+    "A.1 Multi-head attention",
+    "A.2 Losses",
+    "A.3 Detailed architecture and FLOPs",
+    "A.4 Training hyperparameters",
+    "A.5 Additional results",
+    "A.6 PyTorch inference listing"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "analysis_heading": "用预测集合和唯一匹配构成首图焦点",
+      "actual_view_event": "P129-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "把层级结构压实为四个相邻分区",
+      "actual_view_event": "P129-V007"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "用查询点把注意图与真实对象连接",
+      "actual_view_event": "P129-V011"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "双纵轴诊断图中把两个比较维度分开编码",
+      "actual_view_event": "P129-V012"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "受控合成图像中的计数展示",
+      "actual_view_event": "P129-V012"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "对象身份与注意热点使用同一颜色",
+      "actual_view_event": "P129-V013"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "20个槽位分布的小多图",
+      "actual_view_event": "P129-V014"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "分割头的对象、张量与真实结果同图协作",
+      "actual_view_event": "P129-V015"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "多场景的紧凑全景结果展示",
+      "actual_view_event": "P129-V015"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 22,
+      "analysis_heading": "附录的精确端口与残差结构",
+      "actual_view_event": "P129-V022"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 24,
+      "analysis_heading": "同步视角的真实定性比较",
+      "actual_view_event": "P129-V024"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 25,
+      "analysis_heading": "实验重复的含义写清楚",
+      "actual_view_event": "P129-V025"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "按训练条件分块，同时保留质量与成本",
+      "actual_view_event": "P129-V009"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "深度消融同时显示参数与推理成本",
+      "actual_view_event": "P129-V010"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "把位置编码的两个职责分列",
+      "actual_view_event": "P129-V013"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "用真实组合编码损失消融",
+      "actual_view_event": "P129-V013"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "全景指标与实例AP分工明确",
+      "actual_view_event": "P129-V016"
+    },
+    {
+      "item_id": "L1",
+      "kind": "listing",
+      "numbered": true,
+      "pdf_page_1based": 26,
+      "analysis_heading": "推理清单保留代码职责，不取代架构定义",
+      "actual_view_event": "P129-V026"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Nicolas Carion",
+      "Francisco Massa",
+      "Gabriel Synnaeve",
+      "Nicolas Usunier",
+      "Alexander Kirillov",
+      "Sergey Zagoruyko"
+    ],
+    "venue": "ECCV 2020",
+    "year": 2020
+  },
+  "bibliographic_crosscheck": {
+    "official_paper_page": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/832_ECCV_2020_paper.php",
+    "verified": "ECCV official page and Meta author page agree on title, authors and venue."
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "9888165568c9fdae72622a7f6dd2186a1915514e3d09139b5c8049411a21a1f9",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P129-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "9105b2a78aa6636f33b9cce5c74eefb57cb1fe880fbe4b89e88b6cd3703f8b2d",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "0d31da6e977f0dffa8625663d18fa2dc4d2ba38adf39088f4af9d9790b8d5ef0",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "0aea242de20ef050318f3b31acc302a9b591620a494cfd76a0b2732fd5deecdd",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "409b87d7882d6d3aa1d958874595a9e6948fa19ee6ad5ae98d451eb017ca9c35",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "58823d23092a2387440f01681b78bf639b38fed7041b9576988777a628a2527c",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "db57e8a2b6eaca30340daf8c2538dc7315136da849e20afc70236a2728698ab7",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "860e42ef1360574d88df8613a1a9260474e1aabb730c1ddaa38f738b6c7a82e6",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "2fe398ae41251d87070883912af6a54794a7071e4aa218407879e026e4067035",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "f6cb18ef85ae7795730d6802c3afe748222a908632472d1b79918c93b6585b99",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "ad27c7318d46ef87c0469094438771b323145b60425300895194cbac4384d2d7",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V022",
+      "pdf_page_1based": 22,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "231f795ecd9d4f8824d552dc87c793fc282961c1906bc881efd23c713f9ec081",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V024",
+      "pdf_page_1based": 24,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "f6d0d78110d99bf1c472db060815c3b17771df02b132771423f2c844c03a1434",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V025",
+      "pdf_page_1based": 25,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "9f9a4025845d351a692f87663bd51c0ebfe906e3ad0e9c6218f3598381df42c3",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P129-V026",
+      "pdf_page_1based": 26,
+      "source_pdf_sha256": "d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d",
+      "render_dpi": 135,
+      "render_sha256": "2bd7942031f4799b1ddaa8a5df5cff8db1935ca9994f2f467be9da97f49ed06c",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "size_mm": [
+    180,
+    121
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 42,
+      "y": 1,
+      "text": "No distortion loss",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 1,
+      "text": "No distortion loss + noise",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 150,
+      "y": 1,
+      "text": "With distortion loss",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 21,
+      "text": "RGB",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "rgb_0",
+      "file": "assets/rgb_0.png",
+      "x": 17,
+      "y": 7,
+      "w": 49,
+      "h": 32.56103476151981
+    },
+    {
+      "type": "image",
+      "asset": "rgb_1",
+      "file": "assets/rgb_1.png",
+      "x": 71,
+      "y": 7,
+      "w": 49,
+      "h": 32.56103476151981
+    },
+    {
+      "type": "image",
+      "asset": "rgb_2",
+      "file": "assets/rgb_2.png",
+      "x": 125,
+      "y": 7,
+      "w": 49,
+      "h": 32.56103476151981
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 57,
+      "text": "Depth",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "depth_0",
+      "file": "assets/depth_0.png",
+      "x": 17,
+      "y": 43,
+      "w": 49,
+      "h": 32.56103476151981
+    },
+    {
+      "type": "image",
+      "asset": "depth_1",
+      "file": "assets/depth_1.png",
+      "x": 71,
+      "y": 43,
+      "w": 49,
+      "h": 32.56103476151981
+    },
+    {
+      "type": "image",
+      "asset": "depth_2",
+      "file": "assets/depth_2.png",
+      "x": 125,
+      "y": 43,
+      "w": 49,
+      "h": 32.56103476151981
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 92,
+      "text": "Depth\ndetail",
+      "size": 8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "depth_roi_0",
+      "file": "assets/depth_roi_0.png",
+      "x": 17,
+      "y": 82,
+      "w": 49,
+      "h": 35.81454545454545
+    },
+    {
+      "type": "rect",
+      "x": 17,
+      "y": 59.637025060630556,
+      "w": 21.786580436540017,
+      "h": 15.924009700889249,
+      "color": "#316B8E",
+      "width": 0.28,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "depth_roi_1",
+      "file": "assets/depth_roi_1.png",
+      "x": 71,
+      "y": 82,
+      "w": 49,
+      "h": 35.81454545454545
+    },
+    {
+      "type": "rect",
+      "x": 71,
+      "y": 59.637025060630556,
+      "w": 21.786580436540017,
+      "h": 15.924009700889249,
+      "color": "#316B8E",
+      "width": 0.28,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "depth_roi_2",
+      "file": "assets/depth_roi_2.png",
+      "x": 125,
+      "y": 82,
+      "w": 49,
+      "h": 35.81454545454545
+    },
+    {
+      "type": "rect",
+      "x": 125,
+      "y": 59.637025060630556,
+      "w": 21.786580436540017,
+      "h": 15.924009700889249,
+      "color": "#316B8E",
+      "width": 0.28,
+      "fill": null
+    }
+  ]
+}

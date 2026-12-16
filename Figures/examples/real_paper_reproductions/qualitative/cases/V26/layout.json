@@ -1,0 +1,106 @@
+{
+  "size_mm": [
+    180,
+    56
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 44.5,
+      "y": 1,
+      "text": "Head mask",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "drag_0_0",
+      "file": "assets/drag_0_0.png",
+      "x": 1.0,
+      "y": 11,
+      "w": 42.5,
+      "h": 42.5
+    },
+    {
+      "type": "text",
+      "x": 22.25,
+      "y": 6,
+      "text": "Input",
+      "size": 8.2,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "drag_0_1",
+      "file": "assets/drag_0_1.png",
+      "x": 45.5,
+      "y": 11,
+      "w": 42.5,
+      "h": 42.5
+    },
+    {
+      "type": "text",
+      "x": 66.75,
+      "y": 6,
+      "text": "Output",
+      "size": 8.2,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 135.5,
+      "y": 1,
+      "text": "No mask",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "drag_1_0",
+      "file": "assets/drag_1_0.png",
+      "x": 92.0,
+      "y": 11,
+      "w": 42.5,
+      "h": 42.5
+    },
+    {
+      "type": "text",
+      "x": 113.25,
+      "y": 6,
+      "text": "Input",
+      "size": 8.2,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "drag_1_1",
+      "file": "assets/drag_1_1.png",
+      "x": 136.5,
+      "y": 11,
+      "w": 42.5,
+      "h": 42.5
+    },
+    {
+      "type": "text",
+      "x": 157.75,
+      "y": 6,
+      "text": "Output",
+      "size": 8.2,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "case_id": "M13",
+  "style": "standard",
+  "canvas_mm": [
+    83,
+    82
+  ],
+  "nodes": [
+    {
+      "id": "W",
+      "center_mm": [
+        20,
+        36
+      ],
+      "size_mm": [
+        26,
+        32
+      ],
+      "label_tex": "Frozen $W_0$\\\\pretrained\\\\$d\\times d$",
+      "kind": "box",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "r",
+      "center_mm": [
+        62,
+        40.5
+      ],
+      "size_mm": [
+        8,
+        4
+      ],
+      "label_tex": "$r$",
+      "kind": "box",
+      "color": "teal",
+      "fill": "white"
+    },
+    {
+      "id": "sum",
+      "center_mm": [
+        40,
+        12
+      ],
+      "size_mm": [
+        5.6,
+        5.6
+      ],
+      "label_tex": "$+$",
+      "kind": "sum",
+      "color": "ink",
+      "fill": "white"
+    }
+  ],
+  "edges": [],
+  "texts": [
+    {
+      "position_mm": [
+        20,
+        36
+      ],
+      "text_tex": "Frozen $W_0$\\\\pretrained\\\\$d\\times d$",
+      "role": "label",
+      "width_mm": 22.8
+    },
+    {
+      "position_mm": [
+        62,
+        54
+      ],
+      "text_tex": "$A$\\\\$\\mathcal N(0,\\sigma^2)$",
+      "role": "small",
+      "width_mm": 23
+    },
+    {
+      "position_mm": [
+        62,
+        27
+      ],
+      "text_tex": "$B$\\\\zero init.",
+      "role": "small",
+      "width_mm": 23
+    },
+    {
+      "position_mm": [
+        62,
+        40.5
+      ],
+      "text_tex": "$r$",
+      "role": "small",
+      "width_mm": 4.8
+    },
+    {
+      "position_mm": [
+        74,
+        72
+      ],
+      "text_tex": "$x$",
+      "role": "symbol",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        40,
+        12
+      ],
+      "text_tex": "$+$",
+      "role": "symbol",
+      "width_mm": 4.3999999999999995
+    },
+    {
+      "position_mm": [
+        74,
+        4
+      ],
+      "text_tex": "$h$",
+      "role": "symbol",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        72,
+        65
+      ],
+      "text_tex": "trainable",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        40,
+        80
+      ],
+      "text_tex": "$d$",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [],
+  "assets": [],
+  "model_port_marks": []
+}

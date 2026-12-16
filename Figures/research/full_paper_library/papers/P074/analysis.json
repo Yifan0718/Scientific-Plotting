@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "paper_id": "P074",
+  "title": "Instructional Comics for Self-Paced Learning of Data Visualization Tools and Concepts",
+  "status": "MAIN_PAPER_ANALYZED_SUPPLEMENT_NOT_ACCESSED",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "actually_displayed_pages_1based": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8
+    },
+    {
+      "item_id": "U1",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 6
+    },
+    {
+      "item_id": "U2",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 6
+    },
+    {
+      "item_id": "U3",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 6
+    }
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "numbered_tables": 2,
+    "unnumbered_figures": 3,
+    "total_items": 12,
+    "main_paper_only": true
+  },
+  "visual_events": [
+    {
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "c77eed749dd4fbd52455c299cfae308bdc466e1a9d639ebc4c7021915b1a3947",
+      "render_dpi": 135,
+      "render_sha256": "e9526a1754b3deb7b55e18ddec2540d2b0afbe0b46e1c04c72d8ac98e8695f61",
+      "actual_display_confirmed_by": "reader-b69193"
+    },
+    {
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "c77eed749dd4fbd52455c299cfae308bdc466e1a9d639ebc4c7021915b1a3947",
+      "render_dpi": 135,
+      "render_sha256": "6015d99d690acaf992df66605286a55624adae5958b3af93f797128f4956994f",
+      "actual_display_confirmed_by": "reader-b69193"
+    },
+    {
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "c77eed749dd4fbd52455c299cfae308bdc466e1a9d639ebc4c7021915b1a3947",
+      "render_dpi": 135,
+      "render_sha256": "706dffbcdb9550f66cbb61cfdde5ac419e23b6581f53ed564a84d657c9cd63e5",
+      "actual_display_confirmed_by": "reader-b69193"
+    },
+    {
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "c77eed749dd4fbd52455c299cfae308bdc466e1a9d639ebc4c7021915b1a3947",
+      "render_dpi": 135,
+      "render_sha256": "0edb57078bbcaa2d6bbb65242588696f02eecc1160a86405ca5154de45ebd9ca",
+      "actual_display_confirmed_by": "reader-b69193"
+    },
+    {
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "c77eed749dd4fbd52455c299cfae308bdc466e1a9d639ebc4c7021915b1a3947",
+      "render_dpi": 135,
+      "render_sha256": "51fb381f2f9efe54dc467b8e29dbf3ce93d085be7545ada3fe13d03784d7e50b",
+      "actual_display_confirmed_by": "reader-b69193"
+    },
+    {
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "c77eed749dd4fbd52455c299cfae308bdc466e1a9d639ebc4c7021915b1a3947",
+      "render_dpi": 135,
+      "render_sha256": "2eba1379da3740838041bdc5e3c2a2367f9839ac501c25e71f4e7db2d81ed999",
+      "actual_display_confirmed_by": "reader-b69193"
+    },
+    {
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "c77eed749dd4fbd52455c299cfae308bdc466e1a9d639ebc4c7021915b1a3947",
+      "render_dpi": 135,
+      "render_sha256": "2884749807ec81a092b94c253ce4fd9fa4c679d19c6dda789f1d6ba7636c8af5",
+      "actual_display_confirmed_by": "reader-b69193"
+    }
+  ],
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P074/pages/F1_280dpi.png",
+      "dpi": 280,
+      "sha256": "746805fb6f3e215a56e40524b1239832456bcf153bdb68dac41d7ad3d978df50",
+      "actual_display": "tools.view_image"
+    },
+    {
+      "image": "research/full_paper_library/P074/pages/F2_400dpi.png",
+      "dpi": 400,
+      "sha256": "44deb1b887afaad8a8c35fea2d34d506ad38bec6dd591b7c6ee20774fbd234ac",
+      "actual_display": "tools.view_image"
+    },
+    {
+      "image": "research/full_paper_library/P074/pages/F3_400dpi.png",
+      "dpi": 400,
+      "sha256": "ad8908227d01565b7df70d23f448929b5185d0f495181c34c9108c31da2f619c",
+      "actual_display": "tools.view_image"
+    },
+    {
+      "image": "research/full_paper_library/P074/pages/F4_400dpi.png",
+      "dpi": 400,
+      "sha256": "19d2b47d3771b4941e7b6838b6f864076de9306fcfcc3b1499d41778ef9cbb70",
+      "actual_display": "tools.view_image"
+    },
+    {
+      "image": "research/full_paper_library/P074/pages/F5_280dpi.png",
+      "dpi": 280,
+      "sha256": "73493c4cd9f2c6f2a742478064c52c82a29daebd5097c3de56c66549837cab07",
+      "actual_display": "tools.view_image"
+    },
+    {
+      "image": "research/full_paper_library/P074/pages/F6_400dpi.png",
+      "dpi": 400,
+      "sha256": "760fe127bd0d7ad9d37fc14762a7bbcd9a056dc66d65f61c1f676946996e52a4",
+      "actual_display": "tools.view_image"
+    },
+    {
+      "image": "research/full_paper_library/P074/pages/F7_280dpi.png",
+      "dpi": 280,
+      "sha256": "d0b137b25c0e4884b5e4e3b9b7d21e6c74fe7c377a5f525d8e4ad6e86f8200e1",
+      "actual_display": "tools.view_image"
+    }
+  ],
+  "full_paper_count_contribution": 0,
+  "reproduction_count_contribution": 0,
+  "analysis_sha256": "adcaffa1b5845cd0c9f1c26fce54d66eb573920b0de2b3de7df545ee7e0a4bac",
+  "supplement_check": {
+    "exists": true,
+    "file": "cgf70130-sup-0001-S1.zip",
+    "alternate_file": "1195-file-i8.zip",
+    "status": "OFFICIAL_MATERIAL_NOT_ACCESSED",
+    "publisher_result": "403 on exact official downloadSupplement and supinfo link",
+    "eurographics_result": "503 on article, core metadata and official institutional mirror",
+    "author_repositories_checked": [
+      {
+        "repo": "fhstp/comixplain",
+        "commit": "09a8ac7e4aa0feb833753333a622bb9814d4dd6b"
+      },
+      {
+        "repo": "vistorian/vistorian.github.io",
+        "commit": "16234d04d6efc3706c7cfebe87d2cc920eaebb8a"
+      }
+    ]
+  },
+  "section_coverage": [
+    "All main text sections 1-6 and all references",
+    "All published main-paper figures/tables/inline plots"
+  ],
+  "verification_notes": [
+    "Never promoted to FULL_PAPER_ANALYZED until actual formal supplement read.",
+    "F7 contains duplicated F1 and missing F5.",
+    "F5 overlay occludes quantitative matrix cells."
+  ]
+}

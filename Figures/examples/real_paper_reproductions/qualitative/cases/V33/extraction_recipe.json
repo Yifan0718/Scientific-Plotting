@@ -1,0 +1,78 @@
+{
+  "source": {
+    "title": "Depth Anything V2",
+    "authors": [
+      "Lihe Yang",
+      "Bingyi Kang",
+      "Zilong Huang",
+      "Zhen Zhao",
+      "Xiaogang Xu",
+      "Jiashi Feng",
+      "Hengshuang Zhao"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint arXiv:2406.09414v1",
+    "url": "https://arxiv.org/pdf/2406.09414v1",
+    "figure": "6",
+    "page_1based": 5,
+    "pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+    "figure_bbox_pdf_pt": [
+      108,
+      191.3,
+      504.4,
+      255.3
+    ],
+    "examined_version": "2406.09414v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "assets": [
+    {
+      "id": "domain_0_0",
+      "file": "domain_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      }
+    },
+    {
+      "id": "domain_0_1",
+      "file": "domain_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      }
+    },
+    {
+      "id": "domain_0_2",
+      "file": "domain_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 12
+      }
+    },
+    {
+      "id": "domain_1_0",
+      "file": "domain_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      }
+    },
+    {
+      "id": "domain_1_1",
+      "file": "domain_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      }
+    },
+    {
+      "id": "domain_1_2",
+      "file": "domain_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

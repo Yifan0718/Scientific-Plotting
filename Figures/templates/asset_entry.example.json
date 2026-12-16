@@ -1,0 +1,39 @@
+{
+  "status": "EXAMPLE_NOT_A_REAL_ASSET",
+  "asset_id": "ASSET_01",
+  "role": "schematic illustration",
+  "experimental_observation": false,
+  "generated": null,
+  "original_file": null,
+  "sha256": null,
+  "source_or_generation_record": null,
+  "license_or_authorization": null,
+  "prompt_path": null,
+  "model_or_tool_mode": null,
+  "reference_images": [
+    {
+      "path": null,
+      "role": "style_reference",
+      "source": null
+    }
+  ],
+  "transform": {
+    "crop": null,
+    "scale": null,
+    "rotation": null
+  },
+  "anchors": [
+    {
+      "id": "output_port",
+      "visible_object_part": null,
+      "x": null,
+      "y": null
+    }
+  ],
+  "review": {
+    "structure": "PENDING",
+    "alpha": "PENDING",
+    "style": "PENDING",
+    "actual_size": "PENDING"
+  }
+}

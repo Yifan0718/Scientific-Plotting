@@ -1,0 +1,346 @@
+{
+  "case_id": "M14",
+  "style": "scientific",
+  "canvas_mm": [
+    174,
+    80.0
+  ],
+  "nodes": [
+    {
+      "id": "tile",
+      "center_mm": [
+        84.5,
+        39.2
+      ],
+      "size_mm": [
+        28,
+        15.200000000000001
+      ],
+      "label_tex": "SRAM tile\\\\softmax +\\\\matmul",
+      "kind": "box",
+      "color": "amber",
+      "fill": "ambersoft"
+    }
+  ],
+  "edges": [],
+  "texts": [
+    {
+      "position_mm": [
+        22,
+        2.4000000000000004
+      ],
+      "text_tex": "Memory hierarchy",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        22,
+        27.0
+      ],
+      "text_tex": "GPU SRAM\\\\19 TB/s\\\\20 MB",
+      "role": "small",
+      "width_mm": 24
+    },
+    {
+      "position_mm": [
+        22,
+        42.800000000000004
+      ],
+      "text_tex": "GPU HBM\\\\1.5 TB/s\\\\40 GB",
+      "role": "small",
+      "width_mm": 32
+    },
+    {
+      "position_mm": [
+        22,
+        61.6
+      ],
+      "text_tex": "CPU DRAM\\\\12.8 GB/s\\\\$>1$ TB",
+      "role": "small",
+      "width_mm": 35
+    },
+    {
+      "position_mm": [
+        22,
+        76.0
+      ],
+      "text_tex": "Bandwidth / capacity",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        83,
+        2.4000000000000004
+      ],
+      "text_tex": "Tiled exact attention",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        84,
+        11.200000000000001
+      ],
+      "text_tex": "$K^{\\mathsf T}:d\\times N$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        54,
+        22.400000000000002
+      ],
+      "text_tex": "$Q$",
+      "role": "math",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        54.5,
+        59.2
+      ],
+      "text_tex": "$N\\times d$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        112,
+        22.400000000000002
+      ],
+      "text_tex": "$V$",
+      "role": "math",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        112.5,
+        59.2
+      ],
+      "text_tex": "$N\\times d$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        84.5,
+        54.0
+      ],
+      "text_tex": "$QK^{\\mathsf T}:N\\times N$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        84.5,
+        39.2
+      ],
+      "text_tex": "SRAM tile\\\\softmax +\\\\matmul",
+      "role": "small",
+      "width_mm": 24.8
+    },
+    {
+      "position_mm": [
+        84.5,
+        61.6
+      ],
+      "text_tex": "write to HBM",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        84.5,
+        76.0
+      ],
+      "text_tex": "$O:N\\times d$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        84,
+        5.6000000000000005
+      ],
+      "text_tex": "outer: $K,V$ blocks",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        52,
+        68.8
+      ],
+      "text_tex": "inner\\\\$Q$ blocks",
+      "role": "small",
+      "width_mm": 14
+    },
+    {
+      "position_mm": [
+        149.5,
+        2.4000000000000004
+      ],
+      "text_tex": "GPT-2 attention",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        128,
+        16.8
+      ],
+      "text_tex": "ms",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        125.8,
+        68.0
+      ],
+      "text_tex": "0",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        125.8,
+        55.0
+      ],
+      "text_tex": "5",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        125.8,
+        42.0
+      ],
+      "text_tex": "10",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        125.8,
+        29.0
+      ],
+      "text_tex": "15",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        141.5,
+        65.13999252104355
+      ],
+      "text_tex": "Matmul",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        141.5,
+        56.43003100650694
+      ],
+      "text_tex": "Mask",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        141.5,
+        45.770169211389586
+      ],
+      "text_tex": "Softmax",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        141.5,
+        34.980362495670235
+      ],
+      "text_tex": "Dropout",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        141.5,
+        26.66048114619801
+      ],
+      "text_tex": "Matmul",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        166,
+        58.279985042087105
+      ],
+      "text_tex": "2.2",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        141.5,
+        21.120498752907977
+      ],
+      "text_tex": "16.8",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        163,
+        26.400000000000002
+      ],
+      "text_tex": "$7.6\\times$",
+      "role": "symbol",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        163,
+        30.400000000000002
+      ],
+      "text_tex": "faster",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        141.5,
+        72.8
+      ],
+      "text_tex": "PyTorch",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        164,
+        74.4
+      ],
+      "text_tex": "Flash\\\\Attention",
+      "role": "small",
+      "width_mm": 20
+    },
+    {
+      "position_mm": [
+        164,
+        53.6
+      ],
+      "text_tex": "fused\\\\kernel",
+      "role": "small",
+      "width_mm": 18
+    }
+  ],
+  "groups": [],
+  "assets": [],
+  "model_port_marks": []
+}

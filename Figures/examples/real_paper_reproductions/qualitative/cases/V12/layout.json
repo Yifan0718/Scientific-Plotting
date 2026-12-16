@@ -1,0 +1,144 @@
+{
+  "size_mm": [
+    180,
+    146
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 1,
+      "y": 1,
+      "text": "\"a dog\"",
+      "size": 9,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_0_0",
+      "file": "assets/aspect_0_0.png",
+      "x": 1,
+      "y": 12.5,
+      "w": 52,
+      "h": 52
+    },
+    {
+      "type": "text",
+      "x": 27,
+      "y": 66.5,
+      "text": "Square source",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_0_1",
+      "file": "assets/aspect_0_1.png",
+      "x": 67,
+      "y": 9,
+      "w": 112,
+      "h": 28
+    },
+    {
+      "type": "text",
+      "x": 59.5,
+      "y": 16,
+      "text": "Naive\n4:1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_0_2",
+      "file": "assets/aspect_0_2.png",
+      "x": 67,
+      "y": 40,
+      "w": 112,
+      "h": 28
+    },
+    {
+      "type": "text",
+      "x": 59.5,
+      "y": 47,
+      "text": "Learned\n4:1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 74,
+      "text": "\"a sports car\"",
+      "size": 9,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_1_0",
+      "file": "assets/aspect_1_0.png",
+      "x": 1,
+      "y": 85.5,
+      "w": 52,
+      "h": 52
+    },
+    {
+      "type": "text",
+      "x": 27,
+      "y": 139.5,
+      "text": "Square source",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_1_1",
+      "file": "assets/aspect_1_1.png",
+      "x": 67,
+      "y": 82,
+      "w": 112,
+      "h": 28
+    },
+    {
+      "type": "text",
+      "x": 59.5,
+      "y": 89,
+      "text": "Naive\n4:1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "aspect_1_2",
+      "file": "assets/aspect_1_2.png",
+      "x": 67,
+      "y": 113,
+      "w": 112,
+      "h": 28
+    },
+    {
+      "type": "text",
+      "x": 59.5,
+      "y": 120,
+      "text": "Learned\n4:1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    }
+  ]
+}

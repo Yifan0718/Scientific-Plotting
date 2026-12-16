@@ -1,0 +1,315 @@
+{
+  "size_mm": [
+    180,
+    120
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 3,
+      "y": 1,
+      "text": "Simulation tasks",
+      "size": 9.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_0",
+      "file": "assets/task_0.png",
+      "x": 3.402412280701755,
+      "y": 9.0,
+      "w": 31.19517543859649,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 19.0,
+      "y": 34.5,
+      "text": "(a) open the middle\ndrawer",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_1",
+      "file": "assets/task_1.png",
+      "x": 38.373464912280696,
+      "y": 9.0,
+      "w": 31.853070175438596,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 54.3,
+      "y": 34.5,
+      "text": "(b) slide the block\nto pink target",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_2",
+      "file": "assets/task_2.png",
+      "x": 74.00170940170939,
+      "y": 9.0,
+      "w": 31.196581196581196,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 89.6,
+      "y": 34.5,
+      "text": "(c) put the moon in\nthe shape sorter",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_3",
+      "file": "assets/task_3.png",
+      "x": 108.929284164859,
+      "y": 9.0,
+      "w": 31.941431670281997,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 124.89999999999999,
+      "y": 34.5,
+      "text": "(d) stack 2 purple blocks",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_4",
+      "file": "assets/task_4.png",
+      "x": 144.43447537473233,
+      "y": 9.0,
+      "w": 31.531049250535332,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 160.2,
+      "y": 34.5,
+      "text": "(e) place the wine bottle\non the middle of the rack",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_5",
+      "file": "assets/task_5.png",
+      "x": 3.35483870967742,
+      "y": 42.0,
+      "w": 31.29032258064516,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 19.0,
+      "y": 67.5,
+      "text": "(f) screw in the\ngray lightbulb",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_6",
+      "file": "assets/task_6.png",
+      "x": 38.3,
+      "y": 42.70618556701031,
+      "w": 32.0,
+      "h": 23.58762886597938
+    },
+    {
+      "type": "text",
+      "x": 54.3,
+      "y": 67.5,
+      "text": "(g) turn the right tap",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_7",
+      "file": "assets/task_7.png",
+      "x": 74.02105263157894,
+      "y": 42.0,
+      "w": 31.157894736842103,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 89.6,
+      "y": 67.5,
+      "text": "(h) sweep dirt\nto the short dustpan",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_8",
+      "file": "assets/task_8.png",
+      "x": 109.06666666666666,
+      "y": 42.0,
+      "w": 31.666666666666668,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 124.89999999999999,
+      "y": 67.5,
+      "text": "(i) take the steak\noff the grill",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_9",
+      "file": "assets/task_9.png",
+      "x": 144.2,
+      "y": 42.567796610169495,
+      "w": 32.0,
+      "h": 23.864406779661017
+    },
+    {
+      "type": "text",
+      "x": 160.2,
+      "y": 67.5,
+      "text": "(j) use the stick to drag\nthe cube onto the rose target",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 3,
+      "y": 76,
+      "text": "Real-robot tasks",
+      "size": 9.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_10",
+      "file": "assets/task_10.png",
+      "x": 4.227272727272728,
+      "y": 83.0,
+      "w": 29.545454545454543,
+      "h": 24.999999999999996
+    },
+    {
+      "type": "text",
+      "x": 19.0,
+      "y": 108.5,
+      "text": "(k) put the tomatoes\nin the top bin",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_11",
+      "file": "assets/task_11.png",
+      "x": 38.902864583333326,
+      "y": 83.0,
+      "w": 30.794270833333336,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 54.3,
+      "y": 108.5,
+      "text": "(l) put the tape\nin the top drawer",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_12",
+      "file": "assets/task_12.png",
+      "x": 74.20286458333332,
+      "y": 83.0,
+      "w": 30.794270833333336,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 89.6,
+      "y": 108.5,
+      "text": "(m) hit the green ball\nwith the stick",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_13",
+      "file": "assets/task_13.png",
+      "x": 109.50286458333332,
+      "y": 83.0,
+      "w": 30.794270833333336,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 124.89999999999999,
+      "y": 108.5,
+      "text": "(n) place the blue\nwhiteboard marker\nin the mug",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "task_14",
+      "file": "assets/task_14.png",
+      "x": 144.90052083333333,
+      "y": 83.0,
+      "w": 30.598958333333336,
+      "h": 25.0
+    },
+    {
+      "type": "text",
+      "x": 160.2,
+      "y": 108.5,
+      "text": "(o) sweep the beans into\nthe gray dustpan",
+      "size": 7.6,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

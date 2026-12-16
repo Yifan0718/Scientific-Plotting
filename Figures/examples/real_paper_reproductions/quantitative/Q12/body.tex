@@ -1,0 +1,5 @@
+iBOT combines masked patch-token prediction with class-token self-distillation using an online teacher tokenizer.
+
+The study finds that performance is insensitive to prediction ratios between 0.05 and 0.4. Varying the sampled ratio around a fixed nominal value consistently improves performance by strengthening data augmentation: the teacher's unmasked-image representation is aligned with student representations from images masked at different ratios. The authors choose \(0.3\pm0.2\) as the default prediction ratio.
+
+\textbf{Source.} iBOT: Image BERT Pre-Training with Online Tokenizer (2022), Figure 11, PDF page 21. \href{https://openreview.net/forum?id=ydopy-e6Dg}{Primary paper}.

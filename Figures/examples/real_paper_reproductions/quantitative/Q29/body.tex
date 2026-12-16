@@ -1,0 +1,7 @@
+A classifier is calibrated when its confidence matches its probability of being correct. For a confidence bin $B_m$, let $\mathrm{acc}(B_m)$ denote empirical accuracy and $\mathrm{conf}(B_m)$ mean confidence. Expected calibration error weights the absolute gap by the bin's sample count:
+\[
+\mathrm{ECE}=\sum_{m=1}^{M}\frac{|B_m|}{n}\,\bigl|\mathrm{acc}(B_m)-\mathrm{conf}(B_m)\bigr|.
+\]
+The uncalibrated ResNet is overconfident across much of the range. Temperature scaling fits a single $T>0$ on a held-out validation set by minimizing negative log likelihood and predicts $q_i=\max_k\mathrm{softmax}(z_i/T)_k$. It preserves the class argmax. All three methods substantially improve the confidence estimates, but temperature scaling comes closest to the ideal diagonal and calibrates each bin well. Histogram binning and isotonic regression also reduce ECE in the displayed experiment, to 2.46\% and 4.16\%, respectively.
+
+\textbf{Source.} Guo, Pleiss, Sun and Weinberger, \emph{On Calibration of Modern Neural Networks}, ICML 2017, Figure 4. \href{https://proceedings.mlr.press/v70/guo17a.html}{Primary paper}.

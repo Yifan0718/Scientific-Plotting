@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A20",
+    "source_url": "https://doi.org/10.1111/cogs.12676",
+    "pdf_url": "https://cogtoolslab.github.io/pdf/fan_cs_2018.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "4e0986e48a725761a80309ed6252a6533fd6b79e68e98d31c63ca08840d8c89a",
+    "pdf_bytes": 1493355,
+    "pdf_pages": 29
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 3,
+    "numbered_tables": 2,
+    "total_items": 5,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P081",
+  "title": "Common Object Representations for Visual Production and Recognition",
+  "reviewer": "reader-857500",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "section_coverage": [
+    "Introduction and hypotheses",
+    "All model and representational analyses",
+    "Production experiment and both observation control experiments",
+    "Recognition transfer methods results and controls",
+    "Discussion code/data/model-version note and complete references"
+  ],
+  "text_read_method": "All 29 PDF-page texts fully read; all 3 figures and 2 tables visually displayed at 135 dpi.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P081-V006"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P081-V007"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P081-V010"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "actual_view_event": "P081-V018"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "actual_view_event": "P081-V019"
+    }
+  ],
+  "core_150_eligible": true,
+  "supplement_check": {
+    "official_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6497164/",
+    "finding": "No separate formal supplementary document linked; code/data are distinct resources."
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "57a5716d462fe5c1b2df046d7c8ef0796daf5fb2c0e1c37401ab51862ba00665",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P081-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "4e0986e48a725761a80309ed6252a6533fd6b79e68e98d31c63ca08840d8c89a",
+      "render_dpi": 135,
+      "render_sha256": "351652c31cb32ee9c4b539072d51b98a6431130dd307ac314072868287b659d9",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P081-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "4e0986e48a725761a80309ed6252a6533fd6b79e68e98d31c63ca08840d8c89a",
+      "render_dpi": 135,
+      "render_sha256": "ff998a0ed779e08ce2ddeafb9e4d92e0391089825046f0cdc0b27dd983510386",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P081-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "4e0986e48a725761a80309ed6252a6533fd6b79e68e98d31c63ca08840d8c89a",
+      "render_dpi": 135,
+      "render_sha256": "6d96ebc0e9d05db5ec306fb39cc7ff6884ec31b3401642d3bb670ddbba85fc28",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P081-V018",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "4e0986e48a725761a80309ed6252a6533fd6b79e68e98d31c63ca08840d8c89a",
+      "render_dpi": 135,
+      "render_sha256": "8f2d054679b77826e2d43e72aea8f188e18d600caebcbfe2eee8e663383b1e46",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P081-V019",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "4e0986e48a725761a80309ed6252a6533fd6b79e68e98d31c63ca08840d8c89a",
+      "render_dpi": 135,
+      "render_sha256": "9046f96494ba8455ea14e9c68d74f7cbff4657c1ae76b2a48920df49e765b3d7",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

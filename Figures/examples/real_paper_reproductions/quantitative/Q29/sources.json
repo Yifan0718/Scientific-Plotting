@@ -1,0 +1,51 @@
+{
+  "case_id": "Q29",
+  "paper_title": "On Calibration of Modern Neural Networks",
+  "authors": [
+    "Chuan Guo",
+    "Geoff Pleiss",
+    "Yu Sun",
+    "Kilian Q. Weinberger"
+  ],
+  "year": 2017,
+  "venue": "ICML 2017; PMLR 70:1321\u20131330",
+  "source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+  "pdf_url": "https://proceedings.mlr.press/v70/guo17a/guo17a.pdf",
+  "pdf_sha256": "df7c93f97204f8a3c2b10f6d5bf5265baac25f00c1ae3b473a3e1dbc102dacb2",
+  "version": "Official ICML 2017 PMLR paper, fixed by SHA256",
+  "original_figure": "Figure 4",
+  "pdf_page_1based": 8,
+  "original_crop_pdf_bp": [
+    51,
+    59,
+    547,
+    222
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "Calibration: reliability before and after probability correction",
+  "chart_type": "complete four-panel reliability diagram with calibration-gap overlays",
+  "method_context_pages_1based": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "original_full_figure_included": true,
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "40 bin accuracy values, 40 gap rectangles and four printed ECE annotations"
+    },
+    {
+      "path": "extraction.json",
+      "role": "81 selected source vector paths and exact axis calibration"
+    }
+  ],
+  "attribution": "Reconstruction of complete Figure 4 in Guo et al., On Calibration of Modern Neural Networks (ICML 2017). The scientific comparison and values belong to the original study; editable plotting and TeX layout are newly authored.",
+  "full_read_library_record": "P131; complete main paper and official supplement"
+}

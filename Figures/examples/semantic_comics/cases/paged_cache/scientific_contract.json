@@ -1,0 +1,21 @@
+{
+  "mechanism": "logical-to-physical block indirection",
+  "mapping_before": {
+    "A0": 2,
+    "A1": 5,
+    "A2": 0,
+    "B0": 4,
+    "B1": 1
+  },
+  "append": {
+    "block": "B2",
+    "physical_slot": 3
+  },
+  "physical_slot_count": 8,
+  "state_invariants": [
+    "logical token order remains A0,A1,A2",
+    "existing mappings remain unchanged when B2 is appended",
+    "each occupied physical slot holds exactly one block in this example"
+  ],
+  "focus": "logical order is stable while physical allocation changes"
+}

@@ -1,0 +1,144 @@
+{
+  "size_mm": [
+    180,
+    110
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 4,
+      "y": 1,
+      "text": "Shading baselines",
+      "size": 9.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 4,
+      "y": 55,
+      "text": "Technical tone models",
+      "size": 9.5,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_0",
+      "file": "assets/light_0.png",
+      "x": 5.258458646616543,
+      "y": 8.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 31.5,
+      "y": 50,
+      "text": "Diffuse",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_1",
+      "file": "assets/light_1.png",
+      "x": 63.258458646616546,
+      "y": 8.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 89.5,
+      "y": 50,
+      "text": "Edges + highlights",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_2",
+      "file": "assets/light_2.png",
+      "x": 121.25845864661655,
+      "y": 8.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 147.5,
+      "y": 50,
+      "text": "Phong + edges",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_3",
+      "file": "assets/light_3.png",
+      "x": 5.258458646616543,
+      "y": 62.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 31.5,
+      "y": 104,
+      "text": "Approx. constant luminance",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_4",
+      "file": "assets/light_4.png",
+      "x": 63.258458646616546,
+      "y": 62.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 89.5,
+      "y": 104,
+      "text": "Luminance + hue",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "light_5",
+      "file": "assets/light_5.png",
+      "x": 121.25845864661655,
+      "y": 62.0,
+      "w": 52.483082706766915,
+      "h": 41.0
+    },
+    {
+      "type": "text",
+      "x": 147.5,
+      "y": 104,
+      "text": "Retuned luminance + hue",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "source_pdf_sha256": "23a7d26e3401a0a20f3dc6db5a2176911aca4c45db76c8b6a2197314d4c259c7",
+  "source_page_1based": 2,
+  "generated_utc": "2026-12-08T18:29:53.957715+00:00",
+  "assets": [
+    {
+      "asset_id": "task_0",
+      "file": "assets/task_0.png",
+      "meaning": "Open drawer",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 323,
+        "source_bbox_pdf_pt": [
+          73.04808044433594,
+          39.33446502685547,
+          182.0744171142578,
+          126.64468383789062
+        ],
+        "native_dimensions": [
+          569,
+          456
+        ],
+        "soft_mask_xref": 341,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "7336fa149a48d6a85d4d60a63c1b19bc372b7622db776f5e1db725474e16e27a",
+      "asset_pixel_sha256": "7336fa149a48d6a85d4d60a63c1b19bc372b7622db776f5e1db725474e16e27a",
+      "asset_file_sha256": "0511906043f449f3ca6e6cfb1ebe0d21320afdce29e123e0f3bef2297de033e0",
+      "dimensions": [
+        569,
+        456
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_1",
+      "file": "assets/task_1.png",
+      "meaning": "Slide block",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 324,
+        "source_bbox_pdf_pt": [
+          161.31431579589844,
+          39.219970703125,
+          272.6514892578125,
+          126.71290588378906
+        ],
+        "native_dimensions": [
+          581,
+          456
+        ],
+        "soft_mask_xref": 342,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "77baa758adee229ffae7537e556da52ebf1c9b8f66d8eaf39656c738e08c75d4",
+      "asset_pixel_sha256": "77baa758adee229ffae7537e556da52ebf1c9b8f66d8eaf39656c738e08c75d4",
+      "asset_file_sha256": "4af2cefda360d583e0ae646f6e9f4887bea2a7d0fcf94d2a4e3d5fd1b1be9859",
+      "dimensions": [
+        581,
+        456
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_2",
+      "file": "assets/task_2.png",
+      "meaning": "Shape sorter",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "extraction": {
+        "pdf_image_index": 4,
+        "xref": 332,
+        "source_bbox_pdf_pt": [
+          250.4917449951172,
+          37.13008117675781,
+          362.44952392578125,
+          126.76071166992188
+        ],
+        "native_dimensions": [
+          584,
+          468
+        ],
+        "soft_mask_xref": 348,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "f7ba5e1995091277fef202a66decd7886f606201e6dcc4e8e41e57cb6f1a07c1",
+      "asset_pixel_sha256": "f7ba5e1995091277fef202a66decd7886f606201e6dcc4e8e41e57cb6f1a07c1",
+      "asset_file_sha256": "348e6eebc531acd3690c3a3a87589db2e29985f744b57e9e9e3aed0fd0d31b74",
+      "dimensions": [
+        584,
+        468
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_3",
+      "file": "assets/task_3.png",
+      "meaning": "Stack blocks",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "extraction": {
+        "pdf_image_index": 7,
+        "xref": 335,
+        "source_bbox_pdf_pt": [
+          341.4193115234375,
+          38.12312316894531,
+          454.3495178222656,
+          126.54185485839844
+        ],
+        "native_dimensions": [
+          589,
+          461
+        ],
+        "soft_mask_xref": 351,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "72977cb1f5db0fb7b6921df0b42bd06c255233581c422aa94624467ab93185eb",
+      "asset_pixel_sha256": "72977cb1f5db0fb7b6921df0b42bd06c255233581c422aa94624467ab93185eb",
+      "asset_file_sha256": "2eb936ba50be041b6d463613fe4e40a8382b6899fe472fc279892dc2b38a76c9",
+      "dimensions": [
+        589,
+        461
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_4",
+      "file": "assets/task_4.png",
+      "meaning": "Rack bottle",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "extraction": {
+        "pdf_image_index": 13,
+        "xref": 328,
+        "source_bbox_pdf_pt": [
+          430.96832275390625,
+          37.21246337890625,
+          543.88818359375,
+          126.67831420898438
+        ],
+        "native_dimensions": [
+          589,
+          467
+        ],
+        "soft_mask_xref": 344,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "a29678fdd1b4fb876b18e9883e3160c2d72590ae880853a974fbc2971333ad0a",
+      "asset_pixel_sha256": "a29678fdd1b4fb876b18e9883e3160c2d72590ae880853a974fbc2971333ad0a",
+      "asset_file_sha256": "551fcb93ccc005090fc86babc40b2596cfd3d4251c017fdbb011d4b7ca914cb1",
+      "dimensions": [
+        589,
+        467
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_5",
+      "file": "assets/task_5.png",
+      "meaning": "Screw bulb",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "extraction": {
+        "pdf_image_index": 2,
+        "xref": 330,
+        "source_bbox_pdf_pt": [
+          68.79100036621094,
+          141.70343017578125,
+          180.3187255859375,
+          230.77508544921875
+        ],
+        "native_dimensions": [
+          582,
+          465
+        ],
+        "soft_mask_xref": 346,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "e496f26a289abfdecda46d2e53b8f747fb1aa7f92bceaea21224be4ff61781a8",
+      "asset_pixel_sha256": "e496f26a289abfdecda46d2e53b8f747fb1aa7f92bceaea21224be4ff61781a8",
+      "asset_file_sha256": "00df04a8502ca9f51223b7f5b10715df7bc81bbcdff10161ebac26c65d11d4fc",
+      "dimensions": [
+        582,
+        465
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_6",
+      "file": "assets/task_6.png",
+      "meaning": "Turn tap",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "extraction": {
+        "pdf_image_index": 3,
+        "xref": 331,
+        "source_bbox_pdf_pt": [
+          158.86627197265625,
+          148.47789001464844,
+          270.45672607421875,
+          230.7750701904297
+        ],
+        "native_dimensions": [
+          582,
+          429
+        ],
+        "soft_mask_xref": 347,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "79fad706dda1254915cb398edd21a2478830fc8147a939c40ce3c2f7495ec14c",
+      "asset_pixel_sha256": "79fad706dda1254915cb398edd21a2478830fc8147a939c40ce3c2f7495ec14c",
+      "asset_file_sha256": "a08ac666742695c46b32bee83909e98717aab476feb8ec035639b897f7efbef5",
+      "dimensions": [
+        582,
+        429
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_7",
+      "file": "assets/task_7.png",
+      "meaning": "Sweep dust",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "extraction": {
+        "pdf_image_index": 5,
+        "xref": 333,
+        "source_bbox_pdf_pt": [
+          244.28271484375,
+          139.8372802734375,
+          357.82904052734375,
+          230.78921508789062
+        ],
+        "native_dimensions": [
+          592,
+          475
+        ],
+        "soft_mask_xref": 349,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "d2192267a1d23c287189cefda36feb57c798eaadebcd6160a1b58472a304eff1",
+      "asset_pixel_sha256": "d2192267a1d23c287189cefda36feb57c798eaadebcd6160a1b58472a304eff1",
+      "asset_file_sha256": "f70c6c3f469f86c5848ffb8aae44cb8fdcfe1f5d340edad7b0faa6f62cfd543e",
+      "dimensions": [
+        592,
+        475
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_8",
+      "file": "assets/task_8.png",
+      "meaning": "Remove steak",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "extraction": {
+        "pdf_image_index": 6,
+        "xref": 334,
+        "source_bbox_pdf_pt": [
+          341.4619140625,
+          141.70343017578125,
+          454.3069152832031,
+          230.90052795410156
+        ],
+        "native_dimensions": [
+          589,
+          465
+        ],
+        "soft_mask_xref": 350,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "71843db9dbd359bb39cb20f932418b09c6aea3af37d961a3470f4fc73a5d0065",
+      "asset_pixel_sha256": "71843db9dbd359bb39cb20f932418b09c6aea3af37d961a3470f4fc73a5d0065",
+      "asset_file_sha256": "c73480cb8f73bb343dc8ed1f4d7e7e1c7eb7de37007e4e88ee13c8891f11df85",
+      "dimensions": [
+        589,
+        465
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_9",
+      "file": "assets/task_9.png",
+      "meaning": "Drag cube",
+      "selector": {
+        "type": "native",
+        "index": 14
+      },
+      "extraction": {
+        "pdf_image_index": 14,
+        "xref": 329,
+        "source_bbox_pdf_pt": [
+          430.86492919921875,
+          146.51470947265625,
+          543.9915161132812,
+          230.8385467529297
+        ],
+        "native_dimensions": [
+          590,
+          440
+        ],
+        "soft_mask_xref": 345,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "a5157f90c592fec5565520b0e772f902ca57566ddf5ec7bc38564f8ae4787bff",
+      "asset_pixel_sha256": "a5157f90c592fec5565520b0e772f902ca57566ddf5ec7bc38564f8ae4787bff",
+      "asset_file_sha256": "923a78b3662f87c8f7e2037c9b0ed174f90ddca11a4b051d7ea5f25c956efa78",
+      "dimensions": [
+        590,
+        440
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_10",
+      "file": "assets/task_10.png",
+      "meaning": "Bin tomatoes",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "extraction": {
+        "pdf_image_index": 8,
+        "xref": 336,
+        "source_bbox_pdf_pt": [
+          79.11454772949219,
+          255.91082763671875,
+          166.38113403320312,
+          329.75177001953125
+        ],
+        "native_dimensions": [
+          455,
+          385
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "6e04ad2a937735c1b3b4e42e9a369769b2232d741f775e8d7230f6aac3a5aeaa",
+      "asset_pixel_sha256": "6e04ad2a937735c1b3b4e42e9a369769b2232d741f775e8d7230f6aac3a5aeaa",
+      "asset_file_sha256": "b71afdc458483608f7e1bc06fec9c21efe6c43cc638964a5c950281aec7a83a1",
+      "dimensions": [
+        455,
+        385
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_11",
+      "file": "assets/task_11.png",
+      "meaning": "Place tape",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "extraction": {
+        "pdf_image_index": 9,
+        "xref": 337,
+        "source_bbox_pdf_pt": [
+          168.12985229492188,
+          255.92892456054688,
+          258.8046875,
+          329.4897766113281
+        ],
+        "native_dimensions": [
+          473,
+          384
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "4bbd3d9597adf3f6ac5e3df5978661b23884556e5061a02004beb7666851d826",
+      "asset_pixel_sha256": "4bbd3d9597adf3f6ac5e3df5978661b23884556e5061a02004beb7666851d826",
+      "asset_file_sha256": "73350b60e4f743301bda91af1f037834205b16a172d06429cd7c6bf5c8d36ee5",
+      "dimensions": [
+        473,
+        384
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_12",
+      "file": "assets/task_12.png",
+      "meaning": "Strike ball",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "extraction": {
+        "pdf_image_index": 10,
+        "xref": 325,
+        "source_bbox_pdf_pt": [
+          260.2259826660156,
+          255.99813842773438,
+          350.859375,
+          329.6644592285156
+        ],
+        "native_dimensions": [
+          473,
+          384
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "8ebe3fac7456296f411c5e2e0839a6705664d451710dae64d985799f89d29ad9",
+      "asset_pixel_sha256": "8ebe3fac7456296f411c5e2e0839a6705664d451710dae64d985799f89d29ad9",
+      "asset_file_sha256": "06c54e4d3b46f289dbbef6a6d602ae7a84e582af3822d935adceb55afe719cb1",
+      "dimensions": [
+        473,
+        384
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_13",
+      "file": "assets/task_13.png",
+      "meaning": "Insert marker",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "extraction": {
+        "pdf_image_index": 11,
+        "xref": 326,
+        "source_bbox_pdf_pt": [
+          352.54620361328125,
+          256.0469970703125,
+          443.2226257324219,
+          329.6156311035156
+        ],
+        "native_dimensions": [
+          473,
+          384
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "f1cc662088748b35e6845d3d0f15be77fcec991120bbad0a98f4605a355631cb",
+      "asset_pixel_sha256": "f1cc662088748b35e6845d3d0f15be77fcec991120bbad0a98f4605a355631cb",
+      "asset_file_sha256": "5c2e3230fe891cf505793441c32fc30747e82f517cf8f73188476cb974c4583c",
+      "dimensions": [
+        473,
+        384
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "task_14",
+      "file": "assets/task_14.png",
+      "meaning": "Sweep beans",
+      "selector": {
+        "type": "native",
+        "index": 12
+      },
+      "extraction": {
+        "pdf_image_index": 12,
+        "xref": 327,
+        "source_bbox_pdf_pt": [
+          444.7042236328125,
+          256.0374755859375,
+          534.7279663085938,
+          329.6251525878906
+        ],
+        "native_dimensions": [
+          470,
+          384
+        ],
+        "soft_mask_xref": 343,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "a508364c2237dc53be46c351c012466c95192aeca4b11ea04f5f0e46adcb13cd",
+      "asset_pixel_sha256": "a508364c2237dc53be46c351c012466c95192aeca4b11ea04f5f0e46adcb13cd",
+      "asset_file_sha256": "c474f0816d38bb6940a4b587c8c6accd2988b031c5d9ff84238388e0919521f2",
+      "dimensions": [
+        470,
+        384
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "7addd15d406d0a944f9efb826abb74427d22698c2e887688474a195e542a6b61",
+    "bbox_pdf_pt": [
+      69.0,
+      35.0,
+      545.0,
+      347.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  }
+}

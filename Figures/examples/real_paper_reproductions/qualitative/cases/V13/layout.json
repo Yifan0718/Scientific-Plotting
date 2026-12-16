@@ -1,0 +1,142 @@
+{
+  "size_mm": [
+    180,
+    82
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 42,
+      "y": 1,
+      "text": "4 strokes",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 80,
+      "y": 1,
+      "text": "8 strokes",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 118,
+      "y": 1,
+      "text": "16 strokes",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 156,
+      "y": 1,
+      "text": "32 strokes",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 25,
+      "text": "\"a flamingo\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "strokes_0_0",
+      "file": "assets/strokes_0_0.png",
+      "x": 25,
+      "y": 7,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_0_1",
+      "file": "assets/strokes_0_1.png",
+      "x": 63,
+      "y": 7,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_0_2",
+      "file": "assets/strokes_0_2.png",
+      "x": 101,
+      "y": 7,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_0_3",
+      "file": "assets/strokes_0_3.png",
+      "x": 139,
+      "y": 7,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 63,
+      "text": "\"a rose\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "strokes_1_0",
+      "file": "assets/strokes_1_0.png",
+      "x": 25,
+      "y": 45,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_1_1",
+      "file": "assets/strokes_1_1.png",
+      "x": 63,
+      "y": 45,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_1_2",
+      "file": "assets/strokes_1_2.png",
+      "x": 101,
+      "y": 45,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_1_3",
+      "file": "assets/strokes_1_3.png",
+      "x": 139,
+      "y": 45,
+      "w": 34,
+      "h": 34
+    }
+  ]
+}

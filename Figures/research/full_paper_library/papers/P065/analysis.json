@@ -1,0 +1,278 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A03",
+    "source_url": "https://doi.org/10.1109/TVCG.2020.3030433",
+    "pdf_url": "https://statscomics.github.io/wang2020stats.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "a5ce94c1e3a9f01c1f8a3fe95071ea8fb5444f23c6c829e34180d3c6ed9527da",
+    "pdf_bytes": 13610618,
+    "pdf_pages": 11
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 9,
+    "numbered_tables": 2,
+    "total_items": 11,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P065",
+  "title": "Data Comics for Reporting Controlled User Studies in Human-Computer Interaction",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "section_coverage": [
+    "Abstract and introduction",
+    "Scientific reporting, explanation and comic background",
+    "Five design objectives and four-stage design methodology",
+    "Complete F1 worked example",
+    "All ten report stages and associated design solutions",
+    "Seven-participant collaborative design procedure, six questions, results and qualitative feedback",
+    "Discussion, design objectives, limitations, authoring tools and future domains",
+    "Conclusion and all 84 references",
+    "Official companion publication, guidelines and all four released gallery comics; no numbered appendix in main PDF"
+  ],
+  "text_read_method": "Full text of pages 1-4, 5-8 and 9-11 displayed in three untruncated tool outputs; all scientific figure/table pages actually displayed; official companion raster artworks read directly.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P065-V004"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P065-V005"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P065-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P065-V006"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P065-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P065-V006"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P065-V007"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P065-V007"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P065-V008"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P065-V005"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P065-V007"
+    }
+  ],
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P065/pages/F1_300dpi.png",
+      "sha256": "50a313324f9d4343284626f10e33198a4b340078e8089999ddf107e2ab43b955",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P065/pages/F6_300dpi.png",
+      "sha256": "66b124b64ce1c6c693c0d02f415432884cc155d0dd5e09aa58736db81bda84d9",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P065/pages/F9_300dpi.png",
+      "sha256": "dc7db4e5e10bd04d02a916425bd7357b0e9b43590a4aef69acf993239be22c88",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    }
+  ],
+  "supplement_check": {
+    "official_publication_url": "https://statscomics.github.io/publication.html",
+    "main_pdf_has_appendix": false,
+    "formal_separate_supplement_pdf_listed": false,
+    "official_companion_guidelines_read_in_full": true,
+    "companion_items": [
+      {
+        "item_id": "C1",
+        "url": "https://statscomics.github.io/gallery/weighted.html",
+        "all_parts_read": true,
+        "actual_display": "tools.view_image",
+        "assets": [
+          {
+            "sha256": "5e51f8964ada551c60c95fdd2284cbc7093bbbc70698d99ee94f136919bb10b3"
+          },
+          {
+            "sha256": "986ddd261ac8a9c0eb961cc6daddb87b77af86852835710be863d4aaeb0deddc"
+          },
+          {
+            "sha256": "4fe6d8c58c50738235f9562912c26859efabefdc32966a4de0de41fef14348d3"
+          },
+          {
+            "sha256": "69d69ee04cf94606123348ead51054053d81276e454f68980a9950f7ef5f825f"
+          },
+          {
+            "sha256": "4b6021ef7ae7462bb11a5de8f4ee6cd53d62a98794714acc2d17cb65864c1885"
+          }
+        ]
+      },
+      {
+        "item_id": "C2",
+        "url": "https://statscomics.github.io/gallery/privacy.html",
+        "all_parts_read": true,
+        "actual_display": "tools.view_image",
+        "assets": [
+          {
+            "sha256": "4c02abee811a546564ed445519014f7241fe962c15df48c0ba7d79cdd531a3b8"
+          }
+        ]
+      },
+      {
+        "item_id": "C3",
+        "url": "https://statscomics.github.io/gallery/lie.html",
+        "all_parts_read": true,
+        "actual_display": "tools.view_image",
+        "assets": [
+          {
+            "sha256": "97854c5c1eb93c0bcdbfbd706ce5a17f2fe826ebecbbbfbde1facd2504121a48"
+          },
+          {
+            "sha256": "3b0197b82e9820f68caef19cdaa23f074a98e3bfeaaeaab5067f0a5fceaa5e4b"
+          },
+          {
+            "sha256": "5b571b057583dcc885f6f32577c9c00abdfa0466e6de06f2919fe88dc491924f"
+          },
+          {
+            "sha256": "f6de02b36eaa09ceb6a26e9c80f4aea245a1dd120040079a194690a14708f85d"
+          }
+        ]
+      },
+      {
+        "item_id": "C4",
+        "url": "https://statscomics.github.io/gallery/mysong.html",
+        "all_parts_read": true,
+        "actual_display": "tools.view_image",
+        "assets": [
+          {
+            "sha256": "bad9d198d9cf33ad2767f93d11347fb44ed8b73fcb3e37a4c140baf3cdacee2b"
+          }
+        ]
+      }
+    ],
+    "unreleased_item": "Animation Study is explicitly marked to be released; no artifact claimed read"
+  },
+  "verification_notes": [
+    "Table 2 manually confirmed despite automated caption extraction omission.",
+    "F1 is six sections I-VI; initial prose says four I-IV.",
+    "F9 pairwise matrix is (b), not (a) as one body reference states; pictured threshold .002 differs from prose .001.",
+    "Privacy companion Unexpected 12 (7%) is inconsistent with declared denominator 294.",
+    "Lie companion files contain white luminance with alpha artwork: blank on white; originals preserved and both black-matte inspection renderings actually read.",
+    "No controlled effect-size claim for comics versus prose is inferred from qualitative co-design feedback."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "83d817e6433fd662fdb2c78abe71569f3444a1e0865cc8f5e10c6dbf9b523f67",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P065-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "a5ce94c1e3a9f01c1f8a3fe95071ea8fb5444f23c6c829e34180d3c6ed9527da",
+      "render_dpi": 135,
+      "render_sha256": "201a5f314b45676ef9730b2c3c0cf6a3fa087daa163a2daec04fb5b59615fd0b",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P065-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "a5ce94c1e3a9f01c1f8a3fe95071ea8fb5444f23c6c829e34180d3c6ed9527da",
+      "render_dpi": 135,
+      "render_sha256": "2818c22992d3bad8b49289b44fe5956e9b9082e90d45e8a33ee5a52bfb8bcf47",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P065-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "a5ce94c1e3a9f01c1f8a3fe95071ea8fb5444f23c6c829e34180d3c6ed9527da",
+      "render_dpi": 135,
+      "render_sha256": "0684007927dcd9ce86a194061627a2136b239b73bdb32ba950bc7770b6070c43",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P065-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "a5ce94c1e3a9f01c1f8a3fe95071ea8fb5444f23c6c829e34180d3c6ed9527da",
+      "render_dpi": 135,
+      "render_sha256": "015488af8c5e9325f11a6482b9e03b926a391cbd48f126b49b4f388861dee321",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P065-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "a5ce94c1e3a9f01c1f8a3fe95071ea8fb5444f23c6c829e34180d3c6ed9527da",
+      "render_dpi": 135,
+      "render_sha256": "ffaaec92653e40658418165431da11c5d19499c7d598e7182f8e5ec8adbf37d3",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

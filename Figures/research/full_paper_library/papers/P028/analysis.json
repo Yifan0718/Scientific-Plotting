@@ -1,0 +1,704 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:B08",
+    "source_url": "https://openreview.net/forum?id=ydopy-e6Dg",
+    "pdf_url": "https://arxiv.org/pdf/2111.07832v3",
+    "version": "arXiv:2111.07832v3, 2022-01-27; PDF states ICLR 2022",
+    "pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+    "pdf_bytes": 15082717,
+    "pdf_pages": 29
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 19,
+    "numbered_algorithms": 1,
+    "numbered_tables": 20,
+    "unnumbered_tables": 8,
+    "total_items": 48,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P028",
+  "title": "iBOT: Image BERT Pre-Training with Online Tokenizer",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2.1 Masked image modeling as KD",
+    "2.2 Self-distillation",
+    "3.1 Framework",
+    "3.2 Implementation",
+    "4.1 ImageNet classification",
+    "4.2 Downstream tasks",
+    "4.3.1 Pattern layout",
+    "4.3.2 Self-attention parts",
+    "4.3.3 Robustness",
+    "4.4 Tokenizer ablation",
+    "5 Related work",
+    "6 Conclusion",
+    "Acknowledgements and complete References",
+    "A Pseudocode",
+    "B Multicrop",
+    "C Additional implementations",
+    "D Additional results",
+    "E Additional ablations",
+    "F Alternative tokenizers",
+    "G.1 Pattern layout",
+    "G.2 Self-attention visualization",
+    "G.3 Sparse correspondence"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "首屏参数—线性精度优势",
+      "actual_view_event": "P028-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "analysis_heading": "MIM的极简概念小图",
+      "actual_view_event": "P028-V002"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "双view双loss的完整方法图",
+      "actual_view_event": "P028-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "局部语义与纹理簇",
+      "actual_view_event": "P028-V007"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "局部特征收益曲线",
+      "actual_view_event": "P028-V008"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "多head分解的三组可视化",
+      "actual_view_event": "P028-V008"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "四种multicrop计算关系",
+      "actual_view_event": "P028-V014"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "训练稳定曲线与末值表",
+      "actual_view_event": "P028-V014"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "analysis_heading": "三种遮挡鲁棒性",
+      "actual_view_event": "P028-V018"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "analysis_heading": "打乱结构的鲁棒性",
+      "actual_view_event": "P028-V019"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 21,
+      "analysis_heading": "mask比例与采样区间",
+      "actual_view_event": "P028-V021"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 21,
+      "analysis_heading": "模型训练长度的效率证据",
+      "actual_view_event": "P028-V021"
+    },
+    {
+      "item_id": "F13",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 24,
+      "analysis_heading": "高层语义的1200个patch上下文",
+      "actual_view_event": "P028-V024"
+    },
+    {
+      "item_id": "F14",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 25,
+      "analysis_heading": "纹理形状颜色的补充矩阵",
+      "actual_view_event": "P028-V025"
+    },
+    {
+      "item_id": "F15",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 26,
+      "analysis_heading": "同一图像到四个代表pattern",
+      "actual_view_event": "P028-V026"
+    },
+    {
+      "item_id": "F16",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 27,
+      "analysis_heading": "其他tokenizer的局部模式",
+      "actual_view_event": "P028-V027"
+    },
+    {
+      "item_id": "F17",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 27,
+      "analysis_heading": "CLS的整图语义簇",
+      "actual_view_event": "P028-V027"
+    },
+    {
+      "item_id": "F18",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 28,
+      "analysis_heading": "成套attention的真实方法对照",
+      "actual_view_event": "P028-V028"
+    },
+    {
+      "item_id": "F19",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 29,
+      "analysis_heading": "两种关系的稀疏对应拼图",
+      "actual_view_event": "P028-V029"
+    },
+    {
+      "item_id": "A1",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "双loss训练伪代码",
+      "actual_view_event": "P028-V013"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "参数资源与冻结分类主表",
+      "actual_view_event": "P028-V005"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "IN1k微调按骨架分组",
+      "actual_view_event": "P028-V005"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "IN22k预训练及512输入",
+      "actual_view_event": "P028-V005"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "少标签分类",
+      "actual_view_event": "P028-V006"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "无监督cluster评价",
+      "actual_view_event": "P028-V006"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "COCO/ADE跨任务主表",
+      "actual_view_event": "P028-V006"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "六数据集的迁移",
+      "actual_view_event": "P028-V007"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "背景遮挡域外鲁棒性分组",
+      "actual_view_event": "P028-V008"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "tokenizer组件矩阵",
+      "actual_view_event": "P028-V009"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "multicrop拆组比较",
+      "actual_view_event": "P028-V015"
+    },
+    {
+      "item_id": "T11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "微调recipe与混合精度",
+      "actual_view_event": "P028-V016"
+    },
+    {
+      "item_id": "T12",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "少标签评估方式",
+      "actual_view_event": "P028-V016"
+    },
+    {
+      "item_id": "T13",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "小模型稠密任务细项",
+      "actual_view_event": "P028-V017"
+    },
+    {
+      "item_id": "T14",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "B模型稠密任务细项",
+      "actual_view_event": "P028-V017"
+    },
+    {
+      "item_id": "T15",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "预训练数据与评估读出",
+      "actual_view_event": "P028-V017"
+    },
+    {
+      "item_id": "T16",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "检索和视频分割",
+      "actual_view_event": "P028-V017"
+    },
+    {
+      "item_id": "T17",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "analysis_heading": "head权重共享示意（源编号为Table）",
+      "actual_view_event": "P028-V019"
+    },
+    {
+      "item_id": "T18",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "analysis_heading": "soft/hard与center",
+      "actual_view_event": "P028-V019"
+    },
+    {
+      "item_id": "T19",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 21,
+      "analysis_heading": "实测训练时间显存",
+      "actual_view_event": "P028-V021"
+    },
+    {
+      "item_id": "T20",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 21,
+      "analysis_heading": "离线与在线tokenizer对照",
+      "actual_view_event": "P028-V021"
+    },
+    {
+      "item_id": "UT1",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 14,
+      "analysis_heading": "S模型crop尺度",
+      "actual_view_event": "P028-V014"
+    },
+    {
+      "item_id": "UT2",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 14,
+      "analysis_heading": "B模型crop尺度",
+      "actual_view_event": "P028-V014"
+    },
+    {
+      "item_id": "UT3",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 16,
+      "analysis_heading": "末LayerNorm对线性分割",
+      "actual_view_event": "P028-V016"
+    },
+    {
+      "item_id": "UT4",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 19,
+      "analysis_heading": "共享head的定量选择",
+      "actual_view_event": "P028-V019"
+    },
+    {
+      "item_id": "UT5",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 20,
+      "analysis_heading": "dense matching与MIM",
+      "actual_view_event": "P028-V020"
+    },
+    {
+      "item_id": "UT6",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 20,
+      "analysis_heading": "patch center与温度",
+      "actual_view_event": "P028-V020"
+    },
+    {
+      "item_id": "UT7",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 20,
+      "analysis_heading": "loss比例",
+      "actual_view_event": "P028-V020"
+    },
+    {
+      "item_id": "UT8",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 20,
+      "analysis_heading": "输出维度K",
+      "actual_view_event": "P028-V020"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Jinghao Zhou",
+      "Chen Wei",
+      "Huiyu Wang",
+      "Wei Shen",
+      "Cihang Xie",
+      "Alan Yuille",
+      "Tao Kong"
+    ],
+    "venue": "ICLR 2022",
+    "year": 2022,
+    "arxiv_version": "2111.07832v3"
+  },
+  "bibliographic_crosscheck": {
+    "fixed_version": "https://arxiv.org/abs/2111.07832v3",
+    "official_code": "https://github.com/bytedance/ibot",
+    "tool_references": [
+      "turn831348303view0",
+      "turn831348303view1"
+    ],
+    "supplement_coverage": "Full appendices A–G within the fixed 29-page v3",
+    "official_main_ibot_sha256": "f38aebe459cd5b1c0733be30c6f42831d10b8d3a865e5e5d25f4b4a283db2625"
+  },
+  "reading_completed_utc": "2026-12-08T21:08:19.137390+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "0c1cfcb6060b2a20afd24e40f1e3fc1e7486d1f739cefcc6c0fcb08702ed716f",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P028-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "034c548247573137b2345241f2ebbd2bf53faeb79b8cc8facfbf6186c9e65023",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "d85397546ed7e49c902bade26c703e7cab61ed13c9d87358f3ae3d9419b54a0d",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "fe98bfcf09bb3384d5a2695d1d104df0269bb54ca25bf960603fb468795f7663",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "fcf5e1a452736fbcc68aa51865ed0d09781b143cd031051342bfecab10b222fb",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "8fa61031ad80c5526acb256db2c53a1f33c23548365dce29a21620ad1ae30a1c",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "d23f4d7ccd73ac95bbb42aa4d75c737b3c5fced8e11860a23c9948ebaba28e3e",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "e733996cc64d0bc54e2368039f10ed66b129bf57779b4b30fb274013034929a1",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "38108037e56b6a7b6d8f654558cfcdde5c24debc74605d848d7a087a616b359b",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "cabd18acc14045e83d6a145053823f678490c9b4df02011acde5c6034e058c2f",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "8369d82a5d1df89c2b9622235fffb998413ce6a87a42f2984308d0382b7cbb11",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "979478268defd01330c3ed8e5e8c3d88af2f7fb0015c2d8138555c1849d26558",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "23221ffeb35707e0066982bc35801340145edaad9b44501d8e70bc5cd209d115",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "da58b7c9f0d52c5772f860dcd60bfda7ffc106164aff925b276a45b36dd3aea2",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V018",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "d8c9f7fedf99f342d0a613c18ae769836048fc6abbd3a4207e33b479a1eb0632",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V019",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "1cf52c9974f52eb5f6e4306d4356dda608ee44b2c715dbd946d1fba5203cb05e",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V020",
+      "pdf_page_1based": 20,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "2a4fbee6eb28ce5592f5cf1606a67a6d71a30cf0c115c9c4c475d466acf6e15a",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V021",
+      "pdf_page_1based": 21,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "078a73bec4b7693d5a1c3b57af261ee1b454e28095b66c8327b051434f630cca",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V024",
+      "pdf_page_1based": 24,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "19f41bb873d598a2726964bd2c03f48660b2fe0dc60dbb35c64f2810e410ac4c",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V025",
+      "pdf_page_1based": 25,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "fd508645745ccca22f9984a5cf13475d73e8e2687f6e14ec9114ba4cc2a6e837",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V026",
+      "pdf_page_1based": 26,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "4959c5ec655cf06db6e45eca103113e367311c3c76e5467d9f1c58215a998f6e",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V027",
+      "pdf_page_1based": 27,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "51f7dfba23104875add4d871f4d495bf6e3a55b3c4e1e102d6519eea6bf2c93f",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V028",
+      "pdf_page_1based": 28,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "3557197d34caccfada8f1b97d4eae9cfad83e7d63970759577d4a6b90974a354",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P028-V029",
+      "pdf_page_1based": 29,
+      "source_pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+      "render_dpi": 135,
+      "render_sha256": "3b5f725556b720d866a43d4d269d968e6735aa760da835921b2d7ba870678e12",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

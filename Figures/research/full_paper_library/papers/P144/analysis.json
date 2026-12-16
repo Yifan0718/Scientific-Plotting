@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V28",
+    "source_url": "https://arxiv.org/abs/2111.13680v1",
+    "pdf_url": "https://arxiv.org/pdf/2111.13680v1",
+    "version": "2111.13680v1",
+    "pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+    "pdf_bytes": 3094275,
+    "pdf_pages": 13
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "numbered_tables": 12,
+    "total_items": 19,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P144",
+  "title": "GMFlow: Learning Optical Flow via Global Matching",
+  "reviewer": "v15_research_handdrawn_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction and contributions",
+    "2 Related work: flow estimation, large displacement, Transformer correspondences",
+    "3.1 Global matching formulation and coordinate expectation",
+    "3.2 Feature enhancement and shifted windows",
+    "3.3 Flow propagation",
+    "3.4 Refinement with shared weights and features",
+    "3.5 Training loss",
+    "4 Experimental datasets, metrics, implementation",
+    "4.1 Flow formulation, Transformer, window, propagation, refinement ablations",
+    "4.2 RAFT comparisons on Sintel and KITTI",
+    "4.3 Benchmark evaluation",
+    "4.4 Limitation and discussion",
+    "5 Conclusion and broader impact",
+    "References 1–49",
+    "Appendix A More comparisons",
+    "Appendix B Complexity: global matching, Transformer and flow propagation",
+    "Appendix C More visual results",
+    "Appendix D Architecture and training implementation"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "两条对齐的概念路线",
+      "actual_view_event": "P144-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "analysis_heading": "输入、特征与中间流场保持身份",
+      "actual_view_event": "P144-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "细化被画成局部配对动作",
+      "actual_view_event": "P144-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "两个 GMFlow 阶段与 RAFT 迭代轨迹",
+      "actual_view_event": "P144-V007"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "三场景、五列与局部数值注释",
+      "actual_view_event": "P144-V008"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "传播前后与真实误差图一一对应",
+      "actual_view_event": "P144-V012"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "八个双帧场景的紧凑输出展示",
+      "actual_view_event": "P144-V013"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "增强深度与运动大小同时保留",
+      "actual_view_event": "P144-V006"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "删除不同组件是不同机制干预",
+      "actual_view_event": "P144-V006"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "移位窗口的速度—精度交换",
+      "actual_view_event": "P144-V006"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "matched/unmatched 不能合并成一句收益",
+      "actual_view_event": "P144-V006"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "两种共享机制构成真正的配置矩阵",
+      "actual_view_event": "P144-V006"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "同一误差表中给足成本解释",
+      "actual_view_event": "P144-V007"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "跨域结果保留真实差异",
+      "actual_view_event": "P144-V007"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "两帧与 warm-start 以分隔线区分",
+      "actual_view_event": "P144-V008"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "全部像素与非遮挡像素分行",
+      "actual_view_event": "P144-V008"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "区分无参数匹配头与有参数网络",
+      "actual_view_event": "P144-V012"
+    },
+    {
+      "item_id": "T11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "顺序分块计算仍然全局匹配",
+      "actual_view_event": "P144-V011"
+    },
+    {
+      "item_id": "T12",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "全局传播与局部传播按运动尺度比较",
+      "actual_view_event": "P144-V011"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Haofei Xu",
+      "Jing Zhang",
+      "Jianfei Cai",
+      "Hamid Rezatofighi",
+      "Dacheng Tao"
+    ],
+    "venue": "CVPR 2022",
+    "year": 2022,
+    "examined_preprint_year": 2021,
+    "arxiv_version": "2111.13680v1"
+  },
+  "bibliographic_crosscheck": {
+    "official_paper_page": "https://openaccess.thecvf.com/content/CVPR2022/papers/Xu_GMFlow_Learning_Optical_Flow_via_Global_Matching_CVPR_2022_paper.pdf",
+    "tool_reference": "turn101626597search12",
+    "verified": "CVF official source confirms formal CVPR 2022 identity; authors checked on fixed v1 title page. All item numbering/results are from v1, not silently updated from the later conference revision."
+  },
+  "actual_display_record_note": "All nine listed full-page renders returned image content successfully through tools.view_image; UTC denotes completed record time.",
+  "reading_completed_utc": "2026-12-08T19:49:35.788927+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "e16411eaadf3c40d9ec137af407a0d3a0c69ffdabfca6047b86903adede484ba",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P144-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+      "render_dpi": 135,
+      "render_sha256": "a70c52672620e9b4d37aba236795907a2edaa8e865a194d120d808202c01d4a5",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P144-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+      "render_dpi": 135,
+      "render_sha256": "308e396f206ec27a93051b7050f9bee0c0f6c516e0210e1372f8a1c87274c1ec",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P144-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+      "render_dpi": 135,
+      "render_sha256": "ca4ed718d541ce0ba1f485014440ca17291b89a06740e773eff7e00507286bbb",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P144-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+      "render_dpi": 135,
+      "render_sha256": "1cbb5ef24c53ee67014fe98adccfab15e56b501504caa83b1aee3a727404b583",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P144-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+      "render_dpi": 135,
+      "render_sha256": "d7d12cf035d9f88b997be34bffba3f258f672e045f9f671c239ce4ffc397889f",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P144-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+      "render_dpi": 135,
+      "render_sha256": "0eb01a3e61786d555eacebba8accd3aa9f24bf85094561f5b2eed3e03ffc6ff0",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P144-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+      "render_dpi": 135,
+      "render_sha256": "c1d1defc3f26e8878fb1f74355582c7a917acd9c7e6c7f9ad3cb037c7fc21ec7",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P144-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+      "render_dpi": 135,
+      "render_sha256": "c75163b864e37ceded721c60aea8c78ccd2836e847d3f876f72837b4d4a6fe15",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P144-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+      "render_dpi": 135,
+      "render_sha256": "adc810e2ce72e83353de3b24862a64ca8f3d64f2f2506c0902d6332ff0e08b07",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

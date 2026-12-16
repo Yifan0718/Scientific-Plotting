@@ -1,0 +1,1522 @@
+{
+  "case_id": "M24",
+  "style": "handdrawn",
+  "canvas_mm": [
+    174,
+    93
+  ],
+  "nodes": [
+    {
+      "id": "source_sketch",
+      "center_mm": [
+        15,
+        7
+      ],
+      "size_mm": [
+        26,
+        12
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "back0",
+      "center_mm": [
+        6.5,
+        28
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "forw0",
+      "center_mm": [
+        6.5,
+        62
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "back1",
+      "center_mm": [
+        19,
+        28
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "forw1",
+      "center_mm": [
+        19,
+        62
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "back2",
+      "center_mm": [
+        31.5,
+        28
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "forw2",
+      "center_mm": [
+        31.5,
+        62
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "back3",
+      "center_mm": [
+        46,
+        28
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "forw3",
+      "center_mm": [
+        46,
+        62
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "back4",
+      "center_mm": [
+        58.5,
+        28
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "forw4",
+      "center_mm": [
+        58.5,
+        62
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "h",
+      "center_mm": [
+        69,
+        45
+      ],
+      "size_mm": [
+        5.5,
+        41
+      ],
+      "label_tex": "",
+      "kind": "stack",
+      "color": "ink",
+      "fill": "graysoft"
+    },
+    {
+      "id": "sigma",
+      "center_mm": [
+        79,
+        28
+      ],
+      "size_mm": [
+        5,
+        5
+      ],
+      "label_tex": "$\\sigma$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "mu",
+      "center_mm": [
+        79,
+        62
+      ],
+      "size_mm": [
+        5,
+        5
+      ],
+      "label_tex": "$\\mu$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "eps",
+      "center_mm": [
+        91,
+        14
+      ],
+      "size_mm": [
+        6,
+        6
+      ],
+      "label_tex": "$\\epsilon$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "mul",
+      "center_mm": [
+        91,
+        28
+      ],
+      "size_mm": [
+        5,
+        5
+      ],
+      "label_tex": "$\\times$",
+      "kind": "sum",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "plus",
+      "center_mm": [
+        91,
+        62
+      ],
+      "size_mm": [
+        5,
+        5
+      ],
+      "label_tex": "$+$",
+      "kind": "sum",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "init",
+      "center_mm": [
+        91,
+        74
+      ],
+      "size_mm": [
+        10,
+        6
+      ],
+      "label_tex": "$\\tanh$",
+      "kind": "box",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "dec0",
+      "center_mm": [
+        104,
+        62
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "head0",
+      "center_mm": [
+        104,
+        39
+      ],
+      "size_mm": [
+        13.5,
+        12
+      ],
+      "label_tex": "GMM\\\\+ pen",
+      "kind": "trapezoid",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "dec1",
+      "center_mm": [
+        119,
+        62
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "head1",
+      "center_mm": [
+        119,
+        39
+      ],
+      "size_mm": [
+        13.5,
+        12
+      ],
+      "label_tex": "GMM\\\\+ pen",
+      "kind": "trapezoid",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "dec2",
+      "center_mm": [
+        134,
+        62
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "head2",
+      "center_mm": [
+        134,
+        39
+      ],
+      "size_mm": [
+        13.5,
+        12
+      ],
+      "label_tex": "GMM\\\\+ pen",
+      "kind": "trapezoid",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "dec3",
+      "center_mm": [
+        149.5,
+        62
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "head3",
+      "center_mm": [
+        149.5,
+        39
+      ],
+      "size_mm": [
+        13.5,
+        12
+      ],
+      "label_tex": "GMM\\\\+ pen",
+      "kind": "trapezoid",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "dec4",
+      "center_mm": [
+        164.5,
+        62
+      ],
+      "size_mm": [
+        10,
+        13
+      ],
+      "label_tex": "RNN",
+      "kind": "model",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "head4",
+      "center_mm": [
+        164.5,
+        39
+      ],
+      "size_mm": [
+        13.5,
+        12
+      ],
+      "label_tex": "GMM\\\\+ pen",
+      "kind": "trapezoid",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "current_pen",
+      "center_mm": [
+        126,
+        10
+      ],
+      "size_mm": [
+        1.2,
+        1.2
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "ink"
+    },
+    {
+      "id": "end_state",
+      "center_mm": [
+        167,
+        7
+      ],
+      "size_mm": [
+        2,
+        2
+      ],
+      "label_tex": "",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "ink"
+    }
+  ],
+  "edges": [
+    {
+      "source": "back0",
+      "target": "back1",
+      "points_mm": [
+        [
+          11.5,
+          28
+        ],
+        [
+          14.0,
+          28
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "forw0",
+      "target": "forw1",
+      "points_mm": [
+        [
+          11.5,
+          62
+        ],
+        [
+          14.0,
+          62
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "blue",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "back1",
+      "target": "back2",
+      "points_mm": [
+        [
+          24.0,
+          28
+        ],
+        [
+          26.5,
+          28
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "forw1",
+      "target": "forw2",
+      "points_mm": [
+        [
+          24.0,
+          62
+        ],
+        [
+          26.5,
+          62
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "blue",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "back2",
+      "target": "back3",
+      "points_mm": [
+        [
+          36.5,
+          28
+        ],
+        [
+          41.0,
+          28
+        ]
+      ],
+      "kind": "copy",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "forw2",
+      "target": "forw3",
+      "points_mm": [
+        [
+          36.5,
+          62
+        ],
+        [
+          41.0,
+          62
+        ]
+      ],
+      "kind": "copy",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "blue",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "back3",
+      "target": "back4",
+      "points_mm": [
+        [
+          51.0,
+          28
+        ],
+        [
+          53.5,
+          28
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "forw3",
+      "target": "forw4",
+      "points_mm": [
+        [
+          51.0,
+          62
+        ],
+        [
+          53.5,
+          62
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "blue",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "dec0",
+      "target": "dec1",
+      "points_mm": [
+        [
+          109.0,
+          62
+        ],
+        [
+          114.0,
+          62
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "rose",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "dec1",
+      "target": "dec2",
+      "points_mm": [
+        [
+          124.0,
+          62
+        ],
+        [
+          129.0,
+          62
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "rose",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "dec2",
+      "target": "dec3",
+      "points_mm": [
+        [
+          139.0,
+          62
+        ],
+        [
+          144.5,
+          62
+        ]
+      ],
+      "kind": "copy",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "rose",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "dec3",
+      "target": "dec4",
+      "points_mm": [
+        [
+          154.5,
+          62
+        ],
+        [
+          159.5,
+          62
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "rose",
+      "arrow": true,
+      "line_style": ""
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        50,
+        7
+      ],
+      "text_tex": "$S=(S_1,\\ldots,S_{N_s})$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        32,
+        17
+      ],
+      "text_tex": "Backward encoder",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        32,
+        51
+      ],
+      "text_tex": "Forward encoder",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        6.5,
+        28
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        6.5,
+        62
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        6.5,
+        42
+      ],
+      "text_tex": "$S_{N_s}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        6.5,
+        77
+      ],
+      "text_tex": "$S_{1}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        19,
+        28
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        19,
+        62
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        19,
+        42
+      ],
+      "text_tex": "$S_{N_s-1}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        19,
+        77
+      ],
+      "text_tex": "$S_{2}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        31.5,
+        28
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        31.5,
+        62
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        31.5,
+        42
+      ],
+      "text_tex": "$S_{N_s-2}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        31.5,
+        77
+      ],
+      "text_tex": "$S_{3}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        46,
+        28
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        46,
+        62
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        46,
+        42
+      ],
+      "text_tex": "$S_{2}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        46,
+        77
+      ],
+      "text_tex": "$S_{N_s-1}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        58.5,
+        28
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        58.5,
+        62
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        58.5,
+        42
+      ],
+      "text_tex": "$S_{1}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        58.5,
+        77
+      ],
+      "text_tex": "$S_{N_s}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        69,
+        45
+      ],
+      "text_tex": "$h$",
+      "role": "symbol",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        79,
+        28
+      ],
+      "text_tex": "$\\sigma$",
+      "role": "small",
+      "width_mm": 3.8
+    },
+    {
+      "position_mm": [
+        79,
+        62
+      ],
+      "text_tex": "$\\mu$",
+      "role": "small",
+      "width_mm": 3.8
+    },
+    {
+      "position_mm": [
+        88.5,
+        5
+      ],
+      "text_tex": "$\\mathcal N(0,I)$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        91,
+        14
+      ],
+      "text_tex": "$\\epsilon$",
+      "role": "small",
+      "width_mm": 4.8
+    },
+    {
+      "position_mm": [
+        91,
+        28
+      ],
+      "text_tex": "$\\times$",
+      "role": "small",
+      "width_mm": 3.8
+    },
+    {
+      "position_mm": [
+        91,
+        62
+      ],
+      "text_tex": "$+$",
+      "role": "symbol",
+      "width_mm": 3.8
+    },
+    {
+      "position_mm": [
+        91,
+        74
+      ],
+      "text_tex": "$\\tanh$",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        95,
+        67
+      ],
+      "text_tex": "$z$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        169,
+        82
+      ],
+      "text_tex": "$z$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        104,
+        62
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        104,
+        39
+      ],
+      "text_tex": "GMM\\\\+ pen",
+      "role": "small",
+      "width_mm": 10.3
+    },
+    {
+      "position_mm": [
+        105.1,
+        51.8
+      ],
+      "text_tex": "$y_{1}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        99.3,
+        49
+      ],
+      "text_tex": "$\\tau$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        104,
+        27
+      ],
+      "text_tex": "$S^{\\prime}_{1}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        104,
+        77
+      ],
+      "text_tex": "$S_{0}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        119,
+        62
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        119,
+        39
+      ],
+      "text_tex": "GMM\\\\+ pen",
+      "role": "small",
+      "width_mm": 10.3
+    },
+    {
+      "position_mm": [
+        120.1,
+        51.8
+      ],
+      "text_tex": "$y_{2}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        114.3,
+        49
+      ],
+      "text_tex": "$\\tau$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        119,
+        27
+      ],
+      "text_tex": "$S^{\\prime}_{2}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        119,
+        77
+      ],
+      "text_tex": "$S_{1}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        134,
+        62
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        134,
+        39
+      ],
+      "text_tex": "GMM\\\\+ pen",
+      "role": "small",
+      "width_mm": 10.3
+    },
+    {
+      "position_mm": [
+        135.1,
+        51.8
+      ],
+      "text_tex": "$y_{3}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        129.3,
+        49
+      ],
+      "text_tex": "$\\tau$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        134,
+        27
+      ],
+      "text_tex": "$S^{\\prime}_{3}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        134,
+        77
+      ],
+      "text_tex": "$S_{2}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        149.5,
+        62
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        149.5,
+        39
+      ],
+      "text_tex": "GMM\\\\+ pen",
+      "role": "small",
+      "width_mm": 10.3
+    },
+    {
+      "position_mm": [
+        150.6,
+        51.8
+      ],
+      "text_tex": "$y_{N_{\\max}-1}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        144.8,
+        49
+      ],
+      "text_tex": "$\\tau$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        149.5,
+        27
+      ],
+      "text_tex": "$S^{\\prime}_{N_{\\max}-1}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        149.5,
+        77
+      ],
+      "text_tex": "$S_{N_{\\max}-2}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        164.5,
+        62
+      ],
+      "text_tex": "RNN",
+      "role": "small",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        164.5,
+        39
+      ],
+      "text_tex": "GMM\\\\+ pen",
+      "role": "small",
+      "width_mm": 10.3
+    },
+    {
+      "position_mm": [
+        165.6,
+        51.8
+      ],
+      "text_tex": "$y_{N_{\\max}}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        159.8,
+        49
+      ],
+      "text_tex": "$\\tau$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        164.5,
+        27
+      ],
+      "text_tex": "$S^{\\prime}_{N_{\\max}}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        164.5,
+        77
+      ],
+      "text_tex": "$S_{N_{\\max}-1}$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        97,
+        58
+      ],
+      "text_tex": "$h_0$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        134,
+        17
+      ],
+      "text_tex": "$\\Delta x,\\Delta y$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        163,
+        17
+      ],
+      "text_tex": "$p_1,p_2,p_3$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        1.5,
+        90
+      ],
+      "text_tex": "Encoder: $h_i^B,h_i^F$; $h=[h_{\\rightarrow};h_{\\leftarrow}]$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        102,
+        90
+      ],
+      "text_tex": "Decoder: $h_0,h_1,\\ldots,h_{N_{\\max}-1}$",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [],
+  "assets": [
+    {
+      "path": "assets/source_stroke_sketch.png",
+      "center_mm": [
+        15,
+        7
+      ],
+      "max_size_mm": [
+        26,
+        12
+      ]
+    }
+  ],
+  "model_port_marks": [
+    {
+      "node": "back0",
+      "side": "e",
+      "position_mm": [
+        11.5,
+        28
+      ]
+    },
+    {
+      "node": "back1",
+      "side": "w",
+      "position_mm": [
+        14.0,
+        28
+      ]
+    },
+    {
+      "node": "forw0",
+      "side": "e",
+      "position_mm": [
+        11.5,
+        62
+      ]
+    },
+    {
+      "node": "forw1",
+      "side": "w",
+      "position_mm": [
+        14.0,
+        62
+      ]
+    },
+    {
+      "node": "back1",
+      "side": "e",
+      "position_mm": [
+        24.0,
+        28
+      ]
+    },
+    {
+      "node": "back2",
+      "side": "w",
+      "position_mm": [
+        26.5,
+        28
+      ]
+    },
+    {
+      "node": "forw1",
+      "side": "e",
+      "position_mm": [
+        24.0,
+        62
+      ]
+    },
+    {
+      "node": "forw2",
+      "side": "w",
+      "position_mm": [
+        26.5,
+        62
+      ]
+    },
+    {
+      "node": "back2",
+      "side": "e",
+      "position_mm": [
+        36.5,
+        28
+      ]
+    },
+    {
+      "node": "back3",
+      "side": "w",
+      "position_mm": [
+        41.0,
+        28
+      ]
+    },
+    {
+      "node": "forw2",
+      "side": "e",
+      "position_mm": [
+        36.5,
+        62
+      ]
+    },
+    {
+      "node": "forw3",
+      "side": "w",
+      "position_mm": [
+        41.0,
+        62
+      ]
+    },
+    {
+      "node": "back3",
+      "side": "e",
+      "position_mm": [
+        51.0,
+        28
+      ]
+    },
+    {
+      "node": "back4",
+      "side": "w",
+      "position_mm": [
+        53.5,
+        28
+      ]
+    },
+    {
+      "node": "forw3",
+      "side": "e",
+      "position_mm": [
+        51.0,
+        62
+      ]
+    },
+    {
+      "node": "forw4",
+      "side": "w",
+      "position_mm": [
+        53.5,
+        62
+      ]
+    },
+    {
+      "node": "dec0",
+      "side": "e",
+      "position_mm": [
+        109.0,
+        62
+      ]
+    },
+    {
+      "node": "dec1",
+      "side": "w",
+      "position_mm": [
+        114.0,
+        62
+      ]
+    },
+    {
+      "node": "dec1",
+      "side": "e",
+      "position_mm": [
+        124.0,
+        62
+      ]
+    },
+    {
+      "node": "dec2",
+      "side": "w",
+      "position_mm": [
+        129.0,
+        62
+      ]
+    },
+    {
+      "node": "dec2",
+      "side": "e",
+      "position_mm": [
+        139.0,
+        62
+      ]
+    },
+    {
+      "node": "dec3",
+      "side": "w",
+      "position_mm": [
+        144.5,
+        62
+      ]
+    },
+    {
+      "node": "dec3",
+      "side": "e",
+      "position_mm": [
+        154.5,
+        62
+      ]
+    },
+    {
+      "node": "dec4",
+      "side": "w",
+      "position_mm": [
+        159.5,
+        62
+      ]
+    }
+  ]
+}

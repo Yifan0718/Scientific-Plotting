@@ -1,0 +1,118 @@
+{
+  "source": {
+    "title": "Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields",
+    "authors": [
+      "Jonathan T. Barron",
+      "Ben Mildenhall",
+      "Dor Verbin",
+      "Pratul P. Srinivasan",
+      "Peter Hedman"
+    ],
+    "year": 2022,
+    "venue": "CVPR 2022",
+    "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Barron_Mip-NeRF_360_Unbounded_Anti-Aliased_Neural_Radiance_Fields_CVPR_2022_paper.pdf",
+    "figure": "5",
+    "page_1based": 6,
+    "pdf_sha256": "8e7ce1c1535871dfe8a8b384e23b9613622f90f71bfcb740aceff58974e2d64c",
+    "figure_bbox_pdf_pt": [
+      50.5,
+      495.5,
+      286,
+      614
+    ],
+    "examined_version": "official publisher/author PDF, SHA256 pinned"
+  },
+  "assets": [
+    {
+      "id": "rgb_0",
+      "file": "rgb_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    },
+    {
+      "id": "rgb_1",
+      "file": "rgb_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "rgb_2",
+      "file": "rgb_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "depth_0",
+      "file": "depth_0.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      }
+    },
+    {
+      "id": "depth_1",
+      "file": "depth_1.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      }
+    },
+    {
+      "id": "depth_2",
+      "file": "depth_2.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      }
+    },
+    {
+      "id": "depth_roi_0",
+      "file": "depth_roi_0.png",
+      "selector": {
+        "type": "native",
+        "index": 3,
+        "crop_px": [
+          0,
+          420,
+          550,
+          822
+        ]
+      }
+    },
+    {
+      "id": "depth_roi_1",
+      "file": "depth_roi_1.png",
+      "selector": {
+        "type": "native",
+        "index": 4,
+        "crop_px": [
+          0,
+          420,
+          550,
+          822
+        ]
+      }
+    },
+    {
+      "id": "depth_roi_2",
+      "file": "depth_roi_2.png",
+      "selector": {
+        "type": "native",
+        "index": 5,
+        "crop_px": [
+          0,
+          420,
+          550,
+          822
+        ]
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

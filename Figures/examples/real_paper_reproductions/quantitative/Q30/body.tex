@@ -1,0 +1,7 @@
+Compound scaling grows network depth, width and image resolution together. With resource coefficient $\phi$, the multipliers are
+\[
+d=\alpha^\phi,\qquad w=\beta^\phi,\qquad r=\gamma^\phi,\qquad \alpha\beta^2\gamma^2\approx2.
+\]
+A small search selects $\alpha=1.2$, $\beta=1.1$ and $\gamma=1.15$ for the EfficientNet baseline. Increasing $\phi$ then creates the B0--B7 family while approximately doubling convolutional work per unit increase. EfficientNets significantly outperform competing ConvNets. EfficientNet-B7 sets a new state of the art in this comparison at 84.4\% top-1 accuracy, with $8.4\times$ fewer parameters and $6.1\times$ faster inference than GPipe. EfficientNet-B1 is reported as $7.6\times$ smaller and $5.7\times$ faster than ResNet-152. These size and measured-speed comparisons are detailed in the source Tables 2 and 4. The inference latencies in Table 4 are measured with batch size 1 on a single core of an Intel Xeon CPU E5-2690.
+
+\textbf{Source.} Tan and Le, \emph{EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks}, ICML 2019, Figure 1. \href{https://proceedings.mlr.press/v97/tan19a.html}{Primary paper}.

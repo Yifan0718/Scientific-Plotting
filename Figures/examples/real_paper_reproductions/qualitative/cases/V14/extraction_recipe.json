@@ -1,0 +1,136 @@
+{
+  "source": {
+    "title": "SwiftSketch: A Diffusion Model for Image-to-Vector Sketch Generation",
+    "authors": [
+      "Ellie Arar",
+      "Yarden Frenkel",
+      "Daniel Cohen-Or",
+      "Ariel Shamir",
+      "Yael Vinker"
+    ],
+    "year": 2025,
+    "venue": "SIGGRAPH 2025 Conference Papers, article 82",
+    "url": "https://swiftsketch.github.io/static/paper.pdf",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "91dfb3581d14e1eb21d42718669bdf460801165e2d10140eb3d989cd1b97dfa1",
+    "figure_bbox_pdf_pt": [
+      59,
+      141,
+      530,
+      313
+    ],
+    "examined_version": "The project-hosted static/paper.pdf is a 13-page anonymous manuscript (author line Anonymous Authors). Work identity/authors/venue come from the official repository citation and publisher-deposited Crossref metadata, not from the anonymous title page."
+  },
+  "assets": [
+    {
+      "id": "denoise_0",
+      "file": "denoise_0.png",
+      "selector": {
+        "type": "native",
+        "index": 4,
+        "xref": 4901,
+        "resource_name": "Im5"
+      }
+    },
+    {
+      "id": "denoise_1",
+      "file": "denoise_1.png",
+      "selector": {
+        "type": "native",
+        "index": 5,
+        "xref": 4902,
+        "resource_name": "Im6"
+      }
+    },
+    {
+      "id": "denoise_2",
+      "file": "denoise_2.png",
+      "selector": {
+        "type": "native",
+        "index": 6,
+        "xref": 4903,
+        "resource_name": "Im7"
+      }
+    },
+    {
+      "id": "denoise_3",
+      "file": "denoise_3.png",
+      "selector": {
+        "type": "native",
+        "index": 7,
+        "xref": 4904,
+        "resource_name": "Im8"
+      }
+    },
+    {
+      "id": "denoise_4",
+      "file": "denoise_4.png",
+      "selector": {
+        "type": "native",
+        "index": 8,
+        "xref": 4905,
+        "resource_name": "Im9"
+      }
+    },
+    {
+      "id": "denoise_5",
+      "file": "denoise_5.png",
+      "selector": {
+        "type": "native",
+        "index": 9,
+        "xref": 4906,
+        "resource_name": "Im10"
+      }
+    },
+    {
+      "id": "pair_0_0",
+      "file": "pair_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "pair_0_1",
+      "file": "pair_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "pair_1_0",
+      "file": "pair_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    },
+    {
+      "id": "pair_1_1",
+      "file": "pair_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      }
+    },
+    {
+      "id": "pair_2_0",
+      "file": "pair_2_0.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      }
+    },
+    {
+      "id": "pair_2_1",
+      "file": "pair_2_1.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

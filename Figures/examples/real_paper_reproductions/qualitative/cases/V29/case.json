@@ -1,0 +1,1089 @@
+{
+  "id": "V29",
+  "title": "Pairwise pointmaps and global alignment",
+  "style": "multiview_depth_confidence_pointcloud",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V29",
+  "source": {
+    "title": "DUSt3R: Geometric 3D Vision Made Easy",
+    "authors": [
+      "Shuzhe Wang",
+      "Vincent Leroy",
+      "Yohann Cabon",
+      "Boris Chidlovskii",
+      "Jerome Revaud"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint arXiv:2312.14132v1",
+    "url": "https://arxiv.org/pdf/2312.14132v1",
+    "figure": "3",
+    "page_1based": 6,
+    "pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+    "figure_bbox_pdf_pt": [
+      53.7,
+      71.8,
+      541.5,
+      154.0
+    ],
+    "examined_version": "2312.14132v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How do DUSt3R pointmaps support both raw two-view reconstruction and multiview global alignment?",
+    "method_mechanism": "A shared image encoder and interacting decoders predict per-pixel 3D points and confidence in the first camera coordinate frame. Confidence-weighted alignment combines pairwise pointmaps into a common scene.",
+    "source_result_interpretation": "The left St Peter scene is the raw output of one image pair. The right object scene is globally aligned; three RGB/depth/confidence examples are shown alongside a reconstruction containing more camera frustums. The displayed examples are not asserted to be the complete input camera set.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels.",
+    "source_layer_extraction_contract": {
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "source_page_1based": 6,
+      "source_form_xref": 459,
+      "source_inner_form_stream_sha256": "723ad185accf316d942a3ffb3a89c5166416e22f92b65fee7a0a8a7372c00646",
+      "selected_inner_form_stream_sha256": "e56fba3f5ca48ef4d9ca432d4fa4344a90424c34116c09285ba42b8e849b5cec",
+      "selected_original_commands_latin1": "/P <</MCID 2>> BDC q\r\n-0.000012644 0.000061035 960 540 re\r\nW* n\r\n421.68 0 0 337.8 490.32 202.2 cm\r\n/Image7 Do Q\r\n EMC  ",
+      "excluded_raster_objects": [
+        "MCID 0: opaque white background",
+        "MCID 1: RGB/depth/confidence grid, reproduced separately",
+        "MCID 3/4: authored white fills, reproduced as separate vector operations"
+      ],
+      "retained_raster_objects": [
+        "MCID 2: Image7 with native SMask and original Form clipping"
+      ],
+      "vector_masks": [
+        {
+          "mcid": 3,
+          "source_inner_form_rect_xywh": [
+            667.68,
+            496.8,
+            25.44,
+            9.84
+          ],
+          "source_page_rect_top_left_xyxy": [
+            254.989984,
+            82.051368,
+            262.655056,
+            85.01616
+          ],
+          "source_get_drawings_rect_top_left_xyxy": [
+            254.989990234375,
+            82.0513916015625,
+            262.6550598144531,
+            85.01617431640625
+          ],
+          "source_path_type": "f",
+          "source_fill_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "source_fill_opacity": 1.0,
+          "source_stroke": null,
+          "target_rect_mm_xyxy": [
+            71.24639424,
+            8.61849248,
+            74.00582016,
+            9.6858176
+          ],
+          "drawing_operation": {
+            "type": "rect",
+            "x": 71.24639424,
+            "y": 8.61849248,
+            "w": 2.75942592,
+            "h": 1.06732512,
+            "color": "#FFFFFF",
+            "width": 0,
+            "fill": "#FFFFFF"
+          }
+        },
+        {
+          "mcid": 4,
+          "source_inner_form_rect_xywh": [
+            855.0,
+            447.48,
+            25.56,
+            9.84
+          ],
+          "source_page_rect_top_left_xyxy": [
+            311.4295,
+            96.911484,
+            319.130728,
+            99.876276
+          ],
+          "source_get_drawings_rect_top_left_xyxy": [
+            311.4294738769531,
+            96.9114990234375,
+            319.1307067871094,
+            99.87628173828125
+          ],
+          "source_path_type": "f",
+          "source_fill_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "source_fill_opacity": 1.0,
+          "source_stroke": null,
+          "target_rect_mm_xyxy": [
+            91.56462,
+            13.96813424,
+            94.33706208,
+            15.03545936
+          ],
+          "drawing_operation": {
+            "type": "rect",
+            "x": 91.56462,
+            "y": 13.96813424,
+            "w": 2.77244208,
+            "h": 1.06732512,
+            "color": "#FFFFFF",
+            "width": 0,
+            "fill": "#FFFFFF"
+          }
+        }
+      ],
+      "outer_form_xref": 460,
+      "outer_form_object": "<<\n  /Type /XObject\n  /Subtype /Form\n  /BBox [ 0 0 919.998 269.999 ]\n  /Filter /FlateDecode\n  /FormType 1\n  /Length 34\n  /Matrix [ 1 0 0 1 0 0 ]\n  /Resources 515 0 R\n>>",
+      "outer_form_stream_sha256": "104f677e6e2dddaab591c024bed5ed4bd53c4858f79bf4696b81a9a6b21c5cd5",
+      "source_image_xref": 520,
+      "source_soft_mask_xref": 521,
+      "source_image_stream_sha256": "ede0ab34774ddf8e248e712a3deeb0516cde57e69fc1476180613575fc41b007",
+      "source_soft_mask_stream_sha256": "b3c6def0455769b855c1d8bc9e6c1ec5f116e88c201dc28d1b0a4c0bf3a248d4",
+      "outer_clip_and_transform_unchanged": true,
+      "source_image_object_unchanged": true,
+      "source_soft_mask_unchanged": true,
+      "bbox_pdf_pt": [
+        201.5,
+        72.0,
+        328.75,
+        154.0
+      ],
+      "scale": 12,
+      "alpha": true,
+      "pixel_origin": [
+        2418,
+        864
+      ],
+      "dimensions": [
+        1527,
+        984
+      ],
+      "mode": "RGBA",
+      "output_png_sha256": "36125ec01ab2dae62016dd3e4adbc5cbd3c560b9588113c39dbe818249090a77",
+      "rgb_pixel_sha256": "5ac479b493d94add45e5ad2a5b9553b09be3a8380f582917092b753a9da8a1ad",
+      "rgba_pixel_sha256": "8b22b40c3e26e0d9a8b64e813798f11e04e2fcb05dbe7850eb129cc3d448c176",
+      "alpha_pixel_sha256": "17697f3f79c3bf64930c71b27e0bd684bea136b804e5f6ba6e257aa79b179c27",
+      "nontransparent_bbox_pixels": [
+        91,
+        6,
+        1524,
+        977
+      ],
+      "nontransparent_pixels_left_of_old_216_3pt_cut": 2303,
+      "composition": {
+        "x_mm": 51.99,
+        "y_mm": 5,
+        "width_mm": 45.81,
+        "height_mm": 29.52,
+        "scale_mm_per_source_pdf_point": 0.36,
+        "image_node_outer_sep_pt": 0,
+        "layer_order": "Six pair maps, Image7 cloud, then MCID 3/4 opaque white vector fills.",
+        "source_visibility_rule": "All geometry visible in the original published outer Form is retained; hidden lower camera geometry is excluded."
+      },
+      "runtime": {
+        "pymupdf": "1.26.6",
+        "mupdf": "1.26.11",
+        "aa": {
+          "graphics": 8,
+          "text": 8,
+          "graphics_min_line_width": 0.0
+        }
+      },
+      "source_file_modified": false,
+      "scientific_pixels_generated_or_retouched": false,
+      "geometry_beyond_original_pdf_clipping_revealed": false,
+      "tool_path": "examples/real_paper_reproductions/tools/extract_v29_visible_cloud.py",
+      "tool_sha256": "660bae59f7fb7e73dc80be10283362dedc425019e9445576968a5bad89f1aeac",
+      "procedure": [
+        "Verify the fixed primary PDF SHA-256 and open a fresh in-memory document.",
+        "Select only the complete original MCID 2 block in Form 459; retain Image7, its native SMask, both original Form bounding boxes and all transforms.",
+        "Render the source rectangle at 12 pixels per PDF point as RGBA without pixel editing. Source-hidden lower geometry remains outside the original Form clip.",
+        "Reproduce source MCID 3/4 as opaque white vector fills with no stroke at their exact mapped coordinates, immediately after the cloud. The cloud node explicitly uses outer sep=0pt.",
+        "Verify the output PNG, RGB/RGBA/alpha pixels, source geometry, and unchanged source image/SMask. Then inspect the composed figure and paper page separately."
+      ],
+      "exact_reproduction_note": "The bundled public extractor pins the source PDF, exact MCID2 selection, native image and SMask, source clipping and renderer. Its PNG output SHA is asserted. Author white masks are recorded and drawn separately as original vector fills, never baked into the resampled transparent image."
+    }
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Shuzhe Wang; Vincent Leroy; Yohann Cabon; Boris Chidlovskii; Jerome Revaud. DUSt3R: Geometric 3D Vision Made Easy. 2312.14132v1. Figure 3.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2312.14132v1"
+  },
+  "size_mm": [
+    180,
+    38
+  ],
+  "assets": [
+    {
+      "id": "pair_0_0",
+      "file": "pair_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          4,
+          3,
+          542,
+          408
+        ]
+      },
+      "meaning": "Pair scene view 1, RGB",
+      "size_hint": [
+        538,
+        405
+      ],
+      "pixel_dimensions": [
+        538,
+        405
+      ],
+      "pixel_sha256": "b8d2586caa2fd37010b9e7172aeb1be51103ad25bf3f6e5cba99fa768f0d41fd",
+      "png_sha256": "9580d4364037de84779ecd141ae8902464489350648fa5e191e750623a23374c"
+    },
+    {
+      "id": "pair_0_1",
+      "file": "pair_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          556,
+          3,
+          1092,
+          408
+        ]
+      },
+      "meaning": "Pair scene view 1, depth",
+      "size_hint": [
+        536,
+        405
+      ],
+      "pixel_dimensions": [
+        536,
+        405
+      ],
+      "pixel_sha256": "964dfb8730df4697ea3a93db52bee69be96d286710a61d14936e5a9c3d734748",
+      "png_sha256": "139d27b2086f05e8b9b65089e098d44dabe180134297b38804f87de36c339981"
+    },
+    {
+      "id": "pair_0_2",
+      "file": "pair_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1106,
+          3,
+          1643,
+          408
+        ]
+      },
+      "meaning": "Pair scene view 1, confidence",
+      "size_hint": [
+        537,
+        405
+      ],
+      "pixel_dimensions": [
+        537,
+        405
+      ],
+      "pixel_sha256": "9a35f150ab325dffdf6ef750428ff1d8800da235faeb0c68aded5ad80a9974b8",
+      "png_sha256": "8ea9d21c6e5fb84f9ff20035d36f269d153a9dac5c4eb67f4a8cf1b08a3128f6"
+    },
+    {
+      "id": "pair_1_0",
+      "file": "pair_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          4,
+          422,
+          542,
+          826
+        ]
+      },
+      "meaning": "Pair scene view 2, RGB",
+      "size_hint": [
+        538,
+        404
+      ],
+      "pixel_dimensions": [
+        538,
+        404
+      ],
+      "pixel_sha256": "dfc2eb4481b3e0f5de968c0d9267e68b1886dfee87a0c51cadcdae6ad28af8b7",
+      "png_sha256": "867dad970f907cdb200e6a60076c4053c034f93a940e0cbcda94ee5b237abe66"
+    },
+    {
+      "id": "pair_1_1",
+      "file": "pair_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          556,
+          422,
+          1092,
+          826
+        ]
+      },
+      "meaning": "Pair scene view 2, depth",
+      "size_hint": [
+        536,
+        404
+      ],
+      "pixel_dimensions": [
+        536,
+        404
+      ],
+      "pixel_sha256": "d9186bf260f15b187f408d8bf9e0561095beafcd1a91369a5de6b875a06ef41c",
+      "png_sha256": "5b854115a574c318803f62127cc1c9f8e9c8483b0b94ae576d7b21da2dd14613"
+    },
+    {
+      "id": "pair_1_2",
+      "file": "pair_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1106,
+          422,
+          1643,
+          826
+        ]
+      },
+      "meaning": "Pair scene view 2, confidence",
+      "size_hint": [
+        537,
+        404
+      ],
+      "pixel_dimensions": [
+        537,
+        404
+      ],
+      "pixel_sha256": "639a8ed31c969bfcac3de51f3ce5c9f7665945aa355406a4adbb9a8c324a4bca",
+      "png_sha256": "b886d1f2e4ef0771dc92ccaed87ba5cee77d2071582687d377af17f8e1e83a26"
+    },
+    {
+      "id": "pair_cloud",
+      "file": "pair_cloud.png",
+      "selector": {
+        "type": "pdf_form_layer",
+        "bbox_pdf_pt": [
+          201.5,
+          72.0,
+          328.75,
+          154.0
+        ],
+        "scale": 12,
+        "alpha": true,
+        "source_layer_extraction_contract": {
+          "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+          "source_page_1based": 6,
+          "source_form_xref": 459,
+          "source_inner_form_stream_sha256": "723ad185accf316d942a3ffb3a89c5166416e22f92b65fee7a0a8a7372c00646",
+          "selected_inner_form_stream_sha256": "e56fba3f5ca48ef4d9ca432d4fa4344a90424c34116c09285ba42b8e849b5cec",
+          "selected_original_commands_latin1": "/P <</MCID 2>> BDC q\r\n-0.000012644 0.000061035 960 540 re\r\nW* n\r\n421.68 0 0 337.8 490.32 202.2 cm\r\n/Image7 Do Q\r\n EMC  ",
+          "excluded_raster_objects": [
+            "MCID 0: opaque white background",
+            "MCID 1: RGB/depth/confidence grid, reproduced separately",
+            "MCID 3/4: authored white fills, reproduced as separate vector operations"
+          ],
+          "retained_raster_objects": [
+            "MCID 2: Image7 with native SMask and original Form clipping"
+          ],
+          "vector_masks": [
+            {
+              "mcid": 3,
+              "source_inner_form_rect_xywh": [
+                667.68,
+                496.8,
+                25.44,
+                9.84
+              ],
+              "source_page_rect_top_left_xyxy": [
+                254.989984,
+                82.051368,
+                262.655056,
+                85.01616
+              ],
+              "source_get_drawings_rect_top_left_xyxy": [
+                254.989990234375,
+                82.0513916015625,
+                262.6550598144531,
+                85.01617431640625
+              ],
+              "source_path_type": "f",
+              "source_fill_rgb": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "source_fill_opacity": 1.0,
+              "source_stroke": null,
+              "target_rect_mm_xyxy": [
+                71.24639424,
+                8.61849248,
+                74.00582016,
+                9.6858176
+              ],
+              "drawing_operation": {
+                "type": "rect",
+                "x": 71.24639424,
+                "y": 8.61849248,
+                "w": 2.75942592,
+                "h": 1.06732512,
+                "color": "#FFFFFF",
+                "width": 0,
+                "fill": "#FFFFFF"
+              }
+            },
+            {
+              "mcid": 4,
+              "source_inner_form_rect_xywh": [
+                855.0,
+                447.48,
+                25.56,
+                9.84
+              ],
+              "source_page_rect_top_left_xyxy": [
+                311.4295,
+                96.911484,
+                319.130728,
+                99.876276
+              ],
+              "source_get_drawings_rect_top_left_xyxy": [
+                311.4294738769531,
+                96.9114990234375,
+                319.1307067871094,
+                99.87628173828125
+              ],
+              "source_path_type": "f",
+              "source_fill_rgb": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "source_fill_opacity": 1.0,
+              "source_stroke": null,
+              "target_rect_mm_xyxy": [
+                91.56462,
+                13.96813424,
+                94.33706208,
+                15.03545936
+              ],
+              "drawing_operation": {
+                "type": "rect",
+                "x": 91.56462,
+                "y": 13.96813424,
+                "w": 2.77244208,
+                "h": 1.06732512,
+                "color": "#FFFFFF",
+                "width": 0,
+                "fill": "#FFFFFF"
+              }
+            }
+          ],
+          "outer_form_xref": 460,
+          "outer_form_object": "<<\n  /Type /XObject\n  /Subtype /Form\n  /BBox [ 0 0 919.998 269.999 ]\n  /Filter /FlateDecode\n  /FormType 1\n  /Length 34\n  /Matrix [ 1 0 0 1 0 0 ]\n  /Resources 515 0 R\n>>",
+          "outer_form_stream_sha256": "104f677e6e2dddaab591c024bed5ed4bd53c4858f79bf4696b81a9a6b21c5cd5",
+          "source_image_xref": 520,
+          "source_soft_mask_xref": 521,
+          "source_image_stream_sha256": "ede0ab34774ddf8e248e712a3deeb0516cde57e69fc1476180613575fc41b007",
+          "source_soft_mask_stream_sha256": "b3c6def0455769b855c1d8bc9e6c1ec5f116e88c201dc28d1b0a4c0bf3a248d4",
+          "outer_clip_and_transform_unchanged": true,
+          "source_image_object_unchanged": true,
+          "source_soft_mask_unchanged": true,
+          "bbox_pdf_pt": [
+            201.5,
+            72.0,
+            328.75,
+            154.0
+          ],
+          "scale": 12,
+          "alpha": true,
+          "pixel_origin": [
+            2418,
+            864
+          ],
+          "dimensions": [
+            1527,
+            984
+          ],
+          "mode": "RGBA",
+          "output_png_sha256": "36125ec01ab2dae62016dd3e4adbc5cbd3c560b9588113c39dbe818249090a77",
+          "rgb_pixel_sha256": "5ac479b493d94add45e5ad2a5b9553b09be3a8380f582917092b753a9da8a1ad",
+          "rgba_pixel_sha256": "8b22b40c3e26e0d9a8b64e813798f11e04e2fcb05dbe7850eb129cc3d448c176",
+          "alpha_pixel_sha256": "17697f3f79c3bf64930c71b27e0bd684bea136b804e5f6ba6e257aa79b179c27",
+          "nontransparent_bbox_pixels": [
+            91,
+            6,
+            1524,
+            977
+          ],
+          "nontransparent_pixels_left_of_old_216_3pt_cut": 2303,
+          "composition": {
+            "x_mm": 51.99,
+            "y_mm": 5,
+            "width_mm": 45.81,
+            "height_mm": 29.52,
+            "scale_mm_per_source_pdf_point": 0.36,
+            "image_node_outer_sep_pt": 0,
+            "layer_order": "Six pair maps, Image7 cloud, then MCID 3/4 opaque white vector fills.",
+            "source_visibility_rule": "All geometry visible in the original published outer Form is retained; hidden lower camera geometry is excluded."
+          },
+          "runtime": {
+            "pymupdf": "1.26.6",
+            "mupdf": "1.26.11",
+            "aa": {
+              "graphics": 8,
+              "text": 8,
+              "graphics_min_line_width": 0.0
+            }
+          },
+          "source_file_modified": false,
+          "scientific_pixels_generated_or_retouched": false,
+          "geometry_beyond_original_pdf_clipping_revealed": false,
+          "tool_path": "examples/real_paper_reproductions/tools/extract_v29_visible_cloud.py",
+          "tool_sha256": "660bae59f7fb7e73dc80be10283362dedc425019e9445576968a5bad89f1aeac",
+          "procedure": [
+            "Verify the fixed primary PDF SHA-256 and open a fresh in-memory document.",
+            "Select only the complete original MCID 2 block in Form 459; retain Image7, its native SMask, both original Form bounding boxes and all transforms.",
+            "Render the source rectangle at 12 pixels per PDF point as RGBA without pixel editing. Source-hidden lower geometry remains outside the original Form clip.",
+            "Reproduce source MCID 3/4 as opaque white vector fills with no stroke at their exact mapped coordinates, immediately after the cloud. The cloud node explicitly uses outer sep=0pt.",
+            "Verify the output PNG, RGB/RGBA/alpha pixels, source geometry, and unchanged source image/SMask. Then inspect the composed figure and paper page separately."
+          ],
+          "exact_reproduction_note": "The bundled public extractor pins the source PDF, exact MCID2 selection, native image and SMask, source clipping and renderer. Its PNG output SHA is asserted. Author white masks are recorded and drawn separately as original vector fills, never baked into the resampled transparent image."
+        }
+      },
+      "meaning": "Source-visible Image7 pair reconstruction; author white masks are separate vector fills",
+      "size_hint": [
+        1527,
+        984
+      ],
+      "pixel_dimensions": [
+        1527,
+        984
+      ],
+      "pixel_sha256": "5ac479b493d94add45e5ad2a5b9553b09be3a8380f582917092b753a9da8a1ad",
+      "png_sha256": "36125ec01ab2dae62016dd3e4adbc5cbd3c560b9588113c39dbe818249090a77",
+      "rgba_pixel_sha256": "8b22b40c3e26e0d9a8b64e813798f11e04e2fcb05dbe7850eb129cc3d448c176",
+      "alpha_pixel_sha256": "17697f3f79c3bf64930c71b27e0bd684bea136b804e5f6ba6e257aa79b179c27"
+    },
+    {
+      "id": "global_0_0",
+      "file": "global_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 2,
+        "crop_px": [
+          0,
+          0,
+          151,
+          113
+        ]
+      },
+      "meaning": "Aligned scene displayed view 1, RGB",
+      "size_hint": [
+        151,
+        113
+      ],
+      "pixel_dimensions": [
+        151,
+        113
+      ],
+      "pixel_sha256": "03c42b05a5e762123e2ec65a82bd0f2a5d88a373a5d2c66831a9825386997d70",
+      "png_sha256": "a48af6fed721b12b6f4d5cdb60735bb80c45bad39b7cd09a924934f61ebfb225"
+    },
+    {
+      "id": "global_0_1",
+      "file": "global_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 2,
+        "crop_px": [
+          154,
+          0,
+          306,
+          113
+        ]
+      },
+      "meaning": "Aligned scene displayed view 1, depth",
+      "size_hint": [
+        152,
+        113
+      ],
+      "pixel_dimensions": [
+        152,
+        113
+      ],
+      "pixel_sha256": "3945d1f02811f0d727df53b976fbac6316e88a82aec49a155ff919358ace49fe",
+      "png_sha256": "e494421879362c3f8724f8909bb2151ebffb3b05018f347476afef6c06039102"
+    },
+    {
+      "id": "global_0_2",
+      "file": "global_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2,
+        "crop_px": [
+          308,
+          0,
+          459,
+          113
+        ]
+      },
+      "meaning": "Aligned scene displayed view 1, confidence",
+      "size_hint": [
+        151,
+        113
+      ],
+      "pixel_dimensions": [
+        151,
+        113
+      ],
+      "pixel_sha256": "c9be78662d498a6206467bf8cf7d464bcb89c9037904cd6cd0c00e262b5560ec",
+      "png_sha256": "3ace10a60ae83772bf3e202e39ef1f70d4c6e38e7fca4ea105f8e28e19117af3"
+    },
+    {
+      "id": "global_1_0",
+      "file": "global_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 2,
+        "crop_px": [
+          0,
+          117,
+          151,
+          230
+        ]
+      },
+      "meaning": "Aligned scene displayed view 2, RGB",
+      "size_hint": [
+        151,
+        113
+      ],
+      "pixel_dimensions": [
+        151,
+        113
+      ],
+      "pixel_sha256": "5471c1cb9f873e9f13c07f1d2196e144e3234dca2b7304b96b46d830fbc37274",
+      "png_sha256": "5508aabe9f226ef5cafe782715c2a19205ee4f8e5ea5e204545160fb5593cc7e"
+    },
+    {
+      "id": "global_1_1",
+      "file": "global_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 2,
+        "crop_px": [
+          154,
+          117,
+          306,
+          230
+        ]
+      },
+      "meaning": "Aligned scene displayed view 2, depth",
+      "size_hint": [
+        152,
+        113
+      ],
+      "pixel_dimensions": [
+        152,
+        113
+      ],
+      "pixel_sha256": "ee9348330f90cb377cbbe4938d237f69b2fc85541337268d57aa309e6e4f447f",
+      "png_sha256": "99583553a400e95dddf7a69fea75bf82090b8fa54994600228af72a60a9cd48b"
+    },
+    {
+      "id": "global_1_2",
+      "file": "global_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2,
+        "crop_px": [
+          308,
+          117,
+          459,
+          230
+        ]
+      },
+      "meaning": "Aligned scene displayed view 2, confidence",
+      "size_hint": [
+        151,
+        113
+      ],
+      "pixel_dimensions": [
+        151,
+        113
+      ],
+      "pixel_sha256": "d78948cdbc719685a9dad5d640ba2964bdc375c4c0ee88ff2d2c79bd573e25f2",
+      "png_sha256": "4ac970e54142b8a122cbf66205eca086491728d2949c3eabb7b3599132c51827"
+    },
+    {
+      "id": "global_2_0",
+      "file": "global_2_0.png",
+      "selector": {
+        "type": "native",
+        "index": 2,
+        "crop_px": [
+          0,
+          234,
+          151,
+          350
+        ]
+      },
+      "meaning": "Aligned scene displayed view 3, RGB",
+      "size_hint": [
+        151,
+        116
+      ],
+      "pixel_dimensions": [
+        151,
+        116
+      ],
+      "pixel_sha256": "4e8cfca6d03488ed96e15d583127cf4042dcefbf4fd55e31b09c1bf0846af858",
+      "png_sha256": "f4994ff7d353e5914e00cd5ea9d2d1c0cc033ba4d8d59d1204bc6a2ce14f6cdc"
+    },
+    {
+      "id": "global_2_1",
+      "file": "global_2_1.png",
+      "selector": {
+        "type": "native",
+        "index": 2,
+        "crop_px": [
+          154,
+          234,
+          306,
+          350
+        ]
+      },
+      "meaning": "Aligned scene displayed view 3, depth",
+      "size_hint": [
+        152,
+        116
+      ],
+      "pixel_dimensions": [
+        152,
+        116
+      ],
+      "pixel_sha256": "8d5fcfb5a5c9f8d9037dc7f7879ccdbf3c3cba7d49cefe6793efbfc3d8bbe718",
+      "png_sha256": "a95ede070eae80555ac6fb0eada892e8c9eb8b5120d34c8c068430d339eecb58"
+    },
+    {
+      "id": "global_2_2",
+      "file": "global_2_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2,
+        "crop_px": [
+          308,
+          234,
+          459,
+          350
+        ]
+      },
+      "meaning": "Aligned scene displayed view 3, confidence",
+      "size_hint": [
+        151,
+        116
+      ],
+      "pixel_dimensions": [
+        151,
+        116
+      ],
+      "pixel_sha256": "4cde332eea8807b39dddbf854ff69882a74f89a29657ef22b145abb253cec552",
+      "png_sha256": "fd3fedbd6bc11a4cdbb2e977c572b93e5676324c820aeb67219c65a785f1c6cd"
+    },
+    {
+      "id": "global_cloud",
+      "file": "global_cloud.png",
+      "selector": {
+        "type": "native",
+        "index": 2,
+        "crop_px": [
+          464,
+          0,
+          900,
+          350
+        ]
+      },
+      "meaning": "Globally aligned object cloud and camera frustums",
+      "size_hint": [
+        436,
+        350
+      ],
+      "pixel_dimensions": [
+        436,
+        350
+      ],
+      "pixel_sha256": "737c9e2ef21bf6a547f1cb8ef4ffa2a8409c4ae0b1979c3ae61f5de44539ac93",
+      "png_sha256": "be15da405b14cf433330dc0bf93329518ed7f4a1ddb6c1eb173f403be22ca145"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "pair_0_0",
+      "x": 1.0,
+      "y": 6.0,
+      "w": 17.6,
+      "h": 13.25
+    },
+    {
+      "type": "image",
+      "asset": "pair_0_1",
+      "x": 19.4,
+      "y": 6.0,
+      "w": 17.6,
+      "h": 13.25
+    },
+    {
+      "type": "image",
+      "asset": "pair_0_2",
+      "x": 37.8,
+      "y": 6.0,
+      "w": 17.6,
+      "h": 13.25
+    },
+    {
+      "type": "image",
+      "asset": "pair_1_0",
+      "x": 1.0,
+      "y": 20.4,
+      "w": 17.6,
+      "h": 13.25
+    },
+    {
+      "type": "image",
+      "asset": "pair_1_1",
+      "x": 19.4,
+      "y": 20.4,
+      "w": 17.6,
+      "h": 13.25
+    },
+    {
+      "type": "image",
+      "asset": "pair_1_2",
+      "x": 37.8,
+      "y": 20.4,
+      "w": 17.6,
+      "h": 13.25
+    },
+    {
+      "type": "image",
+      "asset": "pair_cloud",
+      "x": 51.99,
+      "y": 5,
+      "w": 45.81,
+      "h": 29.52,
+      "outer_sep_pt": 0
+    },
+    {
+      "type": "rect",
+      "x": 71.24639424,
+      "y": 8.61849248,
+      "w": 2.75942592,
+      "h": 1.06732512,
+      "color": "#FFFFFF",
+      "width": 0,
+      "fill": "#FFFFFF"
+    },
+    {
+      "type": "rect",
+      "x": 91.56462,
+      "y": 13.96813424,
+      "w": 2.77244208,
+      "h": 1.06732512,
+      "color": "#FFFFFF",
+      "width": 0,
+      "fill": "#FFFFFF"
+    },
+    {
+      "type": "image",
+      "asset": "global_0_0",
+      "x": 101.0,
+      "y": 6.0,
+      "w": 12.1,
+      "h": 9.25
+    },
+    {
+      "type": "image",
+      "asset": "global_0_1",
+      "x": 113.7,
+      "y": 6.0,
+      "w": 12.1,
+      "h": 9.25
+    },
+    {
+      "type": "image",
+      "asset": "global_0_2",
+      "x": 126.4,
+      "y": 6.0,
+      "w": 12.1,
+      "h": 9.25
+    },
+    {
+      "type": "image",
+      "asset": "global_1_0",
+      "x": 101.0,
+      "y": 16.1,
+      "w": 12.1,
+      "h": 9.25
+    },
+    {
+      "type": "image",
+      "asset": "global_1_1",
+      "x": 113.7,
+      "y": 16.1,
+      "w": 12.1,
+      "h": 9.25
+    },
+    {
+      "type": "image",
+      "asset": "global_1_2",
+      "x": 126.4,
+      "y": 16.1,
+      "w": 12.1,
+      "h": 9.25
+    },
+    {
+      "type": "image",
+      "asset": "global_2_0",
+      "x": 101.0,
+      "y": 26.2,
+      "w": 12.1,
+      "h": 9.25
+    },
+    {
+      "type": "image",
+      "asset": "global_2_1",
+      "x": 113.7,
+      "y": 26.2,
+      "w": 12.1,
+      "h": 9.25
+    },
+    {
+      "type": "image",
+      "asset": "global_2_2",
+      "x": 126.4,
+      "y": 26.2,
+      "w": 12.1,
+      "h": 9.25
+    },
+    {
+      "type": "image",
+      "asset": "global_cloud",
+      "x": 140.5,
+      "y": 6,
+      "w": 38.2,
+      "h": 30.66
+    },
+    {
+      "type": "text",
+      "x": 77.5,
+      "y": 1,
+      "s": "Raw image pair",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 159.6,
+      "y": 1,
+      "s": "Global alignment",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 10.2,
+      "y": 1,
+      "s": "RGB",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 28.599999999999998,
+      "y": 1,
+      "s": "Depth",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 47.0,
+      "y": 1,
+      "s": "Conf.",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 107.35,
+      "y": 1,
+      "s": "RGB",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 120.05,
+      "y": 1,
+      "s": "Depth",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 132.75,
+      "y": 1,
+      "s": "Conf.",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "line",
+      "x1": 99,
+      "y1": 0.5,
+      "x2": 99,
+      "y2": 36,
+      "color": "#AEB5BD",
+      "width": 0.18,
+      "arrow": false
+    }
+  ],
+  "reconstruction_notes": [
+    "Preserve the two-scene asymmetry and compact local RGB/depth/confidence ordering.",
+    "Keep each reconstruction beside its own maps rather than below a large empty grid.",
+    "Preserve the complete visible camera-frustum edges using the original transparent Image7 layer, the original PDF Form clipping and separate source-faithful white vector masks; keep the source-hidden bottom outside the reconstruction.",
+    "Share one header baseline across map labels and reconstruction labels, avoiding a separate full-width group-title band."
+  ]
+}

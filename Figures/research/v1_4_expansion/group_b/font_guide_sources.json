@@ -1,0 +1,38 @@
+{
+  "accessed": "2026-12-08",
+  "sources": [
+    {
+      "title": "LaTeX Project font selection guide",
+      "url": "https://latex-project.org/help/documentation/fntguide.pdf"
+    },
+    {
+      "title": "fontspec author manual",
+      "url": "https://ctan.mirror.norbert-ruehl.de/macros/unicodetex/latex/fontspec/fontspec.pdf"
+    },
+    {
+      "title": "Latin Modern author README",
+      "url": "https://ctan.org/texarchive/fonts/lm"
+    },
+    {
+      "title": "unicode-math official CTAN page",
+      "url": "https://ctan.org/pkg/unicode-math"
+    },
+    {
+      "title": "LaTeX Project graphics bundle guide",
+      "url": "https://mirrors.ctan.org/macros/latex/required/graphics/grfguide.pdf"
+    },
+    {
+      "title": "Matplotlib PGF official documentation",
+      "url": "https://matplotlib.org/stable/users/explain/text/pgf.html"
+    },
+    {
+      "title": "PyMuPDF TextPage official documentation",
+      "url": "https://pymupdf.readthedocs.io/en/latest/textpage.html"
+    },
+    {
+      "title": "LaTeX2e unofficial reference manual, maintained at TUG/CTAN",
+      "url": "https://tug.ctan.org/info/latex2e-help-texinfo/latex2e.html#Units-of-length"
+    }
+  ],
+  "note": "Portable source titles and URLs retained; nonportable browser reference IDs removed. No source text is reproduced."
+}

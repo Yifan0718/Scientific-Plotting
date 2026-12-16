@@ -1,0 +1,3878 @@
+[
+  {
+    "id": "A01",
+    "font_resources_selected_pages": [
+      {
+        "xref": 174,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ALQSNK+LinLibertineT",
+        "resource_name": "F118",
+        "encoding": "",
+        "embedded_bytes": 104540,
+        "embedded_font_sha256": "92570077651c82d56e564dd52b33f68c690eb815cfa0e524245b49882f97552a"
+      },
+      {
+        "xref": 176,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "GFELSU+LinLibertineTB",
+        "resource_name": "F124",
+        "encoding": "",
+        "embedded_bytes": 103177,
+        "embedded_font_sha256": "c6511c07ea5a5354cfd428e1a1a6b5adbb98d27b69bd98257b7932bb7594897d"
+      },
+      {
+        "xref": 179,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "XLUKDZ+LinLibertineTI",
+        "resource_name": "F143",
+        "encoding": "",
+        "embedded_bytes": 65586,
+        "embedded_font_sha256": "3c9dd3447251abd0256021c9a693d3b94fa2979eb9e141fcc2a9a90c322e6202"
+      },
+      {
+        "xref": 217,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "KGZWOU+LinBiolinumT",
+        "resource_name": "F247",
+        "encoding": "",
+        "embedded_bytes": 40473,
+        "embedded_font_sha256": "9ec84b99d5aafdc307a2046efb29673c51955e126db1d3fed5b9431d03aa7770"
+      },
+      {
+        "xref": 445,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZKCCOH+SFRM0800",
+        "resource_name": "F338",
+        "encoding": "",
+        "embedded_bytes": 37109,
+        "embedded_font_sha256": "dc2f038a67bdbcde966b459260bc5ceb70c5ad3fd2e5e6316ae1bfeb157cdb54"
+      },
+      {
+        "xref": 444,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "KJCYCG+LinBiolinumTI",
+        "resource_name": "F342",
+        "encoding": "",
+        "embedded_bytes": 41363,
+        "embedded_font_sha256": "45c5dd7feaf463277651ebdb84fe7888ff4123c53d92b8593c8c5b248f3af7e7"
+      },
+      {
+        "xref": 173,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "BSTLLL+LinBiolinumTB",
+        "resource_name": "F115",
+        "encoding": "",
+        "embedded_bytes": 44759,
+        "embedded_font_sha256": "2bc62455c2c0603bab413fa97e9736aecb2e01b4b79d73fc96291225a4574be4"
+      },
+      {
+        "xref": 180,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ALQSNK+LinLibertineT",
+        "resource_name": "F146",
+        "encoding": "",
+        "embedded_bytes": 104540,
+        "embedded_font_sha256": "92570077651c82d56e564dd52b33f68c690eb815cfa0e524245b49882f97552a"
+      },
+      {
+        "xref": 825,
+        "extension": "n/a",
+        "type": "Type1",
+        "base_font_pdf": "Times-Roman",
+        "resource_name": "arXivStAmP",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      }
+    ]
+  },
+  {
+    "id": "A02",
+    "font_resources_selected_pages": [
+      {
+        "xref": 200,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "YBYTEO+NimbusRomNo9L-Medi",
+        "resource_name": "F107",
+        "encoding": "",
+        "embedded_bytes": 17400,
+        "embedded_font_sha256": "40f576f39187874ea372400a045d05cd952792c99003db8a26a285a7262b0594"
+      },
+      {
+        "xref": 204,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "GDVSQE+NimbusRomNo9L-Regu",
+        "resource_name": "F113",
+        "encoding": "",
+        "embedded_bytes": 22317,
+        "embedded_font_sha256": "1c38f933c84af2f13f5398cab8b4ec30f9e8df40831e2f7aba8a241dec7c8667"
+      },
+      {
+        "xref": 201,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "PODINR+CMR7",
+        "resource_name": "F23",
+        "encoding": "",
+        "embedded_bytes": 8229,
+        "embedded_font_sha256": "4dab4276659c5633767edb398cb91e9ee89dd2f7e781bcdf38cf87e9502d38c7"
+      },
+      {
+        "xref": 206,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZKPPMO+CMR10",
+        "resource_name": "F24",
+        "encoding": "",
+        "embedded_bytes": 11848,
+        "embedded_font_sha256": "a723a3a17b2807de8466ef15a63fe6475f5a9ea875b8c73224097e0fa4d9ff2d"
+      },
+      {
+        "xref": 207,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "FSQFEV+CMMI10",
+        "resource_name": "F27",
+        "encoding": "",
+        "embedded_bytes": 8241,
+        "embedded_font_sha256": "7fe4b99d115997aab99086e40019b635ef44464812ae99068e5becc1f48d2fae"
+      },
+      {
+        "xref": 203,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "SFHQIQ+CMSY7",
+        "resource_name": "F29",
+        "encoding": "",
+        "embedded_bytes": 7686,
+        "embedded_font_sha256": "fe5e65097e18da826b0ee0573bccfbb6f4f89dff13c379148ee560b8c05c254e"
+      },
+      {
+        "xref": 208,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZIGNJS+CMSY10",
+        "resource_name": "F30",
+        "encoding": "",
+        "embedded_bytes": 7789,
+        "embedded_font_sha256": "e732241856da496f835643e9cfc24ec89352d9aa16acb51bb35f4584c0c92030"
+      },
+      {
+        "xref": 205,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "SEJNKX+SFTT1000",
+        "resource_name": "F34",
+        "encoding": "",
+        "embedded_bytes": 35509,
+        "embedded_font_sha256": "77c21ebbfcba3e9a2c56ad0f0bb94821af522c747816dd6744b30b243e299af8"
+      },
+      {
+        "xref": 202,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "LGSRMW+FontAwesome5Free-Regular",
+        "resource_name": "F70",
+        "encoding": "",
+        "embedded_bytes": 10110,
+        "embedded_font_sha256": "9caf65a00bf0a802a82835f9aca396ee63b02882afa906c17b90d32669b31191"
+      },
+      {
+        "xref": 4596,
+        "extension": "n/a",
+        "type": "Type1",
+        "base_font_pdf": "Times-Roman",
+        "resource_name": "arXivStAmP",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      },
+      {
+        "xref": 233,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "IUEBFW+NimbusRomNo9L-ReguItal",
+        "resource_name": "F153",
+        "encoding": "",
+        "embedded_bytes": 17200,
+        "embedded_font_sha256": "8fdf39ef13228288622e8e72859c8182ecd9c1079b16a6ff1443d4b52b4f507f"
+      },
+      {
+        "xref": 234,
+        "extension": "n/a",
+        "type": "Type3",
+        "base_font_pdf": "",
+        "resource_name": "F1",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      }
+    ]
+  },
+  {
+    "id": "A03",
+    "font_resources_selected_pages": [
+      {
+        "xref": 606,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "LYUVSE+SFTT1000",
+        "resource_name": "F121",
+        "encoding": "",
+        "embedded_bytes": 29470,
+        "embedded_font_sha256": "5e60eb9ad2252270473c0d57d5933af6a63c1523dec96d7fb3c4080e702d5135"
+      },
+      {
+        "xref": 609,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZPUOFZ+CMSY9",
+        "resource_name": "F128",
+        "encoding": "",
+        "embedded_bytes": 7432,
+        "embedded_font_sha256": "379ba457befe0ff060bd3a928611a64f42832371f95e3705941fb3cc414b5cc5"
+      },
+      {
+        "xref": 608,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QDPIKU+SFTT0900",
+        "resource_name": "F139",
+        "encoding": "",
+        "embedded_bytes": 19883,
+        "embedded_font_sha256": "ae51c7b6f3c3ec735affbad45b1411cf68743eb3e58585ee0bc8275cf44c3dfa"
+      },
+      {
+        "xref": 496,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "TPZIBX+CMBX10",
+        "resource_name": "F140",
+        "encoding": "",
+        "embedded_bytes": 7612,
+        "embedded_font_sha256": "05041376f44203bcb09d27dbf3f05e13acc064332b3af9af1b12bd95f8f5a888"
+      },
+      {
+        "xref": 498,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZPUMJW+CMR7",
+        "resource_name": "F19",
+        "encoding": "",
+        "embedded_bytes": 8263,
+        "embedded_font_sha256": "ef3fb076785726d80c44b5fb06aefe16abecd4c5297214254a2a2e94b5b3caa0"
+      },
+      {
+        "xref": 500,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "WIGNBP+CMR10",
+        "resource_name": "F20",
+        "encoding": "",
+        "embedded_bytes": 12415,
+        "embedded_font_sha256": "9218a2de77e6abbd5a9d7420bc9173b16839942d9104cb0c5d712120b16c2654"
+      },
+      {
+        "xref": 499,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "KRDJPP+CMMI7",
+        "resource_name": "F22",
+        "encoding": "",
+        "embedded_bytes": 9660,
+        "embedded_font_sha256": "0a5d542cfdeb7a6f71bc4cf59fd01b92ad1fc749d74cc5b8cbaee3a3c1e3bba8"
+      },
+      {
+        "xref": 497,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "BFSEHX+CMMI10",
+        "resource_name": "F23",
+        "encoding": "",
+        "embedded_bytes": 11783,
+        "embedded_font_sha256": "3cd409685b22e24f6b5a410d360f5714b989ecf57c90ae7022a8a87ef6f43ea1"
+      },
+      {
+        "xref": 602,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "XXOAAK+CMSY7",
+        "resource_name": "F25",
+        "encoding": "",
+        "embedded_bytes": 8175,
+        "embedded_font_sha256": "7f3cec3b61da92ad19588bc49c70a087ce7b2bafada3edb4417cc14ef85bd7a6"
+      },
+      {
+        "xref": 607,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ALJQHS+CMSY10",
+        "resource_name": "F26",
+        "encoding": "",
+        "embedded_bytes": 8706,
+        "embedded_font_sha256": "248a0b87c627aeb34e1508da873bc12d3b9396dbdd80be1578ac08df620fc378"
+      },
+      {
+        "xref": 601,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "IXSMTS+NimbusRomNo9L-Medi",
+        "resource_name": "F80",
+        "encoding": "",
+        "embedded_bytes": 16483,
+        "embedded_font_sha256": "3df1585a1ce50f9ce0ce11842b9b8aea52e0d8f6bcbf5e691a87875c1eed4474"
+      },
+      {
+        "xref": 603,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "KCUBHU+NimbusRomNo9L-Regu",
+        "resource_name": "F86",
+        "encoding": "",
+        "embedded_bytes": 21952,
+        "embedded_font_sha256": "c4667e1091acb362342eae6a83d637682741e393833ae7ebbab0107f29801978"
+      },
+      {
+        "xref": 604,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "XODRYY+NimbusRomNo9L-ReguItal",
+        "resource_name": "F97",
+        "encoding": "",
+        "embedded_bytes": 15899,
+        "embedded_font_sha256": "003faa0831b6f547e31391267653dce051cc09bffb7b24db664aa82856da3583"
+      },
+      {
+        "xref": 700,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Roboto-Light",
+        "resource_name": "Font1",
+        "encoding": "Identity-H",
+        "embedded_bytes": 14308,
+        "embedded_font_sha256": "95cdf3f3ad2f1cc8bb662cda62cb7206308adb8b6099ccc1fe736eb322c3824c",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 701,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Roboto-Medium",
+        "resource_name": "Font3",
+        "encoding": "Identity-H",
+        "embedded_bytes": 14636,
+        "embedded_font_sha256": "80a4428a44bf5ef9cb21bdc918dc42441c7b14f96ceda154ca2b4053ccec2477",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 702,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+ArialMT",
+        "resource_name": "Font4",
+        "encoding": "Identity-H",
+        "embedded_bytes": 34004,
+        "embedded_font_sha256": "e9bad5d03d5918acc5475978a842ecf93493671e084a6b7185437bbc06dac579",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 720,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+ArialMT",
+        "resource_name": "Font10",
+        "encoding": "Identity-H",
+        "embedded_bytes": 34004,
+        "embedded_font_sha256": "e9bad5d03d5918acc5475978a842ecf93493671e084a6b7185437bbc06dac579",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 721,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+RobotoSerif-LightItalic",
+        "resource_name": "Font11",
+        "encoding": "Identity-H",
+        "embedded_bytes": 5800,
+        "embedded_font_sha256": "4bddd607b562f71412a9e344995f29b7b4634b1939cd6a7aa16aeb739de62b42",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 722,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Roboto-LightItalic",
+        "resource_name": "Font12",
+        "encoding": "Identity-H",
+        "embedded_bytes": 9708,
+        "embedded_font_sha256": "5dd846e63d197ea02a0cd26c0c2caac077616cd5af00dae6d9f7d7e07a91bcb0",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 723,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+RobotoSerif-BoldItalic",
+        "resource_name": "Font13",
+        "encoding": "Identity-H",
+        "embedded_bytes": 5340,
+        "embedded_font_sha256": "ab8b984f9cd1b706bea99a9f12e7434b40b615fd7af89c7b64ff7baaae142e04",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 712,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+RobotoSerif-Bold",
+        "resource_name": "Font2",
+        "encoding": "Identity-H",
+        "embedded_bytes": 5508,
+        "embedded_font_sha256": "52a4644720bed828eca168944a3f405d2da9ec217083b41b9782f9f90df85ae5",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 713,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+RobotoSerif-Regular",
+        "resource_name": "Font3",
+        "encoding": "Identity-H",
+        "embedded_bytes": 5508,
+        "embedded_font_sha256": "20b5a13ef027208f29980b4f75ce9098546412eb4aa4c851498c877fc3efc115",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 714,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+RobotoSerif-Italic",
+        "resource_name": "Font4",
+        "encoding": "Identity-H",
+        "embedded_bytes": 5648,
+        "embedded_font_sha256": "d84d5229666f30d0cb64a9c71628130bcde8b37f1d0190c07c48b4ee00304066",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 715,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Roboto-Regular",
+        "resource_name": "Font5",
+        "encoding": "Identity-H",
+        "embedded_bytes": 7444,
+        "embedded_font_sha256": "96d71abe886326d55d274279b58decd643e0e1f38da12c0283cdea4029f1eb37",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 716,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Roboto-Light",
+        "resource_name": "Font6",
+        "encoding": "Identity-H",
+        "embedded_bytes": 12888,
+        "embedded_font_sha256": "467c7d210934ad79c9c1f51d7f9ffc91321f6749a27d644fbb03373c20b55777",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 717,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Roboto-Bold",
+        "resource_name": "Font7",
+        "encoding": "Identity-H",
+        "embedded_bytes": 8052,
+        "embedded_font_sha256": "669ab6713b851f30de01acd7fbe7afafb0312647a6b5bea964dfb5e9666a566a",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 718,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+RobotoSerif-Light",
+        "resource_name": "Font8",
+        "encoding": "Identity-H",
+        "embedded_bytes": 6324,
+        "embedded_font_sha256": "197543b9d1d91f9c4c5aa1dd57de0c42cb803dd44ba3ec41c6c31db6ded0f13f",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 719,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Roboto-Medium",
+        "resource_name": "Font9",
+        "encoding": "Identity-H",
+        "embedded_bytes": 9968,
+        "embedded_font_sha256": "d5b6ccb7e0786b52860874146c4e28d1c8c878699ccb9dcee1efeac8705ee37d",
+        "extraction_note": "KeyError('name')"
+      }
+    ]
+  },
+  {
+    "id": "A04",
+    "font_resources_selected_pages": [
+      {
+        "xref": 547,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "YKDARK+NimbusRomNo9L-ReguItal",
+        "resource_name": "F110",
+        "encoding": "",
+        "embedded_bytes": 16448,
+        "embedded_font_sha256": "ae740c035940256925ffb0c5b2f23744bca9670406be80127cf4b4c1afaf7c1b"
+      },
+      {
+        "xref": 450,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ITIZEY+CMEX10",
+        "resource_name": "F13",
+        "encoding": "",
+        "embedded_bytes": 7454,
+        "embedded_font_sha256": "aedae0105e14ed6c0b0a7e891f508808cdc2623e6d83db15969fe1260df61880"
+      },
+      {
+        "xref": 549,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "GAWHWZ+CMR7",
+        "resource_name": "F19",
+        "encoding": "",
+        "embedded_bytes": 8932,
+        "embedded_font_sha256": "4ac783735f7b284c256f6c03cb65373c26e4e9da5048b55f295d753d9a545cb7"
+      },
+      {
+        "xref": 449,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "MZLGSW+CMR10",
+        "resource_name": "F20",
+        "encoding": "",
+        "embedded_bytes": 14011,
+        "embedded_font_sha256": "7eccf994e335a8390e6488006fad2ae83c849101f14db1f07e8ddf9470f0c9a5"
+      },
+      {
+        "xref": 448,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "EGJPTT+CMMI7",
+        "resource_name": "F22",
+        "encoding": "",
+        "embedded_bytes": 12195,
+        "embedded_font_sha256": "dda457839aedf05563ba68a2cb585b3cd461d58cf3b2244cd452faf335a9af7f"
+      },
+      {
+        "xref": 447,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "AANAEU+CMMI10",
+        "resource_name": "F23",
+        "encoding": "",
+        "embedded_bytes": 11562,
+        "embedded_font_sha256": "37f71f39abfbd7c9bf57cacba641943d524fb9d48127f7a4c6c428909dfc619a"
+      },
+      {
+        "xref": 548,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "MCVBYY+CMSY10",
+        "resource_name": "F26",
+        "encoding": "",
+        "embedded_bytes": 8928,
+        "embedded_font_sha256": "2ca6652c7b9fe3d8308a7b0c8f41e0387b07b0db1fdfdeef64ec225d1e04603a"
+      },
+      {
+        "xref": 545,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "JVFSBB+CMTT10",
+        "resource_name": "F59",
+        "encoding": "",
+        "embedded_bytes": 16361,
+        "embedded_font_sha256": "3af9ac0f9f58f3b4d788e24acfe7990ddf0c68a096ce0c477b0476f562328b70"
+      },
+      {
+        "xref": 543,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "YEEIHT+NimbusRomNo9L-Medi",
+        "resource_name": "F69",
+        "encoding": "",
+        "embedded_bytes": 18491,
+        "embedded_font_sha256": "a5432060a223456a4ea08eed41e68cede3f375cb032a4d7da36509c5cce0d6c5"
+      },
+      {
+        "xref": 544,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "TCWGJS+NimbusRomNo9L-Regu",
+        "resource_name": "F75",
+        "encoding": "",
+        "embedded_bytes": 21605,
+        "embedded_font_sha256": "0322e026765dc4ed23376aff1990b00758b98888501ba4272a4c7d74640f96db"
+      },
+      {
+        "xref": 646,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "AAAAAB+font000000002a144e18",
+        "resource_name": "G1",
+        "encoding": "Identity-H",
+        "embedded_bytes": 11024,
+        "embedded_font_sha256": "405e19ed2b45a79f238e7a6dcc0736497b39d0b1cd1d16bd4bffcf37f0c4780e",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 647,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "AAAAAC+font000000002a144e18",
+        "resource_name": "G2",
+        "encoding": "Identity-H",
+        "embedded_bytes": 8444,
+        "embedded_font_sha256": "6ea5fa62beebfb45a58884b14f63177b8d96dc9cf759a3174c6ef687701897fd",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 648,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "AAAAAD+font000000002a144e18",
+        "resource_name": "G3",
+        "encoding": "Identity-H",
+        "embedded_bytes": 46636,
+        "embedded_font_sha256": "6bee1184e224e2de3a7048cd025e994ef38b7fdd9f6004d2c876458cc357d905",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 649,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "AAAAAE+font000000002a144e18",
+        "resource_name": "G4",
+        "encoding": "Identity-H",
+        "embedded_bytes": 54400,
+        "embedded_font_sha256": "b9c2315666dd52426d2d5cc7715ac82223a8047c5c419cc114817abceef9d6f0",
+        "extraction_note": "KeyError('name')"
+      }
+    ]
+  },
+  {
+    "id": "A05",
+    "font_resources_selected_pages": [
+      {
+        "xref": 22,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "WKTJXQ+CMR7",
+        "resource_name": "F23",
+        "encoding": "",
+        "embedded_bytes": 8067,
+        "embedded_font_sha256": "8f7d27d92d09a4a8d6b542f73b260bf0a09768b5e97a4077709ac850f49a98d8"
+      },
+      {
+        "xref": 28,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "BKFWQX+CMR10",
+        "resource_name": "F24",
+        "encoding": "",
+        "embedded_bytes": 14193,
+        "embedded_font_sha256": "1d635c20e8f636cbf212ad5e4347e093fa63604f71bec45f85c65b56e3786cc2"
+      },
+      {
+        "xref": 21,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "GKNUFM+CMMI7",
+        "resource_name": "F26",
+        "encoding": "",
+        "embedded_bytes": 9562,
+        "embedded_font_sha256": "3c719ce2db3899192ea653ff79cd7eaa5b07f04db3ef2a848ba2409dafb7e61f"
+      },
+      {
+        "xref": 18,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "PAGXLA+CMMI10",
+        "resource_name": "F27",
+        "encoding": "",
+        "embedded_bytes": 14777,
+        "embedded_font_sha256": "0a25b7b4b965010eb155a796bc3834e2f4cc0fe4555781cf4d1fb644dc4dfb05"
+      },
+      {
+        "xref": 29,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZQLTBN+CMSY7",
+        "resource_name": "F29",
+        "encoding": "",
+        "embedded_bytes": 7379,
+        "embedded_font_sha256": "75468b5764e6e667909f0eeb2212fd5eda3465d07783ae24fbd76afe7bdb897b"
+      },
+      {
+        "xref": 17,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "KGLNPU+CMSY10",
+        "resource_name": "F30",
+        "encoding": "",
+        "embedded_bytes": 10014,
+        "embedded_font_sha256": "088374da45e71d8781a689420158aeaac5f0c7558d2b490374379e3a18563297"
+      },
+      {
+        "xref": 7,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QPOPTF+NimbusRomNo9L-Medi",
+        "resource_name": "F91",
+        "encoding": "",
+        "embedded_bytes": 18497,
+        "embedded_font_sha256": "b745f1ce4cd964d3f5912e26ea942cd803e31944d82b61fee2acf589225583cc"
+      },
+      {
+        "xref": 8,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "TTUCDR+NimbusRomNo9L-Regu",
+        "resource_name": "F93",
+        "encoding": "",
+        "embedded_bytes": 22073,
+        "embedded_font_sha256": "89e115117ef558c66cd75a13e51c362a2030b4c07596a70b226080f03cea0c00"
+      },
+      {
+        "xref": 9,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "PDAWUS+NimbusRomNo9L-ReguItal",
+        "resource_name": "F98",
+        "encoding": "",
+        "embedded_bytes": 17226,
+        "embedded_font_sha256": "3c6ab09ed5640948849c8b563fc211110e5df8a42171145d8625344b304de7ef"
+      },
+      {
+        "xref": 44,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "YODCQG+LiberationSerif",
+        "resource_name": "f-0-0",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 17008,
+        "embedded_font_sha256": "63c42716bc80dbffd799f07f3f2405a17fe0490f7454166be04b8a9beb751d11",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 45,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "JZTOEV+LiberationSerif-Bold",
+        "resource_name": "f-1-0",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 12020,
+        "embedded_font_sha256": "a8ee42e1a3364d1d3e4b28ecd006f4ada89a9bfa35caaa12a4f2ecd14fe30a37",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 96,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "VIQEEX+LiberationSerif",
+        "resource_name": "f-0-0",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 14268,
+        "embedded_font_sha256": "9a918881d99901e106956fce5aa03690b64c8119c18d52601a1b5656430ecd29",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 97,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "MVARVD+LiberationSerif-Bold",
+        "resource_name": "f-1-0",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 12172,
+        "embedded_font_sha256": "f25466ed673d1069bfa369f4769a4ed88cb3c8876bd5314d84c509af6492d865",
+        "extraction_note": "KeyError('name')"
+      }
+    ]
+  },
+  {
+    "id": "A06",
+    "font_resources_selected_pages": [
+      {
+        "xref": 681,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "TIJOJA+NimbusRomNo9L-Regu",
+        "resource_name": "F80",
+        "encoding": "",
+        "embedded_bytes": 21685,
+        "embedded_font_sha256": "62b1e2b10a15cd7d58e2f7a1f8deae57a5d15997a9775f1bfd54bd57e06d2755"
+      },
+      {
+        "xref": 682,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "BAFJGM+NimbusRomNo9L-ReguItal",
+        "resource_name": "F90",
+        "encoding": "",
+        "embedded_bytes": 16062,
+        "embedded_font_sha256": "9c4051647b07c71c8372d9fc066a630bc796e523bc2f3b389652e4490c42073f"
+      },
+      {
+        "xref": 800,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "AAAAAB+font000000002a1566ab",
+        "resource_name": "G1",
+        "encoding": "Identity-H",
+        "embedded_bytes": 34020,
+        "embedded_font_sha256": "1d3b11d5cfe6d31059f541df24e6ac5c64c5cbc894e58d354aca066995facf2b",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 801,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "AAAAAC+font000000002a1566ab",
+        "resource_name": "G2",
+        "encoding": "Identity-H",
+        "embedded_bytes": 37324,
+        "embedded_font_sha256": "141ec83886d66c8e1e0f91da67880950d1649dbbc0a42823bdb33fe9ee62e708",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 802,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "AAAAAD+font000000002a1566ab",
+        "resource_name": "G3",
+        "encoding": "Identity-H",
+        "embedded_bytes": 39952,
+        "embedded_font_sha256": "3a8ee5faedeced02b0b0741fc3011d398b106caf263907fec135f3fc31e86f26",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 803,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "AAAAAE+font000000002a1566ab",
+        "resource_name": "G4",
+        "encoding": "Identity-H",
+        "embedded_bytes": 42540,
+        "embedded_font_sha256": "23fb6b27ec5445495ef1aa8304d1c399c223f7b3ca7c9b5871249386ce7f6b5e",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 582,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "YVETHY+CMR7",
+        "resource_name": "F19",
+        "encoding": "",
+        "embedded_bytes": 7749,
+        "embedded_font_sha256": "f11f14ec860126617ad944bbb576e6ebf7f8c911bbfbcfb89e4ec021a80d820c"
+      },
+      {
+        "xref": 580,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "TDWMNT+CMR10",
+        "resource_name": "F20",
+        "encoding": "",
+        "embedded_bytes": 8155,
+        "embedded_font_sha256": "bcca8ba1573ddae74b6315b19b666bef20804cdc41700c1b7426b813067c8300"
+      },
+      {
+        "xref": 579,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "SVLWMR+CMMI7",
+        "resource_name": "F22",
+        "encoding": "",
+        "embedded_bytes": 9103,
+        "embedded_font_sha256": "b8c10775cf566449f8162c09332a65134f3f55f2824616c45e740da965b5ad71"
+      },
+      {
+        "xref": 578,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZCYPQI+CMMI10",
+        "resource_name": "F23",
+        "encoding": "",
+        "embedded_bytes": 11108,
+        "embedded_font_sha256": "ca6f34faa53100482a74936fef03f07bef377c006dafd9aed1d9f8e46d810d35"
+      },
+      {
+        "xref": 583,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "NSJEOL+CMSY7",
+        "resource_name": "F25",
+        "encoding": "",
+        "embedded_bytes": 7298,
+        "embedded_font_sha256": "cf8ac43c8cb1b3481277206eb91ad50cb0c78005ddfa1e6c02d382a72ee98505"
+      },
+      {
+        "xref": 581,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "XUAXUN+CMSY10",
+        "resource_name": "F26",
+        "encoding": "",
+        "embedded_bytes": 8041,
+        "embedded_font_sha256": "daae956580b44bbdd30148a75db3bca67e8f1cecd860ca99a6fdee55eeee7cf1"
+      },
+      {
+        "xref": 576,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "MHXMTM+NimbusRomNo9L-Medi",
+        "resource_name": "F74",
+        "encoding": "",
+        "embedded_bytes": 17674,
+        "embedded_font_sha256": "0eb42b883c808a6c8b4226bc8072d8efb521a01e8bf428a09471cf6f6541080f"
+      },
+      {
+        "xref": 395,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+ArialMT",
+        "resource_name": "Font2",
+        "encoding": "Identity-H",
+        "embedded_bytes": 53164,
+        "embedded_font_sha256": "91859617f77f20961dc1f1bbd2cb8f81950e66ddd67a65f18f765cfc7ef95a5c",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 396,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Arial-BoldMT",
+        "resource_name": "Font3",
+        "encoding": "Identity-H",
+        "embedded_bytes": 39168,
+        "embedded_font_sha256": "6b087bf28736d6bb1e8486c977352471a574128ad5088193da84f077cdc8cbb6",
+        "extraction_note": "KeyError('name')"
+      }
+    ]
+  },
+  {
+    "id": "A07",
+    "font_resources_selected_pages": [
+      {
+        "xref": 1079,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "VOGRBY+NimbusRomNo9L-Medi",
+        "resource_name": "F130",
+        "encoding": "",
+        "embedded_bytes": 18507,
+        "embedded_font_sha256": "94dcc3ff41f8eb8b366e80f968b9096c070d58ff4afaee9477b6d6424e37edbf"
+      },
+      {
+        "xref": 1083,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "IYRQMK+NimbusRomNo9L-Regu",
+        "resource_name": "F136",
+        "encoding": "",
+        "embedded_bytes": 22350,
+        "embedded_font_sha256": "32c2f50a892ffec6080b4099169b26ead6e13eee51d474d375c9b0fd044b4888"
+      },
+      {
+        "xref": 1085,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "NNNHZS+NimbusRomNo9L-ReguItal",
+        "resource_name": "F152",
+        "encoding": "",
+        "embedded_bytes": 17145,
+        "embedded_font_sha256": "4b99eda7b465167a12872f9d288b994084e04d9c69ed191e8604247c84384d3f"
+      },
+      {
+        "xref": 1080,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "TTFLWJ+CMR7",
+        "resource_name": "F27",
+        "encoding": "",
+        "embedded_bytes": 8835,
+        "embedded_font_sha256": "38063dd33ceb7b14e9fdfae5031beb9921374fb4c03c85176c2e6a19852b6773"
+      },
+      {
+        "xref": 1091,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "VYXVHM+CMR10",
+        "resource_name": "F28",
+        "encoding": "",
+        "embedded_bytes": 12718,
+        "embedded_font_sha256": "5978f6d94ae79c8963ba8c43e89bc6d8b16de6825992a6654a10aff7eb9cb842"
+      },
+      {
+        "xref": 1090,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "EMZZEV+CMMI10",
+        "resource_name": "F31",
+        "encoding": "",
+        "embedded_bytes": 11858,
+        "embedded_font_sha256": "c0fd68596ec7d13d7cd8e33e42d2f100e2cc79873275be3d0c10cc5d4da0b449"
+      },
+      {
+        "xref": 1086,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "CVIYDY+CMSY10",
+        "resource_name": "F34",
+        "encoding": "",
+        "embedded_bytes": 9982,
+        "embedded_font_sha256": "fe90c5d29c989db2eaafbf47956b0bb0217288d72aceabf657392e96b07ff88c"
+      },
+      {
+        "xref": 1084,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "VLONDO+SFTT1000",
+        "resource_name": "F41",
+        "encoding": "",
+        "embedded_bytes": 32246,
+        "embedded_font_sha256": "d263fc4417f8498b2d4a416b4ba6ab2688ef4d59305defbb0668a9c3bc822a83"
+      },
+      {
+        "xref": 1020,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAB+Times-Roman",
+        "resource_name": "TT1",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 12700,
+        "embedded_font_sha256": "b50a8cb8b7707b724c3ccf1719469d88546785ddf5d027d54a6ddf14efb1300b",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAB+Times-Roman"
+          ]
+        }
+      },
+      {
+        "xref": 1021,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAC+Apple-Chancery",
+        "resource_name": "TT2",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 1604,
+        "embedded_font_sha256": "4dec4e2b5b64557b4bda3600556a916e91d5c9258bfcac58ba05dca493e09016",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAC+Apple-Chancery"
+          ]
+        }
+      },
+      {
+        "xref": 1022,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAD+HelveticaNeue-Medium",
+        "resource_name": "TT3",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 1968,
+        "embedded_font_sha256": "c93a4ca0c9e41abeeeec27321c5f38523d4a81d078bc024298699ec76b8c55ae",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAD+HelveticaNeue-Medium"
+          ]
+        }
+      },
+      {
+        "xref": 1023,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAE+Times-Bold",
+        "resource_name": "TT4",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 9392,
+        "embedded_font_sha256": "31f28e896f39bd1cd1454817012f82c83b59e9cf48ae29cfa9574833376b9020",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAE+Times-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 1024,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAF+HelveticaNeue-Bold",
+        "resource_name": "TT5",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 1888,
+        "embedded_font_sha256": "b0c0559c81f71a336978e84b7120aed2ece5d13d73fdb421303ec6035adab9e3",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAF+HelveticaNeue-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 1025,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAG+TimesNewRomanPSMT",
+        "resource_name": "TT6",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 8992,
+        "embedded_font_sha256": "accc71b55809c7e04beab188ba178573714fbbf884d27a798a506b436e76b738",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAG+TimesNewRomanPSMT"
+          ]
+        }
+      },
+      {
+        "xref": 1088,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "RMCTPO+SFTT0900",
+        "resource_name": "F112",
+        "encoding": "",
+        "embedded_bytes": 40978,
+        "embedded_font_sha256": "0e06eab2c554efea46689018718f11689bad87aff86e34b9e7dae155b39dc759"
+      },
+      {
+        "xref": 1095,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "RMCTPO+SFTT0900",
+        "resource_name": "F190",
+        "encoding": "",
+        "embedded_bytes": 40978,
+        "embedded_font_sha256": "0e06eab2c554efea46689018718f11689bad87aff86e34b9e7dae155b39dc759"
+      },
+      {
+        "xref": 1082,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "FMWHDB+CMMI7",
+        "resource_name": "F30",
+        "encoding": "",
+        "embedded_bytes": 9325,
+        "embedded_font_sha256": "2cb189e9a3e58633587c8fc81d8247ee66bfc4b3f855f3e4a1c2bf940a0a7fc6"
+      },
+      {
+        "xref": 1096,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "XWPNXD+CMR6",
+        "resource_name": "F77",
+        "encoding": "",
+        "embedded_bytes": 7485,
+        "embedded_font_sha256": "4c58839088b2c1ea4b23afebdd351c765cced48aa6feeb03bdd0285724a9a6a2"
+      },
+      {
+        "xref": 1092,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QOAATH+CMMI9",
+        "resource_name": "F78",
+        "encoding": "",
+        "embedded_bytes": 8080,
+        "embedded_font_sha256": "48d61f6d1a64bbac7161ce32bb800228d64aef19839d5d6803884c273f19a484"
+      },
+      {
+        "xref": 1098,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QMQMTV+CMMI6",
+        "resource_name": "F79",
+        "encoding": "",
+        "embedded_bytes": 7657,
+        "embedded_font_sha256": "b9bc855d61194b81c9dc3e48134cbffa6abc879bd1033a14920ca6177cbb282f"
+      },
+      {
+        "xref": 1097,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "NFLPZU+CMSY9",
+        "resource_name": "F80",
+        "encoding": "",
+        "embedded_bytes": 7707,
+        "embedded_font_sha256": "3b99b17ae46ca05500e9c7d6f49a0f7b6c4c00323351a5879be7afac5c1591b3"
+      },
+      {
+        "xref": 1093,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "JPRVFV+CMBX9",
+        "resource_name": "F88",
+        "encoding": "",
+        "embedded_bytes": 7725,
+        "embedded_font_sha256": "49e5e9f4e6670830ee59329f80af855ae4746cbcb9a5a1792292efa2ebbd0538"
+      },
+      {
+        "xref": 1094,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "XDFAFZ+CMBX6",
+        "resource_name": "F89",
+        "encoding": "",
+        "embedded_bytes": 7426,
+        "embedded_font_sha256": "146c0e6120215da8c0797065a9794828fc18def416fe4df05bc71140b9f64d92"
+      }
+    ]
+  },
+  {
+    "id": "A08",
+    "font_resources_selected_pages": [
+      {
+        "xref": 145,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "IQFYZQ+NimbusRomNo9L-Regu",
+        "resource_name": "F143",
+        "encoding": "",
+        "embedded_bytes": 21617,
+        "embedded_font_sha256": "418714aad4cf7febe044b609cf5174631b3cf532fbc2e37d131c15ec6aa25ea8"
+      },
+      {
+        "xref": 147,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "OBFOJR+NimbusRomNo9L-Medi",
+        "resource_name": "F154",
+        "encoding": "",
+        "embedded_bytes": 18065,
+        "embedded_font_sha256": "74a55f357388009e2b529332ac69622a7c14157a3869e65fddc4cbf197029880"
+      },
+      {
+        "xref": 151,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "HTAJWM+NimbusRomNo9L-ReguItal",
+        "resource_name": "F179",
+        "encoding": "",
+        "embedded_bytes": 16970,
+        "embedded_font_sha256": "81d7aca7df8c01384a409afa50d2fc7760ec2d22baec60af51f0d57483c3d4a8"
+      },
+      {
+        "xref": 214,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAB+HelveticaNeue-Bold",
+        "resource_name": "TT1",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 10544,
+        "embedded_font_sha256": "bc19b78e510f1bc2978b7820f437e2939266d73811389dab39cddc59c9d95864",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAB+HelveticaNeue-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 215,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAC+AmericanTypewriter",
+        "resource_name": "TT2",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 13032,
+        "embedded_font_sha256": "2a2525a795a36384333169887f21528b6b1194c43c4128e1e7991bf3c6e366ab",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAC+AmericanTypewriter"
+          ]
+        }
+      },
+      {
+        "xref": 216,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAD+HelveticaNeue",
+        "resource_name": "TT3",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 7324,
+        "embedded_font_sha256": "7ff04c4b27333a8297ee5c26bac40282a47394dfa7433617c347fdfd511c7d17",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAD+HelveticaNeue"
+          ]
+        }
+      },
+      {
+        "xref": 217,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAE+HelveticaNeue-Light",
+        "resource_name": "TT4",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 11180,
+        "embedded_font_sha256": "16d4905b1265338878327dea8011a28378d012771723bf61c489e572e319e61a",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAE+HelveticaNeue-Light"
+          ]
+        }
+      },
+      {
+        "xref": 218,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAF+HelveticaNeue-LightItalic",
+        "resource_name": "TT5",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 1476,
+        "embedded_font_sha256": "e720a53876304f293e42655d4be43af1bdde016136c736cca0d416b87ebf25e2",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAF+HelveticaNeue-LightItalic"
+          ]
+        }
+      },
+      {
+        "xref": 219,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAG+HelveticaNeue-Medium",
+        "resource_name": "TT6",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 14836,
+        "embedded_font_sha256": "cef3ea629963fae0ef66ef63f020549028775758c8dcd4f751488f74942aa891",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAG+HelveticaNeue-Medium"
+          ]
+        }
+      },
+      {
+        "xref": 334,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "MIIQIK+CMR7",
+        "resource_name": "F23",
+        "encoding": "",
+        "embedded_bytes": 8438,
+        "embedded_font_sha256": "4cd3b4358532cbe5308ba08a87c9cdd021f6ae3d2f3a758307070d952631e0eb"
+      },
+      {
+        "xref": 333,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "HBLQTK+CMR10",
+        "resource_name": "F24",
+        "encoding": "",
+        "embedded_bytes": 13692,
+        "embedded_font_sha256": "17e5da070b9e4cfc0fc20243bb6214ec0c8895360bf8246077b4f3ab87ac7a13"
+      },
+      {
+        "xref": 335,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "AALHRF+CMMI7",
+        "resource_name": "F26",
+        "encoding": "",
+        "embedded_bytes": 11391,
+        "embedded_font_sha256": "86de95a355068dccb69133b3497cb860cd5e49eda5259e0edb179de11d403316"
+      },
+      {
+        "xref": 332,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "HRUOIB+CMMI10",
+        "resource_name": "F27",
+        "encoding": "",
+        "embedded_bytes": 12796,
+        "embedded_font_sha256": "c9d8a22c6178c1b85cc1cb64363bc7994d7db9fd2bc01cf37b2e44fda0ff18ed"
+      },
+      {
+        "xref": 149,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "SZSKGD+CMSY10",
+        "resource_name": "F30",
+        "encoding": "",
+        "embedded_bytes": 9972,
+        "embedded_font_sha256": "b1ffee8ae93fd95efec3fdcd8c52f7d0139502f11c0e362aae31f21247aae677"
+      }
+    ]
+  },
+  {
+    "id": "A09",
+    "font_resources_selected_pages": [
+      {
+        "xref": 149,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "OQMUYS+NimbusRomNo9L-Medi",
+        "resource_name": "F124",
+        "encoding": "",
+        "embedded_bytes": 17188,
+        "embedded_font_sha256": "e1158588d73230d4806674a57fa6783654cc579f15875507540ee0bf71485a7a"
+      },
+      {
+        "xref": 151,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "DUYEHI+NimbusRomNo9L-Regu",
+        "resource_name": "F130",
+        "encoding": "",
+        "embedded_bytes": 21682,
+        "embedded_font_sha256": "9f85840c0a3ffc2655857e18423d2ff4a42a63ed49477190eba48494ddf0020c"
+      },
+      {
+        "xref": 150,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "YDWKCI+CMR8",
+        "resource_name": "F47",
+        "encoding": "",
+        "embedded_bytes": 8252,
+        "embedded_font_sha256": "22a227f202ff81d7fb9588cc8bf65ba2ce98a22b656a127b3b70a00a920b93df"
+      },
+      {
+        "xref": 152,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "IXUFUV+Inconsolatazi4-Regular",
+        "resource_name": "F70",
+        "encoding": "",
+        "embedded_bytes": 16448,
+        "embedded_font_sha256": "403bf6f4010befe138ecb03aaa79469afb97587002e98e6b3c19a89c9f4b904f"
+      },
+      {
+        "xref": 843,
+        "extension": "n/a",
+        "type": "Type1",
+        "base_font_pdf": "Times-Roman",
+        "resource_name": "arXivStAmP",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      },
+      {
+        "xref": 162,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAK+Calibri-Bold",
+        "resource_name": "TT10",
+        "encoding": "",
+        "embedded_bytes": 14760,
+        "embedded_font_sha256": "5cb339bd048233fa6fc2782ed928157ed1d0030345f8f144d89a9f7db5029609",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAK+Calibri-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 163,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAC+TimesNewRomanPS-BoldMT",
+        "resource_name": "TT2",
+        "encoding": "",
+        "embedded_bytes": 9944,
+        "embedded_font_sha256": "b9e4cd67cd04fcb5a6b3cd3f9420228a5801b2b72135f2f9964024f4c0c2f81d",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAC+TimesNewRomanPS-BoldMT"
+          ]
+        }
+      },
+      {
+        "xref": 164,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAE+TimesNewRomanPSMT",
+        "resource_name": "TT4",
+        "encoding": "",
+        "embedded_bytes": 35740,
+        "embedded_font_sha256": "782bb9ea1c1b64a2e8f9b47c7b0671b5fd0173c8c653c8a07dd8812f18960bd3",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAE+TimesNewRomanPSMT"
+          ]
+        }
+      },
+      {
+        "xref": 165,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAG+SegoeUISymbol",
+        "resource_name": "TT6",
+        "encoding": "",
+        "embedded_bytes": 7976,
+        "embedded_font_sha256": "1d48c860569f03d2a544dac771c8c7c7b84a2ab56b2dd9761953f8eabc4254a6",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAG+SegoeUISymbol"
+          ]
+        }
+      },
+      {
+        "xref": 166,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAI+Calibri-Bold",
+        "resource_name": "TT8",
+        "encoding": "",
+        "embedded_bytes": 18388,
+        "embedded_font_sha256": "c2af1e9df130c162e31dc18d907c8d9fcdc4ea59a4ab74e9538f2e7085e9ab87",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAI+Calibri-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 321,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "YMYBFD+CMMI10",
+        "resource_name": "F235",
+        "encoding": "",
+        "embedded_bytes": 10868,
+        "embedded_font_sha256": "d660a79742bed9ca052decfe7f1be03ad2e5f9eb7ca3338d323ea81233057e6d"
+      },
+      {
+        "xref": 319,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "FEBDNG+CMSY10",
+        "resource_name": "F236",
+        "encoding": "",
+        "embedded_bytes": 9564,
+        "embedded_font_sha256": "50d8a9012f84f43d06d894ad64fe7a857078ea15585d273153e83ea2ba15bd17"
+      },
+      {
+        "xref": 315,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "FZCHGZ+NimbusRomNo9L-ReguItal",
+        "resource_name": "F248",
+        "encoding": "",
+        "embedded_bytes": 17186,
+        "embedded_font_sha256": "d534d52de8e61e83af7d43e9adf179eaa4692be0e864a220f6dba1da85602a86"
+      },
+      {
+        "xref": 320,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "CZKGAS+CMR10",
+        "resource_name": "F33",
+        "encoding": "",
+        "embedded_bytes": 7574,
+        "embedded_font_sha256": "cb98226fbca2cbe27cb912abdc2f363c2ccdc2f650988f3cd8edf7ca6951d32f"
+      },
+      {
+        "xref": 323,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "WIRDCL+CMR6",
+        "resource_name": "F48",
+        "encoding": "",
+        "embedded_bytes": 7302,
+        "embedded_font_sha256": "3cc0f0d9c5670d63dfeeec1d3fbcea9331821a889b045f696f31010ffbd68d1b"
+      },
+      {
+        "xref": 322,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "MRXPRJ+CMMI8",
+        "resource_name": "F50",
+        "encoding": "",
+        "embedded_bytes": 8503,
+        "embedded_font_sha256": "f651b9a884f8a73d6405936a4acf9ab968bc13eae074bbd8e915f6dde42828bf"
+      },
+      {
+        "xref": 324,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "EWOGKR+CMMI6",
+        "resource_name": "F51",
+        "encoding": "",
+        "embedded_bytes": 7478,
+        "embedded_font_sha256": "0ce3f03a4095e6f6e4cc677b3912fda26069c750afea8d6442a1f37cbf03bfdc"
+      },
+      {
+        "xref": 346,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAM+Arial-BoldItalicMT",
+        "resource_name": "TT12",
+        "encoding": "",
+        "embedded_bytes": 540,
+        "embedded_font_sha256": "7f4626621d1f802ca4c26f37840076f1f1f19da1326236da71ee13c4a52acdbb",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAM+Arial-BoldItalicMT"
+          ]
+        }
+      },
+      {
+        "xref": 347,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAO+ArialMT",
+        "resource_name": "TT14",
+        "encoding": "",
+        "embedded_bytes": 504,
+        "embedded_font_sha256": "8b3b482c2bdc8a88fe8bb4a7a33de9f18d7b908f7fd331a8b9d992c40bcdce6d",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAO+ArialMT"
+          ]
+        }
+      },
+      {
+        "xref": 348,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAQ+TimesNewRomanPSMT",
+        "resource_name": "TT16",
+        "encoding": "",
+        "embedded_bytes": 25304,
+        "embedded_font_sha256": "b6863094abaf8694e13b0b1e212de47757cfad1754133559b46570eb72ee31e0",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAQ+TimesNewRomanPSMT"
+          ]
+        }
+      },
+      {
+        "xref": 349,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAS+TimesNewRomanPS-ItalicMT",
+        "resource_name": "TT18",
+        "encoding": "",
+        "embedded_bytes": 12048,
+        "embedded_font_sha256": "6a45376553b304b21484748ba5d331475c9fe2b135ed50447dfd539b1e195634",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAS+TimesNewRomanPS-ItalicMT"
+          ]
+        }
+      },
+      {
+        "xref": 350,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAU+TimesNewRomanPS-BoldMT",
+        "resource_name": "TT20",
+        "encoding": "",
+        "embedded_bytes": 9724,
+        "embedded_font_sha256": "ea49b32d8551169e92d12ade80fee99d68816b58aaaaede4f3c30a9fe2c79e9e",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAU+TimesNewRomanPS-BoldMT"
+          ]
+        }
+      },
+      {
+        "xref": 351,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAW+TimesNewRomanPS-BoldMT",
+        "resource_name": "TT22",
+        "encoding": "",
+        "embedded_bytes": 9748,
+        "embedded_font_sha256": "e2b28aafdd6c8ce94696b439be573d6c46b557ecd8f0ec594bb2432f74f120fb",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAW+TimesNewRomanPS-BoldMT"
+          ]
+        }
+      },
+      {
+        "xref": 352,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAY+Calibri-Bold",
+        "resource_name": "TT24",
+        "encoding": "",
+        "embedded_bytes": 15944,
+        "embedded_font_sha256": "a8b4e64bdffd44eb1effd640c640fa626f94e3db3fbc4712f9ce59aea8f6d01b",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAY+Calibri-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 353,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAABA+Calibri-Bold",
+        "resource_name": "TT26",
+        "encoding": "",
+        "embedded_bytes": 13660,
+        "embedded_font_sha256": "8fc93957bc0edc3fe2e8dba0fe9ee9df57d8a5d1a00d0329bb29a458001f9dbe",
+        "embedded_name_table": {
+          "6": [
+            "AAAABA+Calibri-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 354,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAABC+Calibri",
+        "resource_name": "TT28",
+        "encoding": "",
+        "embedded_bytes": 23664,
+        "embedded_font_sha256": "ff6c2c3380d2a4469ceff0e37eda61e2d3a7969d83f0241574c58321c5303072",
+        "embedded_name_table": {
+          "6": [
+            "AAAABC+Calibri"
+          ]
+        }
+      },
+      {
+        "xref": 355,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAABE+Calibri-Bold",
+        "resource_name": "TT30",
+        "encoding": "",
+        "embedded_bytes": 15536,
+        "embedded_font_sha256": "614b819cda909af0e2a54e789529c766b3c932b5b2801f38d1234a0095622011",
+        "embedded_name_table": {
+          "6": [
+            "AAAABE+Calibri-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 356,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAABG+Calibri",
+        "resource_name": "TT32",
+        "encoding": "",
+        "embedded_bytes": 21184,
+        "embedded_font_sha256": "8366d83f4612cdf42db55aa96ae97799cbf20fdd549da8a606f99aa7d31605a2",
+        "embedded_name_table": {
+          "6": [
+            "AAAABG+Calibri"
+          ]
+        }
+      },
+      {
+        "xref": 357,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAABI+Calibri-BoldItalic",
+        "resource_name": "TT34",
+        "encoding": "",
+        "embedded_bytes": 10992,
+        "embedded_font_sha256": "316cc4c1e9812d03c7c883c4d6e08904286f29d9a22d65a7914027fbe8ef6b21",
+        "embedded_name_table": {
+          "6": [
+            "AAAABI+Calibri-BoldItalic"
+          ]
+        }
+      },
+      {
+        "xref": 358,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAABK+TimesNewRomanPSMT",
+        "resource_name": "TT36",
+        "encoding": "",
+        "embedded_bytes": 12212,
+        "embedded_font_sha256": "37b621309e97e7fbc260eb2eabe08f0a9a565185822f7fd27d5da43008d375f7",
+        "embedded_name_table": {
+          "6": [
+            "AAAABK+TimesNewRomanPSMT"
+          ]
+        }
+      },
+      {
+        "xref": 359,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAABM+TimesNewRomanPSMT",
+        "resource_name": "TT38",
+        "encoding": "",
+        "embedded_bytes": 12220,
+        "embedded_font_sha256": "64bbae75f79afa9914f79b8951b211846ea2d755c5a81c00315fd2320bf5dac1",
+        "embedded_name_table": {
+          "6": [
+            "AAAABM+TimesNewRomanPSMT"
+          ]
+        }
+      },
+      {
+        "xref": 360,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAABO+TimesNewRomanPSMT",
+        "resource_name": "TT40",
+        "encoding": "",
+        "embedded_bytes": 17408,
+        "embedded_font_sha256": "14dbc1e9bac6a93562f0a64282a9f6d5823d77da436dbab471f44bdbc3af8563",
+        "embedded_name_table": {
+          "6": [
+            "AAAABO+TimesNewRomanPSMT"
+          ]
+        }
+      },
+      {
+        "xref": 361,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAABQ+Arial-BoldItalicMT",
+        "resource_name": "TT42",
+        "encoding": "",
+        "embedded_bytes": 628,
+        "embedded_font_sha256": "f589d0f54cc63db814b48a8dc4e014504c34df773da715b2585f522519e3dde2",
+        "embedded_name_table": {
+          "6": [
+            "AAAABQ+Arial-BoldItalicMT"
+          ]
+        }
+      },
+      {
+        "xref": 362,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAABS+ArialMT",
+        "resource_name": "TT44",
+        "encoding": "",
+        "embedded_bytes": 2420,
+        "embedded_font_sha256": "98e740d9c36075df7c4691b2c51ed06936f58e52c135e753606d3c7326d97fee",
+        "embedded_name_table": {
+          "6": [
+            "AAAABS+ArialMT"
+          ]
+        }
+      },
+      {
+        "xref": 363,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAI+Calibri-Bold",
+        "resource_name": "TT8",
+        "encoding": "",
+        "embedded_bytes": 18388,
+        "embedded_font_sha256": "c2af1e9df130c162e31dc18d907c8d9fcdc4ea59a4ab74e9538f2e7085e9ab87",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAI+Calibri-Bold"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "A10",
+    "font_resources_selected_pages": [
+      {
+        "xref": 52,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QOLPOJ+NimbusRomNo9L-Medi",
+        "resource_name": "F158",
+        "encoding": "",
+        "embedded_bytes": 17167,
+        "embedded_font_sha256": "cc0cdd3a519279d12b93429e95ffe5279d1cfc44ee7e79620e7fb8f8812d74c2"
+      },
+      {
+        "xref": 54,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "RMXCPE+NimbusRomNo9L-Regu",
+        "resource_name": "F164",
+        "encoding": "",
+        "embedded_bytes": 21329,
+        "embedded_font_sha256": "dbc63cda842dd10a816175798fd9df80840efda22b5e5aba67d26bc3049f78ac"
+      },
+      {
+        "xref": 57,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "GYLNIJ+NimbusRomNo9L-ReguItal",
+        "resource_name": "F175",
+        "encoding": "",
+        "embedded_bytes": 17089,
+        "embedded_font_sha256": "7c0e5c7675a25591924800cee8117becbcfefee9b1e1195a13ee325c0deac383"
+      },
+      {
+        "xref": 124,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Comfortaa-Bold",
+        "resource_name": "Font11",
+        "encoding": "Identity-H",
+        "embedded_bytes": 7968,
+        "embedded_font_sha256": "5982f11249371d53bca8721fba465be28723b816a3e96ccdf6f349c7079142c5",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 123,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Arial-BoldMT",
+        "resource_name": "Font5",
+        "encoding": "Identity-H",
+        "embedded_bytes": 39748,
+        "embedded_font_sha256": "f241492bab2777400d0aba572f63ee2d641000b5880cf69865dfe209d492fec1",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 55,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "BQEEVW+Inconsolatazi4-Regular",
+        "resource_name": "F82",
+        "encoding": "",
+        "embedded_bytes": 23258,
+        "embedded_font_sha256": "334cd52b4130359634578e93b8b2290d0fe8e9f75aa184afa667f4c7cf3359c6"
+      },
+      {
+        "xref": 286,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Arial-BoldMT",
+        "resource_name": "Font11",
+        "encoding": "Identity-H",
+        "embedded_bytes": 40688,
+        "embedded_font_sha256": "a90838300a8e32c71f3412b00a40a0e074ea3feb92622bf05230fb7e72278e48",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 287,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Comfortaa-Bold",
+        "resource_name": "Font12",
+        "encoding": "Identity-H",
+        "embedded_bytes": 6056,
+        "embedded_font_sha256": "dbf2177162675842d585e12eea5e8b25d6b81a9be1a59fc26eecaef0c3e9242b",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 283,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Comfortaa-Medium",
+        "resource_name": "Font5",
+        "encoding": "Identity-H",
+        "embedded_bytes": 7388,
+        "embedded_font_sha256": "d352a25606728c0104e37781b80db234f8991136b85a63eeccde4bede29cea13",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 284,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+ArialMT",
+        "resource_name": "Font6",
+        "encoding": "Identity-H",
+        "embedded_bytes": 57472,
+        "embedded_font_sha256": "275b03779e9a1314609aad311de13e69a3d10bd459a9d6d4707f579c778a1592",
+        "extraction_note": "KeyError('name')"
+      },
+      {
+        "xref": 285,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "MUFUZY+Arial-ItalicMT",
+        "resource_name": "Font7",
+        "encoding": "Identity-H",
+        "embedded_bytes": 25688,
+        "embedded_font_sha256": "07a0893b12536b5851ef46c6e4d6008ddada31cd3bf4a15e2e073d317e91485f",
+        "extraction_note": "KeyError('name')"
+      }
+    ]
+  },
+  {
+    "id": "A11",
+    "font_resources_selected_pages": [
+      {
+        "xref": 90,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ATYBKD+NimbusRomNo9L-Medi",
+        "resource_name": "F135",
+        "encoding": "",
+        "embedded_bytes": 16101,
+        "embedded_font_sha256": "1671cb980d33f241a5bf84a2ea7d702dbb0dcb8795229d4e73e98c29c3a88109"
+      },
+      {
+        "xref": 91,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "GEHEJF+NimbusRomNo9L-Regu",
+        "resource_name": "F136",
+        "encoding": "",
+        "embedded_bytes": 21933,
+        "embedded_font_sha256": "3c4681c14f66b45a5731f6bb36fc538fae298e20883525cded04437d4ca1f54b"
+      },
+      {
+        "xref": 92,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZUONWR+CMSY10",
+        "resource_name": "F137",
+        "encoding": "",
+        "embedded_bytes": 8365,
+        "embedded_font_sha256": "72ed0924826619bfd7bbf75dc14e15bb7b87e265607d06a9ce7fdc06f247501e"
+      },
+      {
+        "xref": 99,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "MHWBBD+NimbusRomNo9L-ReguItal",
+        "resource_name": "F152",
+        "encoding": "",
+        "embedded_bytes": 17171,
+        "embedded_font_sha256": "6848646a9134d351bea3a9fb7a6f17c9a3b0b7c4ca5b8dc7291a269d488e81b9"
+      },
+      {
+        "xref": 113,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "NGHAGP+StandardSymL-Slant_167",
+        "resource_name": "F169",
+        "encoding": "",
+        "embedded_bytes": 2661,
+        "embedded_font_sha256": "1173a40f05db0d1c5079aa89b7cf9669785edf66385d44404b68ef1e3909f4ff"
+      },
+      {
+        "xref": 111,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "RYMXOW+rsfs10",
+        "resource_name": "F171",
+        "encoding": "",
+        "embedded_bytes": 3395,
+        "embedded_font_sha256": "0703de69f40e941ca1353cc84c7645c9961e066ba854361036383c8992136a43"
+      },
+      {
+        "xref": 112,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "XYLMEX+CMMI10",
+        "resource_name": "F27",
+        "encoding": "",
+        "embedded_bytes": 7404,
+        "embedded_font_sha256": "3c5f68f297b88c3c10d9eeb9afde8dc397b5422201fcf9bd484de5c221ebc64c"
+      },
+      {
+        "xref": 117,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAC+LiSungLight",
+        "resource_name": "TT2",
+        "encoding": "",
+        "embedded_bytes": 3764,
+        "embedded_font_sha256": "8d65a025fccdcfb62430c7f723cf79a311a3169de287e3d836f3d64587e8efbe",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAC+LiSungLight"
+          ]
+        }
+      },
+      {
+        "xref": 96,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "HYQHOA+NimbusMonL-Regu",
+        "resource_name": "F151",
+        "encoding": "",
+        "embedded_bytes": 14100,
+        "embedded_font_sha256": "71a2a12ee6688bc54363a49e34cc262fa295a7a07289545e5a0706605c6df64c"
+      }
+    ]
+  },
+  {
+    "id": "A12",
+    "font_resources_selected_pages": [
+      {
+        "xref": 138,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "FUYDEJ+NimbusRomNo9L-Regu",
+        "resource_name": "F121",
+        "encoding": "",
+        "embedded_bytes": 22395,
+        "embedded_font_sha256": "ec487384fb84859b4113b1a06bbe5d8aa75b70e0cbae9d59f1dcce3245b1c551"
+      },
+      {
+        "xref": 137,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "HSPTIN+SFTT1000",
+        "resource_name": "F34",
+        "encoding": "",
+        "embedded_bytes": 30811,
+        "embedded_font_sha256": "0d5da7f1d76a81c40b582d0bf6c98d8371bd445929c39ffccd44bf7e6f5e1fd3"
+      },
+      {
+        "xref": 194,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "BCDHEE+CourierNewPS-BoldMT",
+        "resource_name": "F4",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 57608,
+        "embedded_font_sha256": "3a6313bb56c7818d97411411b76e731c6d9a9642b3b3c6cec92648a3eb29216d",
+        "embedded_name_table": {
+          "1": [
+            "Courier New"
+          ],
+          "2": [
+            "Bold",
+            "Fet",
+            "Fett",
+            "Félkövér",
+            "Gras",
+            "Grassetto",
+            "Halvfet",
+            "Kalın",
+            "Krepko",
+            "Lihavoitu",
+            "Lodia",
+            "Negreta",
+            "Negrita",
+            "Negrito",
+            "Pogrubiony",
+            "Tučné",
+            "Vet",
+            "fed",
+            "tučné",
+            "đậm",
+            "Έντονα",
+            "Полужирный"
+          ],
+          "4": [
+            "Courier New Bold",
+            "Courier New Fet",
+            "Courier New Fett",
+            "Courier New Félkövér",
+            "Courier New Gras",
+            "Courier New Grassetto",
+            "Courier New Halvfet",
+            "Courier New Kalın",
+            "Courier New Krepko",
+            "Courier New Lihavoitu",
+            "Courier New Lodia",
+            "Courier New Negreta",
+            "Courier New Negrita",
+            "Courier New Negrito",
+            "Courier New Pogrubiony",
+            "Courier New Tučné",
+            "Courier New Vet",
+            "Courier New fed",
+            "Courier New tučné",
+            "Courier New đậm",
+            "Courier New Έντονα",
+            "Courier New Полужирный"
+          ],
+          "6": [
+            "CourierNewPS-BoldMT"
+          ]
+        }
+      },
+      {
+        "xref": 195,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "BCDIEE+CourierNewPSMT",
+        "resource_name": "F5",
+        "encoding": "Identity-H",
+        "embedded_bytes": 54808,
+        "embedded_font_sha256": "4ea758f6e2693316f02c7ecc5df96b34d79702d414b9692219db56c4fc37fcf3",
+        "embedded_name_table": {
+          "1": [
+            "Courier New"
+          ],
+          "2": [
+            "Arrunta",
+            "Navadno",
+            "Normaali",
+            "Normal",
+            "Normale",
+            "Normalny",
+            "Normál",
+            "Normálne",
+            "Regular",
+            "Standaard",
+            "Standard",
+            "normal",
+            "obyčejné",
+            "thường",
+            "Κανονικά",
+            "Обычный"
+          ],
+          "4": [
+            "Courier New"
+          ],
+          "6": [
+            "CourierNewPSMT"
+          ]
+        }
+      },
+      {
+        "xref": 196,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "BCDJEE+Consolas",
+        "resource_name": "F6",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 54492,
+        "embedded_font_sha256": "3ff5a962e8517542c3e172c723de4757ef6f78e509239c97c63e4f94dc938602",
+        "embedded_name_table": {
+          "1": [
+            "Consolas"
+          ],
+          "2": [
+            "Regular"
+          ],
+          "4": [
+            "Consolas"
+          ],
+          "6": [
+            "Consolas"
+          ]
+        }
+      },
+      {
+        "xref": 191,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "BCDKEE+Consolas-Bold",
+        "resource_name": "F7",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 38900,
+        "embedded_font_sha256": "ca61ffe44dc4642b338d4f727d225045b546a2f9a7f64a22f9da817c9e94e23c",
+        "embedded_name_table": {
+          "1": [
+            "Consolas"
+          ],
+          "2": [
+            "Bold"
+          ],
+          "4": [
+            "Consolas Bold"
+          ],
+          "6": [
+            "Consolas-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 192,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "BCDLEE+Consolas",
+        "resource_name": "F8",
+        "encoding": "Identity-H",
+        "embedded_bytes": 54492,
+        "embedded_font_sha256": "3ff5a962e8517542c3e172c723de4757ef6f78e509239c97c63e4f94dc938602",
+        "embedded_name_table": {
+          "1": [
+            "Consolas"
+          ],
+          "2": [
+            "Regular"
+          ],
+          "4": [
+            "Consolas"
+          ],
+          "6": [
+            "Consolas"
+          ]
+        }
+      },
+      {
+        "xref": 193,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "BCDMEE+CourierNewPSMT",
+        "resource_name": "F9",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 54808,
+        "embedded_font_sha256": "4ea758f6e2693316f02c7ecc5df96b34d79702d414b9692219db56c4fc37fcf3",
+        "embedded_name_table": {
+          "1": [
+            "Courier New"
+          ],
+          "2": [
+            "Arrunta",
+            "Navadno",
+            "Normaali",
+            "Normal",
+            "Normale",
+            "Normalny",
+            "Normál",
+            "Normálne",
+            "Regular",
+            "Standaard",
+            "Standard",
+            "normal",
+            "obyčejné",
+            "thường",
+            "Κανονικά",
+            "Обычный"
+          ],
+          "4": [
+            "Courier New"
+          ],
+          "6": [
+            "CourierNewPSMT"
+          ]
+        }
+      },
+      {
+        "xref": 136,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "RZGSOU+NimbusRomNo9L-Medi",
+        "resource_name": "F112",
+        "encoding": "",
+        "embedded_bytes": 17328,
+        "embedded_font_sha256": "f5442ef062575a738eb0b488e65acc63c678e6dbe1a2b3abbe9f2441ae81deed"
+      },
+      {
+        "xref": 253,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "EEOWKD+NimbusRomNo9L-ReguItal",
+        "resource_name": "F172",
+        "encoding": "",
+        "embedded_bytes": 16813,
+        "embedded_font_sha256": "21d94d61046bda4d62c513fd82467da7a9e994c4482099b8160ed870eb944d6e"
+      },
+      {
+        "xref": 139,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "NZWGIV+CMR10",
+        "resource_name": "F24",
+        "encoding": "",
+        "embedded_bytes": 12346,
+        "embedded_font_sha256": "f01819dee669cb11821fd0b994aecc7490460b82e0d06e64bdd9d136999feef4"
+      },
+      {
+        "xref": 255,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "BFIUOI+CMMI7",
+        "resource_name": "F26",
+        "encoding": "",
+        "embedded_bytes": 9622,
+        "embedded_font_sha256": "88ead0398821352e9959f6848b693a3210b1c617be5ea684e5af5aec70228809"
+      },
+      {
+        "xref": 254,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "JVFMKU+CMMI10",
+        "resource_name": "F27",
+        "encoding": "",
+        "embedded_bytes": 12012,
+        "embedded_font_sha256": "e6a08b7c9d10963b4790906a48e2bbfc5e64bd095d150241a93091f7ae85217c"
+      },
+      {
+        "xref": 263,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "BCDEEE+Calibri-Bold",
+        "resource_name": "F1",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 111548,
+        "embedded_font_sha256": "37bc91e4ab69a43c1ffad7e9a0ff4ec81126e85200579cc832e8e773d21ab828",
+        "embedded_name_table": {
+          "1": [
+            "Calibri"
+          ],
+          "2": [
+            "Bold"
+          ],
+          "4": [
+            "Calibri Bold"
+          ],
+          "6": [
+            "Calibri-Bold"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "A13",
+    "font_resources_selected_pages": [
+      {
+        "xref": 146,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ITIMOI+NimbusRomNo9L-Medi",
+        "resource_name": "F101",
+        "encoding": "",
+        "embedded_bytes": 17416,
+        "embedded_font_sha256": "b98507bcec3cfdf8527842eeabae8fbcd999cabeb4cee767c379cf65f690530c"
+      },
+      {
+        "xref": 150,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "GRCPOG+NimbusRomNo9L-Regu",
+        "resource_name": "F108",
+        "encoding": "",
+        "embedded_bytes": 22111,
+        "embedded_font_sha256": "84eaf8242fbf6598186dcb3d6c95a9fb68221e06b42060e9d70371036d493420"
+      },
+      {
+        "xref": 183,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "COKTZV+SFTT0900",
+        "resource_name": "F138",
+        "encoding": "",
+        "embedded_bytes": 30741,
+        "embedded_font_sha256": "0a17c0b77cce66da150cb8936ac37ddc223804e8cf1c50198858ceb367d0ed86"
+      },
+      {
+        "xref": 181,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "TLGYZN+NimbusRomNo9L-ReguItal",
+        "resource_name": "F158",
+        "encoding": "",
+        "embedded_bytes": 18927,
+        "embedded_font_sha256": "1004ad2afa117841ef76bccc69c8b0f09bb90d8cc8bbfefdbfda0ad802d87fd7"
+      },
+      {
+        "xref": 200,
+        "extension": "n/a",
+        "type": "TrueType",
+        "base_font_pdf": "TimesNewRomanPS-BoldMT",
+        "resource_name": "F1",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      },
+      {
+        "xref": 201,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "BCDEEE+Calibri",
+        "resource_name": "F2",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 127816,
+        "embedded_font_sha256": "eedb3328d6bab4ded970ae07ca7e907089ec9d9c626d0f7b79cd9fa23ebc70f9",
+        "embedded_name_table": {
+          "1": [
+            "Calibri"
+          ],
+          "2": [
+            "Regular"
+          ],
+          "4": [
+            "Calibri"
+          ],
+          "6": [
+            "Calibri"
+          ]
+        }
+      },
+      {
+        "xref": 202,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "BCDFEE+Calibri-Bold",
+        "resource_name": "F3",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 125908,
+        "embedded_font_sha256": "533c908658f2e3c2267f0894e4eeb394af1dd01fb1913b43b2ff3288bbbd3c7c",
+        "embedded_name_table": {
+          "1": [
+            "Calibri"
+          ],
+          "2": [
+            "Bold"
+          ],
+          "4": [
+            "Calibri Bold"
+          ],
+          "6": [
+            "Calibri-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 203,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "BCDGEE+Calibri-BoldItalic",
+        "resource_name": "F4",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 94476,
+        "embedded_font_sha256": "341db083f476fbd4e8ba11b0a7d735a64b64c4461aa50ee0f45e1bc007a6964f",
+        "embedded_name_table": {
+          "1": [
+            "Calibri"
+          ],
+          "2": [
+            "Bold Italic"
+          ],
+          "4": [
+            "Calibri Bold Italic"
+          ],
+          "6": [
+            "Calibri-BoldItalic"
+          ]
+        }
+      },
+      {
+        "xref": 204,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "BCDHEE+Calibri-Italic",
+        "resource_name": "F5",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 62140,
+        "embedded_font_sha256": "592ebe6857ab8554d0b9aec7fe3bde897f920b90372072fe1596dbd832a5f95f",
+        "embedded_name_table": {
+          "1": [
+            "Calibri"
+          ],
+          "2": [
+            "Italic"
+          ],
+          "4": [
+            "Calibri Italic"
+          ],
+          "6": [
+            "Calibri-Italic"
+          ]
+        }
+      },
+      {
+        "xref": 205,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "BCDIEE+SimSun",
+        "resource_name": "F6",
+        "encoding": "Identity-H",
+        "embedded_bytes": 125736,
+        "embedded_font_sha256": "f356f56fb8302194d51d49680522ef4ad37916e6ca1b754626d1e84fe2e8a168",
+        "embedded_name_table": {
+          "1": [
+            "SimSun",
+            "宋体"
+          ],
+          "2": [
+            "Regular",
+            "常规"
+          ],
+          "4": [
+            "SimSun",
+            "宋体"
+          ],
+          "6": [
+            "SimSun",
+            "宋体"
+          ]
+        }
+      },
+      {
+        "xref": 247,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "BCDEEE+Calibri",
+        "resource_name": "F1",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 148004,
+        "embedded_font_sha256": "f432ec9ddd6a1b2e121fd27ddcb129ec386247cc4f0d1f4256bfd7c7a13cbd43",
+        "embedded_name_table": {
+          "1": [
+            "Calibri"
+          ],
+          "2": [
+            "Regular"
+          ],
+          "4": [
+            "Calibri"
+          ],
+          "6": [
+            "Calibri"
+          ]
+        }
+      },
+      {
+        "xref": 248,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "BCDFEE+Calibri-Bold",
+        "resource_name": "F2",
+        "encoding": "WinAnsiEncoding",
+        "embedded_bytes": 132204,
+        "embedded_font_sha256": "8b43b1b4349206361e4cb6cc38439a2584193ac13042d8e25ac879be92422edf",
+        "embedded_name_table": {
+          "1": [
+            "Calibri"
+          ],
+          "2": [
+            "Bold"
+          ],
+          "4": [
+            "Calibri Bold"
+          ],
+          "6": [
+            "Calibri-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 249,
+        "extension": "ttf",
+        "type": "Type0",
+        "base_font_pdf": "BCDGEE+SimSun",
+        "resource_name": "F3",
+        "encoding": "Identity-H",
+        "embedded_bytes": 168968,
+        "embedded_font_sha256": "5d8a449d811161befb8afe77c2496da467e3f8e0440a219fc525149bcd3c1d59",
+        "embedded_name_table": {
+          "1": [
+            "SimSun",
+            "宋体"
+          ],
+          "2": [
+            "Regular",
+            "常规"
+          ],
+          "4": [
+            "SimSun",
+            "宋体"
+          ],
+          "6": [
+            "SimSun",
+            "宋体"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "A14",
+    "font_resources_selected_pages": [
+      {
+        "xref": 1155,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QYKZAW+NimbusRomNo9L-ReguItal",
+        "resource_name": "F111",
+        "encoding": "",
+        "embedded_bytes": 17079,
+        "embedded_font_sha256": "6e3d8a21e27fcd920a3a78c2648d99e38f7db36a136f8787504c52f99fb7356f"
+      },
+      {
+        "xref": 1153,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "YVETHY+CMR7",
+        "resource_name": "F19",
+        "encoding": "",
+        "embedded_bytes": 7749,
+        "embedded_font_sha256": "f11f14ec860126617ad944bbb576e6ebf7f8c911bbfbcfb89e4ec021a80d820c"
+      },
+      {
+        "xref": 1151,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZPFRWZ+NimbusMonL-Bold",
+        "resource_name": "F91",
+        "encoding": "",
+        "embedded_bytes": 9886,
+        "embedded_font_sha256": "15cda9ff027eb4844c252fa1531030c32609a68519a15af150bf467a17c36713"
+      },
+      {
+        "xref": 1152,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "JIWULR+NimbusRomNo9L-Medi",
+        "resource_name": "F92",
+        "encoding": "",
+        "embedded_bytes": 17882,
+        "embedded_font_sha256": "74441fdee996d99815fbf0e9f154aaf6150174c7f71fe66b16f5cc926f4c55a2"
+      },
+      {
+        "xref": 1154,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "UADQKP+NimbusRomNo9L-Regu",
+        "resource_name": "F99",
+        "encoding": "",
+        "embedded_bytes": 22765,
+        "embedded_font_sha256": "118b29093773cc017d8ff2c20f93657b291717319b9a2dbd346b11b8cad22f9d"
+      },
+      {
+        "xref": 1286,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAK+ArialMT",
+        "resource_name": "TT10",
+        "encoding": "",
+        "embedded_bytes": 752,
+        "embedded_font_sha256": "665fe980d03360cade0fe6f719a1e39895c6ab094147c1bffdbc630ca3b43fe6",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAK+ArialMT"
+          ]
+        }
+      },
+      {
+        "xref": 1282,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAC+ArialMT",
+        "resource_name": "TT2",
+        "encoding": "",
+        "embedded_bytes": 5620,
+        "embedded_font_sha256": "ca10d8f5a6099909a3c2314c2865414cdc2b72fc587ba6e43bc9d81671f0ac29",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAC+ArialMT"
+          ]
+        }
+      },
+      {
+        "xref": 1283,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAE+Arial-BoldItalicMT",
+        "resource_name": "TT4",
+        "encoding": "",
+        "embedded_bytes": 1916,
+        "embedded_font_sha256": "5fe6f1079ff239c3b8e780446fbc19f16f963975442aa068b4c9239747479d9a",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAE+Arial-BoldItalicMT"
+          ]
+        }
+      },
+      {
+        "xref": 1284,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAG+Arial-BoldMT",
+        "resource_name": "TT6",
+        "encoding": "",
+        "embedded_bytes": 3064,
+        "embedded_font_sha256": "465c598a77e368ac490e914041f481d3159c953a50e468c0c3520cd46d953ab7",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAG+Arial-BoldMT"
+          ]
+        }
+      },
+      {
+        "xref": 1285,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAI+Arial-BoldMT",
+        "resource_name": "TT8",
+        "encoding": "",
+        "embedded_bytes": 1476,
+        "embedded_font_sha256": "ff655022f1f6b2b16f72601add133dab942ac0229af73de733ff5abf7e089659",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAI+Arial-BoldMT"
+          ]
+        }
+      },
+      {
+        "xref": 1161,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZMCYZG+CMMI7",
+        "resource_name": "F22",
+        "encoding": "",
+        "embedded_bytes": 7942,
+        "embedded_font_sha256": "4acd0c81a0c2304198d0a526c266644f24280df86d11234770410dc23990acf8"
+      },
+      {
+        "xref": 1159,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "BCBJSZ+CMMI10",
+        "resource_name": "F23",
+        "encoding": "",
+        "embedded_bytes": 9924,
+        "embedded_font_sha256": "4ea351234c9931189b908733af24e519e012fd590dbcf20f89b9e84e7713d2a0"
+      },
+      {
+        "xref": 1160,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QSCBKW+CMSY10",
+        "resource_name": "F26",
+        "encoding": "",
+        "embedded_bytes": 9144,
+        "embedded_font_sha256": "d4a6671e05ec3f79970775af5d467a9f90832e9d8bd2538f552cd4ba51f7bd0c"
+      },
+      {
+        "xref": 1157,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "FSWARD+Dingbats",
+        "resource_name": "F30",
+        "encoding": "",
+        "embedded_bytes": 4968,
+        "embedded_font_sha256": "648c86fb04d9844e6a254e3073c544b8aae47a6131f54aee0818cfce7e734c34"
+      }
+    ]
+  },
+  {
+    "id": "A15",
+    "font_resources_selected_pages": [
+      {
+        "xref": 170,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "FEGWYB+NimbusRomNo9L-Regu",
+        "resource_name": "F103",
+        "encoding": "",
+        "embedded_bytes": 22073,
+        "embedded_font_sha256": "7baf29a3bd40b3d08dd7447bc84fb43ef05b00028dcb6b808494ebc4f8f3a9c2"
+      },
+      {
+        "xref": 201,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QYRWYW+SFTT0800",
+        "resource_name": "F135",
+        "encoding": "",
+        "embedded_bytes": 37400,
+        "embedded_font_sha256": "6ef63701a10a506b945704a67c96ce72bcefe47320ccdc80551077da26615504"
+      },
+      {
+        "xref": 200,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "JEUOHT+IGFCTT1-u26",
+        "resource_name": "F136",
+        "encoding": "",
+        "embedded_bytes": 2281,
+        "embedded_font_sha256": "235ef5b070c1a668e33f16d93e09148d4801454884a8f0ed6061b4bd48f8f161"
+      },
+      {
+        "xref": 202,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "LSRPNP+IGFCTT1-u30",
+        "resource_name": "F137",
+        "encoding": "",
+        "embedded_bytes": 2881,
+        "embedded_font_sha256": "e2b5c200360940eb79b705650379fc2d60184dab67757ded348a59a4eb47ed94"
+      },
+      {
+        "xref": 203,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QYRWYW+SFTT0800",
+        "resource_name": "F138",
+        "encoding": "",
+        "embedded_bytes": 37400,
+        "embedded_font_sha256": "6ef63701a10a506b945704a67c96ce72bcefe47320ccdc80551077da26615504"
+      },
+      {
+        "xref": 204,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "BPYMPQ+NimbusRomNo9L-ReguItal",
+        "resource_name": "F142",
+        "encoding": "",
+        "embedded_bytes": 14213,
+        "embedded_font_sha256": "75f390879095dd90df37af82e91dd514963fc0ef06eaae883e2a56ac3b8502fd"
+      },
+      {
+        "xref": 168,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZTKRNE+NimbusRomNo9L-Medi",
+        "resource_name": "F101",
+        "encoding": "",
+        "embedded_bytes": 19769,
+        "embedded_font_sha256": "4ba5c851f87305155094b916363c39f0a6618e5c5159613ebfe484d869105874"
+      },
+      {
+        "xref": 171,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "KDKOGN+SFTT0900",
+        "resource_name": "F89",
+        "encoding": "",
+        "embedded_bytes": 32906,
+        "embedded_font_sha256": "a9b7ee256aa67dddd46b27fc15c961a8484f4ea562d210251b720c0f35114bee"
+      }
+    ]
+  },
+  {
+    "id": "A16",
+    "font_resources_selected_pages": [
+      {
+        "xref": 141,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "SXIPXH+NimbusRomNo9L-Regu",
+        "resource_name": "F101",
+        "encoding": "",
+        "embedded_bytes": 22830,
+        "embedded_font_sha256": "7da492556222f25e7fa5dc108615240efc12548b17eecfc1f496be2609cccdfe"
+      },
+      {
+        "xref": 143,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "MAEUOD+NimbusMonL-Regu",
+        "resource_name": "F105",
+        "encoding": "",
+        "embedded_bytes": 18627,
+        "embedded_font_sha256": "d5174751f8680a65c2324c16e27c1670af14cf55b25747c325b6849fc85cd62c"
+      },
+      {
+        "xref": 146,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "VUPCVD+NimbusRomNo9L-ReguItal",
+        "resource_name": "F126",
+        "encoding": "",
+        "embedded_bytes": 17428,
+        "embedded_font_sha256": "6a7e3f40b7f210fc9b3c7958a1372f72b62976515666c9cbcded36607fcf7ea0"
+      },
+      {
+        "xref": 196,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAB+Palatino-Italic",
+        "resource_name": "TT1",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 18312,
+        "embedded_font_sha256": "e3bc1aae983368748d90a04d24903162791956842a4289d3552ebe9048b0dc80",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAB+Palatino-Italic"
+          ]
+        }
+      },
+      {
+        "xref": 197,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAC+Palatino-Roman",
+        "resource_name": "TT2",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 16416,
+        "embedded_font_sha256": "46388dce4fbf1e41c82a62e5ea5f7bb4813c13d05ed109d35d36f919f682081f",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAC+Palatino-Roman"
+          ]
+        }
+      },
+      {
+        "xref": 198,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAD+Palatino-Bold",
+        "resource_name": "TT3",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 4396,
+        "embedded_font_sha256": "e5626fc49c1105a22dd81661adc933b220c79937136411ae904a71a7c2d6006e",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAD+Palatino-Bold"
+          ]
+        }
+      },
+      {
+        "xref": 199,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAE+TimesNewRomanPSMT",
+        "resource_name": "TT4",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 23752,
+        "embedded_font_sha256": "086aaa26d416b78ff854a8d7d7b6a5bc59338e5c1e3e26b7d920e3f5a5030391",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAE+TimesNewRomanPSMT"
+          ]
+        }
+      },
+      {
+        "xref": 144,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "EQYSNL+NimbusRomNo9L-Medi",
+        "resource_name": "F114",
+        "encoding": "",
+        "embedded_bytes": 16334,
+        "embedded_font_sha256": "751f4ac746efecbe8ddb668bfd406267aa8cab13a9ad256631ae0dde87224f3e"
+      },
+      {
+        "xref": 260,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "PNYHOI+CMBX10",
+        "resource_name": "F186",
+        "encoding": "",
+        "embedded_bytes": 9527,
+        "embedded_font_sha256": "d38c38fd7bb094f52b20d708e03fa95a9daf83772410955ece502ab24fa0eb36"
+      },
+      {
+        "xref": 262,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "TQVOAL+CMR7",
+        "resource_name": "F23",
+        "encoding": "",
+        "embedded_bytes": 7428,
+        "embedded_font_sha256": "3a9dd96296e7eedbefd46b6361c21ea92eb8c140cff07b7d278496a6e85999e7"
+      },
+      {
+        "xref": 258,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "BGQJJC+CMR10",
+        "resource_name": "F24",
+        "encoding": "",
+        "embedded_bytes": 10776,
+        "embedded_font_sha256": "b072c3fb5ff5d101d328fd742bd18f1fda5e019f4ac435e47685cb2e9e5c6fba"
+      },
+      {
+        "xref": 261,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "FLLPTI+CMMI7",
+        "resource_name": "F26",
+        "encoding": "",
+        "embedded_bytes": 7618,
+        "embedded_font_sha256": "31475305650cf4c4e5689ae03e866d52d0f483ac64c65f295a9bf2ecdec88a0d"
+      },
+      {
+        "xref": 259,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "PRYAXE+CMMI10",
+        "resource_name": "F27",
+        "encoding": "",
+        "embedded_bytes": 9753,
+        "embedded_font_sha256": "85849050e4d0cb2fd37d82b59e4e5829e3b2da22a10684c46b4cca44759d2276"
+      },
+      {
+        "xref": 145,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "RHKIXN+CMSY7",
+        "resource_name": "F29",
+        "encoding": "",
+        "embedded_bytes": 7767,
+        "embedded_font_sha256": "ff6cdb675e56ddea055f3ed9afdf1806c7f08d4453547647414341254da283a6"
+      },
+      {
+        "xref": 257,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QQPXJH+CMSY10",
+        "resource_name": "F30",
+        "encoding": "",
+        "embedded_bytes": 9472,
+        "embedded_font_sha256": "c3de47bdf131546a5ea2d951a44dce7bfdb00ce8662183ff41e3a002f71624db"
+      },
+      {
+        "xref": 267,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAB+TimesNewRomanPSMT",
+        "resource_name": "TT1",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 31484,
+        "embedded_font_sha256": "e60eed78e795594f78cf366c175625d177d5a169ddabbed5e069789e7bc5b1ca",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAB+TimesNewRomanPSMT"
+          ]
+        }
+      },
+      {
+        "xref": 268,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAC+HelveticaNeue-Bold",
+        "resource_name": "TT2",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 2208,
+        "embedded_font_sha256": "8824ea68d8ef057f0a68fbaef9fe05e32889b7def19cf2578890cbd91a941c80",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAC+HelveticaNeue-Bold"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "A17",
+    "font_resources_selected_pages": [
+      {
+        "xref": 2512,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "FSIGGT+NimbusRomNo9L-Regu",
+        "resource_name": "F136",
+        "encoding": "",
+        "embedded_bytes": 22929,
+        "embedded_font_sha256": "9f277a551c92403c82adcd6845e0c857c11a97d295e2242c54f888e4cedf1566"
+      },
+      {
+        "xref": 2513,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ANJDDV+NimbusRomNo9L-Medi",
+        "resource_name": "F145",
+        "encoding": "",
+        "embedded_bytes": 17836,
+        "embedded_font_sha256": "ee8991cf02b0604b805996b71d937bf05cc195221b9e8b0ec7a6e292ef12a495"
+      },
+      {
+        "xref": 2515,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "LLNIQK+NimbusRomNo9L-ReguItal",
+        "resource_name": "F159",
+        "encoding": "",
+        "embedded_bytes": 18674,
+        "embedded_font_sha256": "f825a969959c4b363b7307e28d664855afe72f2b514e5f071c27ee4bc9c7363d"
+      },
+      {
+        "xref": 2516,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "ZMLRLL+NimbusMonL-Regu",
+        "resource_name": "F181",
+        "encoding": "",
+        "embedded_bytes": 20846,
+        "embedded_font_sha256": "3370d13f23976c7536c1cbfc9dce4586c771f34a6b890f88e95a113a467a9560"
+      },
+      {
+        "xref": 2514,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "LPLFER+CMSY7",
+        "resource_name": "F33",
+        "encoding": "",
+        "embedded_bytes": 8065,
+        "embedded_font_sha256": "b60c84fdfcf53d8144af0a0adceb495dac39f98faa620d4724208b5f6c9929d6"
+      },
+      {
+        "xref": 2716,
+        "extension": "n/a",
+        "type": "Type3",
+        "base_font_pdf": "BMQQDV+DejaVuSans",
+        "resource_name": "F1",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      },
+      {
+        "xref": 2721,
+        "extension": "n/a",
+        "type": "Type3",
+        "base_font_pdf": "BMQQDV+DejaVuSans",
+        "resource_name": "F1",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      },
+      {
+        "xref": 2739,
+        "extension": "cid",
+        "type": "Type0",
+        "base_font_pdf": "AAAAAI+PingFangSC-Regular",
+        "resource_name": "C1",
+        "encoding": "Identity-H",
+        "embedded_bytes": 363,
+        "embedded_font_sha256": "4a166d97e7cb346df5c7476cc64496157f91a301500d98857724c52d7eeb86d7"
+      },
+      {
+        "xref": 2733,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAB+OpenSans-Regular",
+        "resource_name": "TT1",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 10196,
+        "embedded_font_sha256": "54cfc56f3f484a87c056a6e6cd8ca89b0725e93106cae18bdfda27d58aa738fb",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAB+OpenSans-Regular"
+          ]
+        }
+      },
+      {
+        "xref": 2734,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAC+OpenSans-Italic",
+        "resource_name": "TT2",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 10092,
+        "embedded_font_sha256": "7145d55082bc58b115957ac314b720773c8e353ee1046aca6b241f4bd66ec71f",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAC+OpenSans-Italic"
+          ]
+        }
+      },
+      {
+        "xref": 2735,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAD+HelveticaNeue-Italic",
+        "resource_name": "TT3",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 10892,
+        "embedded_font_sha256": "cce2917cf1ad613c324def0c24ee1b68f288744dc8ae9dc54728385828688b9c",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAD+HelveticaNeue-Italic"
+          ]
+        }
+      },
+      {
+        "xref": 2736,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAF+OpenSans-Italic",
+        "resource_name": "TT5",
+        "encoding": "",
+        "embedded_bytes": 5888,
+        "embedded_font_sha256": "4fb5a66b4b34ea07991834eeac9c454c8619e5854602c429da6a2d2177ef392c",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAF+OpenSans-Italic"
+          ]
+        }
+      },
+      {
+        "xref": 2737,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAG+HelveticaNeue",
+        "resource_name": "TT6",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 7648,
+        "embedded_font_sha256": "3bf1836c30861d9b609eccf8a22c11684e9b481d4642a0b5d376d5cf08eafde9",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAG+HelveticaNeue"
+          ]
+        }
+      },
+      {
+        "xref": 2738,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAH+OpenSans-SemiBold",
+        "resource_name": "TT7",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 8692,
+        "embedded_font_sha256": "c0bf2d1bf921124189b3201720387789f2b654e271cdd2c400b6da8ba25f2c4c",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAH+OpenSans-SemiBold"
+          ]
+        }
+      },
+      {
+        "xref": 2520,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "CYDHCE+CMR10",
+        "resource_name": "F28",
+        "encoding": "",
+        "embedded_bytes": 11368,
+        "embedded_font_sha256": "9a5946c2ba54094e2d466290acc6e97ff8a42af34d1ea7ee3d48c9addc28fda0"
+      },
+      {
+        "xref": 2519,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "SGJYKL+CMMI10",
+        "resource_name": "F31",
+        "encoding": "",
+        "embedded_bytes": 16616,
+        "embedded_font_sha256": "04c3b6135640cb4f978a1b5847c0cd12d19412fd0950f80b60a24c7932a719a4"
+      },
+      {
+        "xref": 2518,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "IBTIAQ+CMSY10",
+        "resource_name": "F34",
+        "encoding": "",
+        "embedded_bytes": 11081,
+        "embedded_font_sha256": "234d465ab52babd37579c6c9ba34b854cce7ed2e73f098d2a2337700ccbffaa1"
+      }
+    ]
+  },
+  {
+    "id": "A18",
+    "font_resources_selected_pages": [
+      {
+        "xref": 161,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "TDRGOK+NimbusRomNo9L-Medi",
+        "resource_name": "F109",
+        "encoding": "",
+        "embedded_bytes": 19667,
+        "embedded_font_sha256": "917992e33341dfaa6667dfd3624b55b7ba81f832ba8a4a8e7b3343a4ceaddb29"
+      },
+      {
+        "xref": 163,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "DJVYIS+NimbusRomNo9L-Regu",
+        "resource_name": "F115",
+        "encoding": "",
+        "embedded_bytes": 45426,
+        "embedded_font_sha256": "c6b3c9df5354c0ae4fc7b55c7f58a8915060594f95ddac42f2ed7808e52c6bbf"
+      },
+      {
+        "xref": 169,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "DYQOBM+NimbusMonL-Regu",
+        "resource_name": "F137",
+        "encoding": "",
+        "embedded_bytes": 21472,
+        "embedded_font_sha256": "42ae951a55bdbf97b4beb32ae6f0485f5a01de6b00d5240a1454e7170ae1abc0"
+      },
+      {
+        "xref": 164,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "VBIHEG+CMR10",
+        "resource_name": "F24",
+        "encoding": "",
+        "embedded_bytes": 10299,
+        "embedded_font_sha256": "54ee505f4ee9d3b06b5f1077b1cca3b52f6de7d1843dd3267e8bb41e16a23ef4"
+      },
+      {
+        "xref": 165,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "SDWWVK+CMMI10",
+        "resource_name": "F27",
+        "encoding": "",
+        "embedded_bytes": 32869,
+        "embedded_font_sha256": "b7d95faed5dc150edd55edf21d1d7d8714398e7f531452d52becccddd4419b90"
+      },
+      {
+        "xref": 162,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "KPLQXJ+CMSY7",
+        "resource_name": "F29",
+        "encoding": "",
+        "embedded_bytes": 7599,
+        "embedded_font_sha256": "bf1edc1e793a0dc6ffd7cd97d84aed53e1bd33c8a211a1b4d4e9576da7292638"
+      },
+      {
+        "xref": 168,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "SDGDXE+CMSY6",
+        "resource_name": "F86",
+        "encoding": "",
+        "embedded_bytes": 7900,
+        "embedded_font_sha256": "b9dd2d79abdea4c7e680a3d46bb5c8d5b4140224cb2448a57da35b242486f256"
+      },
+      {
+        "xref": 6865,
+        "extension": "n/a",
+        "type": "Type1",
+        "base_font_pdf": "Times-Roman",
+        "resource_name": "arXivStAmP",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      },
+      {
+        "xref": 176,
+        "extension": "n/a",
+        "type": "Type3",
+        "base_font_pdf": "",
+        "resource_name": "F1",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      },
+      {
+        "xref": 514,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "LVZAXK+NimbusRomNo9L-ReguItal",
+        "resource_name": "F159",
+        "encoding": "",
+        "embedded_bytes": 17114,
+        "embedded_font_sha256": "1c4efeb173efa406914ac787f2ad49855bec2a7a539bb150d7bf54430c7249ae"
+      },
+      {
+        "xref": 521,
+        "extension": "n/a",
+        "type": "Type3",
+        "base_font_pdf": "",
+        "resource_name": "F1",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      },
+      {
+        "xref": 689,
+        "extension": "n/a",
+        "type": "Type3",
+        "base_font_pdf": "",
+        "resource_name": "F1",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      },
+      {
+        "xref": 974,
+        "extension": "n/a",
+        "type": "Type3",
+        "base_font_pdf": "",
+        "resource_name": "F1",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      }
+    ]
+  },
+  {
+    "id": "A19",
+    "font_resources_selected_pages": [
+      {
+        "xref": 82,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "EJASTL+CMR7",
+        "resource_name": "F23",
+        "encoding": "",
+        "embedded_bytes": 7303,
+        "embedded_font_sha256": "5d26337ad56933a7ddfe79cf0cfcff8f69f742e677d243cdea78ab129009c068"
+      },
+      {
+        "xref": 81,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "UDZABY+CMSY7",
+        "resource_name": "F29",
+        "encoding": "",
+        "embedded_bytes": 7993,
+        "embedded_font_sha256": "98cf9be6eee7f9cffbc3769e2f44fccde27a3d78d290075809c276c11dc39d8d"
+      },
+      {
+        "xref": 79,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "BCCPTO+CMTT12",
+        "resource_name": "F39",
+        "encoding": "",
+        "embedded_bytes": 3433,
+        "embedded_font_sha256": "7d146f291cab98ca91bb5dc4d2f1510c2551260100b30b94203e51524487e51a"
+      },
+      {
+        "xref": 87,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QEFADV+CMR6",
+        "resource_name": "F60",
+        "encoding": "",
+        "embedded_bytes": 9104,
+        "embedded_font_sha256": "0225593b3a146a8b93751ce94488f5b7c69b384792db6c29359977027eabdfe5"
+      },
+      {
+        "xref": 85,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "YKGGJT+CMTT10",
+        "resource_name": "F77",
+        "encoding": "",
+        "embedded_bytes": 18118,
+        "embedded_font_sha256": "607ef8f55696ced882c6bfb6efec7b53fe86af66f4eac52b84a1d9f3ca070960"
+      },
+      {
+        "xref": 89,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "KWIXOU+CMTT9",
+        "resource_name": "F82",
+        "encoding": "",
+        "embedded_bytes": 11431,
+        "embedded_font_sha256": "40db9ba9c0cf77b605b38c68f277d40b55a385504b93c2f449c7f67be42ff2f3"
+      },
+      {
+        "xref": 80,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "IKYSVA+NimbusRomNo9L-Medi",
+        "resource_name": "F84",
+        "encoding": "",
+        "embedded_bytes": 17631,
+        "embedded_font_sha256": "a1ab96fba7a39f6737afaa36b131a2b90f9837da90b9265be0db2b06b3e0cd1f"
+      },
+      {
+        "xref": 83,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "VHCKLE+NimbusRomNo9L-Regu",
+        "resource_name": "F86",
+        "encoding": "",
+        "embedded_bytes": 22527,
+        "embedded_font_sha256": "ffb0bc61236d4161dceb21b0de41a8ec6bec18b47d13942912de81bfbb95e17b"
+      },
+      {
+        "xref": 86,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "KEMTGX+NimbusRomNo9L-ReguItal",
+        "resource_name": "F89",
+        "encoding": "",
+        "embedded_bytes": 18935,
+        "embedded_font_sha256": "31d1b671f09248464ee18f56d6da38fb1f3b300cd8dd9d38fcdc8668399807b2"
+      },
+      {
+        "xref": 1897,
+        "extension": "n/a",
+        "type": "Type1",
+        "base_font_pdf": "Times-Roman",
+        "resource_name": "arXivStAmP",
+        "encoding": "",
+        "embedded_bytes": 0,
+        "embedded_font_sha256": null
+      },
+      {
+        "xref": 98,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAK+Calibri",
+        "resource_name": "TT10",
+        "encoding": "",
+        "embedded_bytes": 18868,
+        "embedded_font_sha256": "b30ec5aecd792a1b092f64d5c1ed695b18d5232ce51a46668c6af2ddc153d538",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAK+Calibri"
+          ]
+        }
+      },
+      {
+        "xref": 99,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAM+Calibri",
+        "resource_name": "TT12",
+        "encoding": "",
+        "embedded_bytes": 15272,
+        "embedded_font_sha256": "7b29db67dcdd2f6bd79b0d7db68b69585d41d4f80a19a5b552584525b3cc8eb8",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAM+Calibri"
+          ]
+        }
+      },
+      {
+        "xref": 100,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAN+Chalkboard",
+        "resource_name": "TT13",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 12364,
+        "embedded_font_sha256": "24398c32ea0593b14429fc7bfca7e61e2d8a581f359200e3b8229c98175c74a8",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAN+Chalkboard"
+          ]
+        }
+      },
+      {
+        "xref": 101,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAP+ArialMT",
+        "resource_name": "TT15",
+        "encoding": "",
+        "embedded_bytes": 1224,
+        "embedded_font_sha256": "91378d0da8b90682168f7a5ff72278484f775147be505b639b755ae9b3e54b7c",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAP+ArialMT"
+          ]
+        }
+      },
+      {
+        "xref": 94,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAC+Arial-BoldMT",
+        "resource_name": "TT2",
+        "encoding": "",
+        "embedded_bytes": 2652,
+        "embedded_font_sha256": "b9faf9e5f99d41390f4e686bb6695451588262404e750dd6476b2c3facbe93c5",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAC+Arial-BoldMT"
+          ]
+        }
+      },
+      {
+        "xref": 95,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAE+ArialMT",
+        "resource_name": "TT4",
+        "encoding": "",
+        "embedded_bytes": 1672,
+        "embedded_font_sha256": "6dcfac07699e9de022871afa98e45a850915460ca22271bde1d39fcfc7133cb8",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAE+ArialMT"
+          ]
+        }
+      },
+      {
+        "xref": 96,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAG+ArialMT",
+        "resource_name": "TT6",
+        "encoding": "",
+        "embedded_bytes": 508,
+        "embedded_font_sha256": "e9a2d5f49ae874ed8a1d4b36b414294e2277115496a323d09ce179e1e482d5e5",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAG+ArialMT"
+          ]
+        }
+      },
+      {
+        "xref": 97,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAI+ArialMT",
+        "resource_name": "TT8",
+        "encoding": "",
+        "embedded_bytes": 508,
+        "embedded_font_sha256": "2acf50e15ee365622b41667e0f712196cefdaf77bf70fc26d9889696680ee0f2",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAI+ArialMT"
+          ]
+        }
+      },
+      {
+        "xref": 213,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAK+Chalkboard",
+        "resource_name": "TT10",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 9924,
+        "embedded_font_sha256": "03ab279f8b28a11ecf125ae443396e7c9b34145dfdc15d7bbf29d33b1e96c5c3",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAK+Chalkboard"
+          ]
+        }
+      },
+      {
+        "xref": 214,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAM+Calibri",
+        "resource_name": "TT12",
+        "encoding": "",
+        "embedded_bytes": 15272,
+        "embedded_font_sha256": "7b29db67dcdd2f6bd79b0d7db68b69585d41d4f80a19a5b552584525b3cc8eb8",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAM+Calibri"
+          ]
+        }
+      },
+      {
+        "xref": 215,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAO+ArialMT",
+        "resource_name": "TT14",
+        "encoding": "",
+        "embedded_bytes": 508,
+        "embedded_font_sha256": "1ef76412a426834924c87dea95a8be6a739010c1d680c3918feb25b433e9b1d9",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAO+ArialMT"
+          ]
+        }
+      },
+      {
+        "xref": 207,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAC+Arial-BoldMT",
+        "resource_name": "TT2",
+        "encoding": "",
+        "embedded_bytes": 3348,
+        "embedded_font_sha256": "39805c2d24d33d0f11514605205622b9cdff898d001c4778f2d32c4b9c9f5ff1",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAC+Arial-BoldMT"
+          ]
+        }
+      },
+      {
+        "xref": 208,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAD+Monaco",
+        "resource_name": "TT3",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 18284,
+        "embedded_font_sha256": "a5d055a1c0cd4a5b1106f80d80876f0f7f8c52ca660328d94bc638bb22e04a9a",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAD+Monaco"
+          ]
+        }
+      },
+      {
+        "xref": 209,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAF+ArialMT",
+        "resource_name": "TT5",
+        "encoding": "",
+        "embedded_bytes": 1708,
+        "embedded_font_sha256": "409381c127a6cb917c61a3a695a7b157fde0d95059a30cfe1a738fe57eed4dd0",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAF+ArialMT"
+          ]
+        }
+      },
+      {
+        "xref": 210,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAG+Monaco",
+        "resource_name": "TT6",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 10092,
+        "embedded_font_sha256": "917fd6bbf649530bd901da48c28b5da4015b72f358035ad0e5af047fa3727b05",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAG+Monaco"
+          ]
+        }
+      },
+      {
+        "xref": 211,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAI+Arial-BoldMT",
+        "resource_name": "TT8",
+        "encoding": "",
+        "embedded_bytes": 2672,
+        "embedded_font_sha256": "bdf4d948f189d6998d6caf72e49faaa4293d407b83e27759e714156574436424",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAI+Arial-BoldMT"
+          ]
+        }
+      },
+      {
+        "xref": 212,
+        "extension": "ttf",
+        "type": "TrueType",
+        "base_font_pdf": "AAAAAJ+Monaco",
+        "resource_name": "TT9",
+        "encoding": "MacRomanEncoding",
+        "embedded_bytes": 10460,
+        "embedded_font_sha256": "3bc2dbe9bdfac0ae17af894fbcb2893f051296cb846ac15972bad52e3105ac04",
+        "embedded_name_table": {
+          "6": [
+            "AAAAAJ+Monaco"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "A20",
+    "font_resources_selected_pages": [
+      {
+        "xref": 239,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "FECOCI+CMR10",
+        "resource_name": "F24",
+        "encoding": "",
+        "embedded_bytes": 11084,
+        "embedded_font_sha256": "1fee36420342afa25cbb27b99251f1523d51975c3ed48518adaa5dc1e601722d"
+      },
+      {
+        "xref": 171,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "QHHBPN+NimbusRomNo9L-Regu",
+        "resource_name": "F77",
+        "encoding": "",
+        "embedded_bytes": 22021,
+        "embedded_font_sha256": "bdd8a591a44d60a741622e6f45dff8b08911f76a226b80279acd097351731206"
+      },
+      {
+        "xref": 173,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "YTQUOQ+NimbusRomNo9L-Medi",
+        "resource_name": "F80",
+        "encoding": "",
+        "embedded_bytes": 17882,
+        "embedded_font_sha256": "2ee4608b4fff1eb820f0fef10ddb19adc82a10f05855683edd1601fc3ac81c0e"
+      },
+      {
+        "xref": 237,
+        "extension": "pfa",
+        "type": "Type1",
+        "base_font_pdf": "MMTIOP+NimbusRomNo9L-ReguItal",
+        "resource_name": "F86",
+        "encoding": "",
+        "embedded_bytes": 16256,
+        "embedded_font_sha256": "eeeeee0af8ff21f2164129716c6f3b51205e4a419b1e301d69491836947d0d00"
+      }
+    ]
+  }
+]

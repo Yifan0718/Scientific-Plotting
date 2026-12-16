@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.5-full-paper-analysis-multisource-1",
+  "paper_id": "P133",
+  "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "reader-47653c",
+  "source": {
+    "source_id": "main",
+    "source_url": "https://proceedings.mlr.press/v37/ioffe15.html",
+    "pdf_url": "https://proceedings.mlr.press/v37/ioffe15.pdf",
+    "version": "ICML 2015; PMLR37:448–456",
+    "pdf_sha256": "f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+    "pdf_pages": 9
+  },
+  "sources": [
+    {
+      "source_id": "main",
+      "source_url": "https://proceedings.mlr.press/v37/ioffe15.html",
+      "pdf_url": "https://proceedings.mlr.press/v37/ioffe15.pdf",
+      "version": "ICML 2015; PMLR37:448–456",
+      "pdf_sha256": "f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+      "pdf_pages": 9
+    },
+    {
+      "source_id": "supplement",
+      "source_url": "https://proceedings.mlr.press/v37/ioffe15.html",
+      "pdf_url": "https://proceedings.mlr.press/v37/ioffe15-supp.pdf",
+      "version": "Official PMLR one-page supplementary architecture",
+      "pdf_sha256": "decbf70c3c2ef8089233fa6ea2830f5b853efe4564f7fe2e8e90d3137b8d4de3",
+      "pdf_pages": 1
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "text_read_coverage": [
+    {
+      "source_id": "main",
+      "pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "method": "Complete fixed-version local PDF text actually displayed and read; truncated segments reopened separately."
+    },
+    {
+      "source_id": "supplement",
+      "pages_1based": [
+        1
+      ],
+      "method": "Complete fixed-version local PDF text actually displayed and read; truncated segments reopened separately."
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Internal covariate shift and differentiable normalization",
+    "3 Mini-batch normalization",
+    "3.1 Training/inference",
+    "3.2 Convolutional layers",
+    "3.3 Learning-rate and gradient arguments",
+    "4.1 MNIST activations",
+    "4.2.1 Accelerated settings",
+    "4.2.2 Single-network ImageNet",
+    "4.2.3 Ensemble",
+    "5 Conclusion",
+    "References",
+    "Official supplement architecture and references"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 5,
+    "numbered_tables": 0,
+    "numbered_algorithms": 2,
+    "unnumbered_figures": 0,
+    "unnumbered_tables": 0,
+    "total_items": 7,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Figure 1",
+      "actual_view_event": "P133-batchnorm2015_p6"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 2",
+      "actual_view_event": "P133-batchnorm2015_p7"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 3",
+      "actual_view_event": "P133-batchnorm2015_p7"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 4",
+      "actual_view_event": "P133-batchnorm2015_p8"
+    },
+    {
+      "item_id": "FS1(sourceF1)",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "supplement",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure S1 (source Figure 1)",
+      "actual_view_event": "P133-batchnorm2015_supp_p1"
+    },
+    {
+      "item_id": "Algorithm1",
+      "kind": "algorithm",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Algorithm 1",
+      "actual_view_event": "P133-batchnorm2015_p4"
+    },
+    {
+      "item_id": "Algorithm2",
+      "kind": "algorithm",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "analysis_heading": "Algorithm 2",
+      "actual_view_event": "P133-batchnorm2015_p5"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P133-batchnorm2015_p4",
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+      "render_dpi": 126,
+      "render_sha256": "72d47b5d5e196ac5f6d8fff5577667ee146bc6619dc905f6e4c3ffce64adc81e",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete figures, tables and algorithms",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P133-batchnorm2015_p5",
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+      "render_dpi": 126,
+      "render_sha256": "b0c40651a75b85b2e743a6eb07cd97864330b939e319d1bb8938e3ac50ff49b1",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete figures, tables and algorithms",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P133-batchnorm2015_p6",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+      "render_dpi": 126,
+      "render_sha256": "78656ed9f1e06856c8a67969219057cb45281bfa144d040630407d17d798ae0e",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete figures, tables and algorithms",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P133-batchnorm2015_p7",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+      "render_dpi": 126,
+      "render_sha256": "5a7c8b48f4be53ba96dc2f06e8334accb23d696d647ba682d41ee61c5136e0b8",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete figures, tables and algorithms",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P133-batchnorm2015_p8",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+      "render_dpi": 126,
+      "render_sha256": "aed45a1e9ca8d6684b4d0c0d74c96def1c893488a12e0d27e3c1a543e2158d4b",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete figures, tables and algorithms",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P133-batchnorm2015_F1",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "f2eb20b4e97409aef516a6506ea76c7c051860eeded3006a6d9687c364847b27",
+      "render_dpi": 360,
+      "render_sha256": "e0279d7158e6d1668575515431bd9e680601996b03c8c687f331be9bc736190d",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete three-panel Figure1 crop",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P133-batchnorm2015_supp_p1",
+      "source_id": "supplement",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "decbf70c3c2ef8089233fa6ea2830f5b853efe4564f7fe2e8e90d3137b8d4de3",
+      "render_dpi": 126,
+      "render_sha256": "6b70976f36532f7922b4b67c27fb7e1a72a4f1e9d00433ba63fec24842830573",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole supplement page; complete architecture table and context",
+      "complete_display_success": true
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "ff8490cbcd6b9bbe463cf6eac90d1bc7a2b8babd4ef1cf26b5ec7ca1182e1fa5",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Sergey Ioffe",
+      "Christian Szegedy"
+    ],
+    "year": 2015,
+    "venue": "ICML 2015; PMLR37:448–456",
+    "arxiv": "1502.03167",
+    "primary_metadata_url": "https://proceedings.mlr.press/v37/ioffe15.html"
+  },
+  "source_specific_notes": [
+    "Main Figures3/4 and supplement Figure1 are visually tables but retain source figure numbering.",
+    "Two algorithms additionally inspected and analyzed.",
+    "Q31 activation percentiles are distribution summaries, not uncertainty intervals."
+  ]
+}

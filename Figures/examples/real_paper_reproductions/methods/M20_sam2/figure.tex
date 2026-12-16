@@ -1,0 +1,86 @@
+\begingroup%
+\definecolor{SFWMink}{HTML}{233841}%
+\definecolor{SFWMmuted}{HTML}{63747C}%
+\definecolor{SFWMrule}{HTML}{CBD4D7}%
+\definecolor{SFWMpaper}{HTML}{FBF8F0}%
+\definecolor{SFWMteal}{HTML}{176C74}%
+\definecolor{SFWMtealsoft}{HTML}{E4F0EF}%
+\definecolor{SFWMblue}{HTML}{3E6996}%
+\definecolor{SFWMbluesoft}{HTML}{E9F0F8}%
+\definecolor{SFWMamber}{HTML}{AB6A13}%
+\definecolor{SFWMambersoft}{HTML}{FAE9C8}%
+\definecolor{SFWMrose}{HTML}{A34F64}%
+\definecolor{SFWMrosesoft}{HTML}{F5E7EC}%
+\definecolor{SFWMviolet}{HTML}{765590}%
+\definecolor{SFWMvioletsoft}{HTML}{EFE8F4}%
+\definecolor{SFWMwhite}{HTML}{FFFFFF}%
+\definecolor{SFWMgraysoft}{HTML}{F2F4F5}%
+\begin{tikzpicture}[x=1mm,y=-1mm,font=\FigLabelFont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (174,60);
+\begin{scope}[opacity=0.16]
+\node[inner sep=0pt] at (12.8,22.6) {\includegraphics[width=23mm,height=17mm,keepaspectratio]{\detokenize{assets/frame.jpeg}}};
+\node[inner sep=0pt] at (112.8,22.6) {\includegraphics[width=25mm,height=18.5mm,keepaspectratio]{\detokenize{assets/mask_overlay.jpeg}}};
+\end{scope}
+\begin{scope}[opacity=0.3]
+\node[inner sep=0pt] at (14.2,24.4) {\includegraphics[width=23mm,height=17mm,keepaspectratio]{\detokenize{assets/frame.jpeg}}};
+\node[inner sep=0pt] at (114.2,24.4) {\includegraphics[width=25mm,height=18.5mm,keepaspectratio]{\detokenize{assets/mask_overlay.jpeg}}};
+\end{scope}
+\begin{scope}[opacity=0.5]
+\node[inner sep=0pt] at (15.6,26.2) {\includegraphics[width=23mm,height=17mm,keepaspectratio]{\detokenize{assets/frame.jpeg}}};
+\node[inner sep=0pt] at (115.6,26.2) {\includegraphics[width=25mm,height=18.5mm,keepaspectratio]{\detokenize{assets/mask_overlay.jpeg}}};
+\end{scope}
+\begin{scope}[opacity=1]
+\node[inner sep=0pt] at (17,28) {\includegraphics[width=23mm,height=17mm,keepaspectratio]{\detokenize{assets/frame.jpeg}}};
+\node[inner sep=0pt] at (117,28) {\includegraphics[width=25mm,height=18.5mm,keepaspectratio]{\detokenize{assets/mask_overlay.jpeg}}};
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (17,43) {frame $t$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (117,43) {mask $t$};
+\begin{scope}[shift={(40,28)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft] (-9.0,-12.5) -- (9.0,-6.875000000000001) -- (9.0,6.875000000000001) -- (-9.0,12.5) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=14.8mm] at (40,28) {Image\\encoder};
+\begin{scope}[shift={(66,28)}]
+\draw[draw=SFWMteal,line width=0.85pt,line join=round,line cap=round,fill=SFWMtealsoft,rounded corners=.65mm] (-11.0,-10.0) rectangle (11.0,10.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont\bfseries},text width=18.8mm] at (66,28) {Memory\\attention};
+\begin{scope}[shift={(89.5,28)}]
+\draw[draw=SFWMamber,line width=0.6pt,line join=round,line cap=round,fill=SFWMambersoft,rounded corners=.65mm] (-8.5,-7.0) rectangle (8.5,7.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=13.8mm] at (89.5,28) {Mask\\decoder};
+\begin{scope}[shift={(143,28)}]
+\draw[draw=SFWMrose,line width=0.6pt,line join=round,line cap=round,fill=SFWMrosesoft] (-9.0,-12.5) -- (9.0,-6.875000000000001) -- (9.0,6.875000000000001) -- (-9.0,12.5) -- cycle;
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=14.8mm] at (143,28) {Memory\\encoder};
+\begin{scope}[shift={(164,28)}]
+\draw[draw=SFWMrose,line width=0.45pt,line join=round,line cap=round,fill=SFWMrosesoft] (-5.7,-10.8) rectangle (9.3,7.2);
+\draw[draw=SFWMrose,line width=0.45pt,line join=round,line cap=round,fill=SFWMrosesoft] (-6.6,-9.9) rectangle (8.4,8.1);
+\draw[draw=SFWMrose,line width=0.6pt,line join=round,line cap=round,fill=SFWMrosesoft] (-7.5,-9.0) rectangle (7.5,9.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=11.8mm] at (164,28) {Memory\\bank};
+\draw[draw=SFWMwhite,line width=4.5pt,line join=round,line cap=round] (99.2,28) -- (103.7,28);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (28.5,28) -- (31,28);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (49,28) -- (55,28);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (77,28) -- (81,28);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (98,28) -- (104.5,28);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (129.5,28) -- (134,28);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (152,28) -- (156.5,28);
+\draw[draw=SFWMrule,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (164,19) -- (164,6) -- (66,6) -- (66,18);
+\draw[draw=SFWMrule,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (162.9,18.4) -- (162.9,8.1) -- (64.9,8.1) -- (64.9,18);
+\draw[draw=SFWMrule,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (161.8,17.8) -- (161.8,10.2) -- (63.8,10.2) -- (63.8,18);
+\draw[draw=SFWMteal,line width=0.8pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (160.7,17.2) -- (160.7,12.3) -- (62.7,12.3) -- (62.7,18);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMteal,font={\FigSmallFont}] at (115,3) {memories from prior frames};
+\begin{scope}[shift={(89.5,43)}]
+\draw[draw=SFWMviolet,line width=0.6pt,line join=round,line cap=round,fill=SFWMvioletsoft,rounded corners=.65mm] (-20.0,-4.0) rectangle (20.0,4.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=36.8mm] at (89.5,43) {Prompt encoder};
+\draw[draw=SFWMviolet,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (89.5,39) -- (89.5,35);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (75.5,55) {mask};
+\draw[draw=SFWMviolet,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (75.5,51.5) -- (75.5,47);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (89.5,55) {points};
+\draw[draw=SFWMviolet,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (89.5,51.5) -- (89.5,47);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (103.5,55) {box};
+\draw[draw=SFWMviolet,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (103.5,51.5) -- (103.5,47);
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (2,46) -- (12,54);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (1,53) {time};
+\end{tikzpicture}%
+\endgroup%

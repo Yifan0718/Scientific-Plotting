@@ -1,0 +1,706 @@
+{
+  "source_pdf_sha256": "5d7ab44d129172f39ef5918feb0014c4d041fd0e92f995d4dbbd7327a6e91d52",
+  "source_page_1based": 4,
+  "generated_utc": "2026-12-08T19:23:08.227234+00:00",
+  "assets": [
+    {
+      "asset_id": "cloud_0_0",
+      "file": "assets/cloud_0_0.png",
+      "meaning": "Single-view painting, VGGT paired cloud views",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          162.03,
+          84.44,
+          353.82,
+          158.69
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            326,
+            84.0,
+            354,
+            98.0
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          162.03,
+          84.44,
+          353.82,
+          158.69
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            326,
+            84.0,
+            354,
+            98.0
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "414191ab20470d91b7f492c801e390c759476c7de6bae22bb4644e479bd6f713",
+      "asset_pixel_sha256": "414191ab20470d91b7f492c801e390c759476c7de6bae22bb4644e479bd6f713",
+      "asset_file_sha256": "81c721262930414caffde2f245a1c40f05da8f44d67e8fe6cfcfaf5534a10c32",
+      "dimensions": [
+        768,
+        298
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V31",
+        "asset": "cloud_0_0",
+        "changed_pixels": 521,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          298,
+          768,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "cloud_0_1",
+      "file": "assets/cloud_0_1.png",
+      "meaning": "Single-view painting, DUSt3R paired cloud views",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          359.99,
+          84.44,
+          551.78,
+          158.69
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            526,
+            84.0,
+            552,
+            98.0
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          359.99,
+          84.44,
+          551.78,
+          158.69
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            526,
+            84.0,
+            552,
+            98.0
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "22c4f22073cd30a13540564822dd0bf4a1b6bcd222f88ccfc39d1ce7c264fab3",
+      "asset_pixel_sha256": "22c4f22073cd30a13540564822dd0bf4a1b6bcd222f88ccfc39d1ce7c264fab3",
+      "asset_file_sha256": "2240deea2ead63e9cf4272f8127ae633c320b284ac1e5595048f553f85c97220",
+      "dimensions": [
+        769,
+        298
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V31",
+        "asset": "cloud_0_1",
+        "changed_pixels": 496,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          298,
+          769,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "cloud_1_0",
+      "file": "assets/cloud_1_0.png",
+      "meaning": "Two non-overlapping views, VGGT paired cloud views",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          162.03,
+          165.55,
+          353.82,
+          240.14
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            326,
+            165.0,
+            354,
+            179.0
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          162.03,
+          165.55,
+          353.82,
+          240.14
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            326,
+            165.0,
+            354,
+            179.0
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "a3c64946214f49202e240431532c1bfc21718fb48093399f6f11dc7c4f5423c7",
+      "asset_pixel_sha256": "a3c64946214f49202e240431532c1bfc21718fb48093399f6f11dc7c4f5423c7",
+      "asset_file_sha256": "beddbb6dc8ac40b26eda9ade67c9de3dc05940a2602f543f4d17b1a293d28f67",
+      "dimensions": [
+        768,
+        299
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V31",
+        "asset": "cloud_1_0",
+        "changed_pixels": 521,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          299,
+          768,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "cloud_1_1",
+      "file": "assets/cloud_1_1.png",
+      "meaning": "Two non-overlapping views, DUSt3R paired cloud views",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          359.99,
+          165.55,
+          551.78,
+          240.14
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            526,
+            165.0,
+            552,
+            179.0
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          359.99,
+          165.55,
+          551.78,
+          240.14
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            526,
+            165.0,
+            552,
+            179.0
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "225c9604367e32314ac9c97aa95d5eb856bf43f87542ef460cbaf44fc7e69a37",
+      "asset_pixel_sha256": "225c9604367e32314ac9c97aa95d5eb856bf43f87542ef460cbaf44fc7e69a37",
+      "asset_file_sha256": "7ffabdcc4589c70d658cb6a1956db9e631d8fc711b861f0fd79f3ab858d906f8",
+      "dimensions": [
+        769,
+        299
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V31",
+        "asset": "cloud_1_1",
+        "changed_pixels": 521,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          299,
+          769,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "cloud_2_0",
+      "file": "assets/cloud_2_0.png",
+      "meaning": "32-view pyramid scene, VGGT paired cloud views",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          162.03,
+          247.0,
+          353.82,
+          321.25
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            326,
+            247.3,
+            354,
+            261.3
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          162.03,
+          247.0,
+          353.82,
+          321.25
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            326,
+            247.3,
+            354,
+            261.3
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "cba336b4d89234d85d10557fcdf2e4803d0ba88f0956c0e29918c66ca1c00ee0",
+      "asset_pixel_sha256": "cba336b4d89234d85d10557fcdf2e4803d0ba88f0956c0e29918c66ca1c00ee0",
+      "asset_file_sha256": "3cffd82c36f0c41100f26fb7e8f483429be46dab7c8d34da8d5a5be82b60cd05",
+      "dimensions": [
+        768,
+        297
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V31",
+        "asset": "cloud_2_0",
+        "changed_pixels": 592,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          297,
+          768,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "cloud_2_1",
+      "file": "assets/cloud_2_1.png",
+      "meaning": "32-view pyramid scene, DUSt3R paired cloud views",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          359.65,
+          247.0,
+          551.43,
+          321.59
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            526,
+            247.3,
+            552,
+            261.3
+          ]
+        ]
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          359.65,
+          247.0,
+          551.43,
+          321.59
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [
+          [
+            526,
+            247.3,
+            552,
+            261.3
+          ]
+        ],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "d881e93bcf1db7a104e6b6f2e98e8ec0012cad08b8890c4662b97593844ac8d5",
+      "asset_pixel_sha256": "d881e93bcf1db7a104e6b6f2e98e8ec0012cad08b8890c4662b97593844ac8d5",
+      "asset_file_sha256": "514cee8ec0534a0a4a421c245d33a3a73b55b15a2a356453f33cb5e03bc50147",
+      "dimensions": [
+        768,
+        299
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained.",
+      "text_layer_removal_verification": {
+        "case": "V31",
+        "asset": "cloud_2_1",
+        "changed_pixels": 734,
+        "changed_outside_declared_text_regions": 0,
+        "original_render_shape": [
+          299,
+          768,
+          3
+        ],
+        "scientific_image_and_vector_pixels_outside_text_regions_identical": true
+      }
+    },
+    {
+      "asset_id": "input_painting",
+      "file": "assets/input_painting.png",
+      "meaning": "Single painting input",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "extraction": {
+        "pdf_image_index": 2,
+        "xref": 377,
+        "source_bbox_pdf_pt": [
+          60.13545608520508,
+          86.33648681640625,
+          155.33482360839844,
+          148.54257202148438
+        ],
+        "native_dimensions": [
+          634,
+          414
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "88c54310b74b0ad53247191c251b9624ece4916e87940eec9336887c17566c36",
+      "asset_pixel_sha256": "88c54310b74b0ad53247191c251b9624ece4916e87940eec9336887c17566c36",
+      "asset_file_sha256": "98b374f79025d4fd6468de8ae5987db84d729ca08c8fd9660b0b5ca423c11543",
+      "dimensions": [
+        634,
+        414
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained."
+    },
+    {
+      "asset_id": "input_pair_0",
+      "file": "assets/input_pair_0.png",
+      "meaning": "Non-overlapping image 1",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "extraction": {
+        "pdf_image_index": 5,
+        "xref": 380,
+        "source_bbox_pdf_pt": [
+          60.13545608520508,
+          183.25424194335938,
+          107.90697479248047,
+          218.65328979492188
+        ],
+        "native_dimensions": [
+          317,
+          238
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "18e61324603d8472a3c9b8d14a50e71d511db70188549946bd0a83a4244ef29d",
+      "asset_pixel_sha256": "18e61324603d8472a3c9b8d14a50e71d511db70188549946bd0a83a4244ef29d",
+      "asset_file_sha256": "a3e7d1f94ad1cd65838bf8559736eb6b11dccd06d58ee5854035592fe1a63d3d",
+      "dimensions": [
+        317,
+        238
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained."
+    },
+    {
+      "asset_id": "input_pair_1",
+      "file": "assets/input_pair_1.png",
+      "meaning": "Non-overlapping image 2",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "extraction": {
+        "pdf_image_index": 6,
+        "xref": 381,
+        "source_bbox_pdf_pt": [
+          107.906982421875,
+          183.25424194335938,
+          155.33482360839844,
+          218.65328979492188
+        ],
+        "native_dimensions": [
+          317,
+          238
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "1ba8bef2d419db89f6f5c6185085a0aa75d2cf27b8c42506e8284009fd014fba",
+      "asset_pixel_sha256": "1ba8bef2d419db89f6f5c6185085a0aa75d2cf27b8c42506e8284009fd014fba",
+      "asset_file_sha256": "88d2fdc87b1e19f5cc8e8f5cc28e0e78bfae7b5a188743cb2c2ed22cc5beb460",
+      "dimensions": [
+        317,
+        238
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained."
+    },
+    {
+      "asset_id": "input_32_0_0",
+      "file": "assets/input_32_0_0.png",
+      "meaning": "Displayed 32-view input thumbnail row 1, column 1",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "extraction": {
+        "pdf_image_index": 10,
+        "xref": 385,
+        "source_bbox_pdf_pt": [
+          60.13545608520508,
+          245.8040008544922,
+          86.59881591796875,
+          279.1409606933594
+        ],
+        "native_dimensions": [
+          177,
+          222
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "45682a5c42a181a4d37936e9ffce09bf475ab077ee25d0f4aa1b512900968032",
+      "asset_pixel_sha256": "45682a5c42a181a4d37936e9ffce09bf475ab077ee25d0f4aa1b512900968032",
+      "asset_file_sha256": "c1bfe20f6c651f5093de031777e46897c3c5cfa0b8b35b7c3063348d808cb931",
+      "dimensions": [
+        177,
+        222
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained."
+    },
+    {
+      "asset_id": "input_32_0_1",
+      "file": "assets/input_32_0_1.png",
+      "meaning": "Displayed 32-view input thumbnail row 1, column 2",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "extraction": {
+        "pdf_image_index": 11,
+        "xref": 371,
+        "source_bbox_pdf_pt": [
+          86.59881591796875,
+          245.8040008544922,
+          113.40585327148438,
+          279.1409606933594
+        ],
+        "native_dimensions": [
+          177,
+          222
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "89ef31eea0e9cafa9bffec3009f2fb04c14db079169a4d95a7b448d677be0c47",
+      "asset_pixel_sha256": "89ef31eea0e9cafa9bffec3009f2fb04c14db079169a4d95a7b448d677be0c47",
+      "asset_file_sha256": "e2d45ba06218bcd7f761640a44485f8396f7196e25e2115b5b18a1dc88dbadef",
+      "dimensions": [
+        177,
+        222
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained."
+    },
+    {
+      "asset_id": "input_32_0_2",
+      "file": "assets/input_32_0_2.png",
+      "meaning": "Displayed 32-view input thumbnail row 1, column 3",
+      "selector": {
+        "type": "native",
+        "index": 12
+      },
+      "extraction": {
+        "pdf_image_index": 12,
+        "xref": 372,
+        "source_bbox_pdf_pt": [
+          128.52777099609375,
+          245.8040008544922,
+          155.33480834960938,
+          279.1409606933594
+        ],
+        "native_dimensions": [
+          177,
+          222
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "1c3828f7ad5afe4c915f188030c9e4280c041d5241f0a7e235154c08a31cda8c",
+      "asset_pixel_sha256": "1c3828f7ad5afe4c915f188030c9e4280c041d5241f0a7e235154c08a31cda8c",
+      "asset_file_sha256": "88f263b31d99cac9dce37b2701f90bbb2cb11ed4f3dfc37de64d09be2fc4aa4c",
+      "dimensions": [
+        177,
+        222
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained."
+    },
+    {
+      "asset_id": "input_32_1_0",
+      "file": "assets/input_32_1_0.png",
+      "meaning": "Displayed 32-view input thumbnail row 2, column 1",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "extraction": {
+        "pdf_image_index": 13,
+        "xref": 373,
+        "source_bbox_pdf_pt": [
+          60.13545608520508,
+          279.1409606933594,
+          86.59881591796875,
+          312.1342468261719
+        ],
+        "native_dimensions": [
+          177,
+          222
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "b0c488fcfa1553accc8177de2fae184f491b3f330c74c83f45fe3d99bd103a8f",
+      "asset_pixel_sha256": "b0c488fcfa1553accc8177de2fae184f491b3f330c74c83f45fe3d99bd103a8f",
+      "asset_file_sha256": "ed6ef2d70df0b75f87fb0596149b878efb1c251be1507a187ea9673455298b5c",
+      "dimensions": [
+        177,
+        222
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained."
+    },
+    {
+      "asset_id": "input_32_1_1",
+      "file": "assets/input_32_1_1.png",
+      "meaning": "Displayed 32-view input thumbnail row 2, column 2",
+      "selector": {
+        "type": "native",
+        "index": 14
+      },
+      "extraction": {
+        "pdf_image_index": 14,
+        "xref": 374,
+        "source_bbox_pdf_pt": [
+          86.59881591796875,
+          279.1409606933594,
+          113.40585327148438,
+          312.1342468261719
+        ],
+        "native_dimensions": [
+          177,
+          222
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "f1f20c94d45ec689acef55db7ba8639d8ed3844391b77d01bdfb2b0918e19eb2",
+      "asset_pixel_sha256": "f1f20c94d45ec689acef55db7ba8639d8ed3844391b77d01bdfb2b0918e19eb2",
+      "asset_file_sha256": "fc020455800fb3a682dc1f96b16a42eba4e7fd3cf1f58da15f2a1fd14bc6a059",
+      "dimensions": [
+        177,
+        222
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained."
+    },
+    {
+      "asset_id": "input_32_1_2",
+      "file": "assets/input_32_1_2.png",
+      "meaning": "Displayed 32-view input thumbnail row 2, column 3",
+      "selector": {
+        "type": "native",
+        "index": 15
+      },
+      "extraction": {
+        "pdf_image_index": 15,
+        "xref": 386,
+        "source_bbox_pdf_pt": [
+          128.52777099609375,
+          279.1409606933594,
+          155.33480834960938,
+          312.1342468261719
+        ],
+        "native_dimensions": [
+          177,
+          222
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "235599ce28684fe5baf43772fb4acabd16f66f13b97cb69788fe40f5616ac1f8",
+      "asset_pixel_sha256": "235599ce28684fe5baf43772fb4acabd16f66f13b97cb69788fe40f5616ac1f8",
+      "asset_file_sha256": "46a589058d4c87df9163851d3eb59ac3d8dfad3233d9fde418c22ad98f7c31ef",
+      "dimensions": [
+        177,
+        222
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "Source selection only; native alpha composited on white when present. For explicitly marked PDF regions, source text glyphs are removed while images/scientific vector marks are retained."
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "3243b7ec36432c6823bbec3b10d6517f05e5ccac2ca960defe7f7f7f50161d4e",
+    "bbox_pdf_pt": [
+      58.5,
+      72,
+      553.5,
+      324.4
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "usage": "Comparison only; never used as a reconstructed figure panel"
+  }
+}

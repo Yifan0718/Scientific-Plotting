@@ -1,0 +1,494 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "addition:pointnet",
+    "source_url": "https://arxiv.org/abs/1612.00593v2",
+    "pdf_url": "https://arxiv.org/pdf/1612.00593v2",
+    "version": "1612.00593v2",
+    "pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+    "pdf_bytes": 9083131,
+    "pdf_pages": 19
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 24,
+    "numbered_tables": 7,
+    "total_items": 31,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P130",
+  "title": "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation",
+  "reviewer": "root",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3 Problem Statement",
+    "4.1 Point set properties",
+    "4.2 Architecture and symmetry/alignment",
+    "4.3 Theoretical analysis",
+    "5.1 Applications",
+    "5.2 Architecture analysis",
+    "5.3 Visualization",
+    "5.4 Complexity",
+    "6 Conclusion",
+    "Acknowledgement",
+    "References",
+    "Supplement A Overview",
+    "B PointNet and VoxNet",
+    "C Architectures and training",
+    "D Detection pipeline",
+    "E Retrieval and correspondence",
+    "F Capacity/input size/MNIST/normals/robustness/generalization",
+    "G Proofs of Theorems 1 and 2",
+    "H More visualizations"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "三种任务通过真实点云建立统一接口",
+      "actual_view_event": "P130-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "analysis_heading": "共享主干与分割分支通过局部汇合压实",
+      "actual_view_event": "P130-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "完整与部分点云的类别覆盖拼图",
+      "actual_view_event": "P130-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "视角同步的输入与语义输出",
+      "actual_view_event": "P130-V007"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "结构示意与实际数值构成一个比较单元",
+      "actual_view_event": "P130-V007"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "三种扰动分别给出横轴与比较对象",
+      "actual_view_event": "P130-V008"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "理论中的集合关系变成可见三行",
+      "actual_view_event": "P130-V008"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "缺失点比例下的本文优势可直接读取",
+      "actual_view_event": "P130-V010"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "任务特定的多层跳连和类别输入",
+      "actual_view_event": "P130-V011"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "三维体素框架中的透视有实际含义",
+      "actual_view_event": "P130-V011"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "四类别PR曲线的小多图",
+      "actual_view_event": "P130-V012"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "检索阵列保留排序和错误项",
+      "actual_view_event": "P130-V012"
+    },
+    {
+      "item_id": "F13",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "椅子对应的线必须连接真实点",
+      "actual_view_event": "P130-V012"
+    },
+    {
+      "item_id": "F14",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "不同几何类别使用同一对应编码",
+      "actual_view_event": "P130-V012"
+    },
+    {
+      "item_id": "F15",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "输入点数与瓶颈维度分成轴和图例",
+      "actual_view_event": "P130-V012"
+    },
+    {
+      "item_id": "F16",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "法向矢量的配对展示",
+      "actual_view_event": "P130-V013"
+    },
+    {
+      "item_id": "F17",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "同一部件着色跨点集状态延续",
+      "actual_view_event": "P130-V014"
+    },
+    {
+      "item_id": "F18",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "未见形状中的集合结构",
+      "actual_view_event": "P130-V014"
+    },
+    {
+      "item_id": "F19",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "阈值化点函数的共享立方体视图",
+      "actual_view_event": "P130-V015"
+    },
+    {
+      "item_id": "F20",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "缩略图嵌入中的空白属于数据布局",
+      "actual_view_event": "P130-V016"
+    },
+    {
+      "item_id": "F21",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "完整CAD大样本拼图的类内秩序",
+      "actual_view_event": "P130-V017"
+    },
+    {
+      "item_id": "F22",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "部分扫描保持相同的类别阅读节奏",
+      "actual_view_event": "P130-V017"
+    },
+    {
+      "item_id": "F23",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "analysis_heading": "预测、真值与标签差异构成诊断三联图",
+      "actual_view_event": "P130-V018"
+    },
+    {
+      "item_id": "F24",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "analysis_heading": "五行三场景的统一相机比较",
+      "actual_view_event": "P130-V019"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "输入表示与两种准确率明确分列",
+      "actual_view_event": "P130-V005"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "部件IoU的平均单位必须核实",
+      "actual_view_event": "P130-V006"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "场景mIoU与总体点准确率区分",
+      "actual_view_event": "P130-V006"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "检测AP保留类别差异与样本数",
+      "actual_view_event": "P130-V006"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "变换与正则项的组合消融",
+      "actual_view_event": "P130-V007"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "参数与FLOPs支持成本优势",
+      "actual_view_event": "P130-V008"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "二维点集实验保留error的方向",
+      "actual_view_event": "P130-V013"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Charles R. Qi",
+      "Hao Su",
+      "Kaichun Mo",
+      "Leonidas J. Guibas"
+    ],
+    "venue": "CVPR 2017",
+    "year": 2017,
+    "doi": "10.1109/CVPR.2017.16"
+  },
+  "bibliographic_crosscheck": {
+    "official_project": "https://web.stanford.edu/~rqi/pointnet/",
+    "official_cvpr_pdf": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Qi_PointNet_Deep_Learning_CVPR_2017_paper.pdf",
+    "verified": "Authors and CVPR 2017 venue agree with official project and paper."
+  },
+  "code_crosscheck": {
+    "url": "https://github.com/charlesq34/pointnet/blob/ec277e8afb2ff0f2453363cabef3f619781f834d/part_seg/test.py",
+    "commit": "ec277e8afb2ff0f2453363cabef3f619781f834d",
+    "local_sha256": "86ba477a3c162bc2850a122a02ff08349c730010e25a851d6defaf69e702b0e8",
+    "actually_read": true,
+    "findings": [
+      "instance-averaged part IoU",
+      "empty union maps to one",
+      "given-category label restriction",
+      "error point coloring compares class IDs"
+    ]
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "93b52b9658e7322630966afc96f80c8c25c2618866c8790e546936d02b5c5034",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P130-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "2012c653b2a12ed90ce55620508a5ea6cface2ae0a8bdb20a99c9b33ea84acb6",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "1b9f778f6a9606729693ee79e5ccfae79de3f83d88a8b16a49d2887fb60402a7",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "8d5669cb907f2fe5d872483efab38bf905f27c60fcdd57daeebc7197cbd2370a",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "61733b9f4a2d18d33870f199f0a86de7ca8d594a6830f06aa5c009417cddab72",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "efc29fafa45af4289415dd754d0739e45d27664ac065ce2dda2b35623d499c57",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "7e568751037631f7bb07cf7a78782b584715ca66bd6cc85692004c40f3a23ac6",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "a793cf68a3a89a52810aaba7be0cf90bcb66f48c9ee6e12c67a8cbc760caf184",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "fe3d7090ba9eec5b76ba97918ea05d6d917b068e69a2444e206f5ad54b40eae4",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "02ed33629ba9b184d27add876292607f052c374c9ebdd266d071ef79f3d60151",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "b8fdc7547c2fed3e66e90ed770a1c4387b3f6d0b35d5b2abd28a51616e92d8a7",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "735fa37a2869e6ed8c8bab685064b68d588895d6e731dd0f1da5139d7fe00e91",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "178e2f1c3ee68633c6d14f7351f84a5fbfe9b18645a71d024c0a9ace6771f5fa",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "64de65951c296b30b04d3f2493250e0ffef654b93ea98bd76f90c303b93786f8",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "1244a0c324ce492d6adbfc14a7261ec54c25f4c90b98f8f0a53e533077c44c89",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V018",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "c92990d38513887bf4ad6bb93bca3271495bfa84e7a32b462c178d0b875cffde",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P130-V019",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "f13e3b3c744a3977155876e2d5dcd1d0cf83c22f98ce9cc11e0a2f5e37388b6a",
+      "render_dpi": 135,
+      "render_sha256": "7b2a729764a81dd486d5cd44b634ad5d9ed2963bc5d86344f79cb8aa4853de24",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

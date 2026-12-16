@@ -1,0 +1,383 @@
+{
+  "paper_id": "P110",
+  "title": "StrokeNUWA—Tokenizing Strokes for Vector Graphic Synthesis",
+  "reviewer": "reader-bc0300",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "actual_view_event": "P110-main-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "actual_view_event": "P110-main-V002"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P110-main-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P110-main-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P110-main-V005"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P110-main-V006"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P110-main-V007"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "actual_view_event": "P110-main-V008"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "actual_view_event": "P110-main-V008"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 13,
+      "actual_view_event": "P110-main-V013"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 14,
+      "actual_view_event": "P110-main-V014"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 15,
+      "actual_view_event": "P110-main-V015"
+    },
+    {
+      "item_id": "F13",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 16,
+      "actual_view_event": "P110-main-V016"
+    },
+    {
+      "item_id": "F14",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 16,
+      "actual_view_event": "P110-main-V016"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P110-main-V003"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P110-main-V007"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P110-main-V007"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "actual_view_event": "P110-main-V008"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 13,
+      "actual_view_event": "P110-main-V013"
+    }
+  ],
+  "section_coverage": [
+    "Abstract/Introduction/Related Work",
+    "Problem Formulation, VQ-Stroke, EDM, SVG Fixer",
+    "Experiments quantitative/qualitative/human/ablation",
+    "Conclusion, Impact, full References",
+    "Appendix A metrics and human evaluation",
+    "Appendix B prompts and stroke clusters",
+    "Appendix C additional attributes"
+  ],
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "supplement_check": {
+    "status": "IN_MAIN_DOCUMENT",
+    "evidence_urls": [
+      "https://proceedings.mlr.press/v235/tang24h.html"
+    ],
+    "finding": "Official PMLR page links the complete16-pagePDF; AppendixA–C pp12–16 fully read and all figures/tables displayed. No separate supplemental package listed in RelatedMaterial."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "CR definition inverse to table percentages; retain conflict",
+    "T5 FID6.612 incorrectly bold vs6.513",
+    "F13 codebook9012 as printed, not8192",
+    "IconShop baseline reimplementedFlanT5; not originalP109 model",
+    "Human50prompts vs10evaluators×100samples not resolved by supplied text",
+    "HPS metric not human study; FIDCLIP features",
+    "PI M command moves without drawing connecting line",
+    "sg called gradientclipping in source; VQ stopgradient semantics noted"
+  ],
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_id": "main",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/tang24h/tang24h.pdf",
+    "version": "Official ICML2024 PMLR235 16-page document with Appendix A–C",
+    "pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+    "pdf_pages": 16,
+    "path_base": "recovered_project_root"
+  },
+  "supplementary_sources": [],
+  "source_reading_coverage": [
+    {
+      "source_id": "main",
+      "pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 14,
+    "numbered_tables": 5,
+    "total_items": 19,
+    "checked_against_full_text_and_pages": true
+  },
+  "visual_events": [
+    {
+      "event_id": "P110-main-V001",
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "c850323c3efa9d641f68b4b2bf330bbb09c49f12440bbf8ff06d92753513a5c6",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P110-main-V002",
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "886c2ea63da9ebbeacd5c1cbeae7b0b9f0b6e37082511a6a44ed8e24e9c86a74",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P110-main-V003",
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "6db0525064c00aaa98469dceb92f34f6da786cd9b3f5d26dee16b3a1d712066d",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P110-main-V004",
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "416a8434077791e14039586a88a643117de155c06d331b79eae518937598cd88",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P110-main-V005",
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "3c17ec99a2572a45cf4de90e18a5f8718a9a877b4b23a44f0d33e3cfaedf4946",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P110-main-V006",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "18c880ec817ec6a8de849572cd4ace28cd276894d1055f622e155c4b0817d5bf",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P110-main-V007",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "31cc3236b0297557d9df00610e30451af6c607c26cd91305bff16d7f03f8e60b",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P110-main-V008",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "4dbfb75d5504d5026f2ad0e2e88261843f43b260f54ae028b403f4d8a2efc187",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P110-main-V013",
+      "source_id": "main",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "bde356cb984e68c58852539bf53d7e8ac050fac6f42f7eafbe79e15ec1e5d227",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P110-main-V014",
+      "source_id": "main",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "4e2c87bc3db9b89c3144704eae0b5e2438fccc6ee4580afb1ba2f6678c142a4d",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P110-main-V015",
+      "source_id": "main",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "0f579e307e3b6594593de43197f2702ce478d075540e3ec04f7f76d0d2b00472",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P110-main-V016",
+      "source_id": "main",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "60d7121555736cb2bad8bcfb0cf4fcbcf17fc93c221fcb7fd39d7bc7ae0fd874",
+      "render_dpi": 135,
+      "render_sha256": "8e743a43c655f4f35aa0d6dc1ab67939d710351f6208900973cb2c952332f482",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "3a40891fd0f761adae0b2f6fc50a07096fbea60eb190d17d73da72a997f26cf7",
+  "reproduction_count_contribution": 0
+}

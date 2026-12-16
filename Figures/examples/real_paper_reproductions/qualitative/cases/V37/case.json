@@ -1,0 +1,933 @@
+{
+  "id": "V37",
+  "title": "Dynamic rendering details on HyperNeRF scenes",
+  "style": "dynamic_rendering_native_closeup_matrix",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V37",
+  "source": {
+    "title": "4D Gaussian Splatting for Real-Time Dynamic Scene Rendering",
+    "authors": [
+      "Guanjun Wu",
+      "Taoran Yi",
+      "Jiemin Fang",
+      "Lingxi Xie",
+      "Xiaopeng Zhang",
+      "Wei Wei",
+      "Wenyu Liu",
+      "Qi Tian",
+      "Xinggang Wang"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint arXiv:2310.08528v1",
+    "url": "https://arxiv.org/pdf/2310.08528v1",
+    "figure": "7",
+    "page_1based": 7,
+    "pdf_sha256": "f577f71689ddafb363e3c54850578ee35163ccbd3aac894a3c97bd5177c37e64",
+    "figure_bbox_pdf_pt": [
+      51.5,
+      71.5,
+      544.1,
+      257
+    ],
+    "examined_version": "2310.08528v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How does a deformable Gaussian scene representation preserve dynamic object detail?",
+    "method_mechanism": "4D Gaussian Splatting represents canonical Gaussians together with a multi-resolution HexPlane deformation field and a small MLP, predicting time-dependent Gaussian motion and shape before splatting.",
+    "source_result_interpretation": "The complete source compares ground truth, TiNeuVox, static 3D-GS and 4D-GS on Cookie, Chicken and Lemon HyperNeRF scenes. The authors explicitly report that TiNeuVox struggles with intricate object details while their method preserves them; the inability of static 3D-GS to model dynamic motion causes a significant reduction in rendering quality. Preserve all original detail windows and the source-native integrated 3D-GS Lemon close-up together with its separate source vector border.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels.",
+    "roi_identity": "Every detail is attributed to the same method and scene as in the original publication. Original per-method close-up assets and placements are retained. The 3D-GS Lemon native image contains its close-up; its separate source vector border is mapped from the pinned PDF image placement. All other close-up placement and borders are independent vector layout."
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Guanjun Wu; Taoran Yi; Jiemin Fang; Lingxi Xie; Xiaopeng Zhang; Wei Wei; Wenyu Liu; Qi Tian; Xinggang Wang. 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering. 2310.08528v1. Figure 7.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2310.08528v1"
+  },
+  "size_mm": [
+    180,
+    73
+  ],
+  "assets": [
+    {
+      "id": "cookie_0",
+      "file": "cookie_0.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "Ground truth, cookie full source output",
+      "size_hint": [
+        536,
+        960
+      ],
+      "pixel_dimensions": [
+        536,
+        960
+      ],
+      "pixel_sha256": "6e56c140ea8948714420864ce66e174b48ca7d7b531a94e016ffec87e6f54b10",
+      "png_sha256": "53df1e9fb5eb680f518c8449bf1e66965246193abb1f1a8bbfed7c779e3e7a26"
+    },
+    {
+      "id": "cookie_detail_0",
+      "file": "cookie_detail_0.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "meaning": "Ground truth, cookie original author-provided close-up",
+      "size_hint": [
+        108,
+        108
+      ],
+      "pixel_dimensions": [
+        108,
+        108
+      ],
+      "pixel_sha256": "4c96315b6772a0e08d482315de68f3f5443f188388372a1868f2a45850a51ba4",
+      "png_sha256": "a5452c1da2df195a3fab99d6720054216be0ada5926eeeb1a87288d7a30de640"
+    },
+    {
+      "id": "chicken_0",
+      "file": "chicken_0.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "meaning": "Ground truth, chicken full source output",
+      "size_hint": [
+        536,
+        960
+      ],
+      "pixel_dimensions": [
+        536,
+        960
+      ],
+      "pixel_sha256": "168d5e3a7dbfac513a9537eaa73cc7e795436c8e7eb542d9d0255fa3b7b8dc94",
+      "png_sha256": "e9ce991e937e8704785a786d2435aa8c0ffa6ac0e916cd2f13c91a4c89286102"
+    },
+    {
+      "id": "chicken_detail_0",
+      "file": "chicken_detail_0.png",
+      "selector": {
+        "type": "native",
+        "index": 14
+      },
+      "meaning": "Ground truth, chicken original author-provided close-up",
+      "size_hint": [
+        174,
+        174
+      ],
+      "pixel_dimensions": [
+        174,
+        174
+      ],
+      "pixel_sha256": "949db2bb71555bdc269f03ec7eb4122ffb4de15469713599932745623035d7f6",
+      "png_sha256": "f9816b3d1e1ca36588834773930fdf742ad759d2587cfb80d8611d373d69b29f"
+    },
+    {
+      "id": "lemon_0",
+      "file": "lemon_0.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "meaning": "Ground truth, Lemon source output",
+      "size_hint": [
+        960,
+        536
+      ],
+      "pixel_dimensions": [
+        960,
+        536
+      ],
+      "pixel_sha256": "3b1e266d9b70b0282c331823b952d3a8c748e85bcc5a268b14ea979ae9c0ad18",
+      "png_sha256": "b4a369681bbc12f34d93ae67caef14bb6d445321a333f52e42b6202e9077c119"
+    },
+    {
+      "id": "lemon_detail_0",
+      "file": "lemon_detail_0.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "meaning": "Ground truth, Lemon original author-provided close-up",
+      "size_hint": [
+        139,
+        139
+      ],
+      "pixel_dimensions": [
+        139,
+        139
+      ],
+      "pixel_sha256": "c0b6d633b579a6de4d0c65cc11c69b865a54a638e54428f91f21963de5315cbc",
+      "png_sha256": "ee404c009bc0d3666768ad8095c9df777c6592797d212ea36ef29212b4794028"
+    },
+    {
+      "id": "cookie_1",
+      "file": "cookie_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "meaning": "TiNeuVox, cookie full source output",
+      "size_hint": [
+        536,
+        960
+      ],
+      "pixel_dimensions": [
+        536,
+        960
+      ],
+      "pixel_sha256": "6beff76346a61d8d04a0f9c60da5592231999a4b72632838705d80ed8e3a8fc3",
+      "png_sha256": "922afe2ef5f4dc62fc21629e91955c6ae36bfd14e9398af082eae8877b0c83f9"
+    },
+    {
+      "id": "cookie_detail_1",
+      "file": "cookie_detail_1.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "TiNeuVox, cookie original author-provided close-up",
+      "size_hint": [
+        139,
+        139
+      ],
+      "pixel_dimensions": [
+        139,
+        139
+      ],
+      "pixel_sha256": "c5d2bbc0523ec29bbd3aeada302671220a9f1c7a91e5a39a5c249a05dedb0ef9",
+      "png_sha256": "89bbffd4353bf469cfa3786383aef5b908807694e9d181aa4db8cb80fb0219ff"
+    },
+    {
+      "id": "chicken_1",
+      "file": "chicken_1.png",
+      "selector": {
+        "type": "native",
+        "index": 15
+      },
+      "meaning": "TiNeuVox, chicken full source output",
+      "size_hint": [
+        536,
+        960
+      ],
+      "pixel_dimensions": [
+        536,
+        960
+      ],
+      "pixel_sha256": "dcec1ed03a7c71560da685a7d72141c976f726a81107158ab618d90263bdb6ce",
+      "png_sha256": "e1890f06c65bf80dd50d8698d3be13c908181ec8929b942fd11743c3a4de2088"
+    },
+    {
+      "id": "chicken_detail_1",
+      "file": "chicken_detail_1.png",
+      "selector": {
+        "type": "native",
+        "index": 16
+      },
+      "meaning": "TiNeuVox, chicken original author-provided close-up",
+      "size_hint": [
+        109,
+        109
+      ],
+      "pixel_dimensions": [
+        109,
+        109
+      ],
+      "pixel_sha256": "a7082bd275b02e5bdb8e6dc4f8516c431598db497dd4a280a464ea7ec2d7eb77",
+      "png_sha256": "b58e1e74791402f41c5e9ee4b70daf5149dd1f63a3b580a3b8aad8201087695a"
+    },
+    {
+      "id": "lemon_1",
+      "file": "lemon_1.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "meaning": "TiNeuVox, Lemon source output",
+      "size_hint": [
+        960,
+        536
+      ],
+      "pixel_dimensions": [
+        960,
+        536
+      ],
+      "pixel_sha256": "5f474929f1bee6541263d199ab7bdafe2748e531177c166568072a790411a096",
+      "png_sha256": "89e3f015cb7502ca6362de5d582af8b61a1760c12b4a99b03f2211a36a481a75"
+    },
+    {
+      "id": "lemon_detail_1",
+      "file": "lemon_detail_1.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "meaning": "TiNeuVox, Lemon original author-provided close-up",
+      "size_hint": [
+        114,
+        114
+      ],
+      "pixel_dimensions": [
+        114,
+        114
+      ],
+      "pixel_sha256": "e41ecbc1fb7477c2a9a6e05ccaa1c5146445ea5115437a4392751506ed9a5ce7",
+      "png_sha256": "0eb652689860bf04543a26defc25368328347066760a750a29b098c759be366c"
+    },
+    {
+      "id": "cookie_2",
+      "file": "cookie_2.png",
+      "selector": {
+        "type": "native",
+        "index": 21
+      },
+      "meaning": "3D-GS, cookie full source output",
+      "size_hint": [
+        246,
+        439
+      ],
+      "pixel_dimensions": [
+        246,
+        439
+      ],
+      "pixel_sha256": "a0fc29201a98db0ad8fe152bf1ddc209057f495d1f846f8212cbaf817b751e10",
+      "png_sha256": "7b527c89906104b4d7a4d31f001ac1bd93933727a308160d22827d510231d647"
+    },
+    {
+      "id": "cookie_detail_2",
+      "file": "cookie_detail_2.png",
+      "selector": {
+        "type": "native",
+        "index": 22
+      },
+      "meaning": "3D-GS, cookie original author-provided close-up",
+      "size_hint": [
+        100,
+        100
+      ],
+      "pixel_dimensions": [
+        100,
+        100
+      ],
+      "pixel_sha256": "76d91f4684d7595e15af0f451f0c5dc12e251d09bac52061835e765fb764e1be",
+      "png_sha256": "29817620231cb9a1113f163cdafa45bf0beac70c59fa849d504bf7df54cd646a"
+    },
+    {
+      "id": "chicken_2",
+      "file": "chicken_2.png",
+      "selector": {
+        "type": "native",
+        "index": 19
+      },
+      "meaning": "3D-GS, chicken full source output",
+      "size_hint": [
+        246,
+        439
+      ],
+      "pixel_dimensions": [
+        246,
+        439
+      ],
+      "pixel_sha256": "185bbb5212eb8c1467dca7f176593d3f80f9490bf8057dff1305ea39f8305bf5",
+      "png_sha256": "f03336407c0c8c4e39b97ef14b4c89b9fcca15aec2e4b382e59e3161705b6cca"
+    },
+    {
+      "id": "chicken_detail_2",
+      "file": "chicken_detail_2.png",
+      "selector": {
+        "type": "native",
+        "index": 20
+      },
+      "meaning": "3D-GS, chicken original author-provided close-up",
+      "size_hint": [
+        132,
+        132
+      ],
+      "pixel_dimensions": [
+        132,
+        132
+      ],
+      "pixel_sha256": "5d1b3da722eb4598adfa30074545f63f58dee4696115966e7fa060ca50c390c4",
+      "png_sha256": "add23238676d0ee81d2e16d91ba40312bef3e8a82ddd8e6dbbaf234bdb558847"
+    },
+    {
+      "id": "lemon_2",
+      "file": "lemon_2.png",
+      "selector": {
+        "type": "native",
+        "index": 18
+      },
+      "meaning": "3D-GS, Lemon source output; source-native integrated close-up",
+      "size_hint": [
+        511,
+        255
+      ],
+      "pixel_dimensions": [
+        511,
+        255
+      ],
+      "pixel_sha256": "27a30635d051b8fc82880ef4edee32ade2264fb3bb8c5f2f570020d95430d191",
+      "png_sha256": "e082584d9a5b52d5ff3fed3d0a892b2366532e8a4496634f0725355ee8ff5bd7"
+    },
+    {
+      "id": "cookie_3",
+      "file": "cookie_3.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "4D-GS, cookie full source output",
+      "size_hint": [
+        536,
+        960
+      ],
+      "pixel_dimensions": [
+        536,
+        960
+      ],
+      "pixel_sha256": "6c8e02d963a789441085c3d0b2c1660ac121bba050651e07fd8512d2975dcbd0",
+      "png_sha256": "4d5c15f81615efb66d83c53472fdcf25adffea688c6ae810d4de66ab50da3344"
+    },
+    {
+      "id": "cookie_detail_3",
+      "file": "cookie_detail_3.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "4D-GS, cookie original author-provided close-up",
+      "size_hint": [
+        108,
+        108
+      ],
+      "pixel_dimensions": [
+        108,
+        108
+      ],
+      "pixel_sha256": "11d2395044a9b0b2feba4c90a87e1b0accae546fd8177b8509c7503d8be55815",
+      "png_sha256": "a636b896936cd28246165a47bca4292f1b0e1d5391e96cc7b725cca0424538f9"
+    },
+    {
+      "id": "chicken_3",
+      "file": "chicken_3.png",
+      "selector": {
+        "type": "native",
+        "index": 12
+      },
+      "meaning": "4D-GS, chicken full source output",
+      "size_hint": [
+        536,
+        960
+      ],
+      "pixel_dimensions": [
+        536,
+        960
+      ],
+      "pixel_sha256": "be4c20c09fe668c30e30314909d53722abd553707dadee8918d618a61a3fc52b",
+      "png_sha256": "ca5a5f08237236de996980201a0f226bffbcce9ba1f06ee93d1f522f9c7c62c9"
+    },
+    {
+      "id": "chicken_detail_3",
+      "file": "chicken_detail_3.png",
+      "selector": {
+        "type": "native",
+        "index": 17
+      },
+      "meaning": "4D-GS, chicken original author-provided close-up",
+      "size_hint": [
+        109,
+        109
+      ],
+      "pixel_dimensions": [
+        109,
+        109
+      ],
+      "pixel_sha256": "8b468b74280ea0436654ed29f6f4d3c92d29332a0b8e027e8ada21a5fe859cbc",
+      "png_sha256": "bde090c7f04ff15da5e97e5cc82ae97c6363d8801463553040cf593aee866687"
+    },
+    {
+      "id": "lemon_3",
+      "file": "lemon_3.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "meaning": "4D-GS, Lemon source output",
+      "size_hint": [
+        960,
+        536
+      ],
+      "pixel_dimensions": [
+        960,
+        536
+      ],
+      "pixel_sha256": "9bc108313565f6450f3a7786210981edea49536f1d4d9cbb3ddb1f20cd23fad2",
+      "png_sha256": "e75ad4fe0b1553a07d08563d626d4a8007c50d2f3afabdb6f6d77275b28ec610"
+    },
+    {
+      "id": "lemon_detail_3",
+      "file": "lemon_detail_3.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "meaning": "4D-GS, Lemon original author-provided close-up",
+      "size_hint": [
+        106,
+        106
+      ],
+      "pixel_dimensions": [
+        106,
+        106
+      ],
+      "pixel_sha256": "4fc3ca49a2e7191a621d2a60ca761481e5719d72805740663d50eaf3b8fdbdc6",
+      "png_sha256": "fbec156b38735174013ef2fcc3d9b33fd718864a16b90f49d091f36f9f9b7452"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 22.5,
+      "y": 0.6,
+      "s": "Ground truth",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 11.5,
+      "y": 5,
+      "s": "Cookie",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cookie_0",
+      "x": 1,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "cookie_detail_0",
+      "x": 1.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 1.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 33.5,
+      "y": 5,
+      "s": "Chicken",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "chicken_0",
+      "x": 23,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "chicken_detail_0",
+      "x": 23.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 23.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "lemon_0",
+      "x": 1,
+      "y": 50,
+      "w": 43,
+      "h": 21.5
+    },
+    {
+      "type": "image",
+      "asset": "lemon_detail_0",
+      "x": 1.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1
+    },
+    {
+      "type": "rect",
+      "x": 1.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 67.5,
+      "y": 0.6,
+      "s": "TiNeuVox",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 56.5,
+      "y": 5,
+      "s": "Cookie",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cookie_1",
+      "x": 46,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "cookie_detail_1",
+      "x": 46.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 46.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 78.5,
+      "y": 5,
+      "s": "Chicken",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "chicken_1",
+      "x": 68,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "chicken_detail_1",
+      "x": 68.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 68.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "lemon_1",
+      "x": 46,
+      "y": 50,
+      "w": 43,
+      "h": 21.5
+    },
+    {
+      "type": "image",
+      "asset": "lemon_detail_1",
+      "x": 46.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1
+    },
+    {
+      "type": "rect",
+      "x": 46.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 112.5,
+      "y": 0.6,
+      "s": "3D-GS",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 101.5,
+      "y": 5,
+      "s": "Cookie",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cookie_2",
+      "x": 91,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "cookie_detail_2",
+      "x": 91.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 91.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 123.5,
+      "y": 5,
+      "s": "Chicken",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "chicken_2",
+      "x": 113,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "chicken_detail_2",
+      "x": 113.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 113.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "lemon_2",
+      "x": 91,
+      "y": 50,
+      "w": 43,
+      "h": 21.5
+    },
+    {
+      "type": "rect",
+      "x": 91.246778,
+      "y": 56.301722,
+      "w": 15.392387,
+      "h": 14.982038,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 157.5,
+      "y": 0.6,
+      "s": "4D-GS",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 146.5,
+      "y": 5,
+      "s": "Cookie",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "cookie_3",
+      "x": 136,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "cookie_detail_3",
+      "x": 136.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 136.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 168.5,
+      "y": 5,
+      "s": "Chicken",
+      "size": 7.7,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "chicken_3",
+      "x": 158,
+      "y": 9,
+      "w": 21,
+      "h": 37.6
+    },
+    {
+      "type": "image",
+      "asset": "chicken_detail_3",
+      "x": 158.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3
+    },
+    {
+      "type": "rect",
+      "x": 158.2,
+      "y": 32.1,
+      "w": 14.3,
+      "h": 14.3,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "lemon_3",
+      "x": 136,
+      "y": 50,
+      "w": 43,
+      "h": 21.5
+    },
+    {
+      "type": "image",
+      "asset": "lemon_detail_3",
+      "x": 136.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1
+    },
+    {
+      "type": "rect",
+      "x": 136.2,
+      "y": 56.1,
+      "w": 15.1,
+      "h": 15.1,
+      "color": "#222222",
+      "width": 0.16,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 47.4,
+      "s": "Lemon",
+      "size": 7.6,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "reconstruction_notes": [
+    "Keep the source four-method columns and two upper portrait scenes over the wide Lemon row.",
+    "Replace all scene/method labels and inset borders with independent TeX/TikZ.",
+    "Preserve each original detail asset and its parent method/scene identity; retain the source 3D-GS Lemon composite because no unobscured underlying panel is supplied."
+  ]
+}

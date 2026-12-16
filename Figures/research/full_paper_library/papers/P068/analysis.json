@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A06",
+    "source_url": "https://doi.org/10.1109/TVCG.2012.262",
+    "pdf_url": "https://tobias.isenberg.cc/personal/papers/Wood_2012_SRI.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "034fd153fd2e25cc017501c85f30679031c9a033182be3f48545924b7220e0c8",
+    "pdf_bytes": 7888135,
+    "pdf_pages": 10
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 18,
+    "total_items": 18,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P068",
+  "title": "Sketchy Rendering for Information Visualization",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "section_coverage": [
+    "Abstract and introduction",
+    "Full related work and three application contexts",
+    "Handy line, ellipse and hatch generation",
+    "Low-level study design, preprocessing, all four research questions and discussion",
+    "High-level study: all five scenarios, apparatus, 52 participants, quantitative and qualitative results",
+    "Conclusion and all 47 references"
+  ],
+  "text_read_method": "Full page text read in complete batches; pages 7-10 re-output in full after a combined output was truncated. All figure pages actually displayed at 135 dpi.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P068-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P068-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P068-V003"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P068-V004"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P068-V004"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P068-V004"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P068-V004"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P068-V004"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P068-V005"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P068-V005"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P068-V006"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P068-V006"
+    },
+    {
+      "item_id": "F13",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P068-V007"
+    },
+    {
+      "item_id": "F14",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P068-V008"
+    },
+    {
+      "item_id": "F15",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P068-V008"
+    },
+    {
+      "item_id": "F16",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P068-V008"
+    },
+    {
+      "item_id": "F17",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P068-V008"
+    },
+    {
+      "item_id": "F18",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P068-V009"
+    }
+  ],
+  "supplement_check": {
+    "official_url": "https://tobias.isenberg.cc/p/Wood2012SRI",
+    "main_pdf_has_appendix": false,
+    "formal_separate_supplement_pdf_listed": false,
+    "companions": "Author paper, pictures and software links; not claimed software execution"
+  },
+  "verification_notes": [
+    "All 18 complete numbered figures confirmed.",
+    "F17 is deliberately flawed study stimulus, not a recommended graph design.",
+    "F11 overall RMSE 32% differs from body about 30%; F12 roughness inequality and error scale labeling require careful source verification.",
+    "Renderer handdrawn preset is distinct from semantic comic classification."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "bfe450a5fa7c29bce81bc317954e168facbb440dc4c552f880e33ffc43868a62",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P068-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "034fd153fd2e25cc017501c85f30679031c9a033182be3f48545924b7220e0c8",
+      "render_dpi": 135,
+      "render_sha256": "69f7cbe906c50926180b48d13d87015960f2f3114039d70e804d4fa9fb460892",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P068-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "034fd153fd2e25cc017501c85f30679031c9a033182be3f48545924b7220e0c8",
+      "render_dpi": 135,
+      "render_sha256": "643341b3ac2aae51a602fa099d89fd23e4b9cf342790ea283cde34601cf0f902",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P068-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "034fd153fd2e25cc017501c85f30679031c9a033182be3f48545924b7220e0c8",
+      "render_dpi": 135,
+      "render_sha256": "d6b849a0e69b8b1ae431a1be98ecfc08e2cdd91afd594c25ae64a1ab0b710d9c",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P068-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "034fd153fd2e25cc017501c85f30679031c9a033182be3f48545924b7220e0c8",
+      "render_dpi": 135,
+      "render_sha256": "08984a18f70bd821148cce6540bb87959c5613b81f85011796c96589d67a0181",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P068-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "034fd153fd2e25cc017501c85f30679031c9a033182be3f48545924b7220e0c8",
+      "render_dpi": 135,
+      "render_sha256": "2d196c73185b728ff3a54eb4bcab6df05ae4d5179d646faf981db4ca8192a31a",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P068-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "034fd153fd2e25cc017501c85f30679031c9a033182be3f48545924b7220e0c8",
+      "render_dpi": 135,
+      "render_sha256": "1738d35010b65ed0ff8eddeff89f1cc540157b2d8b1cbdc98321d7df68a4167e",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P068-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "034fd153fd2e25cc017501c85f30679031c9a033182be3f48545924b7220e0c8",
+      "render_dpi": 135,
+      "render_sha256": "76056e1c0652aad25eb1577b0e6283a0c60dfb3cf2b17d302814e32dea97e57d",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P068-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "034fd153fd2e25cc017501c85f30679031c9a033182be3f48545924b7220e0c8",
+      "render_dpi": 135,
+      "render_sha256": "02d9ce00c6cd20261582df8fb96c61bb7c628f947d68f212622625f91b503061",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

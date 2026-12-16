@@ -1,0 +1,56 @@
+{
+  "case_id": "Q35",
+  "paper_title": "Searching for MobileNetV3",
+  "authors": [
+    "Andrew Howard",
+    "Mark Sandler",
+    "Grace Chu",
+    "Liang-Chieh Chen",
+    "Bo Chen",
+    "Mingxing Tan",
+    "Weijun Wang",
+    "Yukun Zhu",
+    "Ruoming Pang",
+    "Vijay Vasudevan",
+    "Quoc V. Le",
+    "Hartwig Adam"
+  ],
+  "year": 2019,
+  "venue": "ICCV2019, pp.1314\u20131324; fixed CVF accepted-paper version",
+  "source_url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html",
+  "pdf_url": "https://openaccess.thecvf.com/content_ICCV_2019/papers/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.pdf",
+  "pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+  "version": "ICCV2019, pp.1314\u20131324; fixed CVF accepted-paper version; exact fixed bytes identified by SHA256",
+  "original_figure": "Figure 9",
+  "pdf_page_1based": 7,
+  "original_crop_pdf_bp": [
+    49,
+    275,
+    285,
+    387
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "MobileNetV3 development in the accuracy\u2013latency plane",
+  "chart_type": "Complete sequential six-stage accuracy\u2013latency scatter with five directed transitions",
+  "original_full_figure_included": true,
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "All recovered scientific values and original graphical elements"
+    },
+    {
+      "path": "extraction.json",
+      "role": "Exact source vector commands, axis calibration and printed text evidence"
+    }
+  ],
+  "attribution": "Reconstruction of complete Figure 9 in Searching for MobileNetV3. Scientific data and comparison belong to the original study; plotting source and TeX layout are newly authored.",
+  "full_read_library_record": "P137; see full paper and all figure/table analysis",
+  "method_context": [
+    "Sections4.1\u20134.2describe NASseed selection and NetAdapt.",
+    "Sections5.1\u20135.3describe compact layers, hard-swish and SEexpansion ratio.",
+    "Section6.1.2defines single-large-core Pixel measurements underTFLite.",
+    "Section6.2.1and Figure9describe the development path, with all six configurations."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "case_id": "Q07",
+  "paper_title": "ReWOO: Decoupling Reasoning from Observations for Efficient Augmented Language Models",
+  "authors": [
+    "Binfeng Xu",
+    "Zhiyuan Peng",
+    "Bowen Lei",
+    "Subhabrata Mukherjee",
+    "Yuchen Liu",
+    "Dongkuan Xu"
+  ],
+  "year": 2023,
+  "source_url": "https://arxiv.org/abs/2305.18323",
+  "pdf_url": "https://arxiv.org/pdf/2305.18323v1",
+  "pdf_sha256": "1847bb42b9efb3a2860ca48edc962ee9c9b7d3e0359887ea596e1b23084de9ff",
+  "version": "arXiv:2305.18323v1",
+  "original_figure": "Figure 3",
+  "pdf_page_1based": 2,
+  "original_crop_pdf_bp": [
+    321,
+    518,
+    493,
+    645.2
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "ReWOO: accuracy and token cost",
+  "chart_type": "accuracy-efficiency scatter with benchmark symbols",
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "transcribed numeric annotations / calibrated source graphic coordinates"
+    },
+    {
+      "path": "extraction.json",
+      "role": "selected original PDF vector paths and explicit axis calibration"
+    }
+  ],
+  "attribution": "Reconstruction of Figure 3 in ReWOO: Decoupling Reasoning from Observations for Efficient Augmented Language Models (2023). Original authors: Binfeng Xu; Zhiyuan Peng; Bowen Lei; Subhabrata Mukherjee; Yuchen Liu; Dongkuan Xu. Scientific values are attributed to the original study; the editable layout and TeX reconstruction are newly authored.",
+  "method_context_pages_1based": [
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "original_full_figure_included": true,
+  "original_reference_policy": "Pinned source URL plus executable crop/extraction verification recipe; no complete third-party PDF redistributed."
+}

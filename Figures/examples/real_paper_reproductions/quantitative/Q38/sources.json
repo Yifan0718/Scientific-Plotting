@@ -1,0 +1,47 @@
+{
+  "case_id": "Q38",
+  "paper_title": "Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding",
+  "authors": [
+    "Song Han",
+    "Huizi Mao",
+    "William J. Dally"
+  ],
+  "year": 2016,
+  "venue": "ICLR 2016; arXiv 1510.00149v5, 15 February 2016",
+  "source_url": "https://arxiv.org/abs/1510.00149v5",
+  "pdf_url": "https://arxiv.org/pdf/1510.00149v5",
+  "pdf_sha256": "248044bef68e27e22384583a39d0bee743fd614d00e88a8dda6b331b5fd218d3",
+  "version": "ICLR 2016; arXiv 1510.00149v5, 15 February 2016; exact fixed bytes identified by SHA256",
+  "original_figure": "Figure 9",
+  "pdf_page_1based": 9,
+  "original_crop_pdf_bp": [
+    116,
+    50,
+    496,
+    143
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "Pruned fully connected layers across three hardware platforms",
+  "chart_type": "Complete six-series grouped log-bar comparison, seven groups",
+  "method_context": [
+    "Section6.3 benchmarks FC6/FC7/FC8 for AlexNet and VGG-16.",
+    "Figure9 normalizes every platform to dense CPU performance.",
+    "AppendixTable8 supplies exact batch1 timings averaged over4096inputs.",
+    "Quantized kernels were not benchmarked; these are dense/pruned FC kernels."
+  ],
+  "original_full_figure_included": true,
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "All recovered scientific values and original graphical elements"
+    },
+    {
+      "path": "extraction.json",
+      "role": "Exact source vector commands, axis calibration and printed text evidence"
+    }
+  ],
+  "attribution": "Reconstruction of complete Figure 9 in Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding. Scientific data and comparison belong to the original study; plotting source and TeX layout are newly authored.",
+  "full_read_library_record": "P138; see full paper and all figure/table analysis"
+}

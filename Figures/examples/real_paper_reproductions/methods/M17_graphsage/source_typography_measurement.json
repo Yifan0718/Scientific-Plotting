@@ -1,0 +1,7 @@
+{
+  "method": "PDF extractable text spans wholly inside the complete original crop; character-weighted median after same-width scaling. Rasterized text is not measured.",
+  "source_scale_to_common_width": 1.2423829047445687,
+  "extractable_character_count": 0,
+  "median_text_size_pdf_bp": null,
+  "examples": []
+}

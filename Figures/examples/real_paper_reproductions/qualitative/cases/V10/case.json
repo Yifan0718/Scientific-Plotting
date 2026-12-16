@@ -1,0 +1,527 @@
+{
+  "id": "V10",
+  "title": "Semantic decomposition and path accumulation",
+  "style": "semantic_components_vs_path_accumulation",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "SVGDreamer: Text Guided SVG Generation with Diffusion Model",
+    "authors": [
+      "Ximing Xing",
+      "Haitao Zhou",
+      "Chuang Wang",
+      "Jing Zhang",
+      "Dong Xu",
+      "Qian Yu"
+    ],
+    "year": 2024,
+    "venue": "CVPR 2024",
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xing_SVGDreamer_Text_Guided_SVG_Generation_with_Diffusion_Model_CVPR_2024_paper.pdf",
+    "figure": "6",
+    "page_1based": 8,
+    "pdf_sha256": "bfa49d46c167980db139fbdc8701d54defdc744df67982dc93d5747d38e473c0",
+    "figure_bbox_pdf_pt": [
+      49,
+      392,
+      287,
+      490
+    ],
+    "examined_version": "Official CVPR 2024 open-access proceedings PDF; selected Figure 6 is on PDF page 8."
+  },
+  "scientific_brief": {
+    "question": "Does a layered vector result expose semantic objects as editable components?",
+    "method_mechanism": "SIVE separates foreground elements and background; LIVE accumulates path layers without the same semantic decomposition.",
+    "source_result_interpretation": "The full comparison includes the composite result, its components and a raster-to-vector layer sequence. The source caption states that glyphs were added manually.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Ximing Xing; Haitao Zhou; Chuang Wang; Jing Zhang; Dong Xu; Qian Yu. SVGDreamer: Text Guided SVG Generation with Diffusion Model. CVPR 2024, 2024. Figure 6.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xing_SVGDreamer_Text_Guided_SVG_Generation_with_Diffusion_Model_CVPR_2024_paper.pdf"
+  },
+  "size_mm": [
+    180,
+    75
+  ],
+  "assets": [
+    {
+      "id": "decomp_0_0",
+      "file": "decomp_0_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          85.1,
+          392.4,
+          125.4,
+          432.5
+        ],
+        "scale": 4
+      },
+      "meaning": "SIVE components, cell 1",
+      "size_hint": [
+        161.20000000000005,
+        160.4000000000001
+      ],
+      "pixel_dimensions": [
+        162,
+        161
+      ],
+      "pixel_sha256": "f75b2f80f88ef034efad21b2e72da7b624d3b16e9d2c1bcfc49373e80aa139d9",
+      "png_sha256": "25089772b3f094bdd56a5de1afae04bd808caf973e3eafd61c301b8e2e1fd06d"
+    },
+    {
+      "id": "decomp_0_1",
+      "file": "decomp_0_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          125.35,
+          392.4,
+          165.65,
+          432.5
+        ],
+        "scale": 4
+      },
+      "meaning": "SIVE components, cell 2",
+      "size_hint": [
+        161.20000000000005,
+        160.4000000000001
+      ],
+      "pixel_dimensions": [
+        162,
+        161
+      ],
+      "pixel_sha256": "a5a1274560c107db55452c4e709c1e0d4de99d700e80f5efd59e57180c1173c5",
+      "png_sha256": "bb1ee83220906c6804d0b6bb9b0aa2a97c0e984d03ae4188ef8cf0465d3e58a3"
+    },
+    {
+      "id": "decomp_0_2",
+      "file": "decomp_0_2.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          165.6,
+          392.4,
+          205.9,
+          432.5
+        ],
+        "scale": 4
+      },
+      "meaning": "SIVE components, cell 3",
+      "size_hint": [
+        161.20000000000005,
+        160.4000000000001
+      ],
+      "pixel_dimensions": [
+        162,
+        161
+      ],
+      "pixel_sha256": "c05e7622ed5771ee5af1c9ddd243150cf51e556c5544fd493985350c1bc1a740",
+      "png_sha256": "27513e58b9c5d04da00075cca1d5ee8d272fd2fdb723e1d15bd22efe80edc0b2"
+    },
+    {
+      "id": "decomp_0_3",
+      "file": "decomp_0_3.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          205.85,
+          392.4,
+          246.15,
+          432.5
+        ],
+        "scale": 4
+      },
+      "meaning": "SIVE components, cell 4",
+      "size_hint": [
+        161.20000000000005,
+        160.4000000000001
+      ],
+      "pixel_dimensions": [
+        162,
+        161
+      ],
+      "pixel_sha256": "9243a280e0d11a6399136cbf6daea515f12e506b297a21df670091d0bed3cd02",
+      "png_sha256": "99e079e2e6cd60f443cec0ce3fde6d6040af11ea474ea886d947701f427a51b7"
+    },
+    {
+      "id": "decomp_0_4",
+      "file": "decomp_0_4.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          246.1,
+          392.4,
+          286.4,
+          432.5
+        ],
+        "scale": 4
+      },
+      "meaning": "SIVE components, cell 5",
+      "size_hint": [
+        161.19999999999993,
+        160.4000000000001
+      ],
+      "pixel_dimensions": [
+        162,
+        161
+      ],
+      "pixel_sha256": "962179dcd916826c7f5cc5df5d2acf12684b026748682a001168f7b83ac2fcfd",
+      "png_sha256": "3f713c375cc3607c614c3dd3ae270d74e14a97a5c5268e85b356dac0a138df7e"
+    },
+    {
+      "id": "decomp_1_0",
+      "file": "decomp_1_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          85.1,
+          441.6,
+          125.4,
+          481.70000000000005
+        ],
+        "scale": 4
+      },
+      "meaning": "LIVE accumulation, cell 1",
+      "size_hint": [
+        161.20000000000005,
+        160.4000000000001
+      ],
+      "pixel_dimensions": [
+        162,
+        161
+      ],
+      "pixel_sha256": "3f2aeda6773f7d21323c1c3366a07bc90e44b4f656d0c2def6d967cc0491829b",
+      "png_sha256": "d985c8d87ce3b583e23af78a45e36fcea7c29c17b730943f7698765c56aa7846"
+    },
+    {
+      "id": "decomp_1_1",
+      "file": "decomp_1_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          125.35,
+          441.6,
+          165.65,
+          481.70000000000005
+        ],
+        "scale": 4
+      },
+      "meaning": "LIVE accumulation, cell 2",
+      "size_hint": [
+        161.20000000000005,
+        160.4000000000001
+      ],
+      "pixel_dimensions": [
+        162,
+        161
+      ],
+      "pixel_sha256": "5f7ecb738b049006fc49f88fa5ddbaf309969f96bfe5e13e246655a3092fc1f7",
+      "png_sha256": "1f8e8f74ff3c1cae27e36a5dbdc93aff4ecc4c93016305d605c292f44cc38659"
+    },
+    {
+      "id": "decomp_1_2",
+      "file": "decomp_1_2.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          165.6,
+          441.6,
+          205.9,
+          481.70000000000005
+        ],
+        "scale": 4
+      },
+      "meaning": "LIVE accumulation, cell 3",
+      "size_hint": [
+        161.20000000000005,
+        160.4000000000001
+      ],
+      "pixel_dimensions": [
+        162,
+        161
+      ],
+      "pixel_sha256": "f1301a63b25e2e478afa36947daa544f83b9909e8fd513a8b64a92b37817088f",
+      "png_sha256": "f12661ab615c02cb4bce1e1d4cb3e425041a46b925a66e3505004374693a229c"
+    },
+    {
+      "id": "decomp_1_3",
+      "file": "decomp_1_3.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          205.85,
+          441.6,
+          246.15,
+          481.70000000000005
+        ],
+        "scale": 4
+      },
+      "meaning": "LIVE accumulation, cell 4",
+      "size_hint": [
+        161.20000000000005,
+        160.4000000000001
+      ],
+      "pixel_dimensions": [
+        162,
+        161
+      ],
+      "pixel_sha256": "6f385299e5dc5fa434262b76e346f5cc2c7c21ff068c7ef40ec611a41a171cb0",
+      "png_sha256": "a05a025e19cdc97d715c03b1f87fba12d994b9dcd60428750cba1ce417b7caff"
+    },
+    {
+      "id": "decomp_1_4",
+      "file": "decomp_1_4.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          246.1,
+          441.6,
+          286.4,
+          481.70000000000005
+        ],
+        "scale": 4
+      },
+      "meaning": "LIVE accumulation, cell 5",
+      "size_hint": [
+        161.19999999999993,
+        160.4000000000001
+      ],
+      "pixel_dimensions": [
+        162,
+        161
+      ],
+      "pixel_sha256": "6cfbcef92de9f38f9ead8b1769bfafcf8cb77075958034b2c4b22cc7e0b908ae",
+      "png_sha256": "e828f186a612a4bc10083b7c2ae7fafe3198ef5ee15aabfa15d5c0b26e346427"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 1,
+      "y": 12,
+      "s": "SIVE",
+      "size": 9,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 17,
+      "s": "Components",
+      "size": 8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 50,
+      "s": "LIVE",
+      "size": 9,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 55,
+      "s": "GlyphControl\ninput",
+      "size": 7.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_0_0",
+      "x": 26.0,
+      "y": 1.072704714640194,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 40.65,
+      "y": 31.3,
+      "s": "Composite",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_0_1",
+      "x": 56.4,
+      "y": 1.072704714640194,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 71.05,
+      "y": 31.3,
+      "s": "Background",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_0_2",
+      "x": 86.8,
+      "y": 1.072704714640194,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 101.44999999999999,
+      "y": 31.3,
+      "s": "Foreground 1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_0_3",
+      "x": 117.19999999999999,
+      "y": 1.072704714640194,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 131.85,
+      "y": 31.3,
+      "s": "Foreground 2",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_0_4",
+      "x": 147.6,
+      "y": 1.0727047146401851,
+      "w": 29.3,
+      "h": 29.15459057071963
+    },
+    {
+      "type": "text",
+      "x": 162.25,
+      "y": 31.3,
+      "s": "Manual glyph",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_1_0",
+      "x": 26.0,
+      "y": 39.072704714640196,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 40.65,
+      "y": 69.3,
+      "s": "Raster input",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_1_1",
+      "x": 56.4,
+      "y": 39.072704714640196,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 71.05,
+      "y": 69.3,
+      "s": "Layer 1",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_1_2",
+      "x": 86.8,
+      "y": 39.072704714640196,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 101.44999999999999,
+      "y": 69.3,
+      "s": "Layers 1-2",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_1_3",
+      "x": 117.19999999999999,
+      "y": 39.072704714640196,
+      "w": 29.300000000000004,
+      "h": 29.154590570719613
+    },
+    {
+      "type": "text",
+      "x": 131.85,
+      "y": 69.3,
+      "s": "Layers 1-3",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "decomp_1_4",
+      "x": 147.6,
+      "y": 39.07270471464018,
+      "w": 29.3,
+      "h": 29.15459057071963
+    },
+    {
+      "type": "text",
+      "x": 162.25,
+      "y": 69.3,
+      "s": "Layers 1-4",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "new19",
+  "reconstruction_notes": [
+    "Retain the source two-row component/layer arrangement with method names in its left margin.",
+    "Keep original cell scale and use concise independent labels; no full-width heading bands."
+  ]
+}

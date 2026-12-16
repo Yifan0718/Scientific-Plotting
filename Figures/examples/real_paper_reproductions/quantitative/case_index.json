@@ -1,0 +1,322 @@
+[
+  {
+    "case_id": "Q01",
+    "paper_title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+    "original_figure": "Figure 5",
+    "page": 7,
+    "source_kind": "original_figure",
+    "chart_type": "two-panel learning curves"
+  },
+  {
+    "case_id": "Q02",
+    "paper_title": "A Simple Framework for Contrastive Learning of Visual Representations",
+    "original_figure": "Figure 5",
+    "page": 4,
+    "source_kind": "original_figure",
+    "chart_type": "annotated 7-by-8 heatmap"
+  },
+  {
+    "case_id": "Q03",
+    "paper_title": "A Simple Framework for Contrastive Learning of Visual Representations",
+    "original_figure": "Figure 7",
+    "page": 5,
+    "source_kind": "original_figure",
+    "chart_type": "labeled scatter with three-point guide lines"
+  },
+  {
+    "case_id": "Q04",
+    "paper_title": "A Simple Framework for Contrastive Learning of Visual Representations",
+    "original_figure": "Figure 8",
+    "page": 6,
+    "source_kind": "original_figure",
+    "chart_type": "grouped ablation bars with a sparse baseline"
+  },
+  {
+    "case_id": "Q05",
+    "paper_title": "A Simple Framework for Contrastive Learning of Visual Representations",
+    "original_figure": "Figure 9",
+    "page": 7,
+    "source_kind": "original_figure",
+    "chart_type": "60-bar grouped factorial comparison"
+  },
+  {
+    "case_id": "Q06",
+    "paper_title": "Momentum Contrast for Unsupervised Visual Representation Learning",
+    "original_figure": "Figure 3",
+    "page": 5,
+    "source_kind": "original_figure",
+    "chart_type": "three-series log-axis line chart"
+  },
+  {
+    "case_id": "Q07",
+    "paper_title": "ReWOO: Decoupling Reasoning from Observations for Efficient Augmented Language Models",
+    "original_figure": "Figure 3",
+    "page": 2,
+    "source_kind": "original_figure",
+    "chart_type": "accuracy-efficiency scatter with benchmark symbols"
+  },
+  {
+    "case_id": "Q08",
+    "paper_title": "ReWOO: Decoupling Reasoning from Observations for Efficient Augmented Language Models",
+    "original_figure": "Figure 5",
+    "page": 8,
+    "source_kind": "original_figure",
+    "chart_type": "two-series categorical ablation curves"
+  },
+  {
+    "case_id": "Q09",
+    "paper_title": "ReWOO: Decoupling Reasoning from Observations for Efficient Augmented Language Models",
+    "original_figure": "Figure 6",
+    "page": 8,
+    "source_kind": "original_figure",
+    "chart_type": "four-task grouped model comparison"
+  },
+  {
+    "case_id": "Q10",
+    "paper_title": "ReWOO: Decoupling Reasoning from Observations for Efficient Augmented Language Models",
+    "original_figure": "Figure 7",
+    "page": 12,
+    "source_kind": "original_figure",
+    "chart_type": "grouped token-component bars"
+  },
+  {
+    "case_id": "Q11",
+    "paper_title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "original_figure": "Figure 4",
+    "page": 7,
+    "source_kind": "original_figure",
+    "chart_type": "complete table-plus-grouped-bar figure"
+  },
+  {
+    "case_id": "Q12",
+    "paper_title": "iBOT: Image BERT Pre-Training with Online Tokenizer",
+    "original_figure": "Figure 11",
+    "page": 21,
+    "source_kind": "original_figure",
+    "chart_type": "two curves plus sampling-range ablations"
+  },
+  {
+    "case_id": "Q13",
+    "paper_title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "original_figure": "Figure 12",
+    "page": 37,
+    "source_kind": "original_figure",
+    "chart_type": "three-panel metric trajectories"
+  },
+  {
+    "case_id": "Q14",
+    "paper_title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "original_figure": "Figure 15",
+    "page": 42,
+    "source_kind": "original_figure",
+    "chart_type": "five-point annotated accuracy curve"
+  },
+  {
+    "case_id": "Q15",
+    "paper_title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "original_figure": "Figure 16",
+    "page": 45,
+    "source_kind": "original_figure",
+    "chart_type": "three-criterion grouped winning-ratio bars"
+  },
+  {
+    "case_id": "Q16",
+    "paper_title": "DINOv2: Learning Robust Visual Features without Supervision",
+    "original_figure": "Figure 6",
+    "page": 10,
+    "source_kind": "original_figure",
+    "chart_type": "two-panel resolution-sweep curves"
+  },
+  {
+    "case_id": "Q17",
+    "paper_title": "Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models",
+    "original_figure": "Figure 4",
+    "page": 9,
+    "source_kind": "original_figure",
+    "chart_type": "five-panel two-row percentage composition"
+  },
+  {
+    "case_id": "Q18",
+    "paper_title": "Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models",
+    "original_figure": "Figure 5",
+    "page": 9,
+    "source_kind": "original_figure",
+    "chart_type": "five-panel two-row percentage composition"
+  },
+  {
+    "case_id": "Q19",
+    "paper_title": "Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models",
+    "original_figure": "Figure 6",
+    "page": 10,
+    "source_kind": "original_figure",
+    "chart_type": "15-bar grouped error counts"
+  },
+  {
+    "case_id": "Q20",
+    "paper_title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "original_figure": "Figure 2",
+    "page": 6,
+    "source_kind": "original_figure",
+    "chart_type": "complete table plus dual-axis and sparsity curves"
+  },
+  {
+    "case_id": "Q21",
+    "paper_title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "original_figure": "Figure 3",
+    "page": 9,
+    "source_kind": "original_figure",
+    "chart_type": "two-panel six-method scaling comparison"
+  },
+  {
+    "case_id": "Q22",
+    "paper_title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "original_figure": "Figure 4",
+    "page": 26,
+    "source_kind": "original_figure",
+    "chart_type": "four densely sampled validation trajectories"
+  },
+  {
+    "case_id": "Q23",
+    "paper_title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "original_figure": "Figure 2",
+    "page": 6,
+    "source_kind": "original_figure",
+    "chart_type": "two-panel parameter-efficiency scatter with source guides"
+  },
+  {
+    "case_id": "Q24",
+    "paper_title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "original_figure": "Figure 2",
+    "page": 6,
+    "source_kind": "original_figure",
+    "chart_type": "16-point categorical seed scatter"
+  },
+  {
+    "case_id": "Q25",
+    "paper_title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "original_figure": "Figure 3",
+    "page": 6,
+    "source_kind": "original_figure",
+    "chart_type": "three-series log-memory accuracy tradeoff"
+  },
+  {
+    "case_id": "Q26",
+    "paper_title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "original_figure": "Figure 4",
+    "page": 22,
+    "source_kind": "original_figure",
+    "chart_type": "62-point rank-category scatter"
+  },
+  {
+    "case_id": "Q27",
+    "paper_title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "original_figure": "Figure 6",
+    "page": 26,
+    "source_kind": "original_figure",
+    "chart_type": "four five-component normalized stacks with absolute labels"
+  },
+  {
+    "case_id": "Q28",
+    "paper_title": "iBOT: Image BERT Pre-Training with Online Tokenizer",
+    "original_figure": "Figure 12",
+    "page": 21,
+    "source_kind": "original_figure",
+    "chart_type": "six-method unequal-duration learning curves"
+  },
+  {
+    "case_id": "Q29",
+    "paper_title": "On Calibration of Modern Neural Networks",
+    "original_figure": "Figure 4",
+    "page": 8,
+    "source_kind": "original_figure",
+    "chart_type": "complete four-panel reliability diagram with calibration-gap overlays"
+  },
+  {
+    "case_id": "Q30",
+    "paper_title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+    "original_figure": "Figure 1",
+    "page": 1,
+    "source_kind": "original_figure",
+    "chart_type": "complete scatter/connected-family frontier plus nine-row inset table"
+  },
+  {
+    "case_id": "Q31",
+    "paper_title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+    "original_figure": "Figure 1",
+    "page": 6,
+    "source_kind": "original_figure",
+    "chart_type": "complete three-panel training curve and activation-percentile trajectories"
+  },
+  {
+    "case_id": "Q32",
+    "paper_title": "Adam: A Method for Stochastic Optimization",
+    "original_figure": "Figure 3",
+    "page": 7,
+    "source_kind": "original_figure",
+    "chart_type": "complete two-panel linear/log training curves with six conditions"
+  },
+  {
+    "case_id": "Q33",
+    "paper_title": "Scaling Laws for Neural Language Models",
+    "original_figure": "Figure 13",
+    "page": 15,
+    "source_kind": "original_figure",
+    "chart_type": "Complete single-panel log-log frontier and fitted-law comparison"
+  },
+  {
+    "case_id": "Q34",
+    "paper_title": "Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour",
+    "original_figure": "Figure 1",
+    "page": 1,
+    "source_kind": "original_figure",
+    "chart_type": "Complete single-panel mean curve with original two-standard-deviation band"
+  },
+  {
+    "case_id": "Q35",
+    "paper_title": "Searching for MobileNetV3",
+    "original_figure": "Figure 9",
+    "page": 7,
+    "source_kind": "original_figure",
+    "chart_type": "Complete sequential six-stage accuracy–latency scatter with five directed transitions"
+  },
+  {
+    "case_id": "Q36",
+    "paper_title": "Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding",
+    "original_figure": "Figure 4",
+    "page": 4,
+    "source_kind": "original_figure",
+    "chart_type": "Complete two-panel CDF/PDF and centroid-distribution comparison"
+  },
+  {
+    "case_id": "Q37",
+    "paper_title": "Decoupled Weight Decay Regularization",
+    "original_figure": "SuppFigure 1",
+    "page": 14,
+    "source_kind": "original_figure",
+    "chart_type": "Complete four-cycle analytic learning-rate schedule"
+  },
+  {
+    "case_id": "Q38",
+    "paper_title": "Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding",
+    "original_figure": "Figure 9",
+    "page": 9,
+    "source_kind": "original_figure",
+    "chart_type": "Complete six-series grouped log-bar comparison, seven groups"
+  },
+  {
+    "case_id": "Q39",
+    "paper_title": "Focal Loss for Dense Object Detection",
+    "original_figure": "Figure 1",
+    "page": 1,
+    "source_kind": "original_figure",
+    "chart_type": "Complete five-curve analytic loss comparison with a supported gain anchor"
+  },
+  {
+    "case_id": "Q40",
+    "paper_title": "Densely Connected Convolutional Networks",
+    "original_figure": "Figure 3",
+    "page": 6,
+    "source_kind": "original_figure",
+    "chart_type": "Complete two-panel accuracy–cost comparison with all model labels"
+  }
+]

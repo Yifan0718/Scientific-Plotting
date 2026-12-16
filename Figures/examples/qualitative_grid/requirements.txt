@@ -1,0 +1,6 @@
+# Recommended Python 3.12; matrix: Python 3.11 / 3.12.
+# Versions used for the recorded Linux execution.
+numpy==2.3.5
+Pillow==13.0.0
+matplotlib==3.10.8
+PyMuPDF==1.26.6

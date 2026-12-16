@@ -1,0 +1,440 @@
+{
+  "source_pdf_sha256": "5cdb3da7d7929477b1b13138e483a6e904788dd0f824f230ef0abf395bfee59b",
+  "source_page_1based": 1,
+  "generated_utc": "2026-12-08T18:29:28.496400+00:00",
+  "assets": [
+    {
+      "asset_id": "condition0_0",
+      "file": "assets/condition0_0.png",
+      "meaning": "Edge condition",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "extraction": {
+        "pdf_image_index": 4,
+        "xref": 495,
+        "source_bbox_pdf_pt": [
+          50.30088806152344,
+          185.11854553222656,
+          128.30880737304688,
+          292.3794860839844
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "c12cc2191baba711551cd14a5e5c65d52ffac7c7533b3e269b26228e4b6105b5",
+      "asset_pixel_sha256": "c12cc2191baba711551cd14a5e5c65d52ffac7c7533b3e269b26228e4b6105b5",
+      "asset_file_sha256": "965827501396eccea7479f854d10f1f5039986ada7f4c69e022a268d5d12612b",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "condition0_1",
+      "file": "assets/condition0_1.png",
+      "meaning": "Published generated sample 1, condition 1",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "extraction": {
+        "pdf_image_index": 6,
+        "xref": 497,
+        "source_bbox_pdf_pt": [
+          135.9334716796875,
+          185.11854553222656,
+          213.94155883789062,
+          292.3794860839844
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "77107bf01c2bd0f7a636907ced5ce51f8fc5dd31a4a39be5548db6e4b3dbe8f5",
+      "asset_pixel_sha256": "77107bf01c2bd0f7a636907ced5ce51f8fc5dd31a4a39be5548db6e4b3dbe8f5",
+      "asset_file_sha256": "1728725604b5a7c1b9e0551a243b9bd2b12b6b8a38f3308f77da18cd5fb994b5",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "condition0_2",
+      "file": "assets/condition0_2.png",
+      "meaning": "Published generated sample 2, condition 1",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "extraction": {
+        "pdf_image_index": 5,
+        "xref": 496,
+        "source_bbox_pdf_pt": [
+          217.75375366210938,
+          185.11854553222656,
+          295.7618408203125,
+          292.3794860839844
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "fd2d89d88ff6d1aea4d096459893ab754b8891136d90218deb3d125d88cbb347",
+      "asset_pixel_sha256": "fd2d89d88ff6d1aea4d096459893ab754b8891136d90218deb3d125d88cbb347",
+      "asset_file_sha256": "3a96cae3fe233c155ccb749639a8fae2cb2766d34ce819c81893004be8be2f9c",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "condition0_3",
+      "file": "assets/condition0_3.png",
+      "meaning": "Published generated sample 3, condition 1",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "extraction": {
+        "pdf_image_index": 7,
+        "xref": 498,
+        "source_bbox_pdf_pt": [
+          303.3871765136719,
+          185.1185302734375,
+          381.395263671875,
+          292.379638671875
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "40027c60e46fba09576209184725c1eeec19e396051b8a47a91c87dae9407129",
+      "asset_pixel_sha256": "40027c60e46fba09576209184725c1eeec19e396051b8a47a91c87dae9407129",
+      "asset_file_sha256": "4fc8cf965b0bfbecc99d0d91a800f63d55c10ddfecb20ebbecf0ded7d32d57fc",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "condition0_4",
+      "file": "assets/condition0_4.png",
+      "meaning": "Published generated sample 4, condition 1",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "extraction": {
+        "pdf_image_index": 8,
+        "xref": 499,
+        "source_bbox_pdf_pt": [
+          385.2064208984375,
+          185.1185302734375,
+          463.2145080566406,
+          292.379638671875
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "10170fcf8e1d9b7d5ec69ea1522116eed7e99668d2af7cd327a401acfcfc1fa5",
+      "asset_pixel_sha256": "10170fcf8e1d9b7d5ec69ea1522116eed7e99668d2af7cd327a401acfcfc1fa5",
+      "asset_file_sha256": "4f65f9a439b020ba90b0d3139f7108301a82858c6e8ae1aa9cb8c46c9d4d581d",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "condition0_5",
+      "file": "assets/condition0_5.png",
+      "meaning": "Published generated sample 5, condition 1",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 489,
+        "source_bbox_pdf_pt": [
+          467.0273742675781,
+          185.1185302734375,
+          545.0354614257812,
+          292.379638671875
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "1df441169ac6b412adba1e6cce50ce72d4f02bc4e800f20b917874546b29aaf5",
+      "asset_pixel_sha256": "1df441169ac6b412adba1e6cce50ce72d4f02bc4e800f20b917874546b29aaf5",
+      "asset_file_sha256": "bf250ec490c7119295559cbdef209c51b79c17f416c94cf95abc209b233fa6be",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "condition1_0",
+      "file": "assets/condition1_0.png",
+      "meaning": "Pose condition",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "extraction": {
+        "pdf_image_index": 9,
+        "xref": 500,
+        "source_bbox_pdf_pt": [
+          50.300865173339844,
+          310.090576171875,
+          128.3089599609375,
+          417.35150146484375
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "43cfe53f51c57b71581e79b1fcdf6c620b3443fe357b65aafe2a371270dcf2fd",
+      "asset_pixel_sha256": "43cfe53f51c57b71581e79b1fcdf6c620b3443fe357b65aafe2a371270dcf2fd",
+      "asset_file_sha256": "49a6d034cb0392581f5b0943772bbf1a76a54488131627145552583be115dfba",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "condition1_1",
+      "file": "assets/condition1_1.png",
+      "meaning": "Published generated sample 1, condition 2",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "extraction": {
+        "pdf_image_index": 11,
+        "xref": 492,
+        "source_bbox_pdf_pt": [
+          135.9334716796875,
+          310.090576171875,
+          213.94155883789062,
+          417.35150146484375
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "ebfef0f8374bc010010b8e1c4ccca8d214377df7c4d1845a16c7b5ba0529892f",
+      "asset_pixel_sha256": "ebfef0f8374bc010010b8e1c4ccca8d214377df7c4d1845a16c7b5ba0529892f",
+      "asset_file_sha256": "25eb25b57b7f62d3275820e1a11924631567a17f09d62f7655268399f9b985c2",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "condition1_2",
+      "file": "assets/condition1_2.png",
+      "meaning": "Published generated sample 2, condition 2",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "extraction": {
+        "pdf_image_index": 10,
+        "xref": 491,
+        "source_bbox_pdf_pt": [
+          217.75375366210938,
+          310.090576171875,
+          295.7618408203125,
+          417.35150146484375
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "d30ba1c8862868c5b817c8ba53876d3a95195ecabd8db6c97a54fbd03021e9b7",
+      "asset_pixel_sha256": "d30ba1c8862868c5b817c8ba53876d3a95195ecabd8db6c97a54fbd03021e9b7",
+      "asset_file_sha256": "75f31a2b8839b3b39e3eaa5906325bef2f9ac7c318068abfd373911fa367fa35",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "condition1_3",
+      "file": "assets/condition1_3.png",
+      "meaning": "Published generated sample 3, condition 2",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "extraction": {
+        "pdf_image_index": 2,
+        "xref": 493,
+        "source_bbox_pdf_pt": [
+          303.3871765136719,
+          310.090576171875,
+          381.395263671875,
+          417.35150146484375
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "5be69d56017d9eb6fe5d5933011059f21de3e51654aaccb1327a2f9562423322",
+      "asset_pixel_sha256": "5be69d56017d9eb6fe5d5933011059f21de3e51654aaccb1327a2f9562423322",
+      "asset_file_sha256": "c8e6a5658367d5b424cf6f3235e055ab23fce5372d7f0661866ca61fbfe6a109",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "condition1_4",
+      "file": "assets/condition1_4.png",
+      "meaning": "Published generated sample 4, condition 2",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "extraction": {
+        "pdf_image_index": 3,
+        "xref": 494,
+        "source_bbox_pdf_pt": [
+          385.2064208984375,
+          310.090576171875,
+          463.2145080566406,
+          417.35150146484375
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "7d1969b08de6c5b083c73a43c0a34ca0d3255809405dfe89a78ae1faa41f84f3",
+      "asset_pixel_sha256": "7d1969b08de6c5b083c73a43c0a34ca0d3255809405dfe89a78ae1faa41f84f3",
+      "asset_file_sha256": "2f668ef371e5c26f5aced50bb839730b6ec2e9bed0e8e4260da14aed3a0b341b",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "condition1_5",
+      "file": "assets/condition1_5.png",
+      "meaning": "Published generated sample 5, condition 2",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 490,
+        "source_bbox_pdf_pt": [
+          467.0273742675781,
+          310.090576171875,
+          545.0354614257812,
+          417.35150146484375
+        ],
+        "native_dimensions": [
+          512,
+          704
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "77b56a5a2a4c97ac2d3e8171ac68c7b791d229211186dd13debdcb8cd7941744",
+      "asset_pixel_sha256": "77b56a5a2a4c97ac2d3e8171ac68c7b791d229211186dd13debdcb8cd7941744",
+      "asset_file_sha256": "81a079384a3e4a3a3cbef68a583652b60398af708267265e269c9c1032ede1d1",
+      "dimensions": [
+        512,
+        704
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "47e8c588d6eb53004cc66dd51367f1f49701a9405be09fca241b8cca1d375d50",
+    "bbox_pdf_pt": [
+      49.5,
+      184.0,
+      546.0,
+      432.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  }
+}

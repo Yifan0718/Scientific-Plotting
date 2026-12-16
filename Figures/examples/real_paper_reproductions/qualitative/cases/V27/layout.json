@@ -1,0 +1,68 @@
+{
+  "size_mm": [
+    180,
+    44
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "image",
+      "asset": "flow_0",
+      "file": "assets/flow_0.png",
+      "x": 1,
+      "y": 6,
+      "w": 88,
+      "h": 37.57
+    },
+    {
+      "type": "text",
+      "x": 45,
+      "y": 1,
+      "text": "Bilinear upsampling",
+      "size": 9,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "rect",
+      "x": 56.84615384615385,
+      "y": 6,
+      "w": 26.23076923076923,
+      "h": 15.231081081081081,
+      "color": "#535C66",
+      "width": 0.22,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "flow_1",
+      "file": "assets/flow_1.png",
+      "x": 91,
+      "y": 6,
+      "w": 88,
+      "h": 37.57
+    },
+    {
+      "type": "text",
+      "x": 135,
+      "y": 1,
+      "text": "Convex upsampling",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "rect",
+      "x": 146.73896353166987,
+      "y": 6,
+      "w": 26.18042226487524,
+      "h": 15.231081081081081,
+      "color": "#535C66",
+      "width": 0.22,
+      "fill": null
+    }
+  ]
+}

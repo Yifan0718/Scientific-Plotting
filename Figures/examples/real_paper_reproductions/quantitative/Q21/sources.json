@@ -1,0 +1,47 @@
+{
+  "case_id": "Q21",
+  "paper_title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+  "authors": [
+    "Tri Dao",
+    "Daniel Y. Fu",
+    "Stefano Ermon",
+    "Atri Rudra",
+    "Christopher Ré"
+  ],
+  "year": 2022,
+  "source_url": "https://arxiv.org/abs/2205.14135v1",
+  "pdf_url": "https://arxiv.org/pdf/2205.14135v1",
+  "pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+  "version": "arXiv 2205.14135v1",
+  "original_figure": "Figure 3",
+  "pdf_page_1based": 9,
+  "original_crop_pdf_bp": [
+    106,
+    73,
+    508,
+    195
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "FlashAttention: runtime and memory scaling",
+  "chart_type": "two-panel six-method scaling comparison",
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "transcribed numeric annotations / calibrated source graphic coordinates"
+    },
+    {
+      "path": "extraction.json",
+      "role": "selected original PDF vector paths and explicit axis calibration"
+    }
+  ],
+  "attribution": "Reconstruction of Figure 3 in FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness (2022). Original authors: Tri Dao; Daniel Y. Fu; Stefano Ermon; Atri Rudra; Christopher Ré. Scientific values are attributed to the original study; the editable layout and TeX reconstruction are newly authored.",
+  "method_context_pages_1based": [
+    8,
+    9,
+    10
+  ],
+  "original_full_figure_included": true,
+  "original_reference_policy": "Pinned source URL plus executable crop/extraction verification recipe; no complete third-party PDF redistributed."
+}

@@ -1,0 +1,67 @@
+{
+  "case_id": "Q16",
+  "paper_title": "DINOv2: Learning Robust Visual Features without Supervision",
+  "authors": [
+    "Maxime Oquab",
+    "Timothée Darcet",
+    "Théo Moutakanni",
+    "Huy V. Vo",
+    "Marc Szafraniec",
+    "Vasil Khalidov",
+    "Pierre Fernandez",
+    "Daniel Haziza",
+    "Francisco Massa",
+    "Alaaeldin El-Nouby",
+    "Mahmoud Assran",
+    "Nicolas Ballas",
+    "Wojciech Galuba",
+    "Russell Howes",
+    "Po-Yao Huang",
+    "Shang-Wen Li",
+    "Ishan Misra",
+    "Michael Rabbat",
+    "Vasu Sharma",
+    "Gabriel Synnaeve",
+    "Hu Xu",
+    "Hervé Jegou",
+    "Julien Mairal",
+    "Patrick Labatut",
+    "Armand Joulin",
+    "Piotr Bojanowski"
+  ],
+  "year": 2024,
+  "source_url": "https://openreview.net/forum?id=a68SUt6zFt",
+  "pdf_url": "https://arxiv.org/pdf/2304.07193v2",
+  "pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+  "version": "arXiv:2304.07193v2, 2024-02-02; PDF states TMLR 01/2024",
+  "original_figure": "Figure 6",
+  "pdf_page_1based": 10,
+  "original_crop_pdf_bp": [
+    143,
+    348,
+    469,
+    473
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "DINOv2: training and evaluation resolution",
+  "chart_type": "two-panel resolution-sweep curves",
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "transcribed numeric annotations / calibrated source graphic coordinates"
+    },
+    {
+      "path": "extraction.json",
+      "role": "selected original PDF vector paths and explicit axis calibration"
+    }
+  ],
+  "attribution": "Reconstruction of Figure 6 in DINOv2: Learning Robust Visual Features without Supervision (2024). Original authors: Maxime Oquab; Timothée Darcet; Théo Moutakanni; Huy V. Vo; Marc Szafraniec; Vasil Khalidov; Pierre Fernandez; Daniel Haziza; Francisco Massa; Alaaeldin El-Nouby; Mahmoud Assran; Nicolas Ballas; Wojciech Galuba; Russell Howes; Po-Yao Huang; Shang-Wen Li; Ishan Misra; Michael Rabbat; Vasu Sharma; Gabriel Synnaeve; Hu Xu; Hervé Jegou; Julien Mairal; Patrick Labatut; Armand Joulin; Piotr Bojanowski. Scientific values are attributed to the original study; the editable layout and TeX reconstruction are newly authored.",
+  "method_context_pages_1based": [
+    9,
+    10
+  ],
+  "original_full_figure_included": true,
+  "original_reference_policy": "Pinned source URL plus executable crop/extraction verification recipe; no complete third-party PDF redistributed."
+}

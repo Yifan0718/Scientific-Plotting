@@ -1,0 +1,43 @@
+{
+  "source": {
+    "title": "Suggestive Contours for Conveying Shape",
+    "authors": [
+      "Doug DeCarlo",
+      "Adam Finkelstein",
+      "Szymon Rusinkiewicz",
+      "Anthony Santella"
+    ],
+    "year": 2003,
+    "venue": "ACM Transactions on Graphics 22(3), SIGGRAPH 2003",
+    "url": "https://gfx.cs.princeton.edu/pubs/DeCarlo_2003_SCF/DeCarlo2003.pdf",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "2b5f67b4ff5c3c58f817ede106cbf51e8f2c40503676b81e54f5a584d2f069ce",
+    "figure_bbox_pdf_pt": [
+      318,
+      136,
+      555,
+      246
+    ],
+    "examined_version": "Author-hosted eight-page SIGGRAPH 2003 paper at Princeton."
+  },
+  "assets": [
+    {
+      "id": "bust_0",
+      "file": "bust_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "bust_1",
+      "file": "bust_1.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

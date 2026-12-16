@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "name": "restormer",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Zamir_Restormer_Efficient_Transformer_for_High-Resolution_Image_Restoration_CVPR_2022_paper.pdf",
+      "bytes": 7635953,
+      "sha256": "dd4e58b67d5a1628f7a140b1132c8b80e5a188153adea268b94c85fee039ddf8",
+      "pdf_page_one_based": 3,
+      "figure_number": 2,
+      "actual_visual_inspection": true,
+      "view_method": "Official PDF rendered at 120 dpi and opened as an image; corresponding caption read",
+      "render_sha256": "9fa0558dd58e9a4cb0004183cfaf9528582f1c3ea265b238311dc41d1dce9f09",
+      "retrieved_on": "2026-12-08",
+      "source_pdf_included": false
+    },
+    {
+      "name": "coscientist",
+      "url": "https://www.nature.com/articles/s41586-023-06792-0.pdf",
+      "bytes": 8869905,
+      "sha256": "09cfaa1ccf4c951eebc347bab909e1e495d6701be38d3808c38016dff35dbd4e",
+      "pdf_page_one_based": 2,
+      "figure_number": 1,
+      "actual_visual_inspection": true,
+      "view_method": "Official PDF rendered at 120 dpi and opened as an image; corresponding caption read",
+      "render_sha256": "3207399accf1be98ad77c2e679c5c559385ecfdb317fbbfcf6c92a7bacdcdd7a",
+      "retrieved_on": "2026-12-08",
+      "source_pdf_included": false
+    },
+    {
+      "name": "alphafold3",
+      "url": "https://www.nature.com/articles/s41586-024-07487-w.pdf",
+      "bytes": 8602339,
+      "sha256": "aba3109f2892454c9512570001598a069aaf422adb5aa0f3879414cb29a258fb",
+      "pdf_page_one_based": 3,
+      "figure_number": 2,
+      "actual_visual_inspection": true,
+      "view_method": "Official PDF rendered at 120 dpi and opened as an image; corresponding caption read",
+      "render_sha256": "144e2a2a1748ebfb4f7cce823ccb87d36b3594b2a0d9a0f4b9f69cd26cd4dc8b",
+      "retrieved_on": "2026-12-08",
+      "source_pdf_included": false
+    }
+  ],
+  "scope": "New v1.2 complex-figure and TeX investigation; prior studies retain their own identities."
+}

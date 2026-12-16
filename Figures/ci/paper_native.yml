@@ -1,0 +1,336 @@
+# Copy to .github/workflows/paper_native.yml with this package at repository root.
+# Configuration is not evidence that a remote job has run.
+name: Native paper figures and TeX manuscripts
+
+on:
+  workflow_dispatch:
+    inputs:
+      workflow_freeze:
+        description: 'Frozen workflow record relative to Figures/; required for final benchmark runs'
+        required: false
+        default: ''
+        type: string
+  push:
+    paths:
+      - 'Figures/examples/**'
+      - 'Figures/tools/run_paper_examples.py'
+      - 'Figures/tools/run_real_reproductions.py'
+      - 'Figures/tools/build_real_font_proof.py'
+      - 'Figures/tools/audit_native_outputs.py'
+      - 'Figures/tools/workflow_freeze.py'
+      - 'Figures/requirements.txt'
+      - 'Figures/ci/paper_native.yml'
+      - '.github/workflows/paper_native.yml'
+  pull_request:
+    paths:
+      - 'Figures/examples/**'
+      - 'Figures/tools/run_paper_examples.py'
+      - 'Figures/tools/run_real_reproductions.py'
+      - 'Figures/tools/build_real_font_proof.py'
+      - 'Figures/tools/audit_native_outputs.py'
+      - 'Figures/tools/workflow_freeze.py'
+      - 'Figures/requirements.txt'
+      - 'Figures/ci/paper_native.yml'
+      - '.github/workflows/paper_native.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  native-paper:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        # macos-15 is Apple Silicon; macos-15-intel is a separate native target.
+        os: [ubuntu-24.04, windows-2025, macos-15]
+        python: ['3.11', '3.12']
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      SOURCE_DATE_EPOCH: '1796688000'
+      FORCE_SOURCE_DATE: '1'
+      TZ: UTC
+      PAPER_CI_WORKFLOW_FREEZE: ${{ inputs.workflow_freeze || '' }}
+    steps:
+      - name: Preserve source line endings before checkout
+        run: git config --global core.autocrlf false
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: Figures/requirements.txt
+
+      - name: Create a native evidence directory
+        shell: python
+        run: |
+          import json, os, platform, sys
+          from pathlib import Path
+          root = Path(os.environ['RUNNER_TEMP']) / 'paper checks 中文'
+          root.mkdir()
+          (root / 'unrelated working directory').mkdir()
+          with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as stream:
+              stream.write('PAPER_CI_ROOT=' + str(root) + '\n')
+          record = {
+              'native_platform_executed': sys.platform,
+              'platform': platform.platform(),
+              'machine': platform.machine(),
+              'python': sys.version,
+              'runner_os': os.environ.get('RUNNER_OS'),
+              'runner_arch': os.environ.get('RUNNER_ARCH'),
+              'image_os': os.environ.get('ImageOS'),
+              'image_version': os.environ.get('ImageVersion'),
+              'run_url': os.environ['GITHUB_SERVER_URL'] + '/' + os.environ['GITHUB_REPOSITORY'] + '/actions/runs/' + os.environ['GITHUB_RUN_ID'],
+              'commit': os.environ['GITHUB_SHA'],
+          }
+          (root / 'NATIVE_ENVIRONMENT.json').write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+      - name: Install pinned Python packages
+        run: python -m pip install -r Figures/requirements.txt
+
+      - name: Install TeX Live and Inkscape on Linux
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo env DEBIAN_FRONTEND=noninteractive apt-get install --yes --no-install-recommends \
+            texlive-latex-base texlive-latex-recommended texlive-latex-extra \
+            texlive-fonts-recommended texlive-pictures texlive-plain-generic \
+            cm-super lmodern inkscape
+
+      - name: Install MacTeX and Inkscape on macOS
+        if: runner.os == 'macOS'
+        shell: bash
+        run: |
+          brew install --cask mactex-no-gui inkscape
+          tex_cmd="$(bash -lc 'command -v pdflatex')"
+          test -x "$tex_cmd"
+          dirname "$tex_cmd" >> "$GITHUB_PATH"
+          if command -v inkscape; then
+            dirname "$(command -v inkscape)" >> "$GITHUB_PATH"
+          else
+            app="$(osascript -e 'POSIX path of (path to application "Inkscape")')"
+            echo "${app%/}/Contents/MacOS" >> "$GITHUB_PATH"
+          fi
+          "$tex_cmd" --version
+
+      - name: Install MiKTeX and Inkscape on Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          choco install miktex.install --yes --no-progress --params "/Set:basic /ThisUser"
+          if ($LASTEXITCODE -notin @(0, 3010)) { throw "MiKTeX installation failed: $LASTEXITCODE" }
+          choco install inkscape --yes --no-progress
+          if ($LASTEXITCODE -notin @(0, 3010)) { throw "Inkscape installation failed: $LASTEXITCODE" }
+          $paperTexBin = Join-Path $env:LOCALAPPDATA 'Programs\MiKTeX\miktex\bin\x64'
+          $paperInkscapeBin = Join-Path $env:ProgramFiles 'Inkscape\bin'
+          if (!(Test-Path (Join-Path $paperTexBin 'pdflatex.exe'))) { throw "Missing pdfLaTeX in $paperTexBin" }
+          if (!(Test-Path (Join-Path $paperInkscapeBin 'inkscape.com'))) { throw "Missing Inkscape CLI in $paperInkscapeBin" }
+          $paperTexBin | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+          $paperInkscapeBin | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+
+      - name: Prepare MiKTeX packages without interactive installation
+        if: runner.os == 'Windows'
+        shell: python
+        run: |
+          import os, shutil, subprocess
+          from pathlib import Path
+          root = Path(os.environ['PAPER_CI_ROOT']) / 'miktex preparation'
+          root.mkdir()
+          commands = [
+              ['initexmf', '--set-config-value=[MPM]AutoInstall=1'],
+              ['initexmf', '--set-config-value=[MPM]AutoAdmin=0'],
+              ['miktex', 'packages', 'update-package-database'],
+              ['miktex', 'packages', 'update'],
+              ['miktex', 'packages', 'install', 'cm-super'],
+              ['miktex', 'fontmaps', 'configure'],
+          ]
+          def run(label, argv):
+              result = subprocess.run(argv, cwd=root, capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=1200)
+              (root / (label + '.txt')).write_text(result.stdout + '\n' + result.stderr, encoding='utf-8')
+              print(label + ': exit ' + str(result.returncode), flush=True)
+              if result.returncode:
+                  print((result.stdout + '\n' + result.stderr)[-12000:])
+              result.check_returncode()
+          for index, command in enumerate(commands):
+              run('package_step_' + str(index + 1), command)
+          repo = Path(os.environ['GITHUB_WORKSPACE']) / 'Figures'
+          suite = repo / 'examples/fig1_paper_suite'
+          shutil.copy2(repo / 'examples/paper_fonts.tex', root / 'paper_fonts.tex')
+          shutil.copy2(repo / 'examples/figure_typography.tex', root / 'figure_typography.tex')
+          shutil.copy2(suite / 'tex/figure_preamble.tex', root / 'figure_preamble.tex')
+          shutil.copy2(suite / 'vendor/cvpr/cvpr.sty', root / 'cvpr.sty')
+          shutil.copy2(suite / 'vendor/neurips/neurips_2026.sty', root / 'neurips_2026.sty')
+          common = r'''
+          \def\PaperFontSource{paper_fonts.tex}
+          \def\FigureTypographySource{figure_typography.tex}
+          \input{figure_preamble.tex}
+          \usepackage{standalone,cuted,caption,catchfile,import,geometry,scrextend,multicol}
+          \usepackage[strings]{underscore}
+          \usepackage[hidelinks]{hyperref}
+          \begin{document}
+          Shared Times text, \textbf{bold text}, \textit{italic text}.
+          \texttt{TeX source}.
+          {\sffamily Helvetica labels, \textbf{bold labels}.}
+          \(\mathcal L=\sum_{i=1}^n\alpha_i\lVert\mathbf h_i-\mathbf z\rVert_2^2,
+            \quad \boldsymbol\theta\in\mathbb R^d.\)
+          \begin{tikzpicture}[font=\FigLabelFont]
+          \node[draw] (a) {Input};
+          \node[draw,right=25mm of a] (b) {Summary};
+          \draw[->] (a)--(b);
+          \end{tikzpicture}
+          \end{document}
+          '''
+          heads = {
+              'standalone': r'\documentclass[border=2pt]{standalone}',
+              'latin_modern': r'\documentclass{article}\usepackage[T1]{fontenc}\usepackage{lmodern}',
+              'cvpr': r'\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage[pagenumbers]{cvpr}',
+              'neurips': r'\documentclass{article}\usepackage[preprint,nonatbib]{neurips_2026}',
+          }
+          engine = shutil.which('pdflatex')
+          if not engine:
+              raise RuntimeError('MiKTeX pdfLaTeX is not on PATH')
+          for name, head in heads.items():
+              filename = name + '_warmup.tex'
+              (root / filename).write_text(head + '\n' + common, encoding='utf-8')
+              run(name + '_warmup', [engine, '--enable-installer', '--interaction=nonstopmode', '--halt-on-error', '--disable-write18', filename])
+          # Ordinary suite builds later use --disable-installer; no prompt is needed.
+
+      - name: Record resolved tools and dependency versions
+        shell: python
+        run: |
+          import importlib.metadata, json, os, shutil, subprocess
+          from pathlib import Path
+          root = Path(os.environ['PAPER_CI_ROOT'])
+          report_path = root / 'NATIVE_ENVIRONMENT.json'
+          record = json.loads(report_path.read_text(encoding='utf-8'))
+          tools = {'PAPER_TEX_ENGINE': shutil.which('pdflatex'),
+                   'PAPER_INKSCAPE': shutil.which('inkscape.com') if os.name == 'nt' else shutil.which('inkscape')}
+          record['tools'] = {}
+          for key, executable in tools.items():
+              if not executable:
+                  raise RuntimeError('Missing executable for ' + key)
+              result = subprocess.run([executable, '--version'], capture_output=True, text=True, encoding='utf-8', errors='replace', check=True)
+              record['tools'][key] = {'path': executable, 'version': (result.stdout + '\n' + result.stderr).strip()}
+              with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as stream:
+                  stream.write(key + '=' + executable + '\n')
+          record['packages'] = {name: importlib.metadata.version(name) for name in ('numpy', 'matplotlib', 'Pillow', 'PyMuPDF')}
+          report_path.write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          print(json.dumps(record, ensure_ascii=False, indent=2))
+
+      - name: Rebuild all real-paper cases from clean inputs
+        shell: python
+        run: |
+          import json, os, subprocess, sys
+          from pathlib import Path
+          root = Path(os.environ['PAPER_CI_ROOT'])
+          repo = Path(os.environ['GITHUB_WORKSPACE']) / 'Figures'
+          target = root / 'real figures 中文'
+          argv = [sys.executable, '-X', 'utf8', str(repo / 'tools/run_real_reproductions.py'),
+                  '--engine', os.environ['PAPER_TEX_ENGINE'], '--output', str(target), '--jobs', '3', '--final-selection']
+          freeze_request = os.environ.get('PAPER_CI_WORKFLOW_FREEZE', '').strip()
+          if freeze_request:
+              freeze = (repo / freeze_request).resolve()
+              if not freeze.is_relative_to(repo.resolve()) or not freeze.is_file():
+                  raise RuntimeError('The requested frozen workflow record is absent or outside the repository.')
+              argv += ['--workflow-freeze', str(freeze)]
+          with (root / 'real_cases.stdout.txt').open('w', encoding='utf-8') as log:
+              result = subprocess.run(argv, cwd=root / 'unrelated working directory', stdout=log, stderr=subprocess.STDOUT)
+          print((root / 'real_cases.stdout.txt').read_text(encoding='utf-8', errors='replace')[-16000:])
+          result.check_returncode()
+          run = json.loads((target / 'RUN_REPORT.json').read_text(encoding='utf-8'))
+          if run['status'] != 'BUILT_NOT_QUALITY_APPROVED':
+              raise RuntimeError('Native rebuild failed: ' + run['status'])
+          records = run['records']
+          if len(records) < 100:
+              raise RuntimeError('The final suite requires at least 100 distinct whole-figure cases.')
+          if sum(r['family'] == 'methods' for r in records) < 21:
+              raise RuntimeError('The final suite requires more than 20 method figures.')
+          if sum(r['family'] != 'methods' for r in records) < 51:
+              raise RuntimeError('The final suite requires more than 50 other figures.')
+          # A successful native build does not assign scientific or aesthetic PASS.
+
+      - name: Open and audit every native figure and manuscript output
+        shell: python
+        run: |
+          import os, subprocess, sys
+          from pathlib import Path
+          root = Path(os.environ['PAPER_CI_ROOT'])
+          repo = Path(os.environ['GITHUB_WORKSPACE']) / 'Figures'
+          subprocess.run([sys.executable, '-X', 'utf8', str(repo / 'tools/audit_native_outputs.py'),
+                          '--run', str(root / 'real figures 中文'),
+                          '--output', str(root / 'NATIVE_OUTPUT_AUDIT.json')],
+                         cwd=root / 'unrelated working directory', check=True)
+
+      - name: Regenerate the SVG bridge and compile its PDF plus TeX
+        shell: python
+        run: |
+          import json, os, subprocess, sys
+          from pathlib import Path
+          root = Path(os.environ['PAPER_CI_ROOT'])
+          suite = Path(os.environ['GITHUB_WORKSPACE']) / 'Figures' / 'examples/fig1_paper_suite'
+          export = root / 'native SVG export 中文'
+          argv = [sys.executable, '-X', 'utf8', str(suite / 'tools/svg_to_tex.py'),
+                  str(suite / 'svg_bridge/semantic_asset.svg'), '--output', str(export),
+                  '--inkscape', os.environ['PAPER_INKSCAPE'], '--raster-dpi', '600']
+          with (root / 'svg_export.stdout.txt').open('w', encoding='utf-8') as log:
+              result = subprocess.run(argv, cwd=root / 'unrelated working directory', stdout=log, stderr=subprocess.STDOUT)
+          print((root / 'svg_export.stdout.txt').read_text(encoding='utf-8', errors='replace')[-12000:])
+          result.check_returncode()
+          manifest = root / 'native_svg_manifest.json'
+          manifest.write_text(json.dumps({'figures': [{
+              'id': 'svg_bridge', 'figure_directory': str(export),
+              'text_directory': str(suite / 'svg_bridge'), 'figure_file': 'artwork.pdf_tex',
+              'venue': 'cvpr', 'placement': 'teaser',
+          }]}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          argv = [sys.executable, '-X', 'utf8', str(suite / 'tools/build.py'), '--manifest', str(manifest),
+                  '--engine', os.environ['PAPER_TEX_ENGINE'], '--output', str(root / 'native SVG paper')]
+          with (root / 'svg_paper.stdout.txt').open('w', encoding='utf-8') as log:
+              result = subprocess.run(argv, cwd=root / 'unrelated working directory', stdout=log, stderr=subprocess.STDOUT)
+          print((root / 'svg_paper.stdout.txt').read_text(encoding='utf-8', errors='replace')[-12000:])
+          result.check_returncode()
+
+      - name: Check Unicode paths, repeated PDFs and caption independence
+        shell: python
+        run: |
+          import os, subprocess, sys
+          from pathlib import Path
+          root = Path(os.environ['PAPER_CI_ROOT'])
+          suite = Path(os.environ['GITHUB_WORKSPACE']) / 'Figures' / 'examples/fig1_paper_suite'
+          argv = [sys.executable, '-X', 'utf8', str(suite / 'tools/verify_portability.py'),
+                  '--engine', os.environ['PAPER_TEX_ENGINE'], '--output', str(root / 'portability 中文')]
+          with (root / 'portability.stdout.txt').open('w', encoding='utf-8') as log:
+              result = subprocess.run(argv, cwd=root / 'unrelated working directory', stdout=log, stderr=subprocess.STDOUT)
+          print((root / 'portability.stdout.txt').read_text(encoding='utf-8', errors='replace')[-12000:])
+          result.check_returncode()
+
+      - name: Build the same real figure in all five typography modes
+        shell: python
+        run: |
+          import os, subprocess, sys
+          from pathlib import Path
+          root = Path(os.environ['PAPER_CI_ROOT'])
+          repo = Path(os.environ['GITHUB_WORKSPACE']) / 'Figures'
+          argv = [sys.executable, '-X', 'utf8', str(repo / 'tools/build_real_font_proof.py'),
+                  '--engine', os.environ['PAPER_TEX_ENGINE'], '--output', str(root / 'BYOL five fonts 中文')]
+          with (root / 'five_fonts.stdout.txt').open('w', encoding='utf-8') as log:
+              result = subprocess.run(argv, cwd=root / 'unrelated working directory', stdout=log, stderr=subprocess.STDOUT)
+          print((root / 'five_fonts.stdout.txt').read_text(encoding='utf-8', errors='replace')[-12000:])
+          result.check_returncode()
+
+      - name: Preserve this native run's evidence and actual exports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: native-paper-${{ matrix.os }}-py${{ matrix.python }}
+          path: ${{ runner.temp }}/paper checks 中文
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,429 @@
+{
+  "size_mm": [
+    180,
+    94
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 34.2,
+      "y": 1,
+      "text": "The Eiffel\nTower",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 53.2,
+      "y": 1,
+      "text": "A tall horse\nnext to a\nred car",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 72.2,
+      "y": 1,
+      "text": "an armchair\nin the shape\nof an avocado",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 91.2,
+      "y": 1,
+      "text": "a knight\nholding a\nlong sword",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 110.2,
+      "y": 1,
+      "text": "A shiba inu",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 129.2,
+      "y": 1,
+      "text": "A fox playing\nthe cello",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 148.2,
+      "y": 1,
+      "text": "The great\npyramids",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "japanese_prompt",
+      "file": "assets/japanese_prompt.png",
+      "x": 162.71972228950924,
+      "y": 1,
+      "w": 8.960555420981514,
+      "h": 2.8645555151833424,
+      "tex_pdf": "assets/japanese_prompt.pdf",
+      "native_text": "自転車"
+    },
+    {
+      "type": "text",
+      "x": 167.2,
+      "y": 4.2,
+      "text": "(bicycle)",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 18.0,
+      "text": "Stable Diffusion\n(raster)",
+      "size": 7.8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "method0_prompt0",
+      "file": "assets/method0_prompt0.png",
+      "x": 25,
+      "y": 14.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method0_prompt1",
+      "file": "assets/method0_prompt1.png",
+      "x": 44,
+      "y": 14.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method0_prompt2",
+      "file": "assets/method0_prompt2.png",
+      "x": 63,
+      "y": 14.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method0_prompt3",
+      "file": "assets/method0_prompt3.png",
+      "x": 82,
+      "y": 14.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method0_prompt4",
+      "file": "assets/method0_prompt4.png",
+      "x": 101,
+      "y": 14.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method0_prompt5",
+      "file": "assets/method0_prompt5.png",
+      "x": 120,
+      "y": 14.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method0_prompt6",
+      "file": "assets/method0_prompt6.png",
+      "x": 139,
+      "y": 14.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method0_prompt7",
+      "file": "assets/method0_prompt7.png",
+      "x": 158,
+      "y": 14.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 37.5,
+      "text": "LIVE\nvectorization",
+      "size": 7.8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "method1_prompt0",
+      "file": "assets/method1_prompt0.png",
+      "x": 25,
+      "y": 33.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method1_prompt1",
+      "file": "assets/method1_prompt1.png",
+      "x": 44,
+      "y": 33.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method1_prompt2",
+      "file": "assets/method1_prompt2.png",
+      "x": 63,
+      "y": 33.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method1_prompt3",
+      "file": "assets/method1_prompt3.png",
+      "x": 82,
+      "y": 33.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method1_prompt4",
+      "file": "assets/method1_prompt4.png",
+      "x": 101,
+      "y": 33.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method1_prompt5",
+      "file": "assets/method1_prompt5.png",
+      "x": 120,
+      "y": 33.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method1_prompt6",
+      "file": "assets/method1_prompt6.png",
+      "x": 139,
+      "y": 33.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method1_prompt7",
+      "file": "assets/method1_prompt7.png",
+      "x": 158,
+      "y": 33.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 57.0,
+      "text": "VectorFusion\nfine-tuned",
+      "size": 7.8,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "method2_prompt0",
+      "file": "assets/method2_prompt0.png",
+      "x": 25,
+      "y": 53.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method2_prompt1",
+      "file": "assets/method2_prompt1.png",
+      "x": 44,
+      "y": 53.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method2_prompt2",
+      "file": "assets/method2_prompt2.png",
+      "x": 63,
+      "y": 53.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method2_prompt3",
+      "file": "assets/method2_prompt3.png",
+      "x": 82,
+      "y": 53.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method2_prompt4",
+      "file": "assets/method2_prompt4.png",
+      "x": 101,
+      "y": 53.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method2_prompt5",
+      "file": "assets/method2_prompt5.png",
+      "x": 120,
+      "y": 53.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method2_prompt6",
+      "file": "assets/method2_prompt6.png",
+      "x": 139,
+      "y": 53.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method2_prompt7",
+      "file": "assets/method2_prompt7.png",
+      "x": 158,
+      "y": 53.0,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 76.5,
+      "text": "VectorFusion\nfrom scratch",
+      "size": 7.8,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "method3_prompt0",
+      "file": "assets/method3_prompt0.png",
+      "x": 25,
+      "y": 72.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method3_prompt1",
+      "file": "assets/method3_prompt1.png",
+      "x": 44,
+      "y": 72.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method3_prompt2",
+      "file": "assets/method3_prompt2.png",
+      "x": 63,
+      "y": 72.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method3_prompt3",
+      "file": "assets/method3_prompt3.png",
+      "x": 82,
+      "y": 72.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method3_prompt4",
+      "file": "assets/method3_prompt4.png",
+      "x": 101,
+      "y": 72.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method3_prompt5",
+      "file": "assets/method3_prompt5.png",
+      "x": 120,
+      "y": 72.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method3_prompt6",
+      "file": "assets/method3_prompt6.png",
+      "x": 139,
+      "y": 72.5,
+      "w": 18.4,
+      "h": 18.4
+    },
+    {
+      "type": "image",
+      "asset": "method3_prompt7",
+      "file": "assets/method3_prompt7.png",
+      "x": 158,
+      "y": 72.5,
+      "w": 18.4,
+      "h": 18.4
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "source_pdf_sha256": "c4254776b84513ed9ed00aa62e4b85c0e850ff2782b4b39dd39a8be13b81a696",
+  "page_1based": 6,
+  "figure": 5,
+  "pdf_image_xref": 351,
+  "embedded_image_sha256": "c3850037161dc50ac5705de99832f74063972b860b6dd9503da9c88f8f818ed0",
+  "embedded_image_dimensions_px": [
+    1550,
+    241
+  ],
+  "extraction_method": "The schedule is an embedded raster, not PDF paths. Pure-color decoder runs measured at three row centers; antialiased boundaries expanded by 0.75 px. Draft-call intervals partition the visible inter-call span according to the caption gamma (7 or 3). Source is a simplified trace without numerical time units.",
+  "boundary_precision_px": 1.5,
+  "domain_px": [
+    30.5,
+    1540.75
+  ],
+  "cores": [
+    {
+      "row": 0,
+      "pixel_row": 42,
+      "target_decoder_pure_color_runs": [
+        [
+          135,
+          217
+        ],
+        [
+          239,
+          321
+        ],
+        [
+          342,
+          424
+        ],
+        [
+          446,
+          528
+        ]
+      ],
+      "target_rgb": [
+        131,
+        56,
+        236
+      ]
+    },
+    {
+      "row": 1,
+      "pixel_row": 118,
+      "target_decoder_pure_color_runs": [
+        [
+          124,
+          206
+        ],
+        [
+          217,
+          299
+        ],
+        [
+          310,
+          391
+        ],
+        [
+          402,
+          484
+        ],
+        [
+          495,
+          577
+        ],
+        [
+          588,
+          669
+        ],
+        [
+          680,
+          762
+        ]
+      ],
+      "target_rgb": [
+        131,
+        56,
+        236
+      ]
+    },
+    {
+      "row": 2,
+      "pixel_row": 194,
+      "target_decoder_pure_color_runs": [
+        [
+          107,
+          189
+        ],
+        [
+          191,
+          273
+        ],
+        [
+          276,
+          358
+        ],
+        [
+          360,
+          442
+        ],
+        [
+          445,
+          527
+        ],
+        [
+          529,
+          611
+        ],
+        [
+          614,
+          695
+        ],
+        [
+          698,
+          780
+        ],
+        [
+          782,
+          864
+        ],
+        [
+          867,
+          949
+        ],
+        [
+          951,
+          1033
+        ],
+        [
+          1036,
+          1118
+        ],
+        [
+          1120,
+          1202
+        ],
+        [
+          1205,
+          1286
+        ],
+        [
+          1289,
+          1371
+        ],
+        [
+          1373,
+          1455
+        ],
+        [
+          1458,
+          1540
+        ]
+      ],
+      "target_rgb": [
+        131,
+        56,
+        236
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "row": 0,
+      "kind": "target_encoder",
+      "x0_px": 30.5,
+      "x1_px": 105.5
+    },
+    {
+      "row": 0,
+      "kind": "draft_encoder",
+      "x0_px": 105.5,
+      "x1_px": 114.5
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 114.5,
+      "x1_px": 117.32142857142857
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 117.32142857142857,
+      "x1_px": 120.14285714285714
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 120.14285714285714,
+      "x1_px": 122.96428571428571
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 122.96428571428571,
+      "x1_px": 125.78571428571429
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 125.78571428571429,
+      "x1_px": 128.60714285714286
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 128.60714285714286,
+      "x1_px": 131.42857142857142
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 131.42857142857142,
+      "x1_px": 134.25
+    },
+    {
+      "row": 0,
+      "kind": "target_decoder",
+      "x0_px": 134.25,
+      "x1_px": 217.75
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 217.75,
+      "x1_px": 220.67857142857142
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 220.67857142857142,
+      "x1_px": 223.60714285714286
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 223.60714285714286,
+      "x1_px": 226.53571428571428
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 226.53571428571428,
+      "x1_px": 229.46428571428572
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 229.46428571428572,
+      "x1_px": 232.39285714285714
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 232.39285714285714,
+      "x1_px": 235.32142857142858
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 235.32142857142858,
+      "x1_px": 238.25
+    },
+    {
+      "row": 0,
+      "kind": "target_decoder",
+      "x0_px": 238.25,
+      "x1_px": 321.75
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 321.75,
+      "x1_px": 324.5357142857143
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 324.5357142857143,
+      "x1_px": 327.32142857142856
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 327.32142857142856,
+      "x1_px": 330.10714285714283
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 330.10714285714283,
+      "x1_px": 332.89285714285717
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 332.89285714285717,
+      "x1_px": 335.67857142857144
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 335.67857142857144,
+      "x1_px": 338.4642857142857
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 338.4642857142857,
+      "x1_px": 341.25
+    },
+    {
+      "row": 0,
+      "kind": "target_decoder",
+      "x0_px": 341.25,
+      "x1_px": 424.75
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 424.75,
+      "x1_px": 427.67857142857144
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 427.67857142857144,
+      "x1_px": 430.60714285714283
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 430.60714285714283,
+      "x1_px": 433.5357142857143
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 433.5357142857143,
+      "x1_px": 436.4642857142857
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 436.4642857142857,
+      "x1_px": 439.39285714285717
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 439.39285714285717,
+      "x1_px": 442.32142857142856
+    },
+    {
+      "row": 0,
+      "kind": "draft_decoder",
+      "x0_px": 442.32142857142856,
+      "x1_px": 445.25
+    },
+    {
+      "row": 0,
+      "kind": "target_decoder",
+      "x0_px": 445.25,
+      "x1_px": 528.75
+    },
+    {
+      "row": 1,
+      "kind": "target_encoder",
+      "x0_px": 30.5,
+      "x1_px": 105.5
+    },
+    {
+      "row": 1,
+      "kind": "draft_encoder",
+      "x0_px": 105.5,
+      "x1_px": 114.5
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 114.5,
+      "x1_px": 117.41666666666667
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 117.41666666666667,
+      "x1_px": 120.33333333333333
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 120.33333333333333,
+      "x1_px": 123.25
+    },
+    {
+      "row": 1,
+      "kind": "target_decoder",
+      "x0_px": 123.25,
+      "x1_px": 206.75
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 206.75,
+      "x1_px": 209.91666666666666
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 209.91666666666666,
+      "x1_px": 213.08333333333334
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 213.08333333333334,
+      "x1_px": 216.25
+    },
+    {
+      "row": 1,
+      "kind": "target_decoder",
+      "x0_px": 216.25,
+      "x1_px": 299.75
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 299.75,
+      "x1_px": 302.9166666666667
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 302.9166666666667,
+      "x1_px": 306.0833333333333
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 306.0833333333333,
+      "x1_px": 309.25
+    },
+    {
+      "row": 1,
+      "kind": "target_decoder",
+      "x0_px": 309.25,
+      "x1_px": 391.75
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 391.75,
+      "x1_px": 394.9166666666667
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 394.9166666666667,
+      "x1_px": 398.0833333333333
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 398.0833333333333,
+      "x1_px": 401.25
+    },
+    {
+      "row": 1,
+      "kind": "target_decoder",
+      "x0_px": 401.25,
+      "x1_px": 484.75
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 484.75,
+      "x1_px": 487.9166666666667
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 487.9166666666667,
+      "x1_px": 491.0833333333333
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 491.0833333333333,
+      "x1_px": 494.25
+    },
+    {
+      "row": 1,
+      "kind": "target_decoder",
+      "x0_px": 494.25,
+      "x1_px": 577.75
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 577.75,
+      "x1_px": 580.9166666666666
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 580.9166666666666,
+      "x1_px": 584.0833333333334
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 584.0833333333334,
+      "x1_px": 587.25
+    },
+    {
+      "row": 1,
+      "kind": "target_decoder",
+      "x0_px": 587.25,
+      "x1_px": 669.75
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 669.75,
+      "x1_px": 672.9166666666666
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 672.9166666666666,
+      "x1_px": 676.0833333333334
+    },
+    {
+      "row": 1,
+      "kind": "draft_decoder",
+      "x0_px": 676.0833333333334,
+      "x1_px": 679.25
+    },
+    {
+      "row": 1,
+      "kind": "target_decoder",
+      "x0_px": 679.25,
+      "x1_px": 762.75
+    },
+    {
+      "row": 2,
+      "kind": "target_encoder",
+      "x0_px": 30.5,
+      "x1_px": 105.5
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 106.25,
+      "x1_px": 189.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 190.25,
+      "x1_px": 273.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 275.25,
+      "x1_px": 358.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 359.25,
+      "x1_px": 442.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 444.25,
+      "x1_px": 527.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 528.25,
+      "x1_px": 611.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 613.25,
+      "x1_px": 695.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 697.25,
+      "x1_px": 780.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 781.25,
+      "x1_px": 864.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 866.25,
+      "x1_px": 949.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 950.25,
+      "x1_px": 1033.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 1035.25,
+      "x1_px": 1118.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 1119.25,
+      "x1_px": 1202.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 1204.25,
+      "x1_px": 1286.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 1288.25,
+      "x1_px": 1371.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 1372.25,
+      "x1_px": 1455.75
+    },
+    {
+      "row": 2,
+      "kind": "target_decoder",
+      "x0_px": 1457.25,
+      "x1_px": 1540.75
+    }
+  ],
+  "audit_counts": {
+    "gamma7_target_calls": 4,
+    "gamma7_draft_calls": 28,
+    "gamma3_target_calls": 7,
+    "gamma3_draft_calls": 21,
+    "base_target_calls": 17
+  }
+}

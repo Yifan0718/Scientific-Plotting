@@ -1,0 +1,947 @@
+{
+  "id": "V35",
+  "title": "Point localization and visibility through occlusion",
+  "style": "tracking_prediction_ground_truth_overlay",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V35",
+  "source": {
+    "title": "TAPIR: Tracking Any Point with per-frame Initialization and temporal Refinement",
+    "authors": [
+      "Carl Doersch",
+      "Yi Yang",
+      "Mel Vecerik",
+      "Dilara Gokay",
+      "Ankush Gupta",
+      "Yusuf Aytar",
+      "Joao Carreira",
+      "Andrew Zisserman"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint arXiv:2306.08637v1",
+    "url": "https://arxiv.org/pdf/2306.08637v1",
+    "figure": "4",
+    "page_1based": 8,
+    "pdf_sha256": "f28cb0969f59b6566610b89feca5aede848cdcf5eac964d17b1564bf6c2e2299",
+    "figure_bbox_pdf_pt": [
+      50.1,
+      74,
+      543.2,
+      354
+    ],
+    "examined_version": "2306.08637v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How do TAPIR, TAP-Net and PIPs preserve point locations and visibility through real occlusion?",
+    "method_mechanism": "TAPIR combines per-frame matching initialization with iterative temporal refinement of trajectories and query features using local correlations and temporal depthwise convolutions.",
+    "source_result_interpretation": "The source reports PIPs losing many points after a pedestrian occludes most of the street scene and TAP-Net failing in the indoor shop sequence. The possible explanation for the latter is difficulty matching textureless clothing without temporal continuity; preserve this author qualifier. TAPIR has far fewer failures. Preserve all point identities and ground-truth visibility glyphs exactly.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels.",
+    "source_annotation_handling": "Original PDF point/GT vectors are scientific data marks. Extraction removes only the four text glyph runs using PDF text-only redaction with images and graphics retained; their existing label backing remains and independent TeX replaces those words. No point, line, camera image or ground-truth marker is regenerated."
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Carl Doersch; Yi Yang; Mel Vecerik; Dilara Gokay; Ankush Gupta; Yusuf Aytar; Joao Carreira; Andrew Zisserman. TAPIR: Tracking Any Point with per-frame Initialization and temporal Refinement. 2306.08637v1. Figure 4.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2306.08637v1"
+  },
+  "size_mm": [
+    180,
+    106
+  ],
+  "assets": [
+    {
+      "id": "query_0",
+      "file": "query_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          113.25141906738281,
+          74.04815673828125,
+          233.40724182128906,
+          141.61669921875
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "Published first-frame queries, scene 1",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        481,
+        271
+      ],
+      "pixel_sha256": "a5bc57569c9b9f42a03e0688b3ccc718546d5f680e7e8405ba2dfc186524d600",
+      "png_sha256": "518482545daae98dfaf3fd24c455a94e9aeb99a68d4f4f88209bc7ed4348ff0b"
+    },
+    {
+      "id": "query_1",
+      "file": "query_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          362.0238342285156,
+          74.04815673828125,
+          482.1796569824219,
+          141.61669921875
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "Published first-frame queries, scene 2",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        481,
+        271
+      ],
+      "pixel_sha256": "938aaaab2ac858faceb3c878e3db4709a543bcb308cc3815009cca65ba2b067d",
+      "png_sha256": "d86e097baa590cebd7aea17597886b6f3be164663768c67e9996608b119b5bef"
+    },
+    {
+      "id": "pred_0_0",
+      "file": "pred_0_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          52.31332778930664,
+          144.69558715820312,
+          172.46914672851562,
+          212.26412963867188
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "TAPIR, scene 1, later time sample 1; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        481,
+        272
+      ],
+      "pixel_sha256": "c7a8a5d37883f7130184fe76b5b61a22a9059ab14bd70bc6f275795c274ae9df",
+      "png_sha256": "428bcfd1e5ddc99d3f354b4eaf1a7483a2da3bd4402b51a360e34574d5943046"
+    },
+    {
+      "id": "pred_0_1",
+      "file": "pred_0_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          175.86285400390625,
+          144.69558715820312,
+          296.0186767578125,
+          212.26412963867188
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "TAPIR, scene 1, later time sample 2; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        482,
+        272
+      ],
+      "pixel_sha256": "0b0419f616390a5ca48507dcc830dfc4f7e02c667f120d8eb05d37457c91a63b",
+      "png_sha256": "8a76007a1d8543d1d019d04b5880905edbc3c35d029a05e0b6fdeefaacb8a637"
+    },
+    {
+      "id": "pred_0_2",
+      "file": "pred_0_2.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          299.41241455078125,
+          144.69558715820312,
+          419.5682373046875,
+          212.26412963867188
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "TAPIR, scene 2, later time sample 1; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        482,
+        272
+      ],
+      "pixel_sha256": "3d423b50302d582a82d0f7b4bd870a2d1282af4399860ddeef12d6dda88b2fb8",
+      "png_sha256": "5e87dd2dd428795dc44b05335a3744b5038e431d70c718bb2cd2de1901bd4d0d"
+    },
+    {
+      "id": "pred_0_3",
+      "file": "pred_0_3.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          422.9619140625,
+          144.69558715820312,
+          543.1177368164062,
+          212.26412963867188
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "TAPIR, scene 2, later time sample 2; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        482,
+        272
+      ],
+      "pixel_sha256": "a9c2ccfecbe0e69ed100f0af209906536e5555fc2dfc2db4e69234978559a6d5",
+      "png_sha256": "1f85e30f5b76761593b6ad036e086683ae870df1d9a5ffe27051049ea5b9c332"
+    },
+    {
+      "id": "pred_1_0",
+      "file": "pred_1_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          52.31332778930664,
+          215.41326904296875,
+          172.46914672851562,
+          282.9818115234375
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "TAP-Net, scene 1, later time sample 1; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        481,
+        271
+      ],
+      "pixel_sha256": "deb01d472de7338acb5d6b2aaa3b92729facca6231106e31c2d05c96807c5806",
+      "png_sha256": "a0a39be2084c56101f0af30123bd6557ccda00ce657dabfd0a304386022e0d56"
+    },
+    {
+      "id": "pred_1_1",
+      "file": "pred_1_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          175.86285400390625,
+          215.41326904296875,
+          296.0186767578125,
+          282.9818115234375
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "TAP-Net, scene 1, later time sample 2; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        482,
+        271
+      ],
+      "pixel_sha256": "8f7d35a9e4dff6f755398c5b4f6744ecc1a94ce384f649fe6ce8aebb3e0af485",
+      "png_sha256": "e85a20d9fb7f7f31d55b58901460f4915522ebfd50ef12d98530afd429b5be80"
+    },
+    {
+      "id": "pred_1_2",
+      "file": "pred_1_2.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          299.41241455078125,
+          215.41326904296875,
+          419.5682373046875,
+          282.9818115234375
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "TAP-Net, scene 2, later time sample 1; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        482,
+        271
+      ],
+      "pixel_sha256": "82ccfb4c657c645b5abf6c3ce2e8d85b7480c7787a1b8a0071e7cb2dade04966",
+      "png_sha256": "b8a717a1f3b4c3b7342f11b367f13cc44775d2dffd764f80a0e472bb71c66a7c"
+    },
+    {
+      "id": "pred_1_3",
+      "file": "pred_1_3.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          422.9619140625,
+          215.41326904296875,
+          543.1177368164062,
+          282.9818115234375
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "TAP-Net, scene 2, later time sample 2; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        482,
+        271
+      ],
+      "pixel_sha256": "0f8e1644bcd852762ca6646bfb928c06bd3d61d634fffe2f9696a03fbdbb593b",
+      "png_sha256": "c438726b90efdf6fd032bb3491fa7b443ddf75ecf5f6b3804256f22e4ffe078c"
+    },
+    {
+      "id": "pred_2_0",
+      "file": "pred_2_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          52.31332778930664,
+          286.13092041015625,
+          172.46914672851562,
+          353.699462890625
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "PIPs, scene 1, later time sample 1; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        481,
+        271
+      ],
+      "pixel_sha256": "74718b7f74788d941049a5b2751375b751200684f59922c7fd8b50612042d96a",
+      "png_sha256": "d147f5cb09f8b32f58c9195981ce80593577511491230d27e857c3ab28f6499f"
+    },
+    {
+      "id": "pred_2_1",
+      "file": "pred_2_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          175.86285400390625,
+          286.13092041015625,
+          296.0186767578125,
+          353.699462890625
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "PIPs, scene 1, later time sample 2; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        482,
+        271
+      ],
+      "pixel_sha256": "530a14e5820598639020b276dc958233d53aba10a859637379a327e75b26558b",
+      "png_sha256": "52358313289772e53e51b3cc11981f501a5af9d8df6255983c7543595343aa67"
+    },
+    {
+      "id": "pred_2_2",
+      "file": "pred_2_2.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          299.41241455078125,
+          286.13092041015625,
+          419.5682373046875,
+          353.699462890625
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "PIPs, scene 2, later time sample 1; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        482,
+        271
+      ],
+      "pixel_sha256": "751f5595df4a0a9717e252f29c0f17f22be03bdcfc78e36c5cf2d8e74fa650ec",
+      "png_sha256": "f1c3f44fc64e4fac148d2e3e1d2ad6aa498514f4df6aea742a7749df11dc909d"
+    },
+    {
+      "id": "pred_2_3",
+      "file": "pred_2_3.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          422.9619140625,
+          286.13092041015625,
+          543.1177368164062,
+          353.699462890625
+        ],
+        "scale": 4,
+        "remove_text_only_pdf_rects": [
+          [
+            55.1223,
+            147.3974,
+            74.4165,
+            154.5213
+          ],
+          [
+            55.1223,
+            218.1151,
+            78.8253,
+            225.2389
+          ],
+          [
+            55.1223,
+            288.8327,
+            68.7428,
+            295.9566
+          ],
+          [
+            116.1306,
+            76.664,
+            156.1093,
+            83.7879
+          ]
+        ]
+      },
+      "meaning": "PIPs, scene 2, later time sample 2; original points/GT segments",
+      "size_hint": [
+        481,
+        270
+      ],
+      "pixel_dimensions": [
+        482,
+        271
+      ],
+      "pixel_sha256": "4d279a3107d8015e7e01d94e56f9c2c958d4ed887985fed66aa6b29303eac5a1",
+      "png_sha256": "f9426b9fa32d00b23938eabbc53ea48cd98c10820a0259ef6038c9713c6bcb89"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "query_0",
+      "x": 27.5,
+      "y": 5,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "text",
+      "x": 49.4,
+      "y": 0.6,
+      "s": "Street queries",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "query_1",
+      "x": 118.5,
+      "y": 5,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "text",
+      "x": 140.4,
+      "y": 0.6,
+      "s": "Indoor shop queries",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "pred_0_0",
+      "x": 1.0,
+      "y": 30.7,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_0_1",
+      "x": 45.6,
+      "y": 30.7,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_0_2",
+      "x": 91.4,
+      "y": 30.7,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_0_3",
+      "x": 136.0,
+      "y": 30.7,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "text",
+      "x": 1.95,
+      "y": 31.55,
+      "s": "TAPIR",
+      "size": 7.3,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "pred_1_0",
+      "x": 1.0,
+      "y": 55.9,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_1_1",
+      "x": 45.6,
+      "y": 55.9,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_1_2",
+      "x": 91.4,
+      "y": 55.9,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_1_3",
+      "x": 136.0,
+      "y": 55.9,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "text",
+      "x": 1.95,
+      "y": 56.75,
+      "s": "TAP-Net",
+      "size": 7.3,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "pred_2_0",
+      "x": 1.0,
+      "y": 81.1,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_2_1",
+      "x": 45.6,
+      "y": 81.1,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_2_2",
+      "x": 91.4,
+      "y": 81.1,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "image",
+      "asset": "pred_2_3",
+      "x": 136.0,
+      "y": 81.1,
+      "w": 43.8,
+      "h": 24.63
+    },
+    {
+      "type": "text",
+      "x": 1.95,
+      "y": 81.95,
+      "s": "PIPs",
+      "size": 7.3,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 28.6,
+      "y": 5.95,
+      "s": "Query points",
+      "size": 7.1,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "reconstruction_notes": [
+    "Retain the two query frames and all twelve method/time outputs.",
+    "Render scientific point/GT overlays from the original PDF, preserving their exact geometry.",
+    "Replace the four original text labels with TeX while leaving every image and scientific vector mark intact."
+  ]
+}

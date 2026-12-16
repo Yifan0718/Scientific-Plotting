@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A25",
+    "source_url": "https://doi.org/10.1016/j.cognition.2023.105414",
+    "pdf_url": "https://cogtoolslab.github.io/pdf/huey_cognition_2023.pdf",
+    "version": "作者实验室公开的已发表 PDF。",
+    "pdf_sha256": "e64d6266e9cda815b890861530e59469e7f450437e1969f129f0745514a9add3",
+    "pdf_bytes": 746939,
+    "pdf_pages": 10
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 4,
+    "total_items": 5,
+    "checked_against_full_text_and_pages": true,
+    "main_numbered_figures": 4,
+    "supplementary_numbered_figures": 1
+  },
+  "paper_id": "P086",
+  "reviewer": "root-fullpaper-reading",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "section_coverage": [
+    "Complete abstract, introduction, experiments 1A/1B/2A/2B/2C and sections 1–16",
+    "Complete discussion, data statement, acknowledgements and references",
+    "Formal 3-page publisher supplement fully read; visual event recorded separately"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P086-V003"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P086-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P086-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P086-V006"
+    },
+    {
+      "item_id": "SF1",
+      "kind": "figure",
+      "pdf_page_1based": 3,
+      "source_id": "publisher_supplement",
+      "actual_view_event": "P086-SV003"
+    }
+  ],
+  "supplementary_reading_file": "supplementary_reading.json",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "187d959831995f72b8b0c84c303dca247c03680a16434c88070d17a342caad45",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P086-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "e64d6266e9cda815b890861530e59469e7f450437e1969f129f0745514a9add3",
+      "render_dpi": 135,
+      "render_sha256": "7badc442e51559c522e4fe7ebc91d8c920127a914b912e2485b4a1166d4d2a74",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P086-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "e64d6266e9cda815b890861530e59469e7f450437e1969f129f0745514a9add3",
+      "render_dpi": 135,
+      "render_sha256": "e64a7c644e942d4c29fd409ca5bbfc9ebe1ab563c6af5ef63dbdd6781f52054e",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P086-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "e64d6266e9cda815b890861530e59469e7f450437e1969f129f0745514a9add3",
+      "render_dpi": 135,
+      "render_sha256": "1b4fd74e2035e8c9ea8268ddf8595a698edb776c515f4d4338972ea3ef57a081",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P086-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "e64d6266e9cda815b890861530e59469e7f450437e1969f129f0745514a9add3",
+      "render_dpi": 135,
+      "render_sha256": "9d669bb645cf6dbd35bfeffe0a92d8fb2e0dc897b985f62c89e235a63e2e7941",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P086-SV003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "bb5c32da2d7920f8a29aa83f43d9d9153b3b50bcf4dfcbf2902854c29881b2ee",
+      "render_dpi": 135,
+      "render_sha256": "6a6414dcb58aeff1eb94f018fb2110f3413e0a24178d09658dec16e163aad19c",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "entire six-panel plot and all 12 stacked bars, captions and thumbnails"
+    }
+  ],
+  "supplementary_reading": {
+    "source_id": "publisher_supplement",
+    "source_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0010027723000483-mmc1.pdf",
+    "source_sha256": "bb5c32da2d7920f8a29aa83f43d9d9153b3b50bcf4dfcbf2902854c29881b2ee",
+    "pages": 3,
+    "text_read_pages_1based": [
+      1,
+      2,
+      3
+    ],
+    "reviewer": "root-fullpaper-reading",
+    "status": "FULL_SUPPLEMENT_ANALYZED",
+    "items": [
+      {
+        "item_id": "SF1",
+        "kind": "figure",
+        "pdf_page_1based": 3,
+        "actual_view_event": "P086-SV003"
+      }
+    ],
+    "visual_events": [
+      {
+        "event_id": "P086-SV003",
+        "pdf_page_1based": 3,
+        "source_pdf_sha256": "bb5c32da2d7920f8a29aa83f43d9d9153b3b50bcf4dfcbf2902854c29881b2ee",
+        "render_dpi": 135,
+        "render_sha256": "6a6414dcb58aeff1eb94f018fb2110f3413e0a24178d09658dec16e163aad19c",
+        "actual_display_confirmed_by": "root-fullpaper-reading",
+        "display_scope": "entire six-panel plot and all 12 stacked bars, captions and thumbnails"
+      }
+    ]
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:A13",
+    "source_url": "https://arxiv.org/abs/2303.17580",
+    "pdf_url": "https://arxiv.org/pdf/2303.17580v4",
+    "version": "arXiv:2303.17580v4",
+    "pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+    "pdf_bytes": 3417598,
+    "pdf_pages": 27
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 11,
+    "numbered_tables": 13,
+    "total_items": 24,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P013",
+  "title": "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face",
+  "reviewer": "reader-98073c",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "pdf_page_1based": 2,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P013-V002"
+    },
+    {
+      "item_id": "F2",
+      "pdf_page_1based": 3,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P013-V003"
+    },
+    {
+      "item_id": "F3",
+      "pdf_page_1based": 9,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P013-V009"
+    },
+    {
+      "item_id": "F4",
+      "pdf_page_1based": 19,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P013-V019"
+    },
+    {
+      "item_id": "F5",
+      "pdf_page_1based": 20,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P013-V020"
+    },
+    {
+      "item_id": "F6",
+      "pdf_page_1based": 22,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P013-V022"
+    },
+    {
+      "item_id": "F7",
+      "pdf_page_1based": 23,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P013-V023"
+    },
+    {
+      "item_id": "F8",
+      "pdf_page_1based": 24,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P013-V024"
+    },
+    {
+      "item_id": "F9",
+      "pdf_page_1based": 25,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P013-V025"
+    },
+    {
+      "item_id": "F10",
+      "pdf_page_1based": 26,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P013-V026"
+    },
+    {
+      "item_id": "F11",
+      "pdf_page_1based": 27,
+      "kind": "figure",
+      "numbered": true,
+      "actual_view_event": "P013-V027"
+    },
+    {
+      "item_id": "T1",
+      "pdf_page_1based": 5,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V005"
+    },
+    {
+      "item_id": "T2",
+      "pdf_page_1based": 7,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V007"
+    },
+    {
+      "item_id": "T3",
+      "pdf_page_1based": 8,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V008"
+    },
+    {
+      "item_id": "T4",
+      "pdf_page_1based": 8,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V008"
+    },
+    {
+      "item_id": "T5",
+      "pdf_page_1based": 8,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V008"
+    },
+    {
+      "item_id": "T6",
+      "pdf_page_1based": 9,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V009"
+    },
+    {
+      "item_id": "T7",
+      "pdf_page_1based": 9,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V009"
+    },
+    {
+      "item_id": "T8",
+      "pdf_page_1based": 10,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V010"
+    },
+    {
+      "item_id": "T9",
+      "pdf_page_1based": 14,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V014"
+    },
+    {
+      "item_id": "T10",
+      "pdf_page_1based": 15,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V015"
+    },
+    {
+      "item_id": "T11",
+      "pdf_page_1based": 16,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V016"
+    },
+    {
+      "item_id": "T12",
+      "pdf_page_1based": 17,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V017"
+    },
+    {
+      "item_id": "T13",
+      "pdf_page_1based": 21,
+      "kind": "table",
+      "numbered": true,
+      "actual_view_event": "P013-V021"
+    }
+  ],
+  "section_coverage": [
+    "Abstract and introduction pp1–4",
+    "Related works p4",
+    "Methods task planning/model selection/execution/response pp4–7",
+    "Experimental setting, qualitative and quantitative evaluation, ablations pp7–10",
+    "Limitations and conclusion p10",
+    "Acknowledgement and references1–37 pp11–13",
+    "Appendix A.1 details incl human evaluation pp14–15",
+    "Appendix A.2/A.3 dataset and all cases pp15–16,19–27",
+    "Appendix B related works pp17–18"
+  ],
+  "formal_materials_status": "SEPARATELY_FULLY_READ",
+  "supplement_check": {
+    "status": "SEPARATELY_FULLY_READ",
+    "evidence_urls": [
+      "https://proceedings.neurips.cc/paper_files/paper/2023/hash/77c33e6a367922d003ff102ffb92b658-Abstract-Conference.html",
+      "https://proceedings.neurips.cc/paper_files/paper/2023/file/77c33e6a367922d003ff102ffb92b658-Supplemental-Conference.zip"
+    ],
+    "finding": "Official ZIP inspected 89 entries; separate Appendix.pdf 13 pages fully read and every figure/table displayed independently; earlier version numbering preserved.",
+    "supplementary_reading_file": "supplementary_reading.json",
+    "supplementary_reading_sha256": "9812a859593d301c1411ea2f388027e010c45d1002ecbcb380a5cab579fff2ca"
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "24 main objects +13 separate formal supplement physical objects, 37 total; one paper only",
+    "F1/F2 are standard diagrams with branding, not handdrawn semantic comics",
+    "F3 metric color changes roles across panels; ED direction differs; exact plotted data absent so numerical reproduction excluded",
+    "F6 duplicateIDs wrong resource jpg/png inconsistent; F7 dog result repeats F8 airport bbox; F8 score77.8 conflicts0.7387925; historical traces excluded from correct-execution benchmarks",
+    "F11 total four zebras is visually supported by3+1, while explanation saysBtwo and sentiment counter; corrected semantic account uses detector list only",
+    "T13text-to-imageArgsimage corrected totext based on formal code line439",
+    "Code uses<GENERATED>-id versus paper<resource>-id; illustration macros and executable IDs separated",
+    "T6 percentages do not establish T11 subgroup integer counts; no invented denominator/CI",
+    "F2hybrid endpoints are alternatives local-first; official code confirms",
+    "All figures/tables have individual analysis; frozen reproduction contribution0"
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "becb73987e19ad47b93a14dde3a784145b9cac3e2e5ca87a4f2fad180355e726",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P013-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "e8c1f9bc59467d14dd24506c94f7c01670af05655fa34c799eb7d707d14c9ee0",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "21399a9b1c87c7d81b7a5a441779a8911fe7140d251f3ccb32dbcf669c68395e",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "0ea81d729943f2a6334282ff7e9d047b579ab3c7d23d55453ec6ac26b23955fc",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "a1b0c630f1af889272c07a99bc6a67cc1e6e287ea4ddde16236bf2470bfc92c9",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "a55d460a8f9ac1ad8981a4e2957afa1f456db0e1de81cc534df8c906df681b8b",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "168014d08f757788c572d17de4569b517557c24241e2c8b69cb7ce2dc61b79f9",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "5d491b7bf95c1257e0ba86c88ef9e9f7585f19b2b7847a3df1c350ccbe048cd5",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "03bb40fba6b67ae80e17db8a950a8a2a253d100a749aeb8ff3e0e770d0bb6057",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "1d4a08e0f69fa152069a7837297d7f136c7b030afa2733a4f74c7f48747a41fa",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "eb2f18947c705a8fc96ece1f03bb9587e4c3083c45e3b3376440db661e140185",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "dd523d1878dc2b2baef5eeaa6d50b4755b56e30554af42315fedc7696ab49a17",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V019",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "3969ad9e2a0742744ed575f894100a1b24758995a47ca6e91a5c3d467ed67a3a",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V020",
+      "pdf_page_1based": 20,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "d90d8412781c17c9f2772d6aad4102fb2af323935d0321ad76431e6e4ed32cdb",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V021",
+      "pdf_page_1based": 21,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "8e6ba8597af775c6f7e3ce59765f4e650e9c341f3707b1251286a6f55d1cec23",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V022",
+      "pdf_page_1based": 22,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "c521c5ee0da5c1f25db71358ed38563fe163089a9c8296c3aabfbb555f055b8d",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V023",
+      "pdf_page_1based": 23,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "28f928176aa53896f176b488e4b4c3dd82af14440a9bb8c864aa86837b2d80d8",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V024",
+      "pdf_page_1based": 24,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "8d09bdfe580e26fcec7c15e805481261fe2a885339aacf70a0bba23f1b430f83",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V025",
+      "pdf_page_1based": 25,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "d0af3149d0ae0b087c9672c0af25c1caa359a234992b0c738e3095d7ea12d5ee",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V026",
+      "pdf_page_1based": 26,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "223c89bb39a8c5295b9960a57f7384b0d64b67dacd3657a34ddfae5db0d09a51",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P013-V027",
+      "pdf_page_1based": 27,
+      "source_pdf_sha256": "5add5f7ff9041299c305769d49615e1ac2de2229e17c46e0811d1a60f94d6e3b",
+      "render_dpi": 135,
+      "render_sha256": "b4ae1cfdd25f5a3da67c0f9c84f82b7ecd9745c0e6d13b24afc2abe26a915b30",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

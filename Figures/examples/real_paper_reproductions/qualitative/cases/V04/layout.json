@@ -1,0 +1,76 @@
+{
+  "size_mm": [
+    180,
+    69
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "image",
+      "asset": "street_input",
+      "file": "assets/street_input.png",
+      "x": 1.1357285429141726,
+      "y": 5.0,
+      "w": 47.728542914171655,
+      "h": 61.0
+    },
+    {
+      "type": "image",
+      "asset": "street_clean",
+      "file": "assets/street_clean.png",
+      "x": 50.0,
+      "y": 5.019133574007224,
+      "w": 48.0,
+      "h": 60.96173285198555
+    },
+    {
+      "type": "image",
+      "asset": "horse_input",
+      "file": "assets/horse_input.png",
+      "x": 101.59825493171472,
+      "y": 5.0000000000000036,
+      "w": 37.30349013657056,
+      "h": 60.99999999999999
+    },
+    {
+      "type": "image",
+      "asset": "horse_clean",
+      "file": "assets/horse_clean.png",
+      "x": 141.023450824332,
+      "y": 4.9999999999999964,
+      "w": 37.453098351335996,
+      "h": 61.00000000000001
+    },
+    {
+      "type": "text",
+      "x": 49,
+      "y": 1,
+      "text": "Street scene: rough / clean",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 140,
+      "y": 1,
+      "text": "Girl and horse: rough / clean",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "line",
+      "x1": 99.5,
+      "y1": 5,
+      "x2": 99.5,
+      "y2": 66,
+      "color": "#AEB5BD",
+      "width": 0.18,
+      "arrow": false
+    }
+  ]
+}

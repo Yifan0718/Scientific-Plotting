@@ -1,0 +1,198 @@
+{
+  "size_mm": [
+    180,
+    97
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "image",
+      "asset": "condition0_0",
+      "file": "assets/condition0_0.png",
+      "x": 1.5,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition0_1",
+      "file": "assets/condition0_1.png",
+      "x": 31.2,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition0_2",
+      "file": "assets/condition0_2.png",
+      "x": 60.9,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition0_3",
+      "file": "assets/condition0_3.png",
+      "x": 90.6,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition0_4",
+      "file": "assets/condition0_4.png",
+      "x": 120.3,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition0_5",
+      "file": "assets/condition0_5.png",
+      "x": 150.0,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_0",
+      "file": "assets/condition1_0.png",
+      "x": 1.5,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_1",
+      "file": "assets/condition1_1.png",
+      "x": 31.2,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_2",
+      "file": "assets/condition1_2.png",
+      "x": 60.9,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_3",
+      "file": "assets/condition1_3.png",
+      "x": 90.6,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_4",
+      "file": "assets/condition1_4.png",
+      "x": 120.3,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_5",
+      "file": "assets/condition1_5.png",
+      "x": 150.0,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "text",
+      "x": 15.4,
+      "y": 40.3,
+      "text": "Input Canny edge",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 59.95,
+      "y": 40.3,
+      "text": "Default",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 119.35,
+      "y": 40.3,
+      "text": "\"masterpiece of fairy tale,\ngiant deer, golden antlers\"",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 163.9,
+      "y": 40.3,
+      "text": "\"..., quaint\ncity Galic\"",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 15.4,
+      "y": 91.3,
+      "text": "Input human pose",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 59.95,
+      "y": 91.3,
+      "text": "Default",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 119.35,
+      "y": 91.3,
+      "text": "\"chef in kitchen\"",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 163.9,
+      "y": 91.3,
+      "text": "\"Lincoln statue\"",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

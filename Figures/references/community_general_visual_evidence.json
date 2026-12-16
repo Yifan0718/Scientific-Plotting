@@ -1,0 +1,24 @@
+[
+  {
+    "figure": 3,
+    "url": "https://journals.plos.org/ploscompbiol/article/figure/image?download=&id=10.1371%2Fjournal.pcbi.1003833.g003&size=large",
+    "path": "research/community_root/rougier2014_figure3.png",
+    "sha256": "21887edd507ca14894ba2750023c777e3152f3500624068a8c91b8c5f6d2c0e4",
+    "bytes": 2448128,
+    "size_px": [
+      4130,
+      2038
+    ]
+  },
+  {
+    "figure": 4,
+    "url": "https://journals.plos.org/ploscompbiol/article/figure/image?download=&id=10.1371%2Fjournal.pcbi.1003833.g004&size=large",
+    "path": "research/community_root/rougier2014_figure4.png",
+    "sha256": "0fd04e0de95f9cb9785f4eca237f8b2964d4911de350b73062c9b4b02a989c4f",
+    "bytes": 428847,
+    "size_px": [
+      4131,
+      1430
+    ]
+  }
+]

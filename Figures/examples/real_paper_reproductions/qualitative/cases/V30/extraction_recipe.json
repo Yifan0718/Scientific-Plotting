@@ -1,0 +1,96 @@
+{
+  "source": {
+    "title": "Grounding Image Matching in 3D with MASt3R",
+    "authors": [
+      "Vincent Leroy",
+      "Yohann Cabon",
+      "Jerome Revaud"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint arXiv:2406.09756v1",
+    "url": "https://arxiv.org/pdf/2406.09756v1",
+    "figure": "4",
+    "page_1based": 9,
+    "pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+    "figure_bbox_pdf_pt": [
+      58.4,
+      70.8,
+      537,
+      329
+    ],
+    "examined_version": "2406.09756v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "assets": [
+    {
+      "id": "match_pair_0",
+      "file": "match_pair_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          58.41,
+          70.87,
+          214.05,
+          173.54
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "match_pair_1",
+      "file": "match_pair_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          219.82,
+          70.87,
+          375.46,
+          173.54
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "match_pair_2",
+      "file": "match_pair_2.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          381.24,
+          70.87,
+          536.88,
+          173.54
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "close_match_0",
+      "file": "close_match_0.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          59.28,
+          174.53,
+          293.29,
+          328.92
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "close_match_1",
+      "file": "close_match_1.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          301.98,
+          174.53,
+          536.0,
+          328.92
+        ],
+        "scale": 4
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

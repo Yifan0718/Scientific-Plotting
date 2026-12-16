@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:A01",
+    "source_url": "https://arxiv.org/abs/2304.03442",
+    "pdf_url": "https://arxiv.org/pdf/2304.03442v2",
+    "version": "arXiv:2304.03442v2",
+    "pdf_sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139",
+    "pdf_bytes": 11947867,
+    "pdf_pages": 22
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 9,
+    "total_items": 9,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P001",
+  "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+  "reviewer": "reader-50f78e",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work, all three subsections",
+    "3 Agent behavior and interaction, all examples",
+    "4 Architecture: memory, retrieval, reflection, planning and dialogue",
+    "5 Sandbox implementation and world-tree grounding",
+    "6 Controlled evaluation: protocol, conditions, participants, statistics, results",
+    "7 End-to-end measurements, results and errors",
+    "8 Applications, implementation limits, ethics and societal impact",
+    "9 Conclusion",
+    "Acknowledgments",
+    "References 1–109",
+    "Appendix A architecture optimizations",
+    "Appendix B all 25 interview questions and example answers"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P001-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P001-V005"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P001-V007"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P001-V007"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P001-V008"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P001-V009"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P001-V010"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P001-V014"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "actual_view_event": "P001-V016"
+    }
+  ],
+  "source_specific_notes": [
+    "Figure 3 visible timeline differs from Section 3.3 narrative; both versions distinguished.",
+    "Figure 6 arithmetic checked; retrieval score is a sum rather than a probability.",
+    "Figure 7 contains typed plan/reflection memories as well as observations; types preserved.",
+    "Appendices are part of the fixed 22-page arXiv v2 PDF."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "8ae9f8c916886209cbce9efebaf2df7f4edead58601ed4fa947ebd7c0bf488a2",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P001-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139",
+      "render_dpi": 135,
+      "render_sha256": "ef0fb5718082cd7f64ef0be2fdc4a9a2bc85fb9c8ae14dc73c083215efa9b6d1",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P001-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139",
+      "render_dpi": 135,
+      "render_sha256": "310ed581c2b7082617740aafd47f5fe5ce60d5d701546ca26fc33ec27f780778",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P001-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139",
+      "render_dpi": 135,
+      "render_sha256": "e1ab44d954c051103dbb8582f6f17cf905c7f4d194170d3a847046a5003a2204",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P001-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139",
+      "render_dpi": 135,
+      "render_sha256": "309edd32a25aac9e14dc83f9a271bac483f12bde629e92a49e7ffb3d155dd35d",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P001-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139",
+      "render_dpi": 135,
+      "render_sha256": "bcca8697848f9a7ab7ce67ad9dbbe042f81482a7be278ffea1c0fd1efcc97d7e",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P001-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139",
+      "render_dpi": 135,
+      "render_sha256": "6fe2d7f0f4b29dae7e58b387e77fc61463d5b6b5b79f224cba3aafff3e14e8a8",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P001-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139",
+      "render_dpi": 135,
+      "render_sha256": "c45e26d3b11af05faf517ba45ea512ca5bcb165c004c2dff0dbc1e179c484ff6",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P001-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139",
+      "render_dpi": 135,
+      "render_sha256": "f55da56c5f9eeed8929f71b602ad91c1dd83f736c52829cc628336fa8ad28925",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P001-V022",
+      "pdf_page_1based": 22,
+      "source_pdf_sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139",
+      "render_dpi": 135,
+      "render_sha256": "3b8724a1d98efefaea78db764d715a1c330868d5575b409206b1a76841b75fe5",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

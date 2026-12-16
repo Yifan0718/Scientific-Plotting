@@ -1,0 +1,1589 @@
+{
+  "case_id": "M03",
+  "style": "handdrawn",
+  "canvas_mm": [
+    174,
+    82
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "center_mm": [
+        17,
+        33
+      ],
+      "size_mm": [
+        25,
+        25
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "patch0",
+      "center_mm": [
+        40,
+        14.0
+      ],
+      "size_mm": [
+        4.4,
+        4.4
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "patch1",
+      "center_mm": [
+        40,
+        19.2
+      ],
+      "size_mm": [
+        4.4,
+        4.4
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "patch2",
+      "center_mm": [
+        40,
+        24.4
+      ],
+      "size_mm": [
+        4.4,
+        4.4
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "patch3",
+      "center_mm": [
+        40,
+        29.6
+      ],
+      "size_mm": [
+        4.4,
+        4.4
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "patch4",
+      "center_mm": [
+        40,
+        34.8
+      ],
+      "size_mm": [
+        4.4,
+        4.4
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "patch5",
+      "center_mm": [
+        40,
+        40.0
+      ],
+      "size_mm": [
+        4.4,
+        4.4
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "patch6",
+      "center_mm": [
+        40,
+        45.2
+      ],
+      "size_mm": [
+        4.4,
+        4.4
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "patch7",
+      "center_mm": [
+        40,
+        50.4
+      ],
+      "size_mm": [
+        4.4,
+        4.4
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "visible",
+      "center_mm": [
+        40,
+        32.2
+      ],
+      "size_mm": [
+        5,
+        41
+      ],
+      "kind": "source_patch_sequence",
+      "label_tex": "",
+      "children": [
+        "patch0",
+        "patch1",
+        "patch2",
+        "patch3",
+        "patch4",
+        "patch5",
+        "patch6",
+        "patch7"
+      ]
+    },
+    {
+      "id": "encoder",
+      "center_mm": [
+        59,
+        33
+      ],
+      "size_mm": [
+        23,
+        30
+      ],
+      "label_tex": "Encoder",
+      "kind": "model",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "encoded0",
+      "center_mm": [
+        78,
+        14.0
+      ],
+      "size_mm": [
+        5,
+        4.4
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "encoded1",
+      "center_mm": [
+        78,
+        19.2
+      ],
+      "size_mm": [
+        5,
+        4.4
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "encoded2",
+      "center_mm": [
+        78,
+        24.4
+      ],
+      "size_mm": [
+        5,
+        4.4
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "encoded3",
+      "center_mm": [
+        78,
+        29.6
+      ],
+      "size_mm": [
+        5,
+        4.4
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "encoded4",
+      "center_mm": [
+        78,
+        34.8
+      ],
+      "size_mm": [
+        5,
+        4.4
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "encoded5",
+      "center_mm": [
+        78,
+        40.0
+      ],
+      "size_mm": [
+        5,
+        4.4
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "encoded6",
+      "center_mm": [
+        78,
+        45.2
+      ],
+      "size_mm": [
+        5,
+        4.4
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "encoded7",
+      "center_mm": [
+        78,
+        50.4
+      ],
+      "size_mm": [
+        5,
+        4.4
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "encoded",
+      "center_mm": [
+        78,
+        32.2
+      ],
+      "size_mm": [
+        5,
+        41
+      ],
+      "kind": "latent_sequence",
+      "label_tex": "",
+      "children": [
+        "encoded0",
+        "encoded1",
+        "encoded2",
+        "encoded3",
+        "encoded4",
+        "encoded5",
+        "encoded6",
+        "encoded7"
+      ]
+    },
+    {
+      "id": "full0",
+      "center_mm": [
+        97.2,
+        24.2
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full1",
+      "center_mm": [
+        101.60000000000001,
+        24.2
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full2",
+      "center_mm": [
+        106.0,
+        24.2
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "full3",
+      "center_mm": [
+        110.4,
+        24.2
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full4",
+      "center_mm": [
+        114.80000000000001,
+        24.2
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full5",
+      "center_mm": [
+        97.2,
+        28.6
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full6",
+      "center_mm": [
+        101.60000000000001,
+        28.6
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "full7",
+      "center_mm": [
+        106.0,
+        28.6
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full8",
+      "center_mm": [
+        110.4,
+        28.6
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full9",
+      "center_mm": [
+        114.80000000000001,
+        28.6
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "full10",
+      "center_mm": [
+        97.2,
+        33.0
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "full11",
+      "center_mm": [
+        101.60000000000001,
+        33.0
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full12",
+      "center_mm": [
+        106.0,
+        33.0
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "full13",
+      "center_mm": [
+        110.4,
+        33.0
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full14",
+      "center_mm": [
+        114.80000000000001,
+        33.0
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full15",
+      "center_mm": [
+        97.2,
+        37.4
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "full16",
+      "center_mm": [
+        101.60000000000001,
+        37.4
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full17",
+      "center_mm": [
+        106.0,
+        37.4
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full18",
+      "center_mm": [
+        110.4,
+        37.4
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full19",
+      "center_mm": [
+        114.80000000000001,
+        37.4
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "full20",
+      "center_mm": [
+        97.2,
+        41.8
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full21",
+      "center_mm": [
+        101.60000000000001,
+        41.8
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full22",
+      "center_mm": [
+        106.0,
+        41.8
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "teal",
+      "fill": "teal!65!white"
+    },
+    {
+      "id": "full23",
+      "center_mm": [
+        110.4,
+        41.8
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full24",
+      "center_mm": [
+        114.80000000000001,
+        41.8
+      ],
+      "size_mm": [
+        3.9,
+        3.9
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "muted",
+      "fill": "graysoft"
+    },
+    {
+      "id": "full",
+      "center_mm": [
+        106,
+        33
+      ],
+      "size_mm": [
+        25,
+        26
+      ],
+      "kind": "restored_spatial_sequence",
+      "label_tex": "",
+      "visible_patch_positions": [
+        2,
+        6,
+        9,
+        10,
+        12,
+        15,
+        19,
+        22
+      ]
+    },
+    {
+      "id": "decoder",
+      "center_mm": [
+        133,
+        33
+      ],
+      "size_mm": [
+        21,
+        19
+      ],
+      "label_tex": "Decoder",
+      "kind": "model",
+      "color": "ink",
+      "fill": "paper"
+    },
+    {
+      "id": "pred0",
+      "center_mm": [
+        127,
+        55
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred1",
+      "center_mm": [
+        130,
+        55
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred2",
+      "center_mm": [
+        133,
+        55
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred3",
+      "center_mm": [
+        136,
+        55
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred4",
+      "center_mm": [
+        139,
+        55
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred5",
+      "center_mm": [
+        127,
+        58
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred6",
+      "center_mm": [
+        130,
+        58
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred7",
+      "center_mm": [
+        133,
+        58
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred8",
+      "center_mm": [
+        136,
+        58
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred9",
+      "center_mm": [
+        139,
+        58
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred10",
+      "center_mm": [
+        127,
+        61
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred11",
+      "center_mm": [
+        130,
+        61
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred12",
+      "center_mm": [
+        133,
+        61
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred13",
+      "center_mm": [
+        136,
+        61
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred14",
+      "center_mm": [
+        139,
+        61
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred15",
+      "center_mm": [
+        127,
+        64
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred16",
+      "center_mm": [
+        130,
+        64
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred17",
+      "center_mm": [
+        133,
+        64
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred18",
+      "center_mm": [
+        136,
+        64
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred19",
+      "center_mm": [
+        139,
+        64
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred20",
+      "center_mm": [
+        127,
+        67
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred21",
+      "center_mm": [
+        130,
+        67
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred22",
+      "center_mm": [
+        133,
+        67
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred23",
+      "center_mm": [
+        136,
+        67
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "pred24",
+      "center_mm": [
+        139,
+        67
+      ],
+      "size_mm": [
+        2.65,
+        2.65
+      ],
+      "label_tex": "",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "predicted",
+      "center_mm": [
+        133,
+        61
+      ],
+      "size_mm": [
+        15,
+        15
+      ],
+      "kind": "pixel_prediction_grid",
+      "label_tex": ""
+    },
+    {
+      "id": "target",
+      "center_mm": [
+        160,
+        31
+      ],
+      "size_mm": [
+        21,
+        21
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "mask",
+      "center_mm": [
+        106,
+        62.5
+      ],
+      "size_mm": [
+        14,
+        15
+      ],
+      "kind": "mask_token_stack",
+      "label_tex": ""
+    },
+    {
+      "id": "loss",
+      "center_mm": [
+        160,
+        61
+      ],
+      "size_mm": [
+        12,
+        10
+      ],
+      "label_tex": "$\\mathcal L_{\\rm mask}$",
+      "kind": "circle",
+      "color": "rose",
+      "fill": "rosesoft"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input",
+      "target": "visible",
+      "points_mm": [
+        [
+          29.5,
+          33
+        ],
+        [
+          37.5,
+          32.2
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "visible",
+      "target": "encoder",
+      "points_mm": [
+        [
+          42.5,
+          32.2
+        ],
+        [
+          47.5,
+          33
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "encoder",
+      "target": "encoded",
+      "points_mm": [
+        [
+          70.5,
+          33
+        ],
+        [
+          75.5,
+          32.2
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "encoded",
+      "target": "full",
+      "points_mm": [
+        [
+          80.5,
+          32.2
+        ],
+        [
+          93.5,
+          33
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "full",
+      "target": "decoder",
+      "points_mm": [
+        [
+          118.5,
+          33
+        ],
+        [
+          122.5,
+          33
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "mask",
+      "target": "full",
+      "points_mm": [
+        [
+          106,
+          55.0
+        ],
+        [
+          106,
+          46.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "decoder",
+      "target": "predicted",
+      "points_mm": [
+        [
+          133,
+          42.5
+        ],
+        [
+          133,
+          53.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "rose",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "predicted",
+      "target": "loss",
+      "points_mm": [
+        [
+          140.5,
+          61
+        ],
+        [
+          154.0,
+          61
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "rose",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "target",
+      "target": "loss",
+      "points_mm": [
+        [
+          160,
+          41.5
+        ],
+        [
+          160,
+          56.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        3,
+        5
+      ],
+      "text_tex": "Keep visible patches",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        82,
+        5
+      ],
+      "text_tex": "Restore spatial order",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        135,
+        5
+      ],
+      "text_tex": "Predict pixels",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        59,
+        33
+      ],
+      "text_tex": "Encoder",
+      "role": "label",
+      "width_mm": 19.8
+    },
+    {
+      "position_mm": [
+        133,
+        33
+      ],
+      "text_tex": "Decoder",
+      "role": "small",
+      "width_mm": 17.8
+    },
+    {
+      "position_mm": [
+        160,
+        61
+      ],
+      "text_tex": "$\\mathcal L_{\\rm mask}$",
+      "role": "small",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        17,
+        53
+      ],
+      "text_tex": "Masked image",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        40,
+        59
+      ],
+      "text_tex": "Visible",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        77,
+        59
+      ],
+      "text_tex": "Encoded",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        105,
+        76
+      ],
+      "text_tex": "Mask tokens",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        133,
+        75
+      ],
+      "text_tex": "Predictions",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        160,
+        14
+      ],
+      "text_tex": "Pixel target",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [],
+  "assets": [
+    {
+      "path": "assets/source_xref_49.png",
+      "center_mm": [
+        17,
+        33
+      ],
+      "max_size_mm": [
+        25,
+        25
+      ]
+    },
+    {
+      "path": "assets/source_xref_51.jpeg",
+      "center_mm": [
+        40,
+        14.0
+      ],
+      "max_size_mm": [
+        4.4,
+        4.4
+      ]
+    },
+    {
+      "path": "assets/source_xref_52.jpeg",
+      "center_mm": [
+        40,
+        19.2
+      ],
+      "max_size_mm": [
+        4.4,
+        4.4
+      ]
+    },
+    {
+      "path": "assets/source_xref_53.jpeg",
+      "center_mm": [
+        40,
+        24.4
+      ],
+      "max_size_mm": [
+        4.4,
+        4.4
+      ]
+    },
+    {
+      "path": "assets/source_xref_54.jpeg",
+      "center_mm": [
+        40,
+        29.6
+      ],
+      "max_size_mm": [
+        4.4,
+        4.4
+      ]
+    },
+    {
+      "path": "assets/source_xref_55.jpeg",
+      "center_mm": [
+        40,
+        34.8
+      ],
+      "max_size_mm": [
+        4.4,
+        4.4
+      ]
+    },
+    {
+      "path": "assets/source_xref_56.jpeg",
+      "center_mm": [
+        40,
+        40.0
+      ],
+      "max_size_mm": [
+        4.4,
+        4.4
+      ]
+    },
+    {
+      "path": "assets/source_xref_57.jpeg",
+      "center_mm": [
+        40,
+        45.2
+      ],
+      "max_size_mm": [
+        4.4,
+        4.4
+      ]
+    },
+    {
+      "path": "assets/source_xref_58.jpeg",
+      "center_mm": [
+        40,
+        50.4
+      ],
+      "max_size_mm": [
+        4.4,
+        4.4
+      ]
+    },
+    {
+      "path": "assets/source_xref_50.png",
+      "center_mm": [
+        160,
+        31
+      ],
+      "max_size_mm": [
+        21,
+        21
+      ]
+    }
+  ],
+  "model_port_marks": [
+    {
+      "node": "encoder",
+      "side": "w",
+      "position_mm": [
+        47.5,
+        33
+      ]
+    },
+    {
+      "node": "encoder",
+      "side": "e",
+      "position_mm": [
+        70.5,
+        33
+      ]
+    },
+    {
+      "node": "decoder",
+      "side": "w",
+      "position_mm": [
+        122.5,
+        33
+      ]
+    },
+    {
+      "node": "decoder",
+      "side": "s",
+      "position_mm": [
+        133,
+        42.5
+      ]
+    }
+  ]
+}

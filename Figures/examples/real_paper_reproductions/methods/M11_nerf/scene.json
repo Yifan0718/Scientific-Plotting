@@ -1,0 +1,258 @@
+{
+  "case_id": "M11",
+  "style": "scientific",
+  "canvas_mm": [
+    174,
+    55
+  ],
+  "nodes": [
+    {
+      "id": "scientific_geometry",
+      "center_mm": [
+        87,
+        31.109826589595375
+      ],
+      "size_mm": [
+        174,
+        38.21965317919075
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    }
+  ],
+  "edges": [],
+  "texts": [
+    {
+      "position_mm": [
+        29,
+        4.5
+      ],
+      "text_tex": "(a) Position + direction",
+      "role": "panel",
+      "width_mm": 57
+    },
+    {
+      "position_mm": [
+        94,
+        4.5
+      ],
+      "text_tex": "(b) Color + density",
+      "role": "panel",
+      "width_mm": 49
+    },
+    {
+      "position_mm": [
+        135,
+        4.5
+      ],
+      "text_tex": "(c) Volume rendering",
+      "role": "panel",
+      "width_mm": 31
+    },
+    {
+      "position_mm": [
+        162,
+        4.5
+      ],
+      "text_tex": "(d) Rendering\\\\loss",
+      "role": "panel",
+      "width_mm": 24
+    },
+    {
+      "position_mm": [
+        47.67398843930636,
+        15.369364161849713
+      ],
+      "text_tex": "$(x,y,z,\\theta,\\phi)$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        62.76069364161851,
+        22.66127167630058
+      ],
+      "text_tex": "$F_\\Theta$",
+      "role": "symbol",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        76.53988439306359,
+        15.721387283236993
+      ],
+      "text_tex": "$(R{,}G{,}B{,}\\sigma)$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        106.10982658959539,
+        16.375144508670523
+      ],
+      "text_tex": "Ray 1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        74.72947976878613,
+        22.158381502890176
+      ],
+      "text_tex": "Ray 2",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        122.20231213872833,
+        19.141040462427746
+      ],
+      "text_tex": "$\\sigma$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        122.20231213872833,
+        34.27803468208093
+      ],
+      "text_tex": "$\\sigma$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        135.27745664739885,
+        20.197109826589596
+      ],
+      "text_tex": "Ray 1",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        135.27745664739885,
+        35.283815028901735
+      ],
+      "text_tex": "Ray 2",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        135.27745664739885,
+        45.190751445086704
+      ],
+      "text_tex": "Ray distance",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        166.70809248554914,
+        23.063583815028903
+      ],
+      "text_tex": "g.t.",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        166.70809248554914,
+        37.898843930635834
+      ],
+      "text_tex": "g.t.",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        172.54161849710985,
+        19.29190751445087
+      ],
+      "text_tex": "$ {}^2$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        172.54161849710985,
+        34.37861271676301
+      ],
+      "text_tex": "$ {}^2$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        172.54161849710985,
+        26.23179190751445
+      ],
+      "text_tex": "$ {}_2$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        172.54161849710985,
+        41.318497109826595
+      ],
+      "text_tex": "$ {}_2$",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [
+    {
+      "semantic_role": "sample positioned rays",
+      "source_region_pdf_bp": [
+        34,
+        60,
+        149,
+        124
+      ]
+    },
+    {
+      "semantic_role": "query shared neural field",
+      "source_region_pdf_bp": [
+        151,
+        52,
+        273,
+        124
+      ]
+    },
+    {
+      "semantic_role": "integrate original conceptual density profiles",
+      "source_region_pdf_bp": [
+        278,
+        67,
+        326,
+        115
+      ]
+    },
+    {
+      "semantic_role": "compare rendered pixels with ground truth",
+      "source_region_pdf_bp": [
+        334,
+        67,
+        380,
+        115
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/nerf_vector_geometry.pdf",
+      "center_mm": [
+        87,
+        31.109826589595375
+      ],
+      "max_size_mm": [
+        174,
+        38.21965317919075
+      ]
+    }
+  ],
+  "model_port_marks": []
+}

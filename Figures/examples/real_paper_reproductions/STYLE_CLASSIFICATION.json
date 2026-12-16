@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.5-method-style-classification-1",
+  "full_semantic_comic_case_ids": [
+    "M26"
+  ],
+  "object_driven_sketch_case_ids": [
+    "M15",
+    "M17",
+    "M26"
+  ],
+  "partial_hybrid_case_ids": [
+    "M06",
+    "M24"
+  ],
+  "cases": [
+    {
+      "case_id": "M01",
+      "directory": "methods/M01_transformer",
+      "strict_visual_classification": "standard_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M02",
+      "directory": "methods/M02_vit",
+      "strict_visual_classification": "standard_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M03",
+      "directory": "methods/M03_mae",
+      "strict_visual_classification": "standard_architecture_organic_outlines",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Visible patch identities and restored order are scientific; organic encoder/decoder outlines and folded cards do not change the diagram into a semantic comic."
+    },
+    {
+      "case_id": "M04",
+      "directory": "methods/M04_ijepa",
+      "strict_visual_classification": "standard_architecture_organic_outlines",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Context/target/predictor topology dominates. Rounded organic model contours and paper tokens are a rendering treatment, not full semantic handdrawing."
+    },
+    {
+      "case_id": "M05",
+      "directory": "methods/M05_byol",
+      "strict_visual_classification": "lineart_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M06",
+      "directory": "methods/M06_moco",
+      "strict_visual_classification": "hybrid_architecture_functional_queue",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Queue cards are inserted and removed as mechanism-bearing objects, but the overall composition remains an encoder/loss architecture."
+    },
+    {
+      "case_id": "M07",
+      "directory": "methods/M07_simclr",
+      "strict_visual_classification": "lineart_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M08",
+      "directory": "methods/M08_dino",
+      "strict_visual_classification": "standard_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M09",
+      "directory": "methods/M09_clip",
+      "strict_visual_classification": "standard_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M10",
+      "directory": "methods/M10_unet",
+      "strict_visual_classification": "standard_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M11",
+      "directory": "methods/M11_nerf",
+      "strict_visual_classification": "scientific_geometry",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M12",
+      "directory": "methods/M12_ldm",
+      "strict_visual_classification": "standard_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M13",
+      "directory": "methods/M13_lora",
+      "strict_visual_classification": "standard_geometry",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M14",
+      "directory": "methods/M14_flashattention",
+      "strict_visual_classification": "scientific_geometry_and_quantitative",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M15",
+      "directory": "methods/M15_pagedattention",
+      "strict_visual_classification": "object_driven_sketch_mechanism",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": true,
+      "basis": "Four-slot logical pages visibly fill, a new page is allocated, and block-table paths map to noncontiguous physical page positions."
+    },
+    {
+      "case_id": "M16",
+      "directory": "methods/M16_speculative",
+      "strict_visual_classification": "exact_execution_timeline",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M17",
+      "directory": "methods/M17_graphsage",
+      "strict_visual_classification": "object_driven_sketch_mechanism",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": true,
+      "basis": "The same graph object persists through outward neighbor sampling, inward feature aggregation, and target embedding prediction."
+    },
+    {
+      "case_id": "M18",
+      "directory": "methods/M18_gat",
+      "strict_visual_classification": "scientific_graph_geometry",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M19",
+      "directory": "methods/M19_controlnet",
+      "strict_visual_classification": "lineart_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M20",
+      "directory": "methods/M20_sam2",
+      "strict_visual_classification": "scientific_image_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M21",
+      "directory": "methods/M21_decision_transformer",
+      "strict_visual_classification": "standard_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M22",
+      "directory": "methods/M22_peract",
+      "strict_visual_classification": "scientific_image_geometry_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M23",
+      "directory": "methods/M23_octo",
+      "strict_visual_classification": "standard_architecture",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Primary encoding is precise computational topology, quantitative timing, mathematical geometry, or unchanged scientific image content; no full semantic comic claim."
+    },
+    {
+      "case_id": "M24",
+      "directory": "methods/M24_sketchrnn",
+      "strict_visual_classification": "hybrid_architecture_functional_stroke",
+      "counts_as_full_semantic_comic": false,
+      "counts_as_object_driven_sketch_mechanism": false,
+      "basis": "Stroke offsets and pen-state marks are functional; most of the complete figure remains unrolled RNN, reparameterization, and conditioning architecture."
+    },
+    {
+      "case_id": "M26",
+      "directory": "methods/M26_visual_communication",
+      "strict_visual_classification": "semantic_actor_scene_with_preserved_experimental_evidence",
+      "counts_as_full_semantic_comic": true,
+      "counts_as_object_driven_sketch_mechanism": true,
+      "basis": "The sketcher draws, models the viewer inside a thought bubble, and shares a drawing with that viewer. A separate actor recognizes from the full object set. Poses, gaze, thought ownership and stable target identity carry the scientific task; the real drawings/stimuli remain unchanged."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "figure_id": "qualitative_with_reference",
+  "title": "Sharper structures at matched locations",
+  "methods": [
+    {
+      "id": "baseline",
+      "label": "Baseline"
+    },
+    {
+      "id": "ours",
+      "label": "Ours"
+    },
+    {
+      "id": "reference",
+      "label": "Reference"
+    }
+  ],
+  "method_order": [
+    "baseline",
+    "ours",
+    "reference"
+  ],
+  "focus_method": "ours",
+  "baseline_method": "baseline",
+  "alignment_confirmed": true,
+  "resampling_policy": "none",
+  "display_interpolation": "none",
+  "value_range": [
+    0,
+    255
+  ],
+  "residuals": {
+    "mode": "required",
+    "reference_method": "reference",
+    "exact_reference_confirmed": true,
+    "formula": "mean_absolute_channel_difference",
+    "scope": "roi",
+    "colormap": "magma",
+    "vmax": "data_max",
+    "zero_error_vmax": 1.0
+  },
+  "layout": {
+    "width_mm": 180,
+    "margin_mm": 4,
+    "column_gap_mm": 2,
+    "case_columns": 2,
+    "case_gap_mm": 5,
+    "overview_height_mm": 28,
+    "detail_max_height_mm": 24,
+    "font_pt": 8.2,
+    "title_font_pt": 12,
+    "output_dpi": 300,
+    "proof_dpi": 96
+  },
+  "caption": {
+    "topic": "Aligned qualitative comparison on two public photographic samples.",
+    "demo_note": "This demonstration applies Gaussian blur with radius 2.6 px (Baseline) or 0.45 px (Ours) to the original references.",
+    "selection": "Cases were selected to illustrate thin boundaries and embroidery texture.",
+    "body_example": "The matched crops show sharper camera boundaries and clearer embroidery in the Ours setting. These structures align with the lower measured errors.",
+    "takeaway": "Ours retains sharper camera boundaries and clearer patch detail, with lower ROI error in both cases."
+  },
+  "cases": [
+    {
+      "id": "camera",
+      "label": "Camera: thin boundaries",
+      "roi": [
+        232,
+        128,
+        108,
+        92
+      ],
+      "detail_label": "Matched crop · camera edges",
+      "annotations": [
+        {
+          "id": "camera_edge",
+          "view": "roi",
+          "methods": [
+            "baseline",
+            "ours",
+            "reference"
+          ],
+          "target": [
+            276,
+            145
+          ],
+          "tail": [
+            298,
+            169
+          ]
+        }
+      ],
+      "images": {
+        "baseline": {
+          "path": "assets/demo/camera_baseline.png",
+          "expected_sha256": "a9ef66b97e68660e0fa4e945fa55bd66e474cd379bc2e9e2a60b9bbcc8adee6e"
+        },
+        "ours": {
+          "path": "assets/demo/camera_ours.png",
+          "expected_sha256": "041a8d7b101e8d617ae2568b8d99cf89fcf6926980b425708580e2b6b6deb94c"
+        },
+        "reference": {
+          "path": "assets/reference/camera.png",
+          "expected_sha256": "b0793d2adda0fa6ae899c03989482bff9a42d3d5690fc7e3648f2795d730c23a"
+        }
+      }
+    },
+    {
+      "id": "astronaut",
+      "label": "Astronaut: fine texture",
+      "roi": [
+        129,
+        334,
+        116,
+        100
+      ],
+      "detail_label": "Matched crop · embroidered patch",
+      "annotations": [
+        {
+          "id": "patch_detail",
+          "view": "roi",
+          "methods": [
+            "baseline",
+            "ours",
+            "reference"
+          ],
+          "target": [
+            169,
+            372
+          ],
+          "tail": [
+            190,
+            394
+          ]
+        }
+      ],
+      "images": {
+        "baseline": {
+          "path": "assets/demo/astronaut_baseline.png",
+          "expected_sha256": "dbc2bd97c05f32586b24a5f437228336ebc160adb45a11b7ed22fe0385304823"
+        },
+        "ours": {
+          "path": "assets/demo/astronaut_ours.png",
+          "expected_sha256": "72468a102fae34bbbef2c8acffd63a8799da5ad3b7e23070c17a31d410f8e8c4"
+        },
+        "reference": {
+          "path": "assets/reference/astronaut.png",
+          "expected_sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5"
+        }
+      }
+    }
+  ],
+  "output_dir": "outputs/with_reference"
+}

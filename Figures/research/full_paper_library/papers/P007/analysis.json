@@ -1,0 +1,1875 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:A07",
+    "source_url": "https://arxiv.org/abs/2303.17651",
+    "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/91edff07232fb1b55a505a9e9f6c0ff3-Paper-Conference.pdf",
+    "version": "official conference PDF",
+    "pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+    "pdf_bytes": 1865721,
+    "pdf_pages": 61
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 36,
+    "numbered_tables": 22,
+    "numbered_listings": 9,
+    "unnumbered_listings": 2,
+    "total_items": 69,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P007",
+  "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+  "reviewer": "reader-98073c",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P007-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P007-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "alias": "Algorithm 1; same physical object",
+      "actual_view_event": "P007-V003"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P007-V007"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P007-V007"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 27,
+      "actual_view_event": "P007-V027"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 29,
+      "actual_view_event": "P007-V029"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 32,
+      "actual_view_event": "P007-V032"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 33,
+      "actual_view_event": "P007-V033"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 33,
+      "actual_view_event": "P007-V033"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 34,
+      "actual_view_event": "P007-V034"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 37,
+      "actual_view_event": "P007-V037"
+    },
+    {
+      "item_id": "F13",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 38,
+      "actual_view_event": "P007-V038"
+    },
+    {
+      "item_id": "F14",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 39,
+      "actual_view_event": "P007-V039"
+    },
+    {
+      "item_id": "F15",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 42,
+      "actual_view_event": "P007-V042"
+    },
+    {
+      "item_id": "F16",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 45,
+      "actual_view_event": "P007-V045"
+    },
+    {
+      "item_id": "F17",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 46,
+      "actual_view_event": "P007-V046"
+    },
+    {
+      "item_id": "F18",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 47,
+      "actual_view_event": "P007-V047"
+    },
+    {
+      "item_id": "F19",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 48,
+      "actual_view_event": "P007-V048"
+    },
+    {
+      "item_id": "F20",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 49,
+      "actual_view_event": "P007-V049"
+    },
+    {
+      "item_id": "F21",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 49,
+      "actual_view_event": "P007-V049"
+    },
+    {
+      "item_id": "F22",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 50,
+      "actual_view_event": "P007-V050"
+    },
+    {
+      "item_id": "F23",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 50,
+      "actual_view_event": "P007-V050"
+    },
+    {
+      "item_id": "F24",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 51,
+      "actual_view_event": "P007-V051"
+    },
+    {
+      "item_id": "F25",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 51,
+      "actual_view_event": "P007-V051"
+    },
+    {
+      "item_id": "F26",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 52,
+      "actual_view_event": "P007-V052"
+    },
+    {
+      "item_id": "F27",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 53,
+      "actual_view_event": "P007-V053"
+    },
+    {
+      "item_id": "F28",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 54,
+      "actual_view_event": "P007-V054"
+    },
+    {
+      "item_id": "F29",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 55,
+      "actual_view_event": "P007-V055"
+    },
+    {
+      "item_id": "F30",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 56,
+      "actual_view_event": "P007-V056"
+    },
+    {
+      "item_id": "F31",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 57,
+      "actual_view_event": "P007-V057"
+    },
+    {
+      "item_id": "F32",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 57,
+      "actual_view_event": "P007-V057"
+    },
+    {
+      "item_id": "F33",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 58,
+      "actual_view_event": "P007-V058"
+    },
+    {
+      "item_id": "F34",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 59,
+      "actual_view_event": "P007-V059"
+    },
+    {
+      "item_id": "F35",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 60,
+      "actual_view_event": "P007-V060"
+    },
+    {
+      "item_id": "F36",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 61,
+      "actual_view_event": "P007-V061"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P007-V005"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P007-V006"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P007-V009"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "actual_view_event": "P007-V015"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "actual_view_event": "P007-V016"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "actual_view_event": "P007-V017"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "actual_view_event": "P007-V018"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "actual_view_event": "P007-V018"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "actual_view_event": "P007-V020"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 24,
+      "actual_view_event": "P007-V024"
+    },
+    {
+      "item_id": "T11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 25,
+      "actual_view_event": "P007-V025"
+    },
+    {
+      "item_id": "T12",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 25,
+      "actual_view_event": "P007-V025"
+    },
+    {
+      "item_id": "T13",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 28,
+      "actual_view_event": "P007-V028"
+    },
+    {
+      "item_id": "T14",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 29,
+      "actual_view_event": "P007-V029"
+    },
+    {
+      "item_id": "T15",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 29,
+      "actual_view_event": "P007-V029"
+    },
+    {
+      "item_id": "T16",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 30,
+      "actual_view_event": "P007-V030"
+    },
+    {
+      "item_id": "T17",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 30,
+      "actual_view_event": "P007-V030"
+    },
+    {
+      "item_id": "T18",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 35,
+      "actual_view_event": "P007-V035"
+    },
+    {
+      "item_id": "T19",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 37,
+      "actual_view_event": "P007-V037"
+    },
+    {
+      "item_id": "T20",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 40,
+      "actual_view_event": "P007-V040"
+    },
+    {
+      "item_id": "T21_22",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 40,
+      "printed_numbers": [
+        21,
+        22
+      ],
+      "physical_object_count": 1,
+      "actual_view_event": "P007-V040"
+    },
+    {
+      "item_id": "T23",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 44,
+      "actual_view_event": "P007-V044"
+    },
+    {
+      "item_id": "L1",
+      "kind": "listing",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "actual_view_event": "P007-V019"
+    },
+    {
+      "item_id": "L2",
+      "kind": "listing",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "actual_view_event": "P007-V019"
+    },
+    {
+      "item_id": "L3",
+      "kind": "listing",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "actual_view_event": "P007-V020"
+    },
+    {
+      "item_id": "L4",
+      "kind": "listing",
+      "numbered": true,
+      "pdf_page_1based": 21,
+      "actual_view_event": "P007-V021"
+    },
+    {
+      "item_id": "L5",
+      "kind": "listing",
+      "numbered": true,
+      "pdf_page_1based": 22,
+      "actual_view_event": "P007-V022"
+    },
+    {
+      "item_id": "L6",
+      "kind": "listing",
+      "numbered": true,
+      "pdf_page_1based": 22,
+      "actual_view_event": "P007-V022"
+    },
+    {
+      "item_id": "L7",
+      "kind": "listing",
+      "numbered": true,
+      "pdf_page_1based": 23,
+      "actual_view_event": "P007-V023"
+    },
+    {
+      "item_id": "L8",
+      "kind": "listing",
+      "numbered": true,
+      "pdf_page_1based": 23,
+      "actual_view_event": "P007-V023"
+    },
+    {
+      "item_id": "L9",
+      "kind": "listing",
+      "numbered": true,
+      "pdf_page_1based": 23,
+      "actual_view_event": "P007-V023"
+    },
+    {
+      "item_id": "U1",
+      "kind": "listing",
+      "numbered": false,
+      "pdf_page_1based": 41,
+      "actual_view_event": "P007-V041"
+    },
+    {
+      "item_id": "U2",
+      "kind": "listing",
+      "numbered": false,
+      "pdf_page_1based": 41,
+      "actual_view_event": "P007-V041"
+    }
+  ],
+  "section_coverage": [
+    "All main sections, introduction, method with full-history formulation and stop-before-refine algorithm, seven task evaluation, ablations, analysis, related work and conclusion",
+    "All references on pages 11–14",
+    "Appendices A–V, including task descriptions, related-work matrix, human evaluation, BBH and instructions-only experiments, all evaluation prompts, model versions, mathematical and code optimization comparisons, Llama-2, multiresampling, failure analysis, website examples, statistical intervals, readability, dialogue, math, acronym, constrained generation and all prompt examples",
+    "Separate formal 41-page supplement A–S fully read, including its independently checked earlier-version figures, tables and templates"
+  ],
+  "source_specific_notes": [
+    "Main 61-page formal PDF and independent 41-page formal supplement are distinct revisions; preserve source-specific numbering and values.",
+    "Figure 3 and Algorithm 1 are one physical object. Table 21 and Table 22 have one physical table, not two.",
+    "Figure 7 task titles are swapped, inferred from the numerical fingerprints in Table 1. Correct task labels with an explicit provenance record.",
+    "Table 18 has 95% versus 99% CI contradiction and differs from Table 1 task metric values; excluded as a validated numerical interval reproduction benchmark.",
+    "Table 20 CHATGPT rates sum to 116; excluded from compositional numerical reproduction without verified original counts.",
+    "Table 15 lacks a visible fifth component. Do not reconstruct scores by subtraction.",
+    "Model output traces contain incorrect totals, missing concept claims, and flawed intermediate feedback. Preserve outputs as observed records; do not promote them into verified numerical evidence.",
+    "Figure 1 remains a standard flow diagram with a brain icon, not a hand-drawn semantic comic.",
+    "Figure 15 uses Oracle stopping, as established by its task section, and must retain that factual setting.",
+    "Instruction-only listings 1–5 are acronym, sentiment, math, constrained generation, dialogue in this order."
+  ],
+  "core_150_eligible": true,
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "8b63b25541fc10ff7ba098e3ca9296b5b9d347f0e74787b2a8c0ec692bf35e2f",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P007-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "037fc13bb3d16f24cfde5053102186aed805cab62fa0f74e979a6c39a33cd9ec",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "35fca62535cc02a54c57cd62ed99d5cff9c51454f742224e093a6e11d5770fca",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "a68c72a44118aff690a4802fc61f6503789a487b7422c0007d2dc6ba30ad19bd",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "4c3ab932d6e0ad8ba620347e6361da1b2c74e9ff50665f23744d7786e2eb9f26",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "ba51a2568336cd5810c99fffc7028dbbd347b6b3d9fd44a3ec65bc3aa05d95af",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "3f77b597fbd185b8215bc66275b9cf5226774e3b4bcc46c79921293bc14629aa",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "2a600e614ad7e2278386394ae7c6780ae08174662c10ab332c043c5c872ce012",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "6347a9c14965594727edb6847d0ff1878edd363b4f9e3b947f2d8ff14393d1dc",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "7adfe13bead9217349f3431412a6706e3ef71b60968abfed26454ea738cc5f94",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V018",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "f10365bbbb7d09e8846c2bcaa9c63294aed0ef26e26d1507633af4d7197ed420",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V019",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "c9e3a9f06e03e354964ab5507838020bc71252cb8136e4ae78a77e726e6ff187",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V020",
+      "pdf_page_1based": 20,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "ea1fdd738ba58d3a3607c459fad7873462a8836dcbb389eecadd9d231512db8a",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V021",
+      "pdf_page_1based": 21,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "1d8d615a5a5314f4d96a9284a2ed29caf58a98751756f10cd149b5901fc83393",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V022",
+      "pdf_page_1based": 22,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "4b537e3f9966b77775d561a5e876b834e411d2d9551aca00b2a256e801034537",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V023",
+      "pdf_page_1based": 23,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "3b33c0d5fe0609c6f02cf69df337ebaf7ba862653228295b0e6300b331fa4037",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V024",
+      "pdf_page_1based": 24,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "12576bcd7aafd85701d2d88bef056c2982269bdb2ce24d3101d26065c43009c1",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V025",
+      "pdf_page_1based": 25,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "61875e048b958b88c3aa375db3a462c529a6f750460a08bf43665efca68fa207",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V027",
+      "pdf_page_1based": 27,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "a2142b87e9d5b58eea2ef46dc27b8e88d135dc3acf3ddedbb4a351ceee0911ab",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V028",
+      "pdf_page_1based": 28,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "3a4601306b1190a643f88f74888f21c93d9401aa948be76fbfbc451469ad0fc5",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V029",
+      "pdf_page_1based": 29,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "f6204dbc36b9a60cd70b2d43c7e6b257be493ea9110e0d777883c2bb4cf0c7ba",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V030",
+      "pdf_page_1based": 30,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "26ee7110ef450344cd0c4e23833ce1714563fafbc34594d092617371b5042742",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V032",
+      "pdf_page_1based": 32,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "c0579515f4314fe425cf26d28fbe1e6469062aec09792ff3cbbc78a9a5a88989",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V033",
+      "pdf_page_1based": 33,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "a4cc5632eabc9438faf2d0b59b2c3c6b74f4a6213868641ae9374b1fad10647e",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V034",
+      "pdf_page_1based": 34,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "bec376d94a5b3cba4502f61a79bc336fbf8622ebdd9b82b5e72807b7a74632a8",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V035",
+      "pdf_page_1based": 35,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "4b9ffbdbc057aad92430e1ae303618d96d54d5c71d43c198e27280147f40d419",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V037",
+      "pdf_page_1based": 37,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "6050e416e2cd50e4a21a5a017de8c7c740f9118bff542ac0644ee3b6fe1844f5",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V038",
+      "pdf_page_1based": 38,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "60febbdc1519cb2ce5b2d6b15d57eb532cf2925f41232f8a2bf2079ddb188e27",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V039",
+      "pdf_page_1based": 39,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "93921b5ae62b7ed9a0236eea388d3f0ff6837ec2de98f76654d87993b857bfe3",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V040",
+      "pdf_page_1based": 40,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "72268c08654707d82b4ad75ca75832bce4e8ae15bfcab12f216cfad2d941dd71",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V041",
+      "pdf_page_1based": 41,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "af1a98b338c84be0a647a89afe48c056d967703b781d714d8923f07e52ead252",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V042",
+      "pdf_page_1based": 42,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "436222eaf47a5357d3ab6bd60058b1c01c92ed7846303592e9bcaa8bd84071f9",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V044",
+      "pdf_page_1based": 44,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "9c27f133e376732f04e5f8f949ba4fb9e8919b44778843129ee0fc76891f865a",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V045",
+      "pdf_page_1based": 45,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "179bae5275614da489a6d03630c853dadb03f3c525d830b09685cf38a106beeb",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V046",
+      "pdf_page_1based": 46,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "82969896ba14b2dd2f88024cab2e2b7d6ac3fb2d9e617cf3cd086c05696298d8",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V047",
+      "pdf_page_1based": 47,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "68fddb7a6234cd00c28df1ea1e13c2fa20e7ce8514afc89ee71e02d4ec2eee7d",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V048",
+      "pdf_page_1based": 48,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "aae9e702a7dfad3064618d768c15119da22e745f60e01b16f28d962d47de15eb",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V049",
+      "pdf_page_1based": 49,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "918c54d94744f26953f270546a3327ba1982362a8ec41c8dc2c8565f7bde95f7",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V050",
+      "pdf_page_1based": 50,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "c38b1cb4c1766baf043596de5e99241c5b7f953621b12a27a8fb2c49aec8dba4",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V051",
+      "pdf_page_1based": 51,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "3d7cb3ac309398d60ba788383b9a0287214341438eb01c362e3621f3eae24389",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V052",
+      "pdf_page_1based": 52,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "f74912af8df150ba039030a60b5e2b2bb663f517290d1ff44823f3ec5a17289a",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V053",
+      "pdf_page_1based": 53,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "d6bc4092fef3d5366107f6ac990d875b459f5280ab9c6f29aea0ccc509554931",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V054",
+      "pdf_page_1based": 54,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "758e20f80735f1f88f2babf6d6ed429e0a44a027113777bb6819c2ab5ed367c3",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V055",
+      "pdf_page_1based": 55,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "d88b40c16365eeb1f263a0a401ed0ce8b5d13322d8974b5ad21f999f7e4e64e4",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V056",
+      "pdf_page_1based": 56,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "9e4d5bd9bb5cb6e48a5f843c2ab06afee1b7dbe0606db97871029278b7355db2",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V057",
+      "pdf_page_1based": 57,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "a0b0476c0e47855d5e0a363e81ffe8f5b15784fd8dec19a6e9dabe1efbf16228",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V058",
+      "pdf_page_1based": 58,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "edf1a646cb3ddfedf3ca996ee20e680fc8babbaf27b6b10e6c466ade9d28c5b4",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V059",
+      "pdf_page_1based": 59,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "76ae07a33faaa6841dcb422d0a03d0d199403fc90f2a6a36424943fe03e4fb28",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V060",
+      "pdf_page_1based": 60,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "24dc5e8b9cb2b83113fd645e0f16ac9d29c7b214b43365a21fc060b0c57d57ae",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P007-V061",
+      "pdf_page_1based": 61,
+      "source_pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+      "render_dpi": 135,
+      "render_sha256": "b314ef34b47b20436f183cd66a3bda15b62dacc722d2ad1c1f82ad6525f271ba",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ],
+  "formal_supplement_documents": [
+    {
+      "document_role": "formal_conference_supplement",
+      "status": "FORMAL_SUPPLEMENT_FULLY_READ",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/91edff07232fb1b55a505a9e9f6c0ff3-Supplemental-Conference.pdf",
+      "pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+      "pdf_pages": 41,
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "actually_displayed_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "reviewer": "reader-98073c",
+      "items": [
+        {
+          "item_id": "SF6",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 9,
+          "main_document_correspondence": "F7",
+          "actual_view_event": "P007-SV009"
+        },
+        {
+          "item_id": "SF7",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 12,
+          "main_document_correspondence": "F8",
+          "actual_view_event": "P007-SV012"
+        },
+        {
+          "item_id": "SF8",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 13,
+          "main_document_correspondence": "F9",
+          "actual_view_event": "P007-SV013"
+        },
+        {
+          "item_id": "SF9",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 13,
+          "main_document_correspondence": "F10",
+          "actual_view_event": "P007-SV013"
+        },
+        {
+          "item_id": "SF10",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 14,
+          "main_document_correspondence": "F11",
+          "actual_view_event": "P007-SV014"
+        },
+        {
+          "item_id": "SF11",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 17,
+          "main_document_correspondence": "F12",
+          "actual_view_event": "P007-SV017"
+        },
+        {
+          "item_id": "SF12",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 18,
+          "main_document_correspondence": "F13",
+          "actual_view_event": "P007-SV018"
+        },
+        {
+          "item_id": "SF13",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 19,
+          "main_document_correspondence": "F14",
+          "actual_view_event": "P007-SV019"
+        },
+        {
+          "item_id": "SF14",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 22,
+          "main_document_correspondence": "F15",
+          "actual_view_event": "P007-SV022"
+        },
+        {
+          "item_id": "SF15",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 25,
+          "main_document_correspondence": "F16",
+          "actual_view_event": "P007-SV025"
+        },
+        {
+          "item_id": "SF16",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 26,
+          "main_document_correspondence": "F17",
+          "actual_view_event": "P007-SV026"
+        },
+        {
+          "item_id": "SF17",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 27,
+          "main_document_correspondence": "F18",
+          "actual_view_event": "P007-SV027"
+        },
+        {
+          "item_id": "SF18",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 28,
+          "main_document_correspondence": "F19",
+          "actual_view_event": "P007-SV028"
+        },
+        {
+          "item_id": "SF19",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 29,
+          "main_document_correspondence": "F20",
+          "actual_view_event": "P007-SV029"
+        },
+        {
+          "item_id": "SF20",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 29,
+          "main_document_correspondence": "F21",
+          "actual_view_event": "P007-SV029"
+        },
+        {
+          "item_id": "SF21",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 30,
+          "main_document_correspondence": "F22",
+          "actual_view_event": "P007-SV030"
+        },
+        {
+          "item_id": "SF22",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 30,
+          "main_document_correspondence": "F23",
+          "actual_view_event": "P007-SV030"
+        },
+        {
+          "item_id": "SF23",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 31,
+          "main_document_correspondence": "F24",
+          "actual_view_event": "P007-SV031"
+        },
+        {
+          "item_id": "SF24",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 31,
+          "main_document_correspondence": "F25",
+          "actual_view_event": "P007-SV031"
+        },
+        {
+          "item_id": "SF25",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 32,
+          "main_document_correspondence": "F26",
+          "actual_view_event": "P007-SV032"
+        },
+        {
+          "item_id": "SF26",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 33,
+          "main_document_correspondence": "F27",
+          "actual_view_event": "P007-SV033"
+        },
+        {
+          "item_id": "SF27",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 34,
+          "main_document_correspondence": "F28",
+          "actual_view_event": "P007-SV034"
+        },
+        {
+          "item_id": "SF28",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 35,
+          "main_document_correspondence": "F29",
+          "actual_view_event": "P007-SV035"
+        },
+        {
+          "item_id": "SF29",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 36,
+          "main_document_correspondence": "F30",
+          "actual_view_event": "P007-SV036"
+        },
+        {
+          "item_id": "SF30",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 37,
+          "main_document_correspondence": "F31",
+          "actual_view_event": "P007-SV037"
+        },
+        {
+          "item_id": "SF31",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 37,
+          "main_document_correspondence": "F32",
+          "actual_view_event": "P007-SV037"
+        },
+        {
+          "item_id": "SF32",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 38,
+          "main_document_correspondence": "F33",
+          "actual_view_event": "P007-SV038"
+        },
+        {
+          "item_id": "SF33",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 39,
+          "main_document_correspondence": "F34",
+          "actual_view_event": "P007-SV039"
+        },
+        {
+          "item_id": "SF34",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 40,
+          "main_document_correspondence": "F35",
+          "actual_view_event": "P007-SV040"
+        },
+        {
+          "item_id": "SF35",
+          "kind": "figure",
+          "numbered": true,
+          "pdf_page_1based": 41,
+          "main_document_correspondence": "F36",
+          "actual_view_event": "P007-SV041"
+        },
+        {
+          "item_id": "SUF1",
+          "kind": "figure",
+          "numbered": false,
+          "pdf_page_1based": 8,
+          "main_document_correspondence": "F6",
+          "actual_view_event": "P007-SV008"
+        },
+        {
+          "item_id": "ST4",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 1,
+          "actual_view_event": "P007-SV001"
+        },
+        {
+          "item_id": "ST5",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 2,
+          "actual_view_event": "P007-SV002"
+        },
+        {
+          "item_id": "ST6",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 3,
+          "actual_view_event": "P007-SV003"
+        },
+        {
+          "item_id": "ST7",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 5,
+          "actual_view_event": "P007-SV005"
+        },
+        {
+          "item_id": "ST8",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 6,
+          "actual_view_event": "P007-SV006"
+        },
+        {
+          "item_id": "ST9",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 9,
+          "actual_view_event": "P007-SV009"
+        },
+        {
+          "item_id": "ST10",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 9,
+          "actual_view_event": "P007-SV009"
+        },
+        {
+          "item_id": "ST11",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 10,
+          "actual_view_event": "P007-SV010"
+        },
+        {
+          "item_id": "ST12",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 10,
+          "actual_view_event": "P007-SV010"
+        },
+        {
+          "item_id": "ST13",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 15,
+          "actual_view_event": "P007-SV015"
+        },
+        {
+          "item_id": "ST14",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 17,
+          "actual_view_event": "P007-SV017"
+        },
+        {
+          "item_id": "ST15",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 20,
+          "actual_view_event": "P007-SV020"
+        },
+        {
+          "item_id": "ST16_17",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 20,
+          "printed_numbers": [
+            16,
+            17
+          ],
+          "physical_object_count": 1,
+          "actual_view_event": "P007-SV020"
+        },
+        {
+          "item_id": "ST18",
+          "kind": "table",
+          "numbered": true,
+          "pdf_page_1based": 24,
+          "actual_view_event": "P007-SV024"
+        },
+        {
+          "item_id": "SL1",
+          "kind": "listing",
+          "numbered": true,
+          "pdf_page_1based": 4,
+          "actual_view_event": "P007-SV004"
+        },
+        {
+          "item_id": "SL2",
+          "kind": "listing",
+          "numbered": true,
+          "pdf_page_1based": 4,
+          "actual_view_event": "P007-SV004"
+        },
+        {
+          "item_id": "SL3",
+          "kind": "listing",
+          "numbered": true,
+          "pdf_page_1based": 4,
+          "actual_view_event": "P007-SV004"
+        },
+        {
+          "item_id": "SU1",
+          "kind": "listing",
+          "numbered": false,
+          "pdf_page_1based": 21,
+          "actual_view_event": "P007-SV021"
+        },
+        {
+          "item_id": "SU2",
+          "kind": "listing",
+          "numbered": false,
+          "pdf_page_1based": 21,
+          "actual_view_event": "P007-SV021"
+        }
+      ],
+      "confirmed_inventory": {
+        "numbered_figures": 30,
+        "unnumbered_figures": 1,
+        "numbered_tables": 14,
+        "numbered_listings": 3,
+        "unnumbered_listings": 2,
+        "total_items": 50
+      },
+      "visual_events": [
+        {
+          "event_id": "P007-SV001",
+          "pdf_page_1based": 1,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "c766b9dcf34d93132ab77a267c4a585071ce46a9a86708deac722bb4de00f4c5",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV002",
+          "pdf_page_1based": 2,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "b0aba20563b20ce16818b33f57a79f6ae52beecb8a3a21a4f2c18907e0370690",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV003",
+          "pdf_page_1based": 3,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "872f6393ad34fe858a06dfe7cae1f32e2b407333470ecd6feaef4a7d3bd04068",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV004",
+          "pdf_page_1based": 4,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "76425033f8ebb3e474f575bc5722ab82a9f877bd9b27486cc14795fd60090398",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV005",
+          "pdf_page_1based": 5,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "69a1199e98b623608199a53dbe8db03b58614e117f608802752eb2ef279bb47d",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV006",
+          "pdf_page_1based": 6,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "53fa5f4b57e59892e80299ee25d90fe73ca85fe5b76bff72500f27d0ec08feb3",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV008",
+          "pdf_page_1based": 8,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "edd58831f41f9e68b7be6cfb67a3a90e0d9f1cabc084523379a74f2d73cff308",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV009",
+          "pdf_page_1based": 9,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "d3a01b01c72c4d1b56f1f56ebe22930491300287b54d5e5f5e8ed924712f8a88",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV010",
+          "pdf_page_1based": 10,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "7229f110c77df9cb23290add7bbad9bffdea811eb866d89d092a765bd647cce1",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV012",
+          "pdf_page_1based": 12,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "8fbd26f8918d7257de0e8440f02aa3931f86a985d09eb252c3c26fe40d17030c",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV013",
+          "pdf_page_1based": 13,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "f8715ed277e9adefe984a61cdd252e634a51cef49c497ba6441bf24dcd1395ad",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV014",
+          "pdf_page_1based": 14,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "552c40d1fb0e36a4cc90efed026ea63eafe9d64cfca6dadfa32657ea5fc5dba7",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV015",
+          "pdf_page_1based": 15,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "13ae6e91ef29b4cda81b42af7d437299b7f55d36aacb1b7ce603d70083750cf7",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV017",
+          "pdf_page_1based": 17,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "87712f7ac4e708548fc6f1cfa81868a2630710a149138b5e0f9c5dd78b3c56b7",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV018",
+          "pdf_page_1based": 18,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "cbda2f77326245a308a06f1f55590e07e5ebe32cbe237af86bc769ef25750b44",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV019",
+          "pdf_page_1based": 19,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "76c2b4554b8e5c50a821037741a7123e072f3efd8d6f54e6e664d10887dacfd4",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV020",
+          "pdf_page_1based": 20,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "1366fc5ed2aa8aacf68b81e0e26afafe606b2652547aef86011d09d4a9773805",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV021",
+          "pdf_page_1based": 21,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "331d4ee7a305039d1558f75901d769c3070160229293d2922a4c3d4e3db5c466",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV022",
+          "pdf_page_1based": 22,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "dc0c007cac1f31b712bb03c3c93728ffcbfa619735d68702022603d9f18d667d",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV024",
+          "pdf_page_1based": 24,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "6d24dd78ccfe022b8443fab9cb0fdf359cad8ea665dcb2085ab50f1d8b91c1bb",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV025",
+          "pdf_page_1based": 25,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "6f4fed8e6f8b76b1b5cd0cc56c00fba52ae23e41fc31e4065ffbe0c98595869b",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV026",
+          "pdf_page_1based": 26,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "a739f3ca132912dcd3a63eb477393cfc38474daa2cf0baa6a6f1714a859f1925",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV027",
+          "pdf_page_1based": 27,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "7d4bc40efa98fb5cf1a1f3d593973fea0b8a4c6805c556fffaf014bda209060e",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV028",
+          "pdf_page_1based": 28,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "b3bf726100514f0f43a1a6b67b19873673e34f55c048b74d19bb012c7023e6ea",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV029",
+          "pdf_page_1based": 29,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "a8a02c345146c8657282b8537cd7324d9150ff848835c2999c4979ad944cd350",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV030",
+          "pdf_page_1based": 30,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "e2f39caeb6b37509365487f8e411aee33827a0c29584f25d7c9065b3fdbe4cfc",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV031",
+          "pdf_page_1based": 31,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "063a1a73e4d62a35a0dc0e6d78bd023b07f1b40251736a89a1579554490916af",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV032",
+          "pdf_page_1based": 32,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "f36c277188f65f2e86bd47362ec4f496b716923439f8e7f792d127db33214c8c",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV033",
+          "pdf_page_1based": 33,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "2ed80df4069c97e28b9dd25f00442796ce16818c50051226f6543bca70de74c9",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV034",
+          "pdf_page_1based": 34,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "00cf1d7bf9e84d468d65378baf69e18ddd512f9f3b1f452aec05800b8d4c6fb8",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV035",
+          "pdf_page_1based": 35,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "2787f07ebde7b8cc7ca316eb90da380f6c3eb8abbf0864a0156cc4b0fe0e83cf",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV036",
+          "pdf_page_1based": 36,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "890532b0147c2168824011416ce93b36e2dc428f05d2b90e5c2035c09e0d7c6f",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV037",
+          "pdf_page_1based": 37,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "c8faa49b7911941aaafaab90021ed26a5cb9cce05c0a6a08b0c2aa3a39a180a7",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV038",
+          "pdf_page_1based": 38,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "d1eae05e21421eb0b2808db0c9921485503ffb831875479390e5930749f1fd02",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV039",
+          "pdf_page_1based": 39,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "a79587cc66c302268813fb984c555d50367982266b9bd554de02b2774d89343b",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV040",
+          "pdf_page_1based": 40,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "657c666a09c06de361b3d6726b2006a666ed252280018d43eb1edba3a3d5d074",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        },
+        {
+          "event_id": "P007-SV041",
+          "pdf_page_1based": 41,
+          "source_pdf_sha256": "3d6bbf4f26f9b275677d45e4947a2e890fb2baab0a91a30bd286aa66143a1a68",
+          "render_dpi": 135,
+          "render_sha256": "98fd1adc8d6c3fff7b23b12182bfcd9e16010e4026ba2753876db4a716e86ee4",
+          "actual_display_confirmed_by": "reader-98073c",
+          "display_scope": "whole page; every figure/table/listing assessed"
+        }
+      ],
+      "full_text_and_all_published_visuals_reviewed": true,
+      "version_note": "Earlier revision than 61-page main PDF. Duplicate physical objects are analyzed but count zero additional papers or reproductions."
+    }
+  ],
+  "supplement_check": {
+    "formal_separate_text_appendix_identified": true,
+    "formal_text_complete": true,
+    "scope": "Full main 61 pages and separate 41-page formal supplement read. All physical figure/table/listing objects inspected."
+  },
+  "supplementary_reading_file": "supplementary_reading.json",
+  "combined_physical_source_items": 119
+}

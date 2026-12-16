@@ -1,0 +1,78 @@
+{
+  "source_url": "https://proceedings.mlr.press/v119/chen20j/chen20j-supp.pdf",
+  "source_sha256": "3d3275d432acfe57e78975aefa127146fb35a5e89a69d7866194a7c1a53c5b27",
+  "pages": 9,
+  "page_crosswalk": [
+    {
+      "supplement_page_1based": 1,
+      "main_version_page_1based": 12,
+      "text_identical": true,
+      "render_samples_identical": true,
+      "render_samples_sha256": "5323d131ca760a6909c30ee60775f021516457b3a489a054944a8172ce3ad79c"
+    },
+    {
+      "supplement_page_1based": 2,
+      "main_version_page_1based": 13,
+      "text_identical": true,
+      "render_samples_identical": true,
+      "render_samples_sha256": "44150488dbc6e76c96bcbad028f58eaef3371367da6cb3ac88b32d86bf805436"
+    },
+    {
+      "supplement_page_1based": 3,
+      "main_version_page_1based": 14,
+      "text_identical": true,
+      "render_samples_identical": true,
+      "render_samples_sha256": "5117f0e4684a7edffb8a338f39ff3dce39ff22afef79f3e90728e84b5cab0cb0"
+    },
+    {
+      "supplement_page_1based": 4,
+      "main_version_page_1based": 15,
+      "text_identical": true,
+      "render_samples_identical": true,
+      "render_samples_sha256": "d3646cd7c5ffd8c33eaa09e9690c24381351ba31d23270de18dd6d76e3fed6c7"
+    },
+    {
+      "supplement_page_1based": 5,
+      "main_version_page_1based": 16,
+      "text_identical": true,
+      "render_samples_identical": true,
+      "render_samples_sha256": "968c4a30e938a8037224cb4f35064da0f30a5268ac01ffcb268835ba1ea82a70"
+    },
+    {
+      "supplement_page_1based": 6,
+      "main_version_page_1based": 17,
+      "text_identical": true,
+      "render_samples_identical": true,
+      "render_samples_sha256": "05302da4e0265fc0eee2b404c0f4f55118a005ae073a845cf32843f34a02ec8d"
+    },
+    {
+      "supplement_page_1based": 7,
+      "main_version_page_1based": 18,
+      "text_identical": true,
+      "render_samples_identical": true,
+      "render_samples_sha256": "8164e2c2e8eee50f13e09b2458a89cf7ae35e52f6936ff9110c2c506eb18b903"
+    },
+    {
+      "supplement_page_1based": 8,
+      "main_version_page_1based": 19,
+      "text_identical": true,
+      "render_samples_identical": false,
+      "render_samples_sha256": "6b9ee6a4b4325e8d0764e2b2d39d48fbcf566e442ff1990dcfe348a046d9c190"
+    },
+    {
+      "supplement_page_1based": 9,
+      "main_version_page_1based": 20,
+      "text_identical": true,
+      "render_samples_identical": false,
+      "render_samples_sha256": "0ed70d5c9bf33c8b0d804e9b3c15a12beca82e1c67fa1648db54d9b66c28eaf3"
+    }
+  ],
+  "same_content_not_additional_paper": true,
+  "reading_basis": "All nine appendix pages actually read in combined v3; formal PDF extracted text identical page for page. First seven full-page rendered arrays identical; formal supplement pages 8 and 9 separately displayed and assessed.",
+  "actually_displayed_formal_pages_1based": [
+    8,
+    9
+  ],
+  "all_content_fully_read": true,
+  "additional_distinct_items": 0
+}

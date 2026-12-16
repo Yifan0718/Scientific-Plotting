@@ -1,0 +1,458 @@
+{
+  "id": "V19",
+  "title": "Spatial control with edges and pose",
+  "style": "conditioning_gallery_with_shared_prompt_groups",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+    "authors": [
+      "Lvmin Zhang",
+      "Anyi Rao",
+      "Maneesh Agrawala"
+    ],
+    "year": 2023,
+    "venue": "ICCV 2023",
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.pdf",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "5cdb3da7d7929477b1b13138e483a6e904788dd0f824f230ef0abf395bfee59b",
+    "figure_bbox_pdf_pt": [
+      49.5,
+      184,
+      546,
+      432
+    ],
+    "examined_version": "official publisher/author PDF, SHA256 pinned"
+  },
+  "scientific_brief": {
+    "question": "Can a fixed spatial condition support diverse prompted appearances?",
+    "method_mechanism": "ControlNet adds trainable conditioning branches to the pretrained Stable Diffusion model.",
+    "source_result_interpretation": "ControlNet supplies spatial control to Stable Diffusion. Each row contains one condition and five outputs. Two default samples and two samples from the same custom prompt demonstrate variation within a prompt, rather than five different conditioning maps.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Lvmin Zhang; Anyi Rao; Maneesh Agrawala. Adding Conditional Control to Text-to-Image Diffusion Models. ICCV 2023, 2023. Figure 1.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.pdf"
+  },
+  "size_mm": [
+    180,
+    97
+  ],
+  "assets": [
+    {
+      "id": "condition0_0",
+      "file": "condition0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "Edge condition",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "c12cc2191baba711551cd14a5e5c65d52ffac7c7533b3e269b26228e4b6105b5",
+      "png_sha256": "965827501396eccea7479f854d10f1f5039986ada7f4c69e022a268d5d12612b"
+    },
+    {
+      "id": "condition0_1",
+      "file": "condition0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "meaning": "Published generated sample 1, condition 1",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "77107bf01c2bd0f7a636907ced5ce51f8fc5dd31a4a39be5548db6e4b3dbe8f5",
+      "png_sha256": "1728725604b5a7c1b9e0551a243b9bd2b12b6b8a38f3308f77da18cd5fb994b5"
+    },
+    {
+      "id": "condition0_2",
+      "file": "condition0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "meaning": "Published generated sample 2, condition 1",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "fd2d89d88ff6d1aea4d096459893ab754b8891136d90218deb3d125d88cbb347",
+      "png_sha256": "3a96cae3fe233c155ccb749639a8fae2cb2766d34ce819c81893004be8be2f9c"
+    },
+    {
+      "id": "condition0_3",
+      "file": "condition0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "meaning": "Published generated sample 3, condition 1",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "40027c60e46fba09576209184725c1eeec19e396051b8a47a91c87dae9407129",
+      "png_sha256": "4fc8cf965b0bfbecc99d0d91a800f63d55c10ddfecb20ebbecf0ded7d32d57fc"
+    },
+    {
+      "id": "condition0_4",
+      "file": "condition0_4.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "meaning": "Published generated sample 4, condition 1",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "10170fcf8e1d9b7d5ec69ea1522116eed7e99668d2af7cd327a401acfcfc1fa5",
+      "png_sha256": "4f65f9a439b020ba90b0d3139f7108301a82858c6e8ae1aa9cb8c46c9d4d581d"
+    },
+    {
+      "id": "condition0_5",
+      "file": "condition0_5.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "meaning": "Published generated sample 5, condition 1",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "1df441169ac6b412adba1e6cce50ce72d4f02bc4e800f20b917874546b29aaf5",
+      "png_sha256": "bf250ec490c7119295559cbdef209c51b79c17f416c94cf95abc209b233fa6be"
+    },
+    {
+      "id": "condition1_0",
+      "file": "condition1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "meaning": "Pose condition",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "43cfe53f51c57b71581e79b1fcdf6c620b3443fe357b65aafe2a371270dcf2fd",
+      "png_sha256": "49a6d034cb0392581f5b0943772bbf1a76a54488131627145552583be115dfba"
+    },
+    {
+      "id": "condition1_1",
+      "file": "condition1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "meaning": "Published generated sample 1, condition 2",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "ebfef0f8374bc010010b8e1c4ccca8d214377df7c4d1845a16c7b5ba0529892f",
+      "png_sha256": "25eb25b57b7f62d3275820e1a11924631567a17f09d62f7655268399f9b985c2"
+    },
+    {
+      "id": "condition1_2",
+      "file": "condition1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "meaning": "Published generated sample 2, condition 2",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "d30ba1c8862868c5b817c8ba53876d3a95195ecabd8db6c97a54fbd03021e9b7",
+      "png_sha256": "75f31a2b8839b3b39e3eaa5906325bef2f9ac7c318068abfd373911fa367fa35"
+    },
+    {
+      "id": "condition1_3",
+      "file": "condition1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Published generated sample 3, condition 2",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "5be69d56017d9eb6fe5d5933011059f21de3e51654aaccb1327a2f9562423322",
+      "png_sha256": "c8e6a5658367d5b424cf6f3235e055ab23fce5372d7f0661866ca61fbfe6a109"
+    },
+    {
+      "id": "condition1_4",
+      "file": "condition1_4.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "Published generated sample 4, condition 2",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "7d1969b08de6c5b083c73a43c0a34ca0d3255809405dfe89a78ae1faa41f84f3",
+      "png_sha256": "2f668ef371e5c26f5aced50bb839730b6ec2e9bed0e8e4260da14aed3a0b341b"
+    },
+    {
+      "id": "condition1_5",
+      "file": "condition1_5.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "Published generated sample 5, condition 2",
+      "size_hint": [
+        512,
+        704
+      ],
+      "pixel_dimensions": [
+        512,
+        704
+      ],
+      "pixel_sha256": "77b56a5a2a4c97ac2d3e8171ac68c7b791d229211186dd13debdcb8cd7941744",
+      "png_sha256": "81a079384a3e4a3a3cbef68a583652b60398af708267265e269c9c1032ede1d1"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "condition0_0",
+      "x": 1.5,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition0_1",
+      "x": 31.2,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition0_2",
+      "x": 60.9,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition0_3",
+      "x": 90.6,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition0_4",
+      "x": 120.3,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition0_5",
+      "x": 150.0,
+      "y": 1,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_0",
+      "x": 1.5,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_1",
+      "x": 31.2,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_2",
+      "x": 60.9,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_3",
+      "x": 90.6,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_4",
+      "x": 120.3,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "image",
+      "asset": "condition1_5",
+      "x": 150.0,
+      "y": 52,
+      "w": 27.8,
+      "h": 38.225
+    },
+    {
+      "type": "text",
+      "x": 15.4,
+      "y": 40.3,
+      "s": "Input Canny edge",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 59.95,
+      "y": 40.3,
+      "s": "Default",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 119.35,
+      "y": 40.3,
+      "s": "\"masterpiece of fairy tale,\ngiant deer, golden antlers\"",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 163.9,
+      "y": 40.3,
+      "s": "\"..., quaint\ncity Galic\"",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 15.4,
+      "y": 91.3,
+      "s": "Input human pose",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 59.95,
+      "y": 91.3,
+      "s": "Default",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 119.35,
+      "y": 91.3,
+      "s": "\"chef in kitchen\"",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 163.9,
+      "y": 91.3,
+      "s": "\"Lincoln statue\"",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "oldcontrol",
+  "reconstruction_notes": [
+    "Retain the original two-condition by six-image packing and all scientific output pixels.",
+    "Preserve the full source custom prompts and their shared two-sample groupings; define the original default prompt in the caption."
+  ]
+}

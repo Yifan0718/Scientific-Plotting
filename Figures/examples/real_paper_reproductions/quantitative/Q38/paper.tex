@@ -1,0 +1,35 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=16mm]{geometry}
+% Single font authority for paper plots, native diagrams and manuscript examples.
+% Read this file for PGF measurement; input this same source in paper TeX.
+\usepackage{fix-cm}
+\usepackage[T1]{fontenc}
+\usepackage{times,mathptmx,helvet}
+\usepackage{amsmath,amssymb}
+
+% Figure typography only: this file never selects the manuscript's font stack.
+% Keep these definitions literal: paper_plot_support.py reads the same values
+% for PGF text measurement. Rebuild PGF after changing this file or paper_fonts.tex.
+% To use coordinated sans labels, change only \rmfamily below to \sffamily.
+\providecommand{\FigureFontFamily}{\rmfamily}
+\providecommand{\FigureLabelPt}{8.4}
+\providecommand{\FigureSmallPt}{8.0}
+\providecommand{\FigurePanelPt}{9.0}
+\providecommand{\FigurePlotBasePt}{8.0}
+\providecommand{\FigureSymbolPt}{11.0}
+
+% Every ordinary role resets weight and shape. Focus nodes and Ours add \bfseries
+% after the role; changing the text family leaves the paper's math fonts intact.
+\providecommand{\FigLabelFont}{\FigureFontFamily\mdseries\upshape\fontsize{\FigureLabelPt}{\dimexpr\FigureLabelPt pt*6/5\relax}\selectfont}
+\providecommand{\FigSmallFont}{\FigureFontFamily\mdseries\upshape\fontsize{\FigureSmallPt}{\dimexpr\FigureSmallPt pt*6/5\relax}\selectfont}
+\providecommand{\FigPanelFont}{\FigureFontFamily\bfseries\upshape\fontsize{\FigurePanelPt}{\dimexpr\FigurePanelPt pt*6/5\relax}\selectfont}
+\providecommand{\FigMathFont}{\FigureFontFamily\mdseries\upshape\fontsize{\FigureLabelPt}{\dimexpr\FigureLabelPt pt*6/5\relax}\selectfont}
+% Large symbolic objects retain their original 11/12-point size and leading.
+\providecommand{\FigSymbolFont}{\FigureFontFamily\mdseries\upshape\fontsize{\FigureSymbolPt}{\dimexpr\FigureSymbolPt pt*12/11\relax}\selectfont}
+
+\usepackage{pgf,graphicx,caption,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue}\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\begin{document}
+{\large\bfseries Q38 -- Pruned fully connected layers across three hardware platforms}\par
+\input{body.tex}
+\begin{center}\input{figure.pgf}\captionof{figure}{Pruning accelerates fully connected layers across desktop and mobile platforms. Plotted speedups are computed from the batch-1 timings for AlexNet and VGG-16 in the source Table 8. Each layer group uses its dense Core i7-5930K timing as the reference; the last group is the geometric mean over all six layers. Light hatched bars denote dense kernels and dark bars denote pruned kernels. Titan X and TK1 identify the GeForce GTX Titan X and Tegra K1 GPUs.}\label{fig:Q38}\end{center}
+\end{document}

@@ -1,0 +1,548 @@
+{
+  "retrieved_at": "2026-12-08T08:21:09.938227+00:00",
+  "repositories": [
+    {
+      "repo": "SakanaAI/AutoIllustrate",
+      "url": "https://github.com/SakanaAI/AutoIllustrate",
+      "default_branch": "main",
+      "commit_sha": "af1c9a43b8cbcf430089882b8f2b0f05ba25b217",
+      "commit_date": "2026-10-15T04:16:20Z",
+      "metadata_license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "archived": false,
+      "updated_at": "2026-12-07T05:25:49Z",
+      "pushed_at": "2026-10-15T04:17:04Z",
+      "releases": [],
+      "tree_truncated": false,
+      "snapshots": [
+        {
+          "path": "LICENSE",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/LICENSE",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/LICENSE",
+          "sha256": "9ca36914e28c7be5ba427a67ddccbe60bd5c0129b5f23a28ed4bb7eadb9edbf9",
+          "bytes": 11340
+        },
+        {
+          "path": "README.md",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/README.md",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/README.md",
+          "sha256": "2d875c74826f53553d076974b04922775085d9b2b8766c489ad0a4e81ce91da4",
+          "bytes": 10838
+        },
+        {
+          "path": "requirements.txt",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/requirements.txt",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/requirements.txt",
+          "sha256": "3a608ba20fb1dadec4aaabc3fedb401636e187ea6568a1facf6f5f084b9b8a3c",
+          "bytes": 103064
+        },
+        {
+          "path": "tsconfig.json",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/tsconfig.json",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/tsconfig.json",
+          "sha256": "126e627b602f996ece6983c8e1a803b4e48518cfba3a6cc931e8cbce0a14c9fd",
+          "bytes": 290
+        },
+        {
+          "path": "docs/pipeline.md",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/docs/pipeline.md",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/docs/pipeline.md",
+          "sha256": "d62ab98acef9d852b75abcd562abcc3c7caed102db711006702417c31db03965",
+          "bytes": 4174
+        },
+        {
+          "path": "references/style_guide.md",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/references/style_guide.md",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/references/style_guide.md",
+          "sha256": "2836904ecb75e1aacb3f0c4f1f8ff39d3b9aa1ec285dc2b6792fc99cc8110f93",
+          "bytes": 10636
+        },
+        {
+          "path": "references/python_layout.md",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/references/python_layout.md",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/references/python_layout.md",
+          "sha256": "8e82101280089a60e58d2ed8e018bdeca1834f152c491f9520592de910dc2fb1",
+          "bytes": 13227
+        },
+        {
+          "path": "references/panel_inspect_agent.md",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/references/panel_inspect_agent.md",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/references/panel_inspect_agent.md",
+          "sha256": "1469a76d09783e70ebb4299a7ed0799f87501fb062ce51113b79448f18c4c9c5",
+          "bytes": 24012
+        },
+        {
+          "path": "references/enhance_repair_agent.md",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/references/enhance_repair_agent.md",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/references/enhance_repair_agent.md",
+          "sha256": "36d0b5cf71fc4c0de804f4ae90e29626712f383629045549eac9d32bd9606116",
+          "bytes": 20653
+        },
+        {
+          "path": "prompts/phase6-verify.md",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/prompts/phase6-verify.md",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/prompts/phase6-verify.md",
+          "sha256": "b9555d7bc36bbbe1cc8780f78229aa90d598fbef71af3bec1e3544f8bc80ca1f",
+          "bytes": 2812
+        },
+        {
+          "path": "scripts/verify.py",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/scripts/verify.py",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/scripts/verify.py",
+          "sha256": "093e9dcae68f53cec2bf26cece575eef3c663cf72684791655ac166b510e89b2",
+          "bytes": 78084
+        },
+        {
+          "path": "src/modes.ts",
+          "local_path": "source_snapshots/SakanaAI__AutoIllustrate/src/modes.ts",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/af1c9a43b8cbcf430089882b8f2b0f05ba25b217/src/modes.ts",
+          "sha256": "d0bb3427b6c69b58e6c8fe0427dd4218fcf6e2a959217679974d92e2cb192e1c",
+          "bytes": 3053
+        }
+      ]
+    },
+    {
+      "repo": "ResearAI/AutoFigure",
+      "url": "https://github.com/ResearAI/AutoFigure",
+      "default_branch": "main",
+      "commit_sha": "d6e57ccfa28f9c344d73aaa77d955bc1fd4eb6c4",
+      "commit_date": "2026-11-16T07:14:12Z",
+      "metadata_license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "archived": false,
+      "updated_at": "2026-12-06T01:01:45Z",
+      "pushed_at": "2026-11-16T07:14:12Z",
+      "releases": [],
+      "tree_truncated": false,
+      "snapshots": [
+        {
+          "path": "CITATION.cff",
+          "local_path": "source_snapshots/ResearAI__AutoFigure/CITATION.cff",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure/d6e57ccfa28f9c344d73aaa77d955bc1fd4eb6c4/CITATION.cff",
+          "sha256": "ff14ba1e0de712703dd3beba16b96e015ac009723e67e87ce7eef913c36a7823",
+          "bytes": 1443
+        },
+        {
+          "path": "LICENSE",
+          "local_path": "source_snapshots/ResearAI__AutoFigure/LICENSE",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure/d6e57ccfa28f9c344d73aaa77d955bc1fd4eb6c4/LICENSE",
+          "sha256": "910446e621b010b29c8f930dd221cd0f435b9bc7847c44d88f6997ef6d49c085",
+          "bytes": 1072
+        },
+        {
+          "path": "README.md",
+          "local_path": "source_snapshots/ResearAI__AutoFigure/README.md",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure/d6e57ccfa28f9c344d73aaa77d955bc1fd4eb6c4/README.md",
+          "sha256": "3d32acf4ae596dc525e6c5f6b261c6fa76e484b52a7c08a93812d571ada1eb9c",
+          "bytes": 16224
+        },
+        {
+          "path": "pyproject.toml",
+          "local_path": "source_snapshots/ResearAI__AutoFigure/pyproject.toml",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure/d6e57ccfa28f9c344d73aaa77d955bc1fd4eb6c4/pyproject.toml",
+          "sha256": "7a589737e88f5ce8682c33ab16e4eb5579fecdffbc7956b74820be1c634cd8bb",
+          "bytes": 3497
+        },
+        {
+          "path": "requirements.txt",
+          "local_path": "source_snapshots/ResearAI__AutoFigure/requirements.txt",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure/d6e57ccfa28f9c344d73aaa77d955bc1fd4eb6c4/requirements.txt",
+          "sha256": "392d519070e6db6f8f280fe46e4de8f9a7961b8bf21d3c8b45d975b146d72fe0",
+          "bytes": 423
+        },
+        {
+          "path": "autofigure/agent.py",
+          "local_path": "source_snapshots/ResearAI__AutoFigure/autofigure/agent.py",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure/d6e57ccfa28f9c344d73aaa77d955bc1fd4eb6c4/autofigure/agent.py",
+          "sha256": "525835481e52a8cd1c622f9927ceffb86bfa02629f0dafcab2e597572bae8385",
+          "bytes": 19345
+        },
+        {
+          "path": "autofigure/generator.py",
+          "local_path": "source_snapshots/ResearAI__AutoFigure/autofigure/generator.py",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure/d6e57ccfa28f9c344d73aaa77d955bc1fd4eb6c4/autofigure/generator.py",
+          "sha256": "c3feefd941bd4879c0e42aa349bc7aab3ea2ddb7ff6ee5a45ffa6db7602d0c1b",
+          "bytes": 102341
+        },
+        {
+          "path": "autofigure/judge.py",
+          "local_path": "source_snapshots/ResearAI__AutoFigure/autofigure/judge.py",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure/d6e57ccfa28f9c344d73aaa77d955bc1fd4eb6c4/autofigure/judge.py",
+          "sha256": "67ea95143aa2156bc80cfa7977c7c0b32c946ef78a0be0bc7481dbae634b8721",
+          "bytes": 75965
+        },
+        {
+          "path": "autofigure/config.py",
+          "local_path": "source_snapshots/ResearAI__AutoFigure/autofigure/config.py",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure/d6e57ccfa28f9c344d73aaa77d955bc1fd4eb6c4/autofigure/config.py",
+          "sha256": "b04f2593c8737ea7224f820e7cafb4e8cdbdd730cd0778dfe830f5e3bb707f28",
+          "bytes": 8389
+        }
+      ]
+    },
+    {
+      "repo": "ResearAI/AutoFigure-Edit",
+      "url": "https://github.com/ResearAI/AutoFigure-Edit",
+      "default_branch": "main",
+      "commit_sha": "9382aad466eb367aea6dc1c7108ece8c1920cf53",
+      "commit_date": "2026-11-16T07:12:54Z",
+      "metadata_license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "archived": false,
+      "updated_at": "2026-12-08T07:29:18Z",
+      "pushed_at": "2026-11-16T07:12:55Z",
+      "releases": [
+        {
+          "tag": "v1.1",
+          "date": "2026-04-23T14:35:11Z",
+          "url": "https://github.com/ResearAI/AutoFigure-Edit/releases/tag/v1.1"
+        }
+      ],
+      "tree_truncated": false,
+      "snapshots": [
+        {
+          "path": "CITATION.cff",
+          "local_path": "source_snapshots/ResearAI__AutoFigure-Edit/CITATION.cff",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure-Edit/9382aad466eb367aea6dc1c7108ece8c1920cf53/CITATION.cff",
+          "sha256": "8d3a7a7b2a270ddf9c8f6083c9d275f2af36d203cba756e7560eed74a93fd706",
+          "bytes": 1743
+        },
+        {
+          "path": "LICENSE",
+          "local_path": "source_snapshots/ResearAI__AutoFigure-Edit/LICENSE",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure-Edit/9382aad466eb367aea6dc1c7108ece8c1920cf53/LICENSE",
+          "sha256": "f0fe2704cb0d766b049993d4e9efe2ee3213d9d2e8591255d5efbf1954be4c9e",
+          "bytes": 1081
+        },
+        {
+          "path": "README.md",
+          "local_path": "source_snapshots/ResearAI__AutoFigure-Edit/README.md",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure-Edit/9382aad466eb367aea6dc1c7108ece8c1920cf53/README.md",
+          "sha256": "06b7c4c6bbf01d6475041ae2c158588a511736b67f725b6dfb5920df449bcdc6",
+          "bytes": 29213
+        },
+        {
+          "path": "requirements.txt",
+          "local_path": "source_snapshots/ResearAI__AutoFigure-Edit/requirements.txt",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure-Edit/9382aad466eb367aea6dc1c7108ece8c1920cf53/requirements.txt",
+          "sha256": "cdcf155982bdadab8b8812a6fe02f6bfb46aa365d07d49fe6869e29e17c0cc25",
+          "bytes": 728
+        },
+        {
+          "path": "autofigure2.py",
+          "local_path": "source_snapshots/ResearAI__AutoFigure-Edit/autofigure2.py",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure-Edit/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py",
+          "sha256": "1286f865d7bb9e10614edfd78943f28a9b8693b21a870a1be552c3739806d3bc",
+          "bytes": 137575
+        },
+        {
+          "path": "releases/v1.1.md",
+          "local_path": "source_snapshots/ResearAI__AutoFigure-Edit/releases/v1.1.md",
+          "url": "https://raw.githubusercontent.com/ResearAI/AutoFigure-Edit/9382aad466eb367aea6dc1c7108ece8c1920cf53/releases/v1.1.md",
+          "sha256": "32a575994879494d44ba3be3d4a8800ba52ed2ee765c816fbec64a5c1f824246",
+          "bytes": 3384
+        }
+      ]
+    },
+    {
+      "repo": "google-research/papervizagent",
+      "url": "https://github.com/google-research/papervizagent",
+      "default_branch": "main",
+      "commit_sha": "e088a8fff74cc363b6897c0843631fff76484908",
+      "commit_date": "2026-02-27T00:27:42Z",
+      "metadata_license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "archived": false,
+      "updated_at": "2026-12-07T13:08:36Z",
+      "pushed_at": "2026-02-27T00:27:44Z",
+      "releases": [],
+      "tree_truncated": false,
+      "snapshots": [
+        {
+          "path": "LICENSE",
+          "local_path": "source_snapshots/google-research__papervizagent/LICENSE",
+          "url": "https://raw.githubusercontent.com/google-research/papervizagent/e088a8fff74cc363b6897c0843631fff76484908/LICENSE",
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+          "bytes": 11357
+        },
+        {
+          "path": "README.md",
+          "local_path": "source_snapshots/google-research__papervizagent/README.md",
+          "url": "https://raw.githubusercontent.com/google-research/papervizagent/e088a8fff74cc363b6897c0843631fff76484908/README.md",
+          "sha256": "090f4b0a4d88dd198afeea268c022cabee56a8578eddde840c2f2069a5463c0f",
+          "bytes": 9633
+        },
+        {
+          "path": "requirements.txt",
+          "local_path": "source_snapshots/google-research__papervizagent/requirements.txt",
+          "url": "https://raw.githubusercontent.com/google-research/papervizagent/e088a8fff74cc363b6897c0843631fff76484908/requirements.txt",
+          "sha256": "8ff187105207914096949db80b903e9463c25697ab3e9e5bbf3fe184c89db4a5",
+          "bytes": 131
+        },
+        {
+          "path": "agents/critic_agent.py",
+          "local_path": "source_snapshots/google-research__papervizagent/agents/critic_agent.py",
+          "url": "https://raw.githubusercontent.com/google-research/papervizagent/e088a8fff74cc363b6897c0843631fff76484908/agents/critic_agent.py",
+          "sha256": "2893273a101e9bab7ca67d9e7bf72de9c22eb91dba1f15f7691ee863a7987a4e",
+          "bytes": 12953
+        },
+        {
+          "path": "agents/visualizer_agent.py",
+          "local_path": "source_snapshots/google-research__papervizagent/agents/visualizer_agent.py",
+          "url": "https://raw.githubusercontent.com/google-research/papervizagent/e088a8fff74cc363b6897c0843631fff76484908/agents/visualizer_agent.py",
+          "sha256": "6452fad9872d0dad1ec696f0299d599b9b1feca10f02178e7a5d8cca09b18600",
+          "bytes": 9937
+        },
+        {
+          "path": "prompts/diagram_eval_prompts.py",
+          "local_path": "source_snapshots/google-research__papervizagent/prompts/diagram_eval_prompts.py",
+          "url": "https://raw.githubusercontent.com/google-research/papervizagent/e088a8fff74cc363b6897c0843631fff76484908/prompts/diagram_eval_prompts.py",
+          "sha256": "82fc0e1137b72c5c265a5738ae7203285744632f8a49c84903b4ec3bccb5014c",
+          "bytes": 15146
+        },
+        {
+          "path": "prompts/plot_eval_prompts.py",
+          "local_path": "source_snapshots/google-research__papervizagent/prompts/plot_eval_prompts.py",
+          "url": "https://raw.githubusercontent.com/google-research/papervizagent/e088a8fff74cc363b6897c0843631fff76484908/prompts/plot_eval_prompts.py",
+          "sha256": "7780d16e3121886fdc76e702d3e88d261c473d94dee684dc3054a40d5219f790",
+          "bytes": 19007
+        },
+        {
+          "path": "utils/paperviz_processor.py",
+          "local_path": "source_snapshots/google-research__papervizagent/utils/paperviz_processor.py",
+          "url": "https://raw.githubusercontent.com/google-research/papervizagent/e088a8fff74cc363b6897c0843631fff76484908/utils/paperviz_processor.py",
+          "sha256": "d97ca58d433c75bc046a9eaf760c7885fc859c90c4ffbc3376b52f6fda47be99",
+          "bytes": 11446
+        }
+      ]
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "default_branch": "main",
+      "commit_sha": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "commit_date": "2026-12-07T09:22:46Z",
+      "metadata_license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "archived": false,
+      "updated_at": "2026-12-08T08:10:35Z",
+      "pushed_at": "2026-12-07T09:22:48Z",
+      "releases": [
+        {
+          "tag": "v2.72.0",
+          "date": "2026-10-01T22:42:08Z",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/releases/tag/v2.72.0"
+        },
+        {
+          "tag": "v2.71.0",
+          "date": "2026-10-01T17:29:37Z",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/releases/tag/v2.71.0"
+        },
+        {
+          "tag": "v2.70.0",
+          "date": "2026-09-29T20:14:57Z",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/releases/tag/v2.70.0"
+        },
+        {
+          "tag": "v2.69.0",
+          "date": "2026-09-11T17:12:23Z",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/releases/tag/v2.69.0"
+        },
+        {
+          "tag": "v2.68.0",
+          "date": "2026-09-11T17:10:09Z",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/releases/tag/v2.68.0"
+        }
+      ],
+      "tree_truncated": false,
+      "snapshots": [
+        {
+          "path": "CITATION.cff",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/CITATION.cff",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/CITATION.cff",
+          "sha256": "ee6d1317242d8db01760f75cc1f43b7a8e3e072815d4d07ac93b52484b1f09ed",
+          "bytes": 1620
+        },
+        {
+          "path": "LICENSE.md",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/LICENSE.md",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/LICENSE.md",
+          "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+          "bytes": 1068
+        },
+        {
+          "path": "README.md",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/README.md",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/README.md",
+          "sha256": "2d4a9f2268c6ed70fc0d0d769921963da6b82966bd71c4b0225e35b0779b2447",
+          "bytes": 84156
+        },
+        {
+          "path": "pyproject.toml",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/pyproject.toml",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/pyproject.toml",
+          "sha256": "f1389a7dcea847fab4bbd59d4d4b15a717e9eb7fbd28af46115cb1ad8d9fb876",
+          "bytes": 900
+        },
+        {
+          "path": "skills/scientific-schematics/SKILL.md",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-schematics/SKILL.md",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-schematics/SKILL.md",
+          "sha256": "e15d761ef88013c98fd5b19cc144aba7336e20dbadf340db17bd1ba2227d1d69",
+          "bytes": 20304
+        },
+        {
+          "path": "skills/scientific-schematics/references/best_practices.md",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-schematics/references/best_practices.md",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-schematics/references/best_practices.md",
+          "sha256": "a991e1f2219feaffea93360c39cb5a7102c7cd8985c0c7aafc68fa617d3b8581",
+          "bytes": 20486
+        },
+        {
+          "path": "skills/scientific-schematics/references/iterative_refinement.md",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-schematics/references/iterative_refinement.md",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-schematics/references/iterative_refinement.md",
+          "sha256": "f151ecba3c786b55f6f4b505ddca01957deabbc8f5dc9dcd0d3e27e766c3da75",
+          "bytes": 15304
+        },
+        {
+          "path": "skills/scientific-schematics/scripts/generate_schematic.py",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-schematics/scripts/generate_schematic.py",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-schematics/scripts/generate_schematic.py",
+          "sha256": "0c81ce099d5ab9aa3d3c486aa9bd3e81ee1117e18a54db14bb0a68de61eaa4bc",
+          "bytes": 7782
+        },
+        {
+          "path": "skills/scientific-schematics/scripts/generate_schematic_ai.py",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-schematics/scripts/generate_schematic_ai.py",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-schematics/scripts/generate_schematic_ai.py",
+          "sha256": "7316f2df92f442b8c60a5dd2bd8b504e17449d4be89352e5af24be2239700046",
+          "bytes": 35684
+        },
+        {
+          "path": "skills/scientific-visualization/SKILL.md",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/SKILL.md",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/SKILL.md",
+          "sha256": "8cbde7cdc10d959cf72cfd08335cc8ce996247eee6ebdb900eb64a4cb0ff34a3",
+          "bytes": 15478
+        },
+        {
+          "path": "skills/scientific-visualization/assets/color_palettes.py",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/assets/color_palettes.py",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/assets/color_palettes.py",
+          "sha256": "98ee4aa4b9bbb010996d55144ea6bf45a0ab294009b9bb0ef6d9c5ec9fed5154",
+          "bytes": 6756
+        },
+        {
+          "path": "skills/scientific-visualization/references/color_palettes.md",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/references/color_palettes.md",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/references/color_palettes.md",
+          "sha256": "c9b6a596dd1dd1e08050fdcbb304a0268ee515bce2120a9bbd3fba31cd7fa119",
+          "bytes": 9094
+        },
+        {
+          "path": "skills/scientific-visualization/references/journal_requirements.md",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/references/journal_requirements.md",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/references/journal_requirements.md",
+          "sha256": "f7c4b6660eb70f7c5778d13908409e1dc690f00e3dfc8314f430feb89781740c",
+          "bytes": 11200
+        },
+        {
+          "path": "skills/scientific-visualization/references/matplotlib_examples.md",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/references/matplotlib_examples.md",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/references/matplotlib_examples.md",
+          "sha256": "74fd5977ce57b09b476285309559bbcbe3b1748943b719844b28a6b61378c041",
+          "bytes": 12165
+        },
+        {
+          "path": "skills/scientific-visualization/references/publication_guidelines.md",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/references/publication_guidelines.md",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/references/publication_guidelines.md",
+          "sha256": "5f70c6b22dbb5e0fae18b0f1197b8794896bf7afc059874bcf7afbd5aa86bbe5",
+          "bytes": 12853
+        },
+        {
+          "path": "skills/scientific-visualization/references/sources.md",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/references/sources.md",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/references/sources.md",
+          "sha256": "3ff34759c0fed3baf33286a8005fd81f0c3466a554c8b0d45f43ad30b1e5b505",
+          "bytes": 10697
+        },
+        {
+          "path": "skills/scientific-visualization/scripts/_common.py",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/scripts/_common.py",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/scripts/_common.py",
+          "sha256": "e4eea2c2e5f5d8cfa544c6bed152cdb88a3d7c7952df99bcd74b45077fd6f707",
+          "bytes": 4618
+        },
+        {
+          "path": "skills/scientific-visualization/scripts/export_plan.py",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/scripts/export_plan.py",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/scripts/export_plan.py",
+          "sha256": "c20962bf4c624b9939c80bd16815fc0a18fe2be285f0654a6a53704c663add0e",
+          "bytes": 19682
+        },
+        {
+          "path": "skills/scientific-visualization/scripts/figure_export.py",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/scripts/figure_export.py",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/scripts/figure_export.py",
+          "sha256": "fe9c77878da61297ce55224b67282d128631deb628d930aa1929c9eb7330bf79",
+          "bytes": 23652
+        },
+        {
+          "path": "skills/scientific-visualization/scripts/image_metadata.py",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/scripts/image_metadata.py",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/scripts/image_metadata.py",
+          "sha256": "45f79cefd99b8e5dabcbfd1a29b7346363f383411cc43540bf9f73e67fed634e",
+          "bytes": 26596
+        },
+        {
+          "path": "skills/scientific-visualization/scripts/palette_audit.py",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/scripts/palette_audit.py",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/scripts/palette_audit.py",
+          "sha256": "3a90b3c9a4a39dde6a341dc3de7b99cd2bca4773c66564fc90cdc2706a5a8165",
+          "bytes": 11654
+        },
+        {
+          "path": "skills/scientific-visualization/scripts/style_presets.py",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/scripts/style_presets.py",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/scripts/style_presets.py",
+          "sha256": "8413cfae7f2cbc4a5dd9d4301d74b051fd8eb0c7a4b3375ae59e1da91db3a985",
+          "bytes": 16173
+        },
+        {
+          "path": "skills/scientific-visualization/scripts/style_preview.py",
+          "local_path": "source_snapshots/K-Dense-AI__scientific-agent-skills/skills/scientific-visualization/scripts/style_preview.py",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/scripts/style_preview.py",
+          "sha256": "ca14e714dc2fb32541ff80292db97b3acbac074a65c4f2fb290f38354f880ba7",
+          "bytes": 7762
+        }
+      ]
+    }
+  ]
+}

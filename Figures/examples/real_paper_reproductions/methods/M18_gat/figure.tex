@@ -1,0 +1,116 @@
+\begingroup%
+\definecolor{SFWMink}{HTML}{233841}%
+\definecolor{SFWMmuted}{HTML}{63747C}%
+\definecolor{SFWMrule}{HTML}{CBD4D7}%
+\definecolor{SFWMpaper}{HTML}{FBF8F0}%
+\definecolor{SFWMteal}{HTML}{176C74}%
+\definecolor{SFWMtealsoft}{HTML}{E4F0EF}%
+\definecolor{SFWMblue}{HTML}{3E6996}%
+\definecolor{SFWMbluesoft}{HTML}{E9F0F8}%
+\definecolor{SFWMamber}{HTML}{AB6A13}%
+\definecolor{SFWMambersoft}{HTML}{FAE9C8}%
+\definecolor{SFWMrose}{HTML}{A34F64}%
+\definecolor{SFWMrosesoft}{HTML}{F5E7EC}%
+\definecolor{SFWMviolet}{HTML}{765590}%
+\definecolor{SFWMvioletsoft}{HTML}{EFE8F4}%
+\definecolor{SFWMwhite}{HTML}{FFFFFF}%
+\definecolor{SFWMgraysoft}{HTML}{F2F4F5}%
+\begin{tikzpicture}[x=1mm,y=-1mm,font=\FigLabelFont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (174,79);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (31,3) {One shared attention mechanism};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (121,3) {Three independent heads};
+\draw[draw=SFWMblue,line width=0.4pt,line join=round,line cap=round,fill=SFWMbluesoft] (9,64) rectangle (25,69);
+\draw[draw=SFWMblue,line width=0.25pt,line join=round,line cap=round] (13,64) -- (13,69);
+\draw[draw=SFWMblue,line width=0.25pt,line join=round,line cap=round] (17,64) -- (17,69);
+\draw[draw=SFWMblue,line width=0.25pt,line join=round,line cap=round] (21,64) -- (21,69);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (17,74) {$W\vec h_i$};
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (17,64) -- (17,59) -- (30.5,59) -- (30.5,55);
+\draw[draw=SFWMblue,line width=0.4pt,line join=round,line cap=round,fill=SFWMbluesoft] (36,64) rectangle (52,69);
+\draw[draw=SFWMblue,line width=0.25pt,line join=round,line cap=round] (40,64) -- (40,69);
+\draw[draw=SFWMblue,line width=0.25pt,line join=round,line cap=round] (44,64) -- (44,69);
+\draw[draw=SFWMblue,line width=0.25pt,line join=round,line cap=round] (48,64) -- (48,69);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (44,74) {$W\vec h_j$};
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (44,64) -- (44,59) -- (30.5,59) -- (30.5,55);
+\begin{scope}[shift={(30.5,51)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft,rounded corners=.65mm] (-19.5,-4.0) rectangle (19.5,4.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=35.8mm] at (30.5,51) {concatenate; $\vec a^{\mathsf T}$};
+\begin{scope}[shift={(30.5,37)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-13.0,-4.0) rectangle (13.0,4.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=22.8mm] at (30.5,37) {LeakyReLU};
+\begin{scope}[shift={(30.5,23)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-13.0,-4.0) rectangle (13.0,4.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=22.8mm] at (30.5,23) {softmax over $j$};
+\begin{scope}[shift={(30.5,10)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft] (0,0) ellipse (6.5 and 3.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont},text width=11.8mm] at (30.5,10) {$\alpha_{ij}$};
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (30.5,47) -- (30.5,41);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (30.5,33) -- (30.5,27);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (30.5,19) -- (30.5,13.5);
+\begin{scope}[shift={(113,38)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.5 and 5.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=9.8mm] at (113,38) {$\vec h_1$};
+\begin{scope}[shift={(93,15)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.5 and 5.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=9.8mm] at (93,15) {$\vec h_2$};
+\begin{scope}[shift={(77,38)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.5 and 5.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=9.8mm] at (77,38) {$\vec h_3$};
+\begin{scope}[shift={(91,63)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.5 and 5.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=9.8mm] at (91,63) {$\vec h_4$};
+\begin{scope}[shift={(114,68)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.5 and 5.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=9.8mm] at (114,68) {$\vec h_5$};
+\begin{scope}[shift={(139,60)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.5 and 5.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=9.8mm] at (139,60) {$\vec h_6$};
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (97.5755,18.052) -- (110.6129,33.045);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (96.609,19.1503) -- (109.391,33.8497);
+\draw[draw=SFWMrose,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dotted] (95.3871,19.955) -- (108.4245,34.948);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (82.3054,36.55) -- (107.6946,36.55);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (82.5,38) -- (107.5,38);
+\draw[draw=SFWMrose,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dotted] (82.3054,39.45) -- (107.6946,39.45);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (93.4164,58.0592) -- (108.4066,41.0249);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (94.6335,58.8711) -- (109.3665,42.1289);
+\draw[draw=SFWMrose,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dotted] (95.5934,59.9751) -- (110.5836,42.9408);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (112.3741,62.7458) -- (111.7276,43.3508);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (113.8168,62.5031) -- (113.1832,43.4969);
+\draw[draw=SFWMrose,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dotted] (115.2724,62.6492) -- (114.6259,43.2542);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (134.0133,57.6799) -- (116.1135,42.5339);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (134.8014,56.4473) -- (117.1986,41.5527);
+\draw[draw=SFWMrose,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dotted] (135.8865,55.4661) -- (117.9867,40.3201);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (113.4,32.514564739239006) .. controls (103.0,18) and (124.0,18) .. (114.3,32.65584431364505);
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (112.7,32.508187912901604) .. controls (101.8,17) and (125.2,17) .. (115.3,33.00400160128128);
+\draw[draw=SFWMrose,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dotted] (112.0,32.591673086804015) .. controls (100.6,16) and (126.4,16) .. (116.3,33.599999999999994);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (113,17) {$\vec\alpha_{11}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (94,26) {$\vec\alpha_{12}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (94,44) {$\vec\alpha_{13}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (94,51) {$\vec\alpha_{14}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (107,56) {$\vec\alpha_{15}$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (136,51) {$\vec\alpha_{16}$};
+\begin{scope}[shift={(165,38)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft] (0,0) ellipse (6.0 and 6.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=10.8mm] at (165,38) {$\vec h_1^{\prime}$};
+\draw[draw=SFWMteal,line width=0.7pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (118.2915,36.5) -- (159.1905,36.5);
+\draw[draw=SFWMblue,line width=0.7pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (118.5,38) -- (159,38);
+\draw[draw=SFWMrose,line width=0.7pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dotted] (118.2915,39.5) -- (159.1905,39.5);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (141,31) {concat / average};
+\draw[draw=SFWMteal,line width=0.8pt,line join=round,line cap=round] (70,76) -- (77,76);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (79,76) {head 1};
+\draw[draw=SFWMblue,line width=0.8pt,line join=round,line cap=round,dashed] (104,76) -- (111,76);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (113,76) {head 2};
+\draw[draw=SFWMrose,line width=0.8pt,line join=round,line cap=round,dotted] (138,76) -- (145,76);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (147,76) {head 3};
+\end{tikzpicture}%
+\endgroup%

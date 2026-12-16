@@ -1,0 +1,650 @@
+{
+  "source_pdf_sha256": "ddb48a831c20ffe71c97a238bdde4c9eeabf4a3130ef04e938bc567c50330959",
+  "source_page_1based": 1,
+  "generated_utc": "2026-12-08T18:28:00.525596+00:00",
+  "assets": [
+    {
+      "asset_id": "icon_0_0",
+      "file": "assets/icon_0_0.png",
+      "meaning": "Contact book",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          0,
+          0,
+          430,
+          405
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          0,
+          0,
+          430,
+          405
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "dbcdf7dceec93f35eaec1c3b6a5c8f81a2ec684e929308207bc5c1d6ba629347",
+      "asset_file_sha256": "4cfe11d72dd722498988f887e6e11051896ddb7cfc02f014db93d220f03cd839",
+      "dimensions": [
+        430,
+        405
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_0_1",
+      "file": "assets/icon_0_1.png",
+      "meaning": "Weather phone",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          465,
+          0,
+          905,
+          405
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          465,
+          0,
+          905,
+          405
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "fdc9793f2a574f5ebadc8f557f8e9627ba8b53d777f6a147c3cdd36bfbaa7956",
+      "asset_file_sha256": "bd9b637aab000c9d971410079bd640dd552f957bd8b99481600bc857046b5d67",
+      "dimensions": [
+        440,
+        405
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_0_2",
+      "file": "assets/icon_0_2.png",
+      "meaning": "Umbrella",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          970,
+          0,
+          1380,
+          405
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          970,
+          0,
+          1380,
+          405
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "cd9ed2aec20d95a310de8fba49a3d8d86f36d1b23b8f7f5e85f886bd581fcf4d",
+      "asset_file_sha256": "2edf0cfcd2443234d77f04e84d61038e1da42ce86dd5535c748da084d8305075",
+      "dimensions": [
+        410,
+        405
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_0_3",
+      "file": "assets/icon_0_3.png",
+      "meaning": "Shirt",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1450,
+          0,
+          1885,
+          405
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          1450,
+          0,
+          1885,
+          405
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "9ac49038c3edfad90cb68172a82985d35b857cee3d09db66db48904b9101d1fe",
+      "asset_file_sha256": "23f683ab148ed2e76ed91ea92aca81331874a9f4aff6648ff2183229b11dcaa7",
+      "dimensions": [
+        435,
+        405
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_0_4",
+      "file": "assets/icon_0_4.png",
+      "meaning": "Mop",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1930,
+          0,
+          2370,
+          405
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          1930,
+          0,
+          2370,
+          405
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "439440ce96a4565bd40e8b7f834953fbf01805d48113fc0c42d2fa0a2694c64a",
+      "asset_file_sha256": "2fca26cb9bfe4b9f4c2d7ed73dbef25bd27c4127f3e8503d10aa3436b91f803f",
+      "dimensions": [
+        440,
+        405
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_0_5",
+      "file": "assets/icon_0_5.png",
+      "meaning": "Calendar",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          2400,
+          0,
+          2824,
+          405
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          2400,
+          0,
+          2824,
+          405
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "12c79a9235239acffe4c4275e143eb088c8f863ce1e57bd1ca649966af29ee3c",
+      "asset_file_sha256": "16f15faae437ce5df7429e38646534b52b84de1ac2043e04d9e42c00fce906c2",
+      "dimensions": [
+        424,
+        405
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_1_0",
+      "file": "assets/icon_1_0.png",
+      "meaning": "Kite",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          0,
+          555,
+          430,
+          925
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          0,
+          555,
+          430,
+          925
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "e6163a2530f3c106da601adf02b6e2efcf5352b1de6ebd36e72ceeed64d44968",
+      "asset_file_sha256": "bf448358529b19c3c9f5ba578b2afe7edc2dd2f364f603b03e6f9cb49f0c9562",
+      "dimensions": [
+        430,
+        370
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_1_1",
+      "file": "assets/icon_1_1.png",
+      "meaning": "Rabbit",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          465,
+          555,
+          905,
+          925
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          465,
+          555,
+          905,
+          925
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "9a3217aee0e3e6414fe3cf461c7d2e6d77dc766735e125d04a120d65d9f26db7",
+      "asset_file_sha256": "cf1c4bc37adc6c4d041a518e16bdaa2551687291f3f1dca1f539fd52831fe54a",
+      "dimensions": [
+        440,
+        370
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_1_2",
+      "file": "assets/icon_1_2.png",
+      "meaning": "Airplane",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          970,
+          555,
+          1380,
+          925
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          970,
+          555,
+          1380,
+          925
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "200455ae3c29d045661955fdcff2dd51dc645413a60f0ad041ead93d3a0cd202",
+      "asset_file_sha256": "ac2dedb85cf688a96e1e586218f00a1087ff628c88498d21a30e37c1291cdf28",
+      "dimensions": [
+        410,
+        370
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_1_3",
+      "file": "assets/icon_1_3.png",
+      "meaning": "Moon and star",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1450,
+          555,
+          1885,
+          925
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          1450,
+          555,
+          1885,
+          925
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "bd0cbc4bfbf7d9d7b9f3db3e66427c55735ab2727cf9f96f4f602525760d3cb5",
+      "asset_file_sha256": "cf30794f6288c392064a32b71b0334f7baf82e6a911c30f78964acbc8c28f2e9",
+      "dimensions": [
+        435,
+        370
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_1_4",
+      "file": "assets/icon_1_4.png",
+      "meaning": "Bridge",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1930,
+          555,
+          2370,
+          925
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          1930,
+          555,
+          2370,
+          925
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "535b8328bfcc3f8de4ded474b35824a16cdee3a6173c20ecdaadbd9de1a9986f",
+      "asset_file_sha256": "8dc3234f9709f10c9e22cd713b30c251046747e87d28d27e1fbd311666e88c68",
+      "dimensions": [
+        440,
+        370
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_1_5",
+      "file": "assets/icon_1_5.png",
+      "meaning": "Lab flask",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          2400,
+          555,
+          2824,
+          925
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          2400,
+          555,
+          2824,
+          925
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "7f862acabe33a8673cf346abf0f70b5350b4d92c91a58015cca8bcb271ce535d",
+      "asset_file_sha256": "e37414ee66c06d8212059e3bfda4a3e985bb7c2cba23c0949e27f61e3c9899d8",
+      "dimensions": [
+        424,
+        370
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_2_0",
+      "file": "assets/icon_2_0.png",
+      "meaning": "Balloon",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          0,
+          1058,
+          430,
+          1440
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          0,
+          1058,
+          430,
+          1440
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "1fb3e77bd3566290e6d87235d5e1f66850eb1f56451342382cd8f68670449ff4",
+      "asset_file_sha256": "46acb2a827bc99410a68aa8c859482f89a23f8668f8eb9a402f303d996cf3a7a",
+      "dimensions": [
+        430,
+        382
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_2_1",
+      "file": "assets/icon_2_1.png",
+      "meaning": "Tree",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          465,
+          1058,
+          905,
+          1440
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          465,
+          1058,
+          905,
+          1440
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "b163153974ed82cd8c34a8ac5f78f2d7375053c32eb12d9c13eca80476655dea",
+      "asset_file_sha256": "da90398c78a1ba1cf922f816d97e2d6baecdc32c00efabba555518f5454f8a16",
+      "dimensions": [
+        440,
+        382
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_2_2",
+      "file": "assets/icon_2_2.png",
+      "meaning": "Car",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          970,
+          1058,
+          1380,
+          1440
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          970,
+          1058,
+          1380,
+          1440
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "510be566f534f92319287ff1631bf3b48355b3a807b93fe572322b7fbad00f14",
+      "asset_file_sha256": "ac173ed75baed0593ad69dc9281365b5942861ba90bb235e1e316b639bcdf82e",
+      "dimensions": [
+        410,
+        382
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_2_3",
+      "file": "assets/icon_2_3.png",
+      "meaning": "Light bulb",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1450,
+          1058,
+          1885,
+          1440
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          1450,
+          1058,
+          1885,
+          1440
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "1d3204ab385579e027c9e1c4386086c2e3a6bddbcfca0393c388d338b24529db",
+      "asset_file_sha256": "762c8ad6f61c784afa0ac855084da8ebc37b2d7a558deca6bba7d43c62d831ee",
+      "dimensions": [
+        435,
+        382
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_2_4",
+      "file": "assets/icon_2_4.png",
+      "meaning": "Glasses",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          1930,
+          1058,
+          2370,
+          1440
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          1930,
+          1058,
+          2370,
+          1440
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "c59b1bfe4d59744c1b8205d1ce29b06cc3cedf92c526a1d649cc7f3c2048d5c6",
+      "asset_file_sha256": "7d75b51b2daeec8e0bad46c62e29a415d0b491fbbf621f35efd341625536d9c7",
+      "dimensions": [
+        440,
+        382
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "icon_2_5",
+      "file": "assets/icon_2_5.png",
+      "meaning": "Air conditioner",
+      "selector": {
+        "type": "source_image",
+        "file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "url": "https://icon-shop.github.io/static/images/teaser.png",
+        "crop_px": [
+          2400,
+          1110,
+          2824,
+          1440
+        ]
+      },
+      "extraction": {
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "source_file_sha256": "f10b374203c9ef236e637b22aa3f10a2bc077591ba3e5a68c72f1a076084bbe7",
+        "crop_px": [
+          2400,
+          1110,
+          2824,
+          1440
+        ]
+      },
+      "decoded_source_pixel_sha256": "5123d843f761633dcd614fb6ad95257ef2cee551e20ec11e019dc8cafa477f10",
+      "asset_pixel_sha256": "0304d81905a9f90735053fead3fd42c977177b9f39cec9b9c77e2110519e1803",
+      "asset_file_sha256": "2678d0764e007a676b1de8aa30dc803e1d32c421a790b3d3aeff546f09074e4e",
+      "dimensions": [
+        424,
+        330
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "d7f914f91d3835f5c9a5894728389ae17ebfb89e298ceb2031f35dd17a25d691",
+    "bbox_pdf_pt": [
+      51.0,
+      192.0,
+      563.0,
+      472.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  }
+}

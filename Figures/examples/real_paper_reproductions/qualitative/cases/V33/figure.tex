@@ -1,0 +1,37 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,33.5);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont \bfseries ] at (44.8,0.6) {Sky};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont ] at (15.1,5.4) {Input\\image};
+\node[anchor=north west,inner sep=0pt] at (1.0,13.1) {\includegraphics[width=28.2mm,height=18.8mm]{assets/domain_0_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont ] at (44.7,5.4) {Synthetic\\only};
+\node[anchor=north west,inner sep=0pt] at (30.6,13.1) {\includegraphics[width=28.2mm,height=18.8mm]{assets/domain_0_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont ] at (74.3,5.4) {+ Unlabelled\\real images};
+\node[anchor=north west,inner sep=0pt] at (60.2,13.1) {\includegraphics[width=28.2mm,height=18.8mm]{assets/domain_0_2.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont \bfseries ] at (134.8,0.6) {Head and body};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont ] at (105.1,5.4) {Input\\image};
+\node[anchor=north west,inner sep=0pt] at (91.0,13.1) {\includegraphics[width=28.2mm,height=18.8mm]{assets/domain_1_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont ] at (134.7,5.4) {Synthetic\\only};
+\node[anchor=north west,inner sep=0pt] at (120.6,13.1) {\includegraphics[width=28.2mm,height=18.8mm]{assets/domain_1_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont ] at (164.29999999999998,5.4) {+ Unlabelled\\real images};
+\node[anchor=north west,inner sep=0pt] at (150.2,13.1) {\includegraphics[width=28.2mm,height=18.8mm]{assets/domain_1_2.png}};
+\draw[draw={rgb,255:red,174;green,181;blue,189},line width=0.18mm] (89.7,0.8) -- (89.7,32.8);
+\draw[draw={rgb,255:red,255;green,255;blue,255},line width=0.1mm] (35.11649874055416,19.359760705289677) -- (36.5963476070529,17.791120906801005);
+\draw[draw={rgb,255:red,255;green,255;blue,255},line width=0.1mm] (36.5963476070529,17.791120906801005) -- (36.07866291700277,17.990124830600767);
+\draw[draw={rgb,255:red,255;green,255;blue,255},line width=0.1mm] (36.5963476070529,17.791120906801005) -- (36.427811870207314,18.31951063551071);
+\draw[draw={rgb,255:red,255;green,255;blue,255},line width=0.1mm] (39.64483627204031,28.20925692695214) -- (38.16498740554157,29.718702770780865);
+\draw[draw={rgb,255:red,255;green,255;blue,255},line width=0.1mm] (38.16498740554157,29.718702770780865) -- (38.686400592399295,29.52968348983083);
+\draw[draw={rgb,255:red,255;green,255;blue,255},line width=0.1mm] (38.16498740554157,29.718702770780865) -- (38.343645629609895,29.193649212586323);
+\draw[draw={rgb,255:red,255;green,255;blue,255},line width=0.1mm] (129.2427476105451,23.068799243618027) -- (131.13834681230963,22.387425149700597);
+\draw[draw={rgb,255:red,255;green,255;blue,255},line width=0.1mm] (131.13834681230963,22.387425149700597) -- (130.58663796573973,22.330703472922455);
+\draw[draw={rgb,255:red,255;green,255;blue,255},line width=0.1mm] (131.13834681230963,22.387425149700597) -- (130.74900355968674,22.782408480534986);
+\end{tikzpicture}
+\end{document}

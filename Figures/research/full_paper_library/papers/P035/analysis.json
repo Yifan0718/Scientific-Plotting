@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:B15",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2023/html/Brooks_InstructPix2Pix_Learning_To_Follow_Image_Editing_Instructions_CVPR_2023_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Brooks_InstructPix2Pix_Learning_To_Follow_Image_Editing_Instructions_CVPR_2023_paper.pdf",
+    "version": "official publisher/author PDF, SHA256 pinned",
+    "pdf_sha256": "b551e77340b43c8974d1f5ee5b56a7645579077571e12865b5b0a0e9df2e9114",
+    "pdf_bytes": 8057810,
+    "pdf_pages": 11
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 23,
+    "numbered_tables": 1,
+    "total_items": 24,
+    "main_document_items": 14,
+    "formal_supplement_items": 10,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P035",
+  "reviewer": "reader-51f5e2",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "section_coverage": [
+    "Abstract and introduction",
+    "2 Complete related work",
+    "3 Two-stage method and all subsections",
+    "4 Results, baseline comparisons and data/CFG ablations",
+    "5 Discussion and acknowledgments",
+    "All71mainreferences"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V006"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V006"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V007"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V007"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V007"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V008"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V008"
+    },
+    {
+      "item_id": "F13",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V008"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_document": "main_paper",
+      "actual_view_event": "P035-V004"
+    },
+    {
+      "item_id": "SF14",
+      "original_label": "Figure 14",
+      "kind": "figure",
+      "numbered": true,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "pdf_page_1based": 2,
+      "actual_view_event": "P035-SV002"
+    },
+    {
+      "item_id": "SF15",
+      "original_label": "Figure 15",
+      "kind": "figure",
+      "numbered": true,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "pdf_page_1based": 2,
+      "actual_view_event": "P035-SV002"
+    },
+    {
+      "item_id": "SF16",
+      "original_label": "Figure 16",
+      "kind": "figure",
+      "numbered": true,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "pdf_page_1based": 2,
+      "actual_view_event": "P035-SV002"
+    },
+    {
+      "item_id": "SF17",
+      "original_label": "Figure 17",
+      "kind": "figure",
+      "numbered": true,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P035-SV003"
+    },
+    {
+      "item_id": "SF18",
+      "original_label": "Figure 18",
+      "kind": "figure",
+      "numbered": true,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P035-SV003"
+    },
+    {
+      "item_id": "SF19",
+      "original_label": "Figure 19",
+      "kind": "figure",
+      "numbered": true,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P035-SV003"
+    },
+    {
+      "item_id": "SF20",
+      "original_label": "Figure 20",
+      "kind": "figure",
+      "numbered": true,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P035-SV004"
+    },
+    {
+      "item_id": "SF21",
+      "original_label": "Figure 21",
+      "kind": "figure",
+      "numbered": true,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P035-SV004"
+    },
+    {
+      "item_id": "SF22",
+      "original_label": "Figure 22",
+      "kind": "figure",
+      "numbered": true,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P035-SV004"
+    },
+    {
+      "item_id": "SF23",
+      "original_label": "Figure 23",
+      "kind": "figure",
+      "numbered": true,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P035-SV004"
+    }
+  ],
+  "core_150_eligible": true,
+  "formal_materials_status": "SEPARATELY_FULLY_READ",
+  "formal_materials_basis": "Official CVPR separate 5-page supplement fully read including A/B/C/D and all references; separately source-linked inventory and visual events in supplementary_reading.json.",
+  "bibliographic_crosscheck": {
+    "official_project": "https://www.instruct-pix2pix.timothybrooks.com/",
+    "official_repository": "https://github.com/timothybrooks/instruct-pix2pix",
+    "tool_references": [
+      "turn679331945view0",
+      "turn679331945view1"
+    ],
+    "source_code_execution_claimed": false,
+    "formal_supplement": "supplementary_reading.json"
+  },
+  "reading_completed_utc": "2026-12-08T21:55:31.901307+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "81df65bdb0321458b2d47fcbddaed233124559005b5149874f895e8326d4de13",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P035-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "b551e77340b43c8974d1f5ee5b56a7645579077571e12865b5b0a0e9df2e9114",
+      "render_dpi": 135,
+      "render_sha256": "c666e2a7ebc44f98e1cd2568e20c0fc881bd17092e7f93367b494e323238895c",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P035-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "b551e77340b43c8974d1f5ee5b56a7645579077571e12865b5b0a0e9df2e9114",
+      "render_dpi": 135,
+      "render_sha256": "d848031f5c749f3e093936930ab3386d28f45185de2f3fe93c04f2179f74e9ff",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P035-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "b551e77340b43c8974d1f5ee5b56a7645579077571e12865b5b0a0e9df2e9114",
+      "render_dpi": 135,
+      "render_sha256": "58589527bc2bdc91a93fb39f7b061f63056cb84db773af4f4b14e1e7fce67f28",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P035-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "b551e77340b43c8974d1f5ee5b56a7645579077571e12865b5b0a0e9df2e9114",
+      "render_dpi": 135,
+      "render_sha256": "7ec37db3a9b756384816d2e46d8b5e31c2d6c5b4bfc2cff9b48f20063efd7e7d",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P035-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "b551e77340b43c8974d1f5ee5b56a7645579077571e12865b5b0a0e9df2e9114",
+      "render_dpi": 135,
+      "render_sha256": "5470b79e66c18eb2f65373d5e9a246bf3d0af5a5c471fdf45019001c751b09c2",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P035-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "b551e77340b43c8974d1f5ee5b56a7645579077571e12865b5b0a0e9df2e9114",
+      "render_dpi": 135,
+      "render_sha256": "cb311d30715bbc3093044d7a13b3e4baeed6d38accba9eddbfc6f524cf1e9b7b",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P035-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "b551e77340b43c8974d1f5ee5b56a7645579077571e12865b5b0a0e9df2e9114",
+      "render_dpi": 135,
+      "render_sha256": "ac1d102427780b2c67de28e1c087643077ea0241dbb60f0478a38d860392a716",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P035-SV001",
+      "pdf_page_1based": 1,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "render_dpi": 135,
+      "render_sha256": "8fe112c260e3e82f3c668122781f1e2dd85190cf9e9418988c3a635390690689",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; figures and formula/text corrections assessed"
+    },
+    {
+      "event_id": "P035-SV002",
+      "pdf_page_1based": 2,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "render_dpi": 135,
+      "render_sha256": "56b9f59bafe2adf5ef7d5872bd91b92f730d6683455ce8366ff3c41894965268",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; figures and formula/text corrections assessed"
+    },
+    {
+      "event_id": "P035-SV003",
+      "pdf_page_1based": 3,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "render_dpi": 135,
+      "render_sha256": "ba401cae3392c5f507b9bce24aa884a78fab710e265e96b6c3a31aaa561f7f02",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; figures and formula/text corrections assessed"
+    },
+    {
+      "event_id": "P035-SV004",
+      "pdf_page_1based": 4,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "render_dpi": 135,
+      "render_sha256": "4b5eb436b35c9efb1b333f913beb2a039fd3f029fa6314116a6ef15f127c0195",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; figures and formula/text corrections assessed"
+    },
+    {
+      "event_id": "P035-SV005",
+      "pdf_page_1based": 5,
+      "source_document": "formal_supplement",
+      "source_pdf_sha256": "968ac5379c992df72fa34e7f6e5101de80e78e05583fef909a47f9f80afc75c9",
+      "render_dpi": 135,
+      "render_sha256": "2bdb17cdd4d001d84b9a3780c8ffbf41db500cd8d797fb66229a49b2383f5f7f",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; figures and formula/text corrections assessed"
+    }
+  ],
+  "supplementary_reading": "supplementary_reading.json",
+  "source_code_crosschecks": [
+    {
+      "url": "https://raw.githubusercontent.com/timothybrooks/instruct-pix2pix/main/dataset_creation/generate_img_dataset.py",
+      "local": "v15_work/full_paper_library/P035/code/dataset_creation__generate_img_dataset.py",
+      "sha256": "42e9040741d40f31c9f3b4f95ccbec6c353a9bb1f4ebb338109c4d2f306bedea"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/timothybrooks/instruct-pix2pix/main/edit_cli.py",
+      "local": "v15_work/full_paper_library/P035/code/edit_cli.py",
+      "sha256": "3e12321ed2374e8b9054717a35fb511b0d7d0adea33c6e8c09442d4e85d5051e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/timothybrooks/instruct-pix2pix/main/metrics/compute_metrics.py",
+      "local": "v15_work/full_paper_library/P035/code/metrics__compute_metrics.py",
+      "sha256": "476af4d16e86c8f04a5c21309d7ab7184fc33b7484c7e1c9920ef4e764109413"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/timothybrooks/instruct-pix2pix/main/stable_diffusion/ldm/modules/attention.py",
+      "sha256": "856a52c076af911aa76f9f9c96100b4953918fdcb22933a4cd67aa003c778eb1",
+      "actually_read_scope": "CrossAttention.forward self-attention replacement logic"
+    }
+  ]
+}

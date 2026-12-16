@@ -1,0 +1,689 @@
+{
+  "id": "V08",
+  "title": "Two independent abstraction controls",
+  "style": "scene_examples_and_two_axis_abstraction",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "CLIPascene: Scene Sketching with Different Types and Levels of Abstraction",
+    "authors": [
+      "Yael Vinker",
+      "Yuval Alaluf",
+      "Daniel Cohen-Or",
+      "Ariel Shamir"
+    ],
+    "year": 2023,
+    "venue": "ICCV 2023",
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Vinker_CLIPascene_Scene_Sketching_with_Different_Types_and_Levels_of_Abstraction_ICCV_2023_paper.pdf",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "d9fe5ce2a636158013afe76442a514f3caa4028af720e8b264977f7b9a34c76d",
+    "figure_bbox_pdf_pt": [
+      55,
+      201,
+      539,
+      353
+    ],
+    "examined_version": "Official ICCV 2023 open-access proceedings PDF; ICCV is the canonical venue, not CVPR."
+  },
+  "scientific_brief": {
+    "question": "How can scene fidelity and simplicity be adjusted separately?",
+    "method_mechanism": "CLIPascene optimizes scene strokes along separate fidelity and simplification axes.",
+    "source_result_interpretation": "Five scene/sketch pairs accompany a complete 3-by-3 abstraction matrix for the house scene.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Yael Vinker; Yuval Alaluf; Daniel Cohen-Or; Ariel Shamir. CLIPascene: Scene Sketching with Different Types and Levels of Abstraction. ICCV 2023, 2023. Figure 1.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Vinker_CLIPascene_Scene_Sketching_with_Different_Types_and_Levels_of_Abstraction_ICCV_2023_paper.pdf"
+  },
+  "size_mm": [
+    180,
+    69
+  ],
+  "assets": [
+    {
+      "id": "photo_0",
+      "file": "photo_0.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Scene input 1",
+      "size_hint": [
+        1600,
+        1600
+      ],
+      "pixel_dimensions": [
+        1600,
+        1600
+      ],
+      "pixel_sha256": "c35f1da78d8edb4b9a1da1e4a68536dbe0f2e3da3f759969261c4b2747d8b6d9",
+      "png_sha256": "0c3b83c22556665587db6297514f099f1135776d6d27e5736a5dc136eabdc9e9"
+    },
+    {
+      "id": "sketch_0",
+      "file": "sketch_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "Corresponding selected scene sketch 1",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "ddd4cc7b296e52f74ea20bc27cef2f57d64279725261339cc2e7dee3ac640365",
+      "png_sha256": "740798b59f6e7a67186de0858ea962ca641223be173d1d56b6dca37494c72722"
+    },
+    {
+      "id": "photo_1",
+      "file": "photo_1.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "meaning": "Scene input 2",
+      "size_hint": [
+        500,
+        500
+      ],
+      "pixel_dimensions": [
+        500,
+        500
+      ],
+      "pixel_sha256": "ede40d2edd8cfc9229fe96c1c0ede4f04626aeb195fe25e23a60863957b0c40b",
+      "png_sha256": "a566f29a3afed7a6c4d98978059b8f58c7cbf6d1a22b920a75abcf3d2d3f3bf7"
+    },
+    {
+      "id": "sketch_1",
+      "file": "sketch_1.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "meaning": "Corresponding selected scene sketch 2",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "935dacf55638abaeaa9bf0b1b92950ff43deaf79083dc707ffe870faec4d9eab",
+      "png_sha256": "999c6d62d9bdcf2a8d02fdf3543975ae6b021c62a35a594c4bdf1248306bc614"
+    },
+    {
+      "id": "photo_2",
+      "file": "photo_2.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "meaning": "Scene input 3",
+      "size_hint": [
+        500,
+        500
+      ],
+      "pixel_dimensions": [
+        500,
+        500
+      ],
+      "pixel_sha256": "949937cd0299a4d22d35bc503776acef8816a5403726d4cb38a3b6ed9d330ee3",
+      "png_sha256": "2b1165285e53530d1470d3b6a62ed010a48444dcf889591106b52282307fab5b"
+    },
+    {
+      "id": "sketch_2",
+      "file": "sketch_2.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "meaning": "Corresponding selected scene sketch 3",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "f47b3c475c815cf8aa1f266030772a302cd5d855b9a05695fb7695ac28ff5b99",
+      "png_sha256": "d85dd72cf57101d866ac8a591c62e9d9525009976d0f176041c4052b9d6e1886"
+    },
+    {
+      "id": "photo_3",
+      "file": "photo_3.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "meaning": "Scene input 4",
+      "size_hint": [
+        500,
+        500
+      ],
+      "pixel_dimensions": [
+        500,
+        500
+      ],
+      "pixel_sha256": "27d51eab20333a92ffbd58f917d7cf9b03a058f17702cd3b3aa022a29d7a7490",
+      "png_sha256": "e73d20f95f0e78a2adf8d0ef693c2b0bcc4794d6135c25a9a43405f6fe561fa1"
+    },
+    {
+      "id": "sketch_3",
+      "file": "sketch_3.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "Corresponding selected scene sketch 4",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "04f6800065b194742c5fa732601d295d6412f598a0745d3edae688d239fedcaa",
+      "png_sha256": "c228b4b6b98d83bf12a6ae679ef114d75cf74b036bcb8fdcc8de0549678f8453"
+    },
+    {
+      "id": "photo_4",
+      "file": "photo_4.png",
+      "selector": {
+        "type": "native",
+        "index": 31
+      },
+      "meaning": "Scene input 5",
+      "size_hint": [
+        500,
+        500
+      ],
+      "pixel_dimensions": [
+        500,
+        500
+      ],
+      "pixel_sha256": "98ff731a6fde4e60d83480086c9e6c3667f2b7bfb76827d3e0f5f01ade01bfff",
+      "png_sha256": "aafa7e644f35e7235230d498f6056419e7dd447578ba2560667b21d9b73b1bd6"
+    },
+    {
+      "id": "sketch_4",
+      "file": "sketch_4.png",
+      "selector": {
+        "type": "native",
+        "index": 34
+      },
+      "meaning": "Corresponding selected scene sketch 5",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "fd8f8980598bf397fbd00a96101e565decd68e8e5b180ec25969178638b7175c",
+      "png_sha256": "a8e050a7f4ab9328c5cb0d3f60c277c09a0d747a536e88363e279494b58d5800"
+    },
+    {
+      "id": "matrix_0_0",
+      "file": "matrix_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "meaning": "House matrix row 1, column 1",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "93b681add30e1e8fef131a91c0e231e9d2f0ae20a054285dad1d6806f6c17eb9",
+      "png_sha256": "ed4353d2c93be3389bbca6f66dbd9c146f171584fd78d1dd1794e8806a5fa3fb"
+    },
+    {
+      "id": "matrix_0_1",
+      "file": "matrix_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 19
+      },
+      "meaning": "House matrix row 1, column 2",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "ccfb32ce6c894008a89fc78fefc3db5a2b7ede4b5d0d5ef2fd1d3b10de8d4161",
+      "png_sha256": "f3f8de866580a29e40ec8ac57d3011e83dcfbbed6c1112415e8b5816e1bba7a8"
+    },
+    {
+      "id": "matrix_0_2",
+      "file": "matrix_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 26
+      },
+      "meaning": "House matrix row 1, column 3",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "9795b3d26e84639fa2b17a9871aff330fa5fa7675a8726165f2330c69b49127d",
+      "png_sha256": "f791a96fdae2749cae0f09881abdbcfdf9e6b8ce366db1357d49873855f4542e"
+    },
+    {
+      "id": "matrix_1_0",
+      "file": "matrix_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 15
+      },
+      "meaning": "House matrix row 2, column 1",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "2e77953aea888f65191116492d4ba17a1dfb8d56cb42289edf2949aa6913162c",
+      "png_sha256": "42e25ee3f0a268c0a842224dca0af96325154c61ed0ea024099ab22cbcb5e047"
+    },
+    {
+      "id": "matrix_1_1",
+      "file": "matrix_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 22
+      },
+      "meaning": "House matrix row 2, column 2",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "fd8f8980598bf397fbd00a96101e565decd68e8e5b180ec25969178638b7175c",
+      "png_sha256": "a8e050a7f4ab9328c5cb0d3f60c277c09a0d747a536e88363e279494b58d5800"
+    },
+    {
+      "id": "matrix_1_2",
+      "file": "matrix_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 28
+      },
+      "meaning": "House matrix row 2, column 3",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "c0079e0b6926065d5bbf4a4f25caece0e7a7660179338d40735cf9c8bb6670fc",
+      "png_sha256": "817590e948f762368791b32959643d564178e6d50bae0a363776b161c3a2161a"
+    },
+    {
+      "id": "matrix_2_0",
+      "file": "matrix_2_0.png",
+      "selector": {
+        "type": "native",
+        "index": 17
+      },
+      "meaning": "House matrix row 3, column 1",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "982194f082815a572b65da2d6dc7df66ddf01115bbbd392e72201cdc9b7a384e",
+      "png_sha256": "4ebdb302380c35dcc574114b6ca0762145a5bcdc7fd601c97c34046a2d819611"
+    },
+    {
+      "id": "matrix_2_1",
+      "file": "matrix_2_1.png",
+      "selector": {
+        "type": "native",
+        "index": 24
+      },
+      "meaning": "House matrix row 3, column 2",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "cb2f5231ed44355c2831d095d743fb15dfa0d5f23da4260abdf25973edff106b",
+      "png_sha256": "9965efcb0142972d656d0c07eb9013daadb0f3db388c23d41d0d57e67c98f85c"
+    },
+    {
+      "id": "matrix_2_2",
+      "file": "matrix_2_2.png",
+      "selector": {
+        "type": "native",
+        "index": 30
+      },
+      "meaning": "House matrix row 3, column 3",
+      "size_hint": [
+        448,
+        448
+      ],
+      "pixel_dimensions": [
+        448,
+        448
+      ],
+      "pixel_sha256": "350a3a401a1bee9406cad7b57a177ea0a1b7e8ed16e315eb7b48a57a3a34ebfd",
+      "png_sha256": "10e71e87f401273a2df9b926565597112846cd0dd73a3c47c9e57527f0a132c3"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 1,
+      "y": 1,
+      "s": "Scene examples",
+      "size": 9,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 6,
+      "s": "Input",
+      "size": 8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 33.5,
+      "s": "Sketch",
+      "size": 8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "photo_0",
+      "x": 1.0,
+      "y": 11,
+      "w": 21,
+      "h": 21
+    },
+    {
+      "type": "image",
+      "asset": "sketch_0",
+      "x": 1.0,
+      "y": 38.5,
+      "w": 21,
+      "h": 21
+    },
+    {
+      "type": "image",
+      "asset": "photo_1",
+      "x": 23.5,
+      "y": 11,
+      "w": 21,
+      "h": 21
+    },
+    {
+      "type": "image",
+      "asset": "sketch_1",
+      "x": 23.5,
+      "y": 38.5,
+      "w": 21,
+      "h": 21
+    },
+    {
+      "type": "image",
+      "asset": "photo_2",
+      "x": 46.0,
+      "y": 11,
+      "w": 21,
+      "h": 21
+    },
+    {
+      "type": "image",
+      "asset": "sketch_2",
+      "x": 46.0,
+      "y": 38.5,
+      "w": 21,
+      "h": 21
+    },
+    {
+      "type": "image",
+      "asset": "photo_3",
+      "x": 68.5,
+      "y": 11,
+      "w": 21,
+      "h": 21
+    },
+    {
+      "type": "image",
+      "asset": "sketch_3",
+      "x": 68.5,
+      "y": 38.5,
+      "w": 21,
+      "h": 21
+    },
+    {
+      "type": "image",
+      "asset": "photo_4",
+      "x": 91.0,
+      "y": 11,
+      "w": 21,
+      "h": 21
+    },
+    {
+      "type": "image",
+      "asset": "sketch_4",
+      "x": 91.0,
+      "y": 38.5,
+      "w": 21,
+      "h": 21
+    },
+    {
+      "type": "image",
+      "asset": "matrix_0_0",
+      "x": 127,
+      "y": 14,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "type": "image",
+      "asset": "matrix_0_1",
+      "x": 145,
+      "y": 14,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "type": "image",
+      "asset": "matrix_0_2",
+      "x": 163,
+      "y": 14,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "type": "image",
+      "asset": "matrix_1_0",
+      "x": 127,
+      "y": 32,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "type": "image",
+      "asset": "matrix_1_1",
+      "x": 145,
+      "y": 32,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "type": "image",
+      "asset": "matrix_1_2",
+      "x": 163,
+      "y": 32,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "type": "image",
+      "asset": "matrix_2_0",
+      "x": 127,
+      "y": 50,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "type": "image",
+      "asset": "matrix_2_1",
+      "x": 145,
+      "y": 50,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "type": "image",
+      "asset": "matrix_2_2",
+      "x": 163,
+      "y": 50,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "type": "text",
+      "x": 153,
+      "y": 1,
+      "s": "Fidelity",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 135,
+      "y": 6,
+      "s": "Precise",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 171,
+      "y": 6,
+      "s": "Loose",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "line",
+      "x1": 144,
+      "y1": 8,
+      "x2": 162,
+      "y2": 8,
+      "arrow": true,
+      "color": "#AEB5BD",
+      "width": 0.18
+    },
+    {
+      "type": "rect",
+      "x": 91,
+      "y": 38.5,
+      "w": 21,
+      "h": 21,
+      "color": "#74A4C8",
+      "width": 0.2,
+      "fill": null
+    },
+    {
+      "type": "rect",
+      "x": 145,
+      "y": 32,
+      "w": 16,
+      "h": 16,
+      "color": "#74A4C8",
+      "width": 0.2,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 124,
+      "y": 15,
+      "s": "More\nstrokes",
+      "size": 7.4,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 124,
+      "y": 55,
+      "s": "Fewer\nstrokes",
+      "size": 7.4,
+      "anchor": "end",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "line",
+      "x1": 121,
+      "y1": 27,
+      "x2": 121,
+      "y2": 51,
+      "arrow": true,
+      "color": "#AEB5BD",
+      "width": 0.18
+    }
+  ],
+  "source_key": "new16",
+  "reconstruction_notes": [
+    "Keep scene examples and the complete abstraction matrix side by side, matching the source packing.",
+    "Use local axis labels in the narrow inter-group space instead of a separate full-width matrix row.",
+    "Link the selected house sketch to the central matrix cell (middle fidelity, middle simplicity); preserve the source correspondence, not the left-middle cell."
+  ]
+}

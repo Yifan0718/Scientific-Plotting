@@ -1,0 +1,230 @@
+{
+  "source_pdf_sha256": "ef100728dba43a834b055047f0e50f15a7e232290f0d8b89cdd632c24b2ed435",
+  "source_page_1based": 8,
+  "generated_utc": "2026-12-08T18:28:46.010973+00:00",
+  "assets": [
+    {
+      "asset_id": "aspect_0_0",
+      "file": "assets/aspect_0_0.png",
+      "meaning": "Dog square source",
+      "selector": {
+        "type": "native",
+        "index": 20
+      },
+      "extraction": {
+        "pdf_image_index": 20,
+        "xref": 531,
+        "source_bbox_pdf_pt": [
+          334.75201416015625,
+          88.55300903320312,
+          394.1440124511719,
+          147.94500732421875
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "3ec121257e3e7edf224a871ebfc419b8aef90c4f96d42f80bc6385009a2f63a1",
+      "asset_pixel_sha256": "3ec121257e3e7edf224a871ebfc419b8aef90c4f96d42f80bc6385009a2f63a1",
+      "asset_file_sha256": "9ea07a69547abb62e521cd19ab29dba1160f471ea2e4ded3a6ebccd521a3ced1",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "aspect_0_1",
+      "file": "assets/aspect_0_1.png",
+      "meaning": "Dog naive squeeze",
+      "selector": {
+        "type": "native",
+        "index": 21
+      },
+      "extraction": {
+        "pdf_image_index": 21,
+        "xref": 532,
+        "source_bbox_pdf_pt": [
+          414.96002197265625,
+          85.82672119140625,
+          533.7593994140625,
+          115.52400207519531
+        ],
+        "native_dimensions": [
+          512,
+          128
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "521a50fbd7c0d4fb156d5b9147d54661556ec5382bf712288b189783772d7e90",
+      "asset_pixel_sha256": "521a50fbd7c0d4fb156d5b9147d54661556ec5382bf712288b189783772d7e90",
+      "asset_file_sha256": "a804df45af54266a9ade0dccc9173aff30170db6f904e4afe8014cb4a55eda55",
+      "dimensions": [
+        512,
+        128
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "aspect_0_2",
+      "file": "assets/aspect_0_2.png",
+      "meaning": "Dog conditioned 4:1",
+      "selector": {
+        "type": "native",
+        "index": 22
+      },
+      "extraction": {
+        "pdf_image_index": 22,
+        "xref": 533,
+        "source_bbox_pdf_pt": [
+          414.96002197265625,
+          120.76171875,
+          533.7593994140625,
+          150.45899963378906
+        ],
+        "native_dimensions": [
+          512,
+          128
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "cd25e26f2fbbff607d113f7aa99f401e9b130d3732f9df1a919a71f85b907307",
+      "asset_pixel_sha256": "cd25e26f2fbbff607d113f7aa99f401e9b130d3732f9df1a919a71f85b907307",
+      "asset_file_sha256": "2649a60e1bd0cdd0db6627fef51e0deea936821ca6304eeab2f1a11ee3600a84",
+      "dimensions": [
+        512,
+        128
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "aspect_1_0",
+      "file": "assets/aspect_1_0.png",
+      "meaning": "Sports car square source",
+      "selector": {
+        "type": "native",
+        "index": 23
+      },
+      "extraction": {
+        "pdf_image_index": 23,
+        "xref": 534,
+        "source_bbox_pdf_pt": [
+          334.7520446777344,
+          169.31301879882812,
+          394.14404296875,
+          228.70501708984375
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "79dbccae1c8fc8590d39d095ba8958a3dbd597c9b3151070e4525938a1efaa74",
+      "asset_pixel_sha256": "79dbccae1c8fc8590d39d095ba8958a3dbd597c9b3151070e4525938a1efaa74",
+      "asset_file_sha256": "bf76f0490c0de9fcaa2080d71f1b8ec4acfa34f6c90a63385646a7a13e21144a",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "aspect_1_1",
+      "file": "assets/aspect_1_1.png",
+      "meaning": "Sports car naive squeeze",
+      "selector": {
+        "type": "native",
+        "index": 24
+      },
+      "extraction": {
+        "pdf_image_index": 24,
+        "xref": 535,
+        "source_bbox_pdf_pt": [
+          414.96002197265625,
+          166.58773803710938,
+          533.7593994140625,
+          196.28501892089844
+        ],
+        "native_dimensions": [
+          512,
+          128
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "4c7bceffca226ac0f734ddbe17c6af1d7cd43d94b5d0eef0bc5051730c4115e4",
+      "asset_pixel_sha256": "4c7bceffca226ac0f734ddbe17c6af1d7cd43d94b5d0eef0bc5051730c4115e4",
+      "asset_file_sha256": "563cb0d722ff32ec8eb55866f241119f1948548ec970458b4be1baef1e942a5d",
+      "dimensions": [
+        512,
+        128
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "aspect_1_2",
+      "file": "assets/aspect_1_2.png",
+      "meaning": "Sports car conditioned 4:1",
+      "selector": {
+        "type": "native",
+        "index": 25
+      },
+      "extraction": {
+        "pdf_image_index": 25,
+        "xref": 536,
+        "source_bbox_pdf_pt": [
+          414.96002197265625,
+          201.52273559570312,
+          533.7593994140625,
+          231.2200164794922
+        ],
+        "native_dimensions": [
+          512,
+          128
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "eaad7238762d030948dc158668f0e288fa4aa6f9fa77e30dfd1a76e43fe3f193",
+      "asset_pixel_sha256": "eaad7238762d030948dc158668f0e288fa4aa6f9fa77e30dfd1a76e43fe3f193",
+      "asset_file_sha256": "f8c492cca776ac2164fab597e0fff336cd75105dae8a64a62e5877ba7e169af7",
+      "dimensions": [
+        512,
+        128
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "d0dd6f79328e2842ec748cba122dac3a34830bd3f0155b6a8f30b8d436dad9b3",
+    "bbox_pdf_pt": [
+      330.0,
+      70.0,
+      535.0,
+      233.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  }
+}

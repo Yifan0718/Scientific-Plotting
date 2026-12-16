@@ -1,0 +1,56 @@
+{
+  "method": "PDF extractable text spans wholly inside the complete original crop; character-weighted median after same-width scaling. Rasterized text is not measured.",
+  "source_scale_to_common_width": 0.9448774198919422,
+  "extractable_character_count": 260,
+  "median_text_size_pdf_bp": 5.419132098122019,
+  "examples": [
+    [
+      "PerceiverIO Transformer",
+      8.34
+    ],
+    [
+      "“open the middle drawer”",
+      6.67
+    ],
+    [
+      "t",
+      6.67
+    ],
+    [
+      "=3",
+      6.67
+    ],
+    [
+      "open    the   middle  drawer",
+      5.0
+    ],
+    [
+      "...",
+      9.17
+    ],
+    [
+      "...",
+      8.34
+    ],
+    [
+      "...",
+      9.17
+    ],
+    [
+      "...",
+      9.17
+    ],
+    [
+      "...",
+      9.17
+    ],
+    [
+      "...",
+      9.17
+    ],
+    [
+      "...",
+      9.17
+    ]
+  ]
+}

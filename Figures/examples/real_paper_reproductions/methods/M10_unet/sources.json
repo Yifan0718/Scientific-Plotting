@@ -1,0 +1,27 @@
+{
+  "case_id": "M10",
+  "slug": "unet",
+  "version": "1505.04597v1",
+  "paper_title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+  "source_url": "https://arxiv.org/abs/1505.04597v1",
+  "pdf_url": "https://arxiv.org/pdf/1505.04597v1",
+  "original_figure": 1,
+  "pdf_sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44",
+  "bytes": 1648684,
+  "pages": 8,
+  "acquired_utc": "2026-12-08T17:04:16.389570+00:00",
+  "authors": "Ronneberger et al.",
+  "year": 2015,
+  "pdf_page_1based": 2,
+  "original_crop_pdf_bp": [
+    139,
+    110,
+    479,
+    346
+  ],
+  "source_kind": "original_figure",
+  "style": "standard",
+  "original_reference_sha256": "df21be00a4cee4bb5d2a49eb5a06eeebd33a2f7f978af54e0ec4e4f4a8960f57",
+  "attribution": "Reconstruction study of Ronneberger et al. (2015), Figure 1; source figure excerpt retained for comparison.",
+  "source_assets": []
+}

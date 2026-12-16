@@ -1,0 +1,103 @@
+\begingroup%
+\definecolor{SFWMink}{HTML}{233841}%
+\definecolor{SFWMmuted}{HTML}{63747C}%
+\definecolor{SFWMrule}{HTML}{CBD4D7}%
+\definecolor{SFWMpaper}{HTML}{FBF8F0}%
+\definecolor{SFWMteal}{HTML}{176C74}%
+\definecolor{SFWMtealsoft}{HTML}{E4F0EF}%
+\definecolor{SFWMblue}{HTML}{3E6996}%
+\definecolor{SFWMbluesoft}{HTML}{E9F0F8}%
+\definecolor{SFWMamber}{HTML}{AB6A13}%
+\definecolor{SFWMambersoft}{HTML}{FAE9C8}%
+\definecolor{SFWMrose}{HTML}{A34F64}%
+\definecolor{SFWMrosesoft}{HTML}{F5E7EC}%
+\definecolor{SFWMviolet}{HTML}{765590}%
+\definecolor{SFWMvioletsoft}{HTML}{EFE8F4}%
+\definecolor{SFWMwhite}{HTML}{FFFFFF}%
+\definecolor{SFWMgraysoft}{HTML}{F2F4F5}%
+\begin{tikzpicture}[x=1mm,y=-1mm,font=\FigLabelFont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (174,63);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (35,5) {Online branch};
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (35,60) {Target branch};
+\begin{scope}[shift={(10,32)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (-6.5,-8.5) -- (4.9399999999999995,-8.5) -- (6.5,-6.9399999999999995) -- (6.5,8.5) -- (-6.5,8.5) -- cycle;
+\draw[draw=SFWMink,line width=0.4pt,line join=round,line cap=round] (4.9399999999999995,-8.5) -- (4.9399999999999995,-6.9399999999999995) -- (6.5,-6.9399999999999995);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=9.8mm] at (10,32) {Image\\$x$};
+\begin{scope}[shift={(37,18)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (-9.0,-6.0) -- (6.84,-6.0) -- (9.0,-3.84) -- (9.0,6.0) -- (-9.0,6.0) -- cycle;
+\draw[draw=SFWMink,line width=0.4pt,line join=round,line cap=round] (6.84,-6.0) -- (6.84,-3.84) -- (9.0,-3.84);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=14.8mm] at (37,18) {$v$};
+\begin{scope}[shift={(67,18)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-13.5,-6.5) rectangle (13.5,6.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=23.8mm] at (67,18) {Encoder\\$f_\theta$};
+\begin{scope}[shift={(94,18)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=8.8mm] at (94,18) {$y_\theta$};
+\begin{scope}[shift={(116,18)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-11.5,-6.5) rectangle (11.5,6.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=19.8mm] at (116,18) {Projector\\$g_\theta$};
+\begin{scope}[shift={(138,18)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=8.8mm] at (138,18) {$z_\theta$};
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (46,18) -- (53.5,18);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (80.5,18) -- (89,18);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (99,18) -- (104.5,18);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (127.5,18) -- (133,18);
+\begin{scope}[shift={(37,47)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (-9.0,-6.0) -- (6.84,-6.0) -- (9.0,-3.84) -- (9.0,6.0) -- (-9.0,6.0) -- cycle;
+\draw[draw=SFWMink,line width=0.4pt,line join=round,line cap=round] (6.84,-6.0) -- (6.84,-3.84) -- (9.0,-3.84);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=14.8mm] at (37,47) {$v^\prime$};
+\begin{scope}[shift={(67,47)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-13.5,-6.5) rectangle (13.5,6.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=23.8mm] at (67,47) {Encoder\\$f_\xi$};
+\begin{scope}[shift={(94,47)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=8.8mm] at (94,47) {$y_\xi^\prime$};
+\begin{scope}[shift={(116,47)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-11.5,-6.5) rectangle (11.5,6.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=19.8mm] at (116,47) {Projector\\$g_\xi$};
+\begin{scope}[shift={(138,47)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (5.0 and 5.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=8.8mm] at (138,47) {$z_\xi^\prime$};
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (46,47) -- (53.5,47);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (80.5,47) -- (89,47);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (99,47) -- (104.5,47);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (127.5,47) -- (133,47);
+\begin{scope}[shift={(160,18)}]
+\draw[draw=SFWMink,line width=0.85pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-11.5,-6.5) rectangle (11.5,6.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont\bfseries},text width=19.8mm] at (160,18) {Predictor\\$q_\theta$};
+\begin{scope}[shift={(160,47)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite,rounded corners=.65mm] (-11.5,-6.5) rectangle (11.5,6.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=19.8mm] at (160,47) {Stop gradient};
+\begin{scope}[shift={(160,32)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (4.5 and 4.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont},text width=7.8mm] at (160,32) {$\mathcal L$};
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (16.5,32) -- (24,32) -- (24,18) -- (28,18);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (16.5,32) -- (24,32) -- (24,47) -- (28,47);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (26,23) {$t$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (26,41) {$t^\prime$};
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (143,18) -- (148.5,18);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (143,47) -- (148.5,47);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (160,24.5) -- (160,28);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (160,40.5) -- (160,36);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (67,24.5) -- (67,40.5);
+\draw[draw=SFWMink,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},dashed] (116,24.5) -- (116,40.5);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (77,32) {EMA};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (126,32) {EMA};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=25mm] at (94,5) {Representation};
+\end{tikzpicture}%
+\endgroup%

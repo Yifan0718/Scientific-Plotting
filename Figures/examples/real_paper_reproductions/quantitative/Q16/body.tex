@@ -1,0 +1,3 @@
+Training resolution changes how frozen DINOv2 features transfer to higher-resolution evaluation. This ViT-L/16 ablation compares training at 224, training at 416, and a 224 schedule followed by 10k iterations at 416. The 224-only setting loses performance at larger evaluation resolutions, whereas the two strategies that include higher-resolution training maintain stronger classification and segmentation results. The final 10k iterations at 416 achieve behavior and performance close to full training at 416, at a fraction of the compute cost.
+
+\textbf{Source.} DINOv2: Learning Robust Visual Features without Supervision (2024), Figure 6, PDF page 10. \href{https://openreview.net/forum?id=a68SUt6zFt}{Primary paper}.

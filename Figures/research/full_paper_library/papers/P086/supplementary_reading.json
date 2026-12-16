@@ -1,0 +1,32 @@
+{
+  "source_id": "publisher_supplement",
+  "source_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0010027723000483-mmc1.pdf",
+  "source_sha256": "bb5c32da2d7920f8a29aa83f43d9d9153b3b50bcf4dfcbf2902854c29881b2ee",
+  "pages": 3,
+  "text_read_pages_1based": [
+    1,
+    2,
+    3
+  ],
+  "reviewer": "root-fullpaper-reading",
+  "status": "FULL_SUPPLEMENT_ANALYZED",
+  "items": [
+    {
+      "item_id": "SF1",
+      "kind": "figure",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P086-SV003"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P086-SV003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "bb5c32da2d7920f8a29aa83f43d9d9153b3b50bcf4dfcbf2902854c29881b2ee",
+      "render_dpi": 135,
+      "render_sha256": "6a6414dcb58aeff1eb94f018fb2110f3413e0a24178d09658dec16e163aad19c",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "entire six-panel plot and all 12 stacked bars, captions and thumbnails"
+    }
+  ]
+}

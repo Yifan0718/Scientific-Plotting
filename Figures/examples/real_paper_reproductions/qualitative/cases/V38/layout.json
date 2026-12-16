@@ -1,0 +1,150 @@
+{
+  "size_mm": [
+    180,
+    60
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "image",
+      "asset": "estimate_0_0",
+      "file": "assets/estimate_0_0.png",
+      "x": 1.0,
+      "y": 6.0,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_0_1",
+      "file": "assets/estimate_0_1.png",
+      "x": 36.8,
+      "y": 6.0,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_0_2",
+      "file": "assets/estimate_0_2.png",
+      "x": 72.6,
+      "y": 6.0,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_0_3",
+      "file": "assets/estimate_0_3.png",
+      "x": 108.39999999999999,
+      "y": 6.0,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_0_4",
+      "file": "assets/estimate_0_4.png",
+      "x": 144.2,
+      "y": 6.0,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_1_0",
+      "file": "assets/estimate_1_0.png",
+      "x": 1.0,
+      "y": 32.6,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_1_1",
+      "file": "assets/estimate_1_1.png",
+      "x": 36.8,
+      "y": 32.6,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_1_2",
+      "file": "assets/estimate_1_2.png",
+      "x": 72.6,
+      "y": 32.6,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_1_3",
+      "file": "assets/estimate_1_3.png",
+      "x": 108.39999999999999,
+      "y": 32.6,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "image",
+      "asset": "estimate_1_4",
+      "file": "assets/estimate_1_4.png",
+      "x": 144.2,
+      "y": 32.6,
+      "w": 35,
+      "h": 26.25
+    },
+    {
+      "type": "text",
+      "x": 18.5,
+      "y": 0.8,
+      "text": "Keyframe",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 54.3,
+      "y": 0.8,
+      "text": "Depth",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 90.1,
+      "y": 0.8,
+      "text": "Optical flow",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 125.89999999999999,
+      "y": 0.8,
+      "text": "X-confidence",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 161.7,
+      "y": 0.8,
+      "text": "Y-confidence",
+      "size": 8.4,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

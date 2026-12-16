@@ -1,0 +1,7 @@
+# Keep the exact distributed bytes on all operating systems.
+* -text
+*.png binary
+*.webp binary
+*.jpeg binary
+*.pdf binary
+*.zip binary

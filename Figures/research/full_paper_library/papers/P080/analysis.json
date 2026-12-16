@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A19",
+    "source_url": "https://doi.org/10.1207/s15516709cog0000_70",
+    "pdf_url": "https://www.tc.columbia.edu/faculty/bt2158/faculty-profile/files/sincomprehendingandproducingmechanicaldiagrams.PDF",
+    "version": "作者 Columbia 公开 PDF，p8 对应期刊印刷页 588。",
+    "pdf_sha256": "3763d23fa10bd2f4ec161687e4dd8c93ba21843f84daa51c9a33797430b57272",
+    "pdf_bytes": 220382,
+    "pdf_pages": 12
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 4,
+    "numbered_tables": 2,
+    "total_items": 6,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P080",
+  "title": "Arrows in Comprehending and Producing Mechanical Diagrams",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "section_coverage": [
+    "Completeintroductionandstructural/functionaltheory",
+    "Bothcompleteexperiments:design,procedure,coding,resultsanddiscussion",
+    "GeneraldDiscussionandallreferences"
+  ],
+  "text_read_method": "All12pagetextsreadfully;all4figuresand2tablesactuallydisplayed.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P080-V004"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P080-V006"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P080-V007"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P080-V008"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P080-V008"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P080-V009"
+    }
+  ],
+  "supplement_check": {
+    "main_pdf_has_appendix": false,
+    "formal_separate_text_appendix_identified": false,
+    "official_pages_checked": [
+      "https://onlinelibrary.wiley.com/doi/10.1207/s15516709cog0000_70",
+      "https://www.tc.columbia.edu/faculty/bt2158/faculty-profile/files/sincomprehendingandproducingmechanicaldiagrams.PDF"
+    ],
+    "scope": "Officialpublisherpagenosupplementsectionandfullpapernonecited;allpublishedstimulusfiguresread,notclaimingentireunpublishedstimuluslibrary."
+  },
+  "auxiliary_measurement_evidence": "research/full_paper_library/P080/count_check.json",
+  "verification_notes": [
+    "F2missingexplicitno-arrow/arrowgroupnames.",
+    "Figureerrorbartypenotdefined.",
+    "Experiment1retained67butverbtestdf81notexplained.",
+    "T2countsrecomputePearson53.3331026752,Yates51.2202581347versusreported9."
+  ],
+  "core_150_eligible": true,
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "4ebd8c16bf62b86c8fbf5eb738f79ab70323c7cea1ef4133f065858916777bce",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P080-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "3763d23fa10bd2f4ec161687e4dd8c93ba21843f84daa51c9a33797430b57272",
+      "render_dpi": 135,
+      "render_sha256": "87ffcb2af2d73e590adbe84ff11a0253e6ff693f9a18809e4d81391a785e75a9",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P080-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "3763d23fa10bd2f4ec161687e4dd8c93ba21843f84daa51c9a33797430b57272",
+      "render_dpi": 135,
+      "render_sha256": "de3b504186074f15fa7b559b86b95a7b210a6ccbde36fdab0b0fc8d68c9de9ed",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P080-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "3763d23fa10bd2f4ec161687e4dd8c93ba21843f84daa51c9a33797430b57272",
+      "render_dpi": 135,
+      "render_sha256": "3102264dd4b7c1ec3f191d3d422affc11e9ab2b9837f10dd36d2d630f56300f7",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P080-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "3763d23fa10bd2f4ec161687e4dd8c93ba21843f84daa51c9a33797430b57272",
+      "render_dpi": 135,
+      "render_sha256": "9cfc431fcc7d04bed505991954297b2d7fc6d96a5289b6525d516d2aa5814546",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P080-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "3763d23fa10bd2f4ec161687e4dd8c93ba21843f84daa51c9a33797430b57272",
+      "render_dpi": 135,
+      "render_sha256": "ee55353fd0f13fe1645ee40971bcc3d382efa3ec1d5d46be60c9df0d3dc66abd",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

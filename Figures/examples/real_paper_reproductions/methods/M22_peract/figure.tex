@@ -1,0 +1,180 @@
+\begingroup%
+\definecolor{SFWMink}{HTML}{233841}%
+\definecolor{SFWMmuted}{HTML}{63747C}%
+\definecolor{SFWMrule}{HTML}{CBD4D7}%
+\definecolor{SFWMpaper}{HTML}{FBF8F0}%
+\definecolor{SFWMteal}{HTML}{176C74}%
+\definecolor{SFWMtealsoft}{HTML}{E4F0EF}%
+\definecolor{SFWMblue}{HTML}{3E6996}%
+\definecolor{SFWMbluesoft}{HTML}{E9F0F8}%
+\definecolor{SFWMamber}{HTML}{AB6A13}%
+\definecolor{SFWMambersoft}{HTML}{FAE9C8}%
+\definecolor{SFWMrose}{HTML}{A34F64}%
+\definecolor{SFWMrosesoft}{HTML}{F5E7EC}%
+\definecolor{SFWMviolet}{HTML}{765590}%
+\definecolor{SFWMvioletsoft}{HTML}{EFE8F4}%
+\definecolor{SFWMwhite}{HTML}{FFFFFF}%
+\definecolor{SFWMgraysoft}{HTML}{F2F4F5}%
+\begin{tikzpicture}[x=1mm,y=-1mm,font=\FigLabelFont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (174,69);
+\node[anchor=west,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (0,3) {Language-conditioned voxel action detection};
+\node[inner sep=0pt] at (17,28) {\includegraphics[width=30mm,height=30mm,keepaspectratio]{\detokenize{assets/voxel_input.jpeg}}};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (7.3,9.2) {Left camera};
+\draw[draw=SFWMink,line width=0.48pt,line join=round,line cap=round,fill=SFWMbluesoft] (3.9,12.2) -- (8.3,12.7) -- (11.1,14) -- (10.2,18.2) -- (7.2,16.5) -- (3.9,12.2);
+\draw[draw=SFWMink,line width=0.36pt,line join=round,line cap=round] (3.9,12.2) -- (11.1,14);
+\draw[draw=SFWMink,line width=0.36pt,line join=round,line cap=round] (3.9,12.2) -- (10.2,18.2);
+\draw[draw=SFWMink,line width=0.48pt,line join=round,line cap=round] (8.3,12.7) -- (11.1,14) -- (10.2,18.2) -- (7.2,16.5) -- (8.3,12.7);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (26,9.2) {Right camera};
+\draw[draw=SFWMink,line width=0.48pt,line join=round,line cap=round,fill=SFWMbluesoft] (29.4,12.2) -- (25,12.7) -- (22.2,14) -- (23.1,18.2) -- (26.1,16.5) -- (29.4,12.2);
+\draw[draw=SFWMink,line width=0.36pt,line join=round,line cap=round] (29.4,12.2) -- (22.2,14);
+\draw[draw=SFWMink,line width=0.36pt,line join=round,line cap=round] (29.4,12.2) -- (23.1,18.2);
+\draw[draw=SFWMink,line width=0.48pt,line join=round,line cap=round] (25,12.7) -- (22.2,14) -- (23.1,18.2) -- (26.1,16.5) -- (25,12.7);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (13,43) {$t=3$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=33mm] at (17,62) {``open the\\middle drawer''};
+\begin{scope}[shift={(56,48)}]
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMtealsoft,rounded corners=.65mm] (-17.0,-3.5) rectangle (17.0,3.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=30.8mm] at (56,48) {Language encoder};
+\begin{scope}[shift={(99,48)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft,rounded corners=.65mm] (-18.0,-3.5) rectangle (18.0,3.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=32.8mm] at (99,48) {Voxel encoder};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=40mm] at (56,57) {open\quad the\quad middle\quad drawer};
+\draw[draw=SFWMteal,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (56,54.5) -- (56,51.5);
+\node[inner sep=0pt] at (84,60) {\includegraphics[width=5.3mm,height=6mm,keepaspectratio]{\detokenize{assets/patch_4.jpeg}}};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (84,56.8) -- (84,51.5);
+\node[inner sep=0pt] at (91,60) {\includegraphics[width=5.3mm,height=6mm,keepaspectratio]{\detokenize{assets/patch_5.jpeg}}};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (91,56.8) -- (91,51.5);
+\node[inner sep=0pt] at (98,60) {\includegraphics[width=5.3mm,height=6mm,keepaspectratio]{\detokenize{assets/patch_1.jpeg}}};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (98,56.8) -- (98,51.5);
+\node[inner sep=0pt] at (105,60) {\includegraphics[width=5.3mm,height=6mm,keepaspectratio]{\detokenize{assets/patch_2.jpeg}}};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (105,56.8) -- (105,51.5);
+\node[inner sep=0pt] at (112,60) {\includegraphics[width=5.3mm,height=6mm,keepaspectratio]{\detokenize{assets/patch_3.jpeg}}};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (112,56.8) -- (112,51.5);
+\draw[draw=SFWMink,line width=0.4pt,line join=round,line cap=round,dashed] (28.5,37) -- (31,37.6) -- (31,40) -- (28.5,39.4) -- cycle;
+\draw[draw=SFWMink,line width=0.4pt,line join=round,line cap=round,dashed] (28.5,37) -- (29.2,35.5) -- (31.7,36.1) -- (31,37.6);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (99,67) {$5^3$ patches};
+\begin{scope}[shift={(78.5,35)}]
+\draw[draw=SFWMteal,line width=0.85pt,line join=round,line cap=round,fill=SFWMtealsoft,rounded corners=.65mm] (-41.5,-4.5) rectangle (41.5,4.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigLabelFont\bfseries},text width=79.8mm] at (78.5,35) {PerceiverIO transformer};
+\draw[draw=SFWMamber,line width=0.5pt,line join=round,line cap=round] (38.5,42) -- (113,42);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (44,41) rectangle (46,43);
+\draw[draw=SFWMteal,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (45,44.5) -- (45,43);
+\draw[draw=SFWMteal,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (45,41) -- (45,39.5);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (50,41) rectangle (52,43);
+\draw[draw=SFWMteal,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (51,44.5) -- (51,43);
+\draw[draw=SFWMteal,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (51,41) -- (51,39.5);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (56,41) rectangle (58,43);
+\draw[draw=SFWMteal,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (57,44.5) -- (57,43);
+\draw[draw=SFWMteal,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (57,41) -- (57,39.5);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMtealsoft] (62,41) rectangle (64,43);
+\draw[draw=SFWMteal,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (63,44.5) -- (63,43);
+\draw[draw=SFWMteal,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (63,41) -- (63,39.5);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (82,41) rectangle (84,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (83,44.5) -- (83,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (83,41) -- (83,39.5);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (87,41) rectangle (89,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (88,44.5) -- (88,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (88,41) -- (88,39.5);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (92,41) rectangle (94,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (93,44.5) -- (93,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (93,41) -- (93,39.5);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (97,41) rectangle (99,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (98,44.5) -- (98,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (98,41) -- (98,39.5);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (102,41) rectangle (104,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (103,44.5) -- (103,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (103,41) -- (103,39.5);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (107,41) rectangle (109,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (108,44.5) -- (108,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (108,41) -- (108,39.5);
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (112,41) rectangle (114,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (113,44.5) -- (113,43);
+\draw[draw=SFWMblue,line width=0.35pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (113,41) -- (113,39.5);
+\begin{scope}[shift={(56,18)}]
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (-15.2,-7.8) rectangle (18.8,4.2);
+\draw[draw=SFWMteal,line width=0.45pt,line join=round,line cap=round,fill=SFWMwhite] (-16.1,-6.9) rectangle (17.9,5.1);
+\draw[draw=SFWMteal,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (-17.0,-6.0) rectangle (17.0,6.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=30.8mm] at (56,18) {Latent vectors\\$2048\times512$};
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (56,24) -- (56,30.5);
+\begin{scope}[shift={(98,20)}]
+\draw[draw=SFWMblue,line width=0.6pt,line join=round,line cap=round,fill=SFWMbluesoft,rounded corners=.65mm] (-21.0,-3.5) rectangle (21.0,3.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=38.8mm] at (98,20) {Voxel decoder};
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (98,30.5) -- (98,23.5);
+\node[inner sep=0pt] at (84,8) {\includegraphics[width=5.3mm,height=6mm,keepaspectratio]{\detokenize{assets/patch_output_1.png}}};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (84,16.5) -- (84,11.2);
+\node[inner sep=0pt] at (91,8) {\includegraphics[width=5.3mm,height=6mm,keepaspectratio]{\detokenize{assets/patch_output_2.png}}};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (91,16.5) -- (91,11.2);
+\node[inner sep=0pt] at (98,8) {\includegraphics[width=5.3mm,height=6mm,keepaspectratio]{\detokenize{assets/patch_output_3.png}}};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (98,16.5) -- (98,11.2);
+\node[inner sep=0pt] at (105,8) {\includegraphics[width=5.3mm,height=6mm,keepaspectratio]{\detokenize{assets/patch_output_4.png}}};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (105,16.5) -- (105,11.2);
+\node[inner sep=0pt] at (112,8) {\includegraphics[width=5.3mm,height=6mm,keepaspectratio]{\detokenize{assets/patch_output_5.png}}};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (112,16.5) -- (112,11.2);
+\draw[draw=SFWMmuted,line width=0.5pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (117,48) -- (121,48) -- (121,22) -- (119,22);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMmuted,font={\FigSmallFont}] at (120,53) {skip};
+\begin{scope}[shift={(25,50)}]
+\draw[draw=SFWMamber,line width=0.6pt,line join=round,line cap=round,fill=SFWMambersoft,rounded corners=.65mm] (-9.0,-3.0) rectangle (9.0,3.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=14.8mm] at (25,50) {Pos. emb.};
+\begin{scope}[shift={(36,42)}]
+\draw[draw=SFWMink,line width=0.6pt,line join=round,line cap=round,fill=SFWMwhite] (0,0) ellipse (2.5 and 2.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSymbolFont},text width=3.8mm] at (36,42) {$+$};
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (34,50) -- (36,50) -- (36,44.5);
+\node[inner sep=0pt] at (145,20) {\includegraphics[width=29mm,height=29mm,keepaspectratio]{\detokenize{assets/voxel_output.jpeg}}};
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (119,18) -- (130.8,18);
+\draw[draw=SFWMink,line width=0.7pt,line join=round,line cap=round,dashed] (151.747,18.188) ellipse (1.6135 and 1.6135);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=14mm] at (166,25) {next best\\voxel};
+\draw[draw=SFWMink,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (159,24) -- (153.3,19.2);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (145,36) {$Q_{\mathrm{trans}}$};
+\begin{scope}[shift={(148,41)}]
+\draw[draw=SFWMamber,line width=0.6pt,line join=round,line cap=round,fill=SFWMambersoft,rounded corners=.65mm] (-22.0,-3.0) rectangle (22.0,3.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=40.8mm] at (148,41) {Max-pool};
+\draw[draw=SFWMamber,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]},preaction={draw=SFWMwhite,line width=2pt}] (114,23.5) -- (114,27) -- (123.5,27) -- (123.5,41) -- (126,41);
+\begin{scope}[shift={(128,49)}]
+\draw[draw=SFWMamber,line width=0.6pt,line join=round,line cap=round,fill=SFWMambersoft,rounded corners=.65mm] (-6.0,-3.0) rectangle (6.0,3.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=8.8mm] at (128,49) {MLP};
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (128,44) -- (128,46);
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (128,52) -- (128,54);
+\begin{scope}[shift={(125,58)}]
+\draw[draw=SFWMrose,line width=0.85pt,line join=round,line cap=round,fill=SFWMrosesoft] (0,0) ellipse (2.4 and 2.4);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont\bfseries},text width=3.5999999999999996mm] at (125,58) {0};
+\draw[draw=SFWMink,line width=0.55pt,line join=round,line cap=round] (125,58) circle (3);
+\begin{scope}[shift={(131,58)}]
+\draw[draw=SFWMmuted,line width=0.6pt,line join=round,line cap=round,fill=SFWMgraysoft] (0,0) ellipse (2.4 and 2.4);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=3.5999999999999996mm] at (131,58) {1};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (128,67) {$Q_{\mathrm{open}}$};
+\begin{scope}[shift={(146,49)}]
+\draw[draw=SFWMamber,line width=0.6pt,line join=round,line cap=round,fill=SFWMambersoft,rounded corners=.65mm] (-6.0,-3.0) rectangle (6.0,3.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=8.8mm] at (146,49) {MLP};
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (146,44) -- (146,46);
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (146,52) -- (146,54);
+\node[inner sep=0pt] at (146,59) {\includegraphics[width=10mm,height=10mm,keepaspectratio]{\detokenize{assets/rotation_bins.jpeg}}};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (146,67) {$Q_{\mathrm{rot}}$};
+\begin{scope}[shift={(166,49)}]
+\draw[draw=SFWMamber,line width=0.6pt,line join=round,line cap=round,fill=SFWMambersoft,rounded corners=.65mm] (-6.0,-3.0) rectangle (6.0,3.0);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=8.8mm] at (166,49) {MLP};
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (166,44) -- (166,46);
+\draw[draw=SFWMamber,line width=0.45pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (166,52) -- (166,54);
+\begin{scope}[shift={(163,58)}]
+\draw[draw=SFWMmuted,line width=0.6pt,line join=round,line cap=round,fill=SFWMgraysoft] (0,0) ellipse (2.4 and 2.4);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=3.5999999999999996mm] at (163,58) {0};
+\begin{scope}[shift={(169,58)}]
+\draw[draw=SFWMrose,line width=0.85pt,line join=round,line cap=round,fill=SFWMrosesoft] (0,0) ellipse (2.4 and 2.4);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont\bfseries},text width=3.5999999999999996mm] at (169,58) {1};
+\draw[draw=SFWMink,line width=0.55pt,line join=round,line cap=round] (169,58) circle (3);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (166,67) {$Q_{\mathrm{collide}}$};
+\end{tikzpicture}%
+\endgroup%

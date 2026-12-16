@@ -1,0 +1,300 @@
+{
+  "source": {
+    "title": "GMFlow: Learning Optical Flow via Global Matching",
+    "authors": [
+      "Haofei Xu",
+      "Jing Zhang",
+      "Jianfei Cai",
+      "Hamid Rezatofighi",
+      "Dacheng Tao"
+    ],
+    "year": 2021,
+    "venue": "arXiv preprint arXiv:2111.13680v1",
+    "url": "https://arxiv.org/pdf/2111.13680v1",
+    "figure": "6",
+    "page_1based": 12,
+    "pdf_sha256": "1ba0e809c7aead25d1ac2dfc5ba8cf35a304ce2ce3504ecb2b7e64bacdb5d636",
+    "figure_bbox_pdf_pt": [
+      50.5,
+      270.0,
+      541,
+      598
+    ],
+    "examined_version": "2111.13680v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "assets": [
+    {
+      "id": "col0_row0",
+      "file": "col0_row0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    },
+    {
+      "id": "col1_row0",
+      "file": "col1_row0.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      }
+    },
+    {
+      "id": "col2_row0",
+      "file": "col2_row0.png",
+      "selector": {
+        "type": "native",
+        "index": 12
+      }
+    },
+    {
+      "id": "col3_row0",
+      "file": "col3_row0.png",
+      "selector": {
+        "type": "native",
+        "index": 18
+      }
+    },
+    {
+      "id": "col0_row1",
+      "file": "col0_row1.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "col1_row1",
+      "file": "col1_row1.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      }
+    },
+    {
+      "id": "col2_row1",
+      "file": "col2_row1.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      }
+    },
+    {
+      "id": "col3_row1",
+      "file": "col3_row1.png",
+      "selector": {
+        "type": "native",
+        "index": 19
+      }
+    },
+    {
+      "id": "col0_row2",
+      "file": "col0_row2.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      }
+    },
+    {
+      "id": "col1_row2",
+      "file": "col1_row2.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      }
+    },
+    {
+      "id": "col2_row2",
+      "file": "col2_row2.png",
+      "selector": {
+        "type": "native",
+        "index": 14
+      }
+    },
+    {
+      "id": "col3_row2",
+      "file": "col3_row2.png",
+      "selector": {
+        "type": "native",
+        "index": 20
+      }
+    },
+    {
+      "id": "col0_row3",
+      "file": "col0_row3.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "col1_row3",
+      "file": "col1_row3.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      }
+    },
+    {
+      "id": "col2_row3",
+      "file": "col2_row3.png",
+      "selector": {
+        "type": "native",
+        "index": 15
+      }
+    },
+    {
+      "id": "col3_row3",
+      "file": "col3_row3.png",
+      "selector": {
+        "type": "native",
+        "index": 21
+      }
+    },
+    {
+      "id": "col0_row4",
+      "file": "col0_row4.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      }
+    },
+    {
+      "id": "col1_row4",
+      "file": "col1_row4.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      }
+    },
+    {
+      "id": "col2_row4",
+      "file": "col2_row4.png",
+      "selector": {
+        "type": "native",
+        "index": 16
+      }
+    },
+    {
+      "id": "col3_row4",
+      "file": "col3_row4.png",
+      "selector": {
+        "type": "native",
+        "index": 22
+      }
+    },
+    {
+      "id": "col0_row5",
+      "file": "col0_row5.png",
+      "selector": {
+        "type": "native",
+        "index": 5,
+        "crop_px": [
+          0,
+          0,
+          960,
+          540
+        ]
+      }
+    },
+    {
+      "id": "col1_row5",
+      "file": "col1_row5.png",
+      "selector": {
+        "type": "native",
+        "index": 11,
+        "crop_px": [
+          0,
+          0,
+          960,
+          540
+        ]
+      }
+    },
+    {
+      "id": "col2_row5",
+      "file": "col2_row5.png",
+      "selector": {
+        "type": "native",
+        "index": 17,
+        "crop_px": [
+          0,
+          0,
+          960,
+          540
+        ]
+      }
+    },
+    {
+      "id": "col3_row5",
+      "file": "col3_row5.png",
+      "selector": {
+        "type": "native",
+        "index": 23,
+        "crop_px": [
+          0,
+          0,
+          960,
+          540
+        ]
+      }
+    },
+    {
+      "id": "col0_row6",
+      "file": "col0_row6.png",
+      "selector": {
+        "type": "native",
+        "index": 5,
+        "crop_px": [
+          0,
+          540,
+          960,
+          1080
+        ]
+      }
+    },
+    {
+      "id": "col1_row6",
+      "file": "col1_row6.png",
+      "selector": {
+        "type": "native",
+        "index": 11,
+        "crop_px": [
+          0,
+          540,
+          960,
+          1080
+        ]
+      }
+    },
+    {
+      "id": "col2_row6",
+      "file": "col2_row6.png",
+      "selector": {
+        "type": "native",
+        "index": 17,
+        "crop_px": [
+          0,
+          540,
+          960,
+          1080
+        ]
+      }
+    },
+    {
+      "id": "col3_row6",
+      "file": "col3_row6.png",
+      "selector": {
+        "type": "native",
+        "index": 23,
+        "crop_px": [
+          0,
+          540,
+          960,
+          1080
+        ]
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

@@ -1,0 +1,45 @@
+{
+  "case_id": "Q05",
+  "paper_title": "A Simple Framework for Contrastive Learning of Visual Representations",
+  "authors": [
+    "Ting Chen",
+    "Simon Kornblith",
+    "Mohammad Norouzi",
+    "Geoffrey Hinton"
+  ],
+  "year": 2020,
+  "source_url": "https://proceedings.mlr.press/v119/chen20j.html",
+  "pdf_url": "https://proceedings.mlr.press/v119/chen20j/chen20j.pdf",
+  "pdf_sha256": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+  "version": "official publisher/author PDF, SHA256 pinned",
+  "original_figure": "Figure 9",
+  "pdf_page_1based": 7,
+  "original_crop_pdf_bp": [
+    54,
+    274,
+    292,
+    430
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "SimCLR: batch size and training duration",
+  "chart_type": "60-bar grouped factorial comparison",
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "transcribed numeric annotations / calibrated source graphic coordinates"
+    },
+    {
+      "path": "extraction.json",
+      "role": "selected original PDF vector paths and explicit axis calibration"
+    }
+  ],
+  "attribution": "Reconstruction of Figure 9 in A Simple Framework for Contrastive Learning of Visual Representations (2020). Original authors: Ting Chen; Simon Kornblith; Mohammad Norouzi; Geoffrey Hinton. Scientific values are attributed to the original study; the editable layout and TeX reconstruction are newly authored.",
+  "method_context_pages_1based": [
+    6,
+    7
+  ],
+  "original_full_figure_included": true,
+  "original_reference_policy": "Pinned source URL plus executable crop/extraction verification recipe; no complete third-party PDF redistributed."
+}

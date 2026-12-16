@@ -1,0 +1,19 @@
+{
+  "mechanism": "episodic read-act-write loop",
+  "inputs": [
+    "goal g_t",
+    "observation o_t",
+    "memory M_t"
+  ],
+  "outputs": [
+    "action a_t",
+    "new observation o_(t+1)",
+    "updated memory M_(t+1)"
+  ],
+  "state_invariants": [
+    "append the observed transition, not the unexecuted proposal",
+    "policy context contains current inputs and retrieved episodes"
+  ],
+  "focus": "persistent evidence connects successive actions",
+  "counts_are_examples": false
+}

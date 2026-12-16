@@ -1,0 +1,47 @@
+{
+  "case_id": "Q28",
+  "paper_title": "iBOT: Image BERT Pre-Training with Online Tokenizer",
+  "authors": [
+    "Jinghao Zhou",
+    "Chen Wei",
+    "Huiyu Wang",
+    "Wei Shen",
+    "Cihang Xie",
+    "Alan Yuille",
+    "Tao Kong"
+  ],
+  "year": 2022,
+  "source_url": "https://openreview.net/forum?id=ydopy-e6Dg",
+  "pdf_url": "https://arxiv.org/pdf/2111.07832v3",
+  "pdf_sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f",
+  "version": "arXiv:2111.07832v3, 2022-01-27; PDF states ICLR 2022",
+  "original_figure": "Figure 12",
+  "pdf_page_1based": 21,
+  "original_crop_pdf_bp": [
+    316,
+    85,
+    494,
+    222
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "iBOT: representation quality and training duration",
+  "chart_type": "six-method unequal-duration learning curves",
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "transcribed numeric annotations / calibrated source graphic coordinates"
+    },
+    {
+      "path": "extraction.json",
+      "role": "selected original PDF vector paths and explicit axis calibration"
+    }
+  ],
+  "attribution": "Reconstruction of Figure 12 in iBOT: Image BERT Pre-Training with Online Tokenizer (2022). Original authors: Jinghao Zhou; Chen Wei; Huiyu Wang; Wei Shen; Cihang Xie; Alan Yuille; Tao Kong. Scientific values are attributed to the original study; the editable layout and TeX reconstruction are newly authored.",
+  "method_context_pages_1based": [
+    21
+  ],
+  "original_full_figure_included": true,
+  "original_reference_policy": "Pinned source URL plus executable crop/extraction verification recipe; no complete third-party PDF redistributed."
+}

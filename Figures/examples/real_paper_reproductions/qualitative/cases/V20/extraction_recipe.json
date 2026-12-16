@@ -1,0 +1,209 @@
+{
+  "source": {
+    "title": "SAM 2: Segment Anything in Images and Videos",
+    "authors": [
+      "Nikhila Ravi",
+      "Valentin Gabeur",
+      "Yuan-Ting Hu",
+      "Ronghang Hu",
+      "Chaitanya Ryali",
+      "Tengyu Ma",
+      "Haitham Khedr",
+      "Roman Rädle",
+      "Chloe Rolland",
+      "Laura Gustafson",
+      "Eric Mintun",
+      "Junting Pan",
+      "Kalyan Vasudev Alwala",
+      "Nicolas Carion",
+      "Chao-Yuan Wu",
+      "Ross Girshick",
+      "Piotr Dollár",
+      "Christoph Feichtenhofer"
+    ],
+    "year": 2025,
+    "venue": "ICLR 2025",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/45c1f6a8cbf2da59ebf2c802b4f742cd-Paper-Conference.pdf",
+    "figure": "17",
+    "page_1based": 37,
+    "pdf_sha256": "6c07c6ecf2f592e3f7f9833409b8ec63232e2193b4ab4edb7db575805f27c028",
+    "figure_bbox_pdf_pt": [
+      127,
+      81,
+      485,
+      275
+    ],
+    "examined_version": "Official ICLR 2025 proceedings PDF; PDF states published as conference paper at ICLR 2025"
+  },
+  "assets": [
+    {
+      "id": "frame_0_0",
+      "file": "frame_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          141,
+          36,
+          771,
+          1036
+        ]
+      }
+    },
+    {
+      "id": "frame_0_1",
+      "file": "frame_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          799,
+          36,
+          1429,
+          1036
+        ]
+      }
+    },
+    {
+      "id": "frame_0_2",
+      "file": "frame_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1456,
+          36,
+          2087,
+          1036
+        ]
+      }
+    },
+    {
+      "id": "frame_0_3",
+      "file": "frame_0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2115,
+          36,
+          2745,
+          1036
+        ]
+      }
+    },
+    {
+      "id": "frame_0_4",
+      "file": "frame_0_4.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2773,
+          36,
+          3403,
+          1036
+        ]
+      }
+    },
+    {
+      "id": "frame_0_5",
+      "file": "frame_0_5.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3431,
+          36,
+          4061,
+          1036
+        ]
+      }
+    },
+    {
+      "id": "frame_1_0",
+      "file": "frame_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          141,
+          1177,
+          771,
+          2177
+        ]
+      }
+    },
+    {
+      "id": "frame_1_1",
+      "file": "frame_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          799,
+          1177,
+          1429,
+          2177
+        ]
+      }
+    },
+    {
+      "id": "frame_1_2",
+      "file": "frame_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1456,
+          1177,
+          2087,
+          2177
+        ]
+      }
+    },
+    {
+      "id": "frame_1_3",
+      "file": "frame_1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2115,
+          1177,
+          2745,
+          2177
+        ]
+      }
+    },
+    {
+      "id": "frame_1_4",
+      "file": "frame_1_4.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2773,
+          1177,
+          3403,
+          2177
+        ]
+      }
+    },
+    {
+      "id": "frame_1_5",
+      "file": "frame_1_5.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3431,
+          1177,
+          4061,
+          2177
+        ]
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

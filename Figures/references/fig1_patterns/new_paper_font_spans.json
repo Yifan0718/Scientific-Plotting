@@ -1,0 +1,3384 @@
+[
+  {
+    "paper": "mae",
+    "pdf_page": 1,
+    "region_bbox": [
+      309,
+      201,
+      550,
+      337
+    ],
+    "font_counts": [
+      {
+        "font": "ArialMT",
+        "size": 6.332,
+        "spans": 4
+      },
+      {
+        "font": "Times-Roman",
+        "size": 4.749,
+        "spans": 2
+      }
+    ],
+    "spans": [
+      {
+        "font": "ArialMT",
+        "size": 6.332,
+        "bbox": [
+          383.56,
+          261.86,
+          406.44,
+          270.29
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "Times-Roman",
+        "size": 4.749,
+        "bbox": [
+          479.21,
+          300.29,
+          487.28,
+          305.04
+        ],
+        "character_count": 4
+      },
+      {
+        "font": "Times-Roman",
+        "size": 4.749,
+        "bbox": [
+          440.03,
+          300.29,
+          448.1,
+          305.04
+        ],
+        "character_count": 4
+      },
+      {
+        "font": "ArialMT",
+        "size": 6.332,
+        "bbox": [
+          451.12,
+          261.86,
+          474.0,
+          270.29
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "ArialMT",
+        "size": 6.332,
+        "bbox": [
+          325.73,
+          289.64,
+          339.46,
+          298.07
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "ArialMT",
+        "size": 6.332,
+        "bbox": [
+          513.28,
+          289.64,
+          529.47,
+          298.07
+        ],
+        "character_count": 6
+      }
+    ]
+  },
+  {
+    "paper": "ijepa",
+    "pdf_page": 3,
+    "region_bbox": [
+      306,
+      66,
+      548,
+      301
+    ],
+    "font_counts": [
+      {
+        "font": "CMSS8",
+        "size": 7.213,
+        "spans": 7
+      },
+      {
+        "font": "URWPalladioL-Ital",
+        "size": 7.213,
+        "spans": 5
+      },
+      {
+        "font": "PazoMath-Italic",
+        "size": 5.41,
+        "spans": 5
+      },
+      {
+        "font": "URWPalladioL-Roma",
+        "size": 5.41,
+        "spans": 1
+      },
+      {
+        "font": "URWPalladioL-Ital",
+        "size": 8.114,
+        "spans": 1
+      },
+      {
+        "font": "URWPalladioL-Roma",
+        "size": 6.311,
+        "spans": 1
+      }
+    ],
+    "spans": [
+      {
+        "font": "URWPalladioL-Ital",
+        "size": 7.213,
+        "bbox": [
+          363.46,
+          136.82,
+          365.47,
+          145.81
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "PazoMath-Italic",
+        "size": 5.41,
+        "bbox": [
+          365.8,
+          141.02,
+          368.21,
+          146.48
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "URWPalladioL-Ital",
+        "size": 7.213,
+        "bbox": [
+          464.91,
+          135.65,
+          468.51,
+          144.64
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "PazoMath-Italic",
+        "size": 5.41,
+        "bbox": [
+          468.6,
+          139.56,
+          471.79,
+          145.02
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "URWPalladioL-Ital",
+        "size": 7.213,
+        "bbox": [
+          464.91,
+          96.81,
+          468.51,
+          105.8
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "PazoMath-Italic",
+        "size": 5.41,
+        "bbox": [
+          468.6,
+          100.72,
+          471.79,
+          106.18
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "URWPalladioL-Ital",
+        "size": 7.213,
+        "bbox": [
+          464.91,
+          174.49,
+          468.51,
+          183.48
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "PazoMath-Italic",
+        "size": 5.41,
+        "bbox": [
+          468.6,
+          178.4,
+          471.79,
+          183.86
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "URWPalladioL-Ital",
+        "size": 7.213,
+        "bbox": [
+          363.46,
+          255.15,
+          365.46,
+          264.13
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "URWPalladioL-Roma",
+        "size": 5.41,
+        "bbox": [
+          365.46,
+          256.83,
+          368.36,
+          264.18
+        ],
+        "character_count": 2
+      },
+      {
+        "font": "PazoMath-Italic",
+        "size": 5.41,
+        "bbox": [
+          365.8,
+          260.0,
+          368.2,
+          265.46
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "URWPalladioL-Ital",
+        "size": 8.114,
+        "bbox": [
+          533.89,
+          265.64,
+          538.4,
+          275.75
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "URWPalladioL-Roma",
+        "size": 6.311,
+        "bbox": [
+          538.5,
+          268.84,
+          541.66,
+          276.58
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSS8",
+        "size": 7.213,
+        "bbox": [
+          353.83,
+          87.68,
+          377.48,
+          94.97
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "CMSS8",
+        "size": 7.213,
+        "bbox": [
+          353.26,
+          94.65,
+          378.05,
+          101.94
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "CMSS8",
+        "size": 7.213,
+        "bbox": [
+          454.5,
+          74.73,
+          482.46,
+          82.02
+        ],
+        "character_count": 9
+      },
+      {
+        "font": "CMSS8",
+        "size": 7.213,
+        "bbox": [
+          356.23,
+          206.04,
+          375.09,
+          213.34
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "CMSS8",
+        "size": 7.213,
+        "bbox": [
+          353.26,
+          213.01,
+          378.05,
+          220.31
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "CMSS8",
+        "size": 7.213,
+        "bbox": [
+          319.96,
+          228.92,
+          338.81,
+          236.21
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "CMSS8",
+        "size": 7.213,
+        "bbox": [
+          317.55,
+          111.26,
+          341.2,
+          118.55
+        ],
+        "character_count": 7
+      }
+    ]
+  },
+  {
+    "paper": "byol",
+    "pdf_page": 4,
+    "region_bbox": [
+      112,
+      67,
+      508,
+      208
+    ],
+    "font_counts": [
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "spans": 17
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "spans": 14
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "spans": 12
+      },
+      {
+        "font": "CMSY7",
+        "size": 5.477,
+        "spans": 5
+      }
+    ],
+    "spans": [
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          142.25,
+          144.56,
+          146.71,
+          152.39
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          213.98,
+          115.77,
+          217.77,
+          123.59
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          283.87,
+          115.01,
+          287.7,
+          122.83
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          287.73,
+          117.9,
+          290.71,
+          123.38
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          355.5,
+          115.18,
+          359.14,
+          123.01
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          359.18,
+          118.07,
+          362.16,
+          123.55
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          420.48,
+          116.04,
+          423.97,
+          123.86
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          423.97,
+          118.93,
+          426.95,
+          124.41
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          427.55,
+          116.04,
+          430.58,
+          123.86
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          430.56,
+          116.04,
+          434.2,
+          123.86
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          434.24,
+          118.93,
+          437.22,
+          124.41
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          437.73,
+          116.04,
+          440.76,
+          123.86
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          212.88,
+          174.61,
+          216.67,
+          182.44
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY7",
+        "size": 5.477,
+        "bbox": [
+          216.94,
+          173.37,
+          218.74,
+          182.86
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          283.92,
+          172.97,
+          287.76,
+          180.8
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY7",
+        "size": 5.477,
+        "bbox": [
+          288.07,
+          171.73,
+          289.87,
+          181.22
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          287.79,
+          176.99,
+          290.63,
+          182.47
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          355.56,
+          172.97,
+          359.2,
+          180.8
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY7",
+        "size": 5.477,
+        "bbox": [
+          359.61,
+          171.73,
+          361.41,
+          181.22
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          359.24,
+          176.99,
+          362.08,
+          182.47
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          420.5,
+          172.97,
+          430.7,
+          180.8
+        ],
+        "character_count": 3
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          430.68,
+          172.97,
+          434.32,
+          180.8
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY7",
+        "size": 5.477,
+        "bbox": [
+          434.73,
+          171.73,
+          436.53,
+          181.22
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          434.35,
+          176.99,
+          437.2,
+          182.47
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          437.75,
+          172.97,
+          440.78,
+          180.8
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          208.3,
+          85.45,
+          223.75,
+          93.27
+        ],
+        "character_count": 4
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          135.35,
+          108.79,
+          153.56,
+          116.61
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          134.5,
+          118.21,
+          154.56,
+          126.03
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          263.25,
+          84.69,
+          311.98,
+          92.51
+        ],
+        "character_count": 14
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          341.86,
+          84.69,
+          376.54,
+          92.51
+        ],
+        "character_count": 10
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          413.49,
+          84.79,
+          447.89,
+          92.61
+        ],
+        "character_count": 10
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          178.84,
+          116.49,
+          181.66,
+          124.31
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          248.1,
+          101.64,
+          251.93,
+          109.47
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          251.97,
+          104.53,
+          254.95,
+          110.01
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          319.69,
+          100.61,
+          323.41,
+          108.44
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          323.46,
+          103.5,
+          326.44,
+          108.98
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          395.62,
+          100.61,
+          399.11,
+          108.44
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          399.11,
+          103.5,
+          402.08,
+          108.98
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          177.74,
+          174.61,
+          180.56,
+          182.44
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY7",
+        "size": 5.477,
+        "bbox": [
+          180.57,
+          173.37,
+          182.37,
+          182.86
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          248.16,
+          187.66,
+          251.99,
+          195.49
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          252.02,
+          190.56,
+          254.87,
+          196.03
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.824,
+        "bbox": [
+          319.74,
+          186.63,
+          323.47,
+          194.46
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.477,
+        "bbox": [
+          323.51,
+          189.52,
+          326.36,
+          195.0
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          395.58,
+          186.99,
+          402.6,
+          194.82
+        ],
+        "character_count": 2
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          435.33,
+          145.59,
+          447.64,
+          153.42
+        ],
+        "character_count": 4
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          459.89,
+          116.8,
+          480.33,
+          124.62
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "CMR10",
+        "size": 7.824,
+        "bbox": [
+          459.88,
+          173.32,
+          480.45,
+          181.14
+        ],
+        "character_count": 6
+      }
+    ]
+  },
+  {
+    "paper": "ddpm",
+    "pdf_page": 2,
+    "region_bbox": [
+      153,
+      68,
+      464,
+      115
+    ],
+    "font_counts": [
+      {
+        "font": "CMMI7",
+        "size": 5.522,
+        "spans": 5
+      },
+      {
+        "font": "CMSY10",
+        "size": 11.832,
+        "spans": 4
+      },
+      {
+        "font": "CMR10",
+        "size": 7.888,
+        "spans": 4
+      },
+      {
+        "font": "CMBX10",
+        "size": 7.888,
+        "spans": 4
+      },
+      {
+        "font": "CMBX10",
+        "size": 11.832,
+        "spans": 3
+      },
+      {
+        "font": "CMMI7",
+        "size": 8.283,
+        "spans": 2
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.888,
+        "spans": 2
+      },
+      {
+        "font": "CMSY7",
+        "size": 5.522,
+        "spans": 2
+      },
+      {
+        "font": "CMR7",
+        "size": 5.522,
+        "spans": 2
+      },
+      {
+        "font": "CMSY10",
+        "size": 7.888,
+        "spans": 2
+      },
+      {
+        "font": "CMBX7",
+        "size": 8.283,
+        "spans": 1
+      },
+      {
+        "font": "CMMI5",
+        "size": 5.916,
+        "spans": 1
+      },
+      {
+        "font": "CMSY5",
+        "size": 5.916,
+        "spans": 1
+      },
+      {
+        "font": "CMR5",
+        "size": 5.916,
+        "spans": 1
+      },
+      {
+        "font": "CMR7",
+        "size": 8.283,
+        "spans": 1
+      }
+    ],
+    "spans": [
+      {
+        "font": "CMSY10",
+        "size": 11.832,
+        "bbox": [
+          270.01,
+          83.59,
+          291.97,
+          107.05
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMBX10",
+        "size": 11.832,
+        "bbox": [
+          162.45,
+          80.17,
+          169.62,
+          92.0
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 8.283,
+        "bbox": [
+          169.64,
+          84.6,
+          175.22,
+          92.89
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY10",
+        "size": 11.832,
+        "bbox": [
+          185.13,
+          79.87,
+          243.62,
+          100.4
+        ],
+        "character_count": 11
+      },
+      {
+        "font": "CMBX10",
+        "size": 11.832,
+        "bbox": [
+          253.31,
+          80.17,
+          260.48,
+          92.0
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 8.283,
+        "bbox": [
+          260.5,
+          84.6,
+          264.07,
+          92.89
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY10",
+        "size": 11.832,
+        "bbox": [
+          274.34,
+          79.87,
+          315.56,
+          100.4
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "CMBX7",
+        "size": 8.283,
+        "bbox": [
+          315.56,
+          82.82,
+          326.6,
+          91.11
+        ],
+        "character_count": 2
+      },
+      {
+        "font": "CMMI5",
+        "size": 5.916,
+        "bbox": [
+          326.61,
+          85.79,
+          329.94,
+          91.7
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY5",
+        "size": 5.916,
+        "bbox": [
+          329.94,
+          85.54,
+          336.35,
+          95.81
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR5",
+        "size": 5.916,
+        "bbox": [
+          336.35,
+          85.79,
+          340.38,
+          91.7
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY10",
+        "size": 11.832,
+        "bbox": [
+          340.38,
+          79.87,
+          404.87,
+          101.58
+        ],
+        "character_count": 12
+      },
+      {
+        "font": "CMBX10",
+        "size": 11.832,
+        "bbox": [
+          404.87,
+          80.17,
+          421.16,
+          92.0
+        ],
+        "character_count": 2
+      },
+      {
+        "font": "CMR7",
+        "size": 8.283,
+        "bbox": [
+          421.17,
+          84.6,
+          425.88,
+          92.89
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.888,
+        "bbox": [
+          276.05,
+          72.2,
+          280.02,
+          80.09
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.522,
+        "bbox": [
+          280.02,
+          75.16,
+          283.02,
+          80.68
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR10",
+        "size": 7.888,
+        "bbox": [
+          283.58,
+          72.2,
+          286.65,
+          80.09
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMBX10",
+        "size": 7.888,
+        "bbox": [
+          286.65,
+          72.2,
+          291.43,
+          80.09
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.522,
+        "bbox": [
+          291.44,
+          75.16,
+          293.82,
+          80.68
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY7",
+        "size": 5.522,
+        "bbox": [
+          293.82,
+          74.98,
+          298.75,
+          84.55
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR7",
+        "size": 5.522,
+        "bbox": [
+          298.75,
+          75.16,
+          301.9,
+          80.68
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY10",
+        "size": 7.888,
+        "bbox": [
+          302.29,
+          72.0,
+          304.48,
+          85.69
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMBX10",
+        "size": 7.888,
+        "bbox": [
+          304.48,
+          72.2,
+          309.26,
+          80.09
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.522,
+        "bbox": [
+          309.27,
+          75.16,
+          311.65,
+          80.68
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR10",
+        "size": 7.888,
+        "bbox": [
+          312.05,
+          72.2,
+          315.11,
+          80.09
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI10",
+        "size": 7.888,
+        "bbox": [
+          277.68,
+          106.87,
+          281.2,
+          114.76
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR10",
+        "size": 7.888,
+        "bbox": [
+          281.49,
+          106.87,
+          284.55,
+          114.76
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMBX10",
+        "size": 7.888,
+        "bbox": [
+          284.55,
+          106.87,
+          289.34,
+          114.76
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.522,
+        "bbox": [
+          289.34,
+          109.83,
+          291.72,
+          115.35
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY10",
+        "size": 7.888,
+        "bbox": [
+          292.12,
+          106.67,
+          294.31,
+          120.36
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMBX10",
+        "size": 7.888,
+        "bbox": [
+          294.31,
+          106.87,
+          299.09,
+          114.76
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMMI7",
+        "size": 5.522,
+        "bbox": [
+          299.1,
+          109.83,
+          301.48,
+          115.35
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMSY7",
+        "size": 5.522,
+        "bbox": [
+          301.48,
+          109.65,
+          306.41,
+          119.22
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR7",
+        "size": 5.522,
+        "bbox": [
+          306.41,
+          109.83,
+          309.55,
+          115.35
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "CMR10",
+        "size": 7.888,
+        "bbox": [
+          309.95,
+          106.87,
+          313.01,
+          114.76
+        ],
+        "character_count": 1
+      }
+    ]
+  },
+  {
+    "paper": "react",
+    "pdf_page": 2,
+    "region_bbox": [
+      109,
+      79,
+      506,
+      403
+    ],
+    "font_counts": [
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "spans": 161
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "spans": 14
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 11.104,
+        "spans": 2
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 3.701,
+        "spans": 1
+      }
+    ],
+    "spans": [
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          265.74,
+          335.1,
+          271.33
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          335.08,
+          265.74,
+          349.89,
+          271.33
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          349.87,
+          265.74,
+          352.84,
+          271.33
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          352.83,
+          265.74,
+          487.13,
+          271.33
+        ],
+        "character_count": 45
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          271.66,
+          486.12,
+          277.25
+        ],
+        "character_count": 58
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          491.51,
+          271.66,
+          497.44,
+          277.25
+        ],
+        "character_count": 2
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          277.58,
+          335.1,
+          283.17
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          335.08,
+          277.58,
+          383.85,
+          283.17
+        ],
+        "character_count": 17
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          283.5,
+          335.1,
+          289.1
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          335.08,
+          283.5,
+          444.94,
+          289.1
+        ],
+        "character_count": 37
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 3.701,
+        "bbox": [
+          314.37,
+          292.35,
+          483.16,
+          296.54
+        ],
+        "character_count": 76
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          299.85,
+          329.17,
+          305.44
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          329.16,
+          299.85,
+          393.21,
+          305.44
+        ],
+        "character_count": 22
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          304.82,
+          329.17,
+          310.42
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          329.16,
+          304.82,
+          483.14,
+          310.42
+        ],
+        "character_count": 52
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          487.98,
+          304.82,
+          490.94,
+          310.42
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          310.75,
+          429.86,
+          316.34
+        ],
+        "character_count": 39
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          322.59,
+          329.17,
+          328.18
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          329.16,
+          322.59,
+          454.29,
+          328.18
+        ],
+        "character_count": 42
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          328.51,
+          329.17,
+          334.11
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          329.16,
+          328.51,
+          494.99,
+          334.11
+        ],
+        "character_count": 56
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          500.2,
+          328.51,
+          503.16,
+          334.11
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          340.36,
+          335.09,
+          345.95
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          335.08,
+          340.36,
+          349.89,
+          345.95
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          349.87,
+          340.36,
+          352.84,
+          345.95
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          352.83,
+          340.36,
+          486.09,
+          345.95
+        ],
+        "character_count": 45
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          490.27,
+          340.36,
+          493.23,
+          345.95
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          346.28,
+          379.52,
+          351.87
+        ],
+        "character_count": 22
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          379.52,
+          346.28,
+          384.52,
+          351.87
+        ],
+        "character_count": 2
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          352.2,
+          329.17,
+          357.8
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          329.16,
+          352.2,
+          380.99,
+          357.8
+        ],
+        "character_count": 18
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          358.13,
+          329.17,
+          363.72
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          329.16,
+          358.13,
+          396.26,
+          363.72
+        ],
+        "character_count": 23
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          369.97,
+          332.13,
+          375.56
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          332.12,
+          369.97,
+          380.9,
+          375.56
+        ],
+        "character_count": 17
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          375.89,
+          335.08,
+          381.48
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          335.08,
+          375.89,
+          394.3,
+          381.48
+        ],
+        "character_count": 20
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          387.74,
+          332.13,
+          393.33
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          332.12,
+          387.74,
+          445.03,
+          393.33
+        ],
+        "character_count": 38
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          393.66,
+          332.13,
+          399.25
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          332.12,
+          393.66,
+          465.56,
+          399.25
+        ],
+        "character_count": 45
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          136.44,
+          127.92,
+          174.93,
+          133.51
+        ],
+        "character_count": 13
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          119.69,
+          138.26,
+          140.42,
+          143.85
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          140.41,
+          138.26,
+          155.21,
+          143.85
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          123.91,
+          155.6,
+          189.05,
+          161.19
+        ],
+        "character_count": 22
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          117.35,
+          164.37,
+          138.08,
+          169.96
+        ],
+        "character_count": 7
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          138.06,
+          164.37,
+          196.0,
+          169.96
+        ],
+        "character_count": 20
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          117.35,
+          171.18,
+          196.67,
+          176.77
+        ],
+        "character_count": 28
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          117.35,
+          177.99,
+          187.51,
+          183.58
+        ],
+        "character_count": 24
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          117.35,
+          184.8,
+          190.56,
+          190.39
+        ],
+        "character_count": 25
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          117.35,
+          191.61,
+          199.72,
+          197.2
+        ],
+        "character_count": 28
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          117.35,
+          198.42,
+          196.67,
+          204.01
+        ],
+        "character_count": 27
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          117.35,
+          205.23,
+          190.56,
+          210.82
+        ],
+        "character_count": 25
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          117.35,
+          212.04,
+          187.51,
+          217.63
+        ],
+        "character_count": 24
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          117.35,
+          218.85,
+          135.12,
+          224.44
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          117.35,
+          231.83,
+          135.12,
+          237.42
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          135.1,
+          231.83,
+          199.15,
+          237.42
+        ],
+        "character_count": 22
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          117.35,
+          238.64,
+          132.16,
+          244.24
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          235.2,
+          127.92,
+          276.66,
+          133.51
+        ],
+        "character_count": 14
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          136.85,
+          225.89,
+          142.44
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          225.88,
+          136.85,
+          228.84,
+          142.44
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          228.93,
+          136.85,
+          246.7,
+          142.44
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          246.68,
+          136.85,
+          292.4,
+          142.44
+        ],
+        "character_count": 16
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          143.66,
+          225.89,
+          149.25
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          225.88,
+          143.66,
+          296.03,
+          149.25
+        ],
+        "character_count": 24
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          150.47,
+          255.5,
+          156.06
+        ],
+        "character_count": 16
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          165.01,
+          225.89,
+          170.61
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          225.88,
+          165.01,
+          228.84,
+          170.61
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          228.93,
+          165.01,
+          246.7,
+          170.61
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          246.68,
+          165.01,
+          283.24,
+          170.61
+        ],
+        "character_count": 13
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          171.82,
+          225.89,
+          177.42
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          225.88,
+          171.82,
+          296.03,
+          177.42
+        ],
+        "character_count": 24
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          178.63,
+          255.5,
+          184.23
+        ],
+        "character_count": 16
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          193.18,
+          225.89,
+          198.77
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          225.88,
+          193.18,
+          228.84,
+          198.77
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          228.93,
+          193.18,
+          246.7,
+          198.77
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          246.68,
+          193.18,
+          280.19,
+          198.77
+        ],
+        "character_count": 12
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          199.99,
+          244.68,
+          205.58
+        ],
+        "character_count": 13
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          206.8,
+          225.89,
+          212.39
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          225.88,
+          206.8,
+          274.65,
+          212.39
+        ],
+        "character_count": 17
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          213.61,
+          287.44,
+          219.21
+        ],
+        "character_count": 27
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          220.42,
+          237.74,
+          226.02
+        ],
+        "character_count": 10
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          208.12,
+          234.97,
+          225.89,
+          240.56
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          225.88,
+          234.97,
+          228.84,
+          240.56
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          228.93,
+          234.97,
+          246.7,
+          240.56
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          246.68,
+          234.97,
+          261.86,
+          240.56
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          368.9,
+          86.79,
+          442.93,
+          92.38
+        ],
+        "character_count": 25
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          96.72,
+          343.98,
+          102.32
+        ],
+        "character_count": 10
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          343.96,
+          96.72,
+          478.25,
+          102.32
+        ],
+        "character_count": 45
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          102.65,
+          468.35,
+          108.24
+        ],
+        "character_count": 52
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          108.57,
+          332.14,
+          114.16
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          332.12,
+          108.57,
+          335.08,
+          114.16
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          335.18,
+          108.57,
+          352.94,
+          114.16
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          352.93,
+          108.57,
+          394.39,
+          114.16
+        ],
+        "character_count": 14
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          114.49,
+          332.14,
+          120.08
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          332.12,
+          114.49,
+          483.23,
+          120.08
+        ],
+        "character_count": 51
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          487.89,
+          114.49,
+          490.85,
+          120.08
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          120.41,
+          486.12,
+          126.01
+        ],
+        "character_count": 58
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          491.51,
+          120.41,
+          494.47,
+          126.01
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          126.34,
+          411.17,
+          131.93
+        ],
+        "character_count": 33
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          138.18,
+          343.98,
+          143.77
+        ],
+        "character_count": 10
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          343.96,
+          138.18,
+          486.19,
+          143.77
+        ],
+        "character_count": 48
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          490.56,
+          138.18,
+          493.52,
+          143.77
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          144.1,
+          471.31,
+          149.69
+        ],
+        "character_count": 53
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          476.24,
+          144.1,
+          494.47,
+          149.69
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          150.03,
+          465.67,
+          155.62
+        ],
+        "character_count": 51
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          155.95,
+          332.14,
+          161.54
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          332.12,
+          155.95,
+          335.08,
+          161.54
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          335.18,
+          155.95,
+          352.94,
+          161.54
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          352.93,
+          155.95,
+          385.5,
+          161.54
+        ],
+        "character_count": 11
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          161.87,
+          332.14,
+          167.46
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          332.12,
+          161.87,
+          477.31,
+          167.46
+        ],
+        "character_count": 49
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          481.78,
+          161.87,
+          484.74,
+          167.46
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          167.79,
+          470.04,
+          173.38
+        ],
+        "character_count": 53
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          173.71,
+          359.72,
+          179.31
+        ],
+        "character_count": 16
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          185.56,
+          343.98,
+          191.15
+        ],
+        "character_count": 10
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          343.96,
+          185.56,
+          490.47,
+          191.15
+        ],
+        "character_count": 49
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          191.48,
+          363.05,
+          197.07
+        ],
+        "character_count": 17
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          197.4,
+          332.14,
+          203.0
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          332.12,
+          197.4,
+          335.08,
+          203.0
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          335.18,
+          197.4,
+          352.94,
+          203.0
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          352.93,
+          197.4,
+          420.03,
+          203.0
+        ],
+        "character_count": 23
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          203.33,
+          332.14,
+          208.92
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          332.12,
+          203.33,
+          486.2,
+          208.92
+        ],
+        "character_count": 52
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          215.17,
+          343.98,
+          220.76
+        ],
+        "character_count": 10
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          343.96,
+          215.17,
+          483.22,
+          220.76
+        ],
+        "character_count": 47
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          487.5,
+          215.17,
+          490.47,
+          220.76
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          221.09,
+          482.26,
+          226.69
+        ],
+        "character_count": 57
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          227.02,
+          382.48,
+          232.61
+        ],
+        "character_count": 23
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          314.37,
+          232.94,
+          332.14,
+          238.53
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          332.12,
+          232.94,
+          335.08,
+          238.53
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          335.18,
+          232.94,
+          352.94,
+          238.53
+        ],
+        "character_count": 6
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          352.93,
+          232.94,
+          426.14,
+          238.53
+        ],
+        "character_count": 25
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 11.104,
+        "bbox": [
+          483.95,
+          232.51,
+          494.32,
+          246.41
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          118.41,
+          97.15,
+          143.58,
+          103.09
+        ],
+        "character_count": 8
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          143.57,
+          97.15,
+          294.59,
+          103.09
+        ],
+        "character_count": 48
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          290.17,
+          97.15,
+          293.32,
+          103.09
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          118.41,
+          104.39,
+          278.87,
+          110.33
+        ],
+        "character_count": 51
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          274.17,
+          104.39,
+          277.32,
+          110.33
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          118.41,
+          111.62,
+          200.21,
+          117.56
+        ],
+        "character_count": 26
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          192.87,
+          299.11,
+          234.32,
+          304.7
+        ],
+        "character_count": 14
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          302.99,
+          133.01,
+          308.58
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          133.0,
+          302.99,
+          184.83,
+          308.58
+        ],
+        "character_count": 18
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          308.91,
+          133.01,
+          314.5
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          133.0,
+          308.91,
+          212.31,
+          314.5
+        ],
+        "character_count": 27
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          320.76,
+          133.01,
+          326.35
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          133.0,
+          320.76,
+          181.77,
+          326.35
+        ],
+        "character_count": 17
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          326.68,
+          133.01,
+          332.27
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          133.0,
+          326.68,
+          289.94,
+          332.27
+        ],
+        "character_count": 53
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          294.87,
+          326.68,
+          297.83,
+          332.27
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          332.6,
+          230.73,
+          338.19
+        ],
+        "character_count": 38
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          338.52,
+          121.17,
+          344.11
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          344.44,
+          133.01,
+          350.04
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          133.0,
+          344.44,
+          193.99,
+          350.04
+        ],
+        "character_count": 21
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          350.37,
+          133.01,
+          355.96
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          133.0,
+          350.37,
+          272.17,
+          355.96
+        ],
+        "character_count": 47
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          276.55,
+          350.37,
+          279.51,
+          355.96
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          356.29,
+          197.52,
+          361.88
+        ],
+        "character_count": 27
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          368.13,
+          133.01,
+          373.73
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          133.0,
+          368.13,
+          252.02,
+          373.73
+        ],
+        "character_count": 40
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          374.06,
+          133.01,
+          379.65
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          133.0,
+          374.06,
+          190.93,
+          379.65
+        ],
+        "character_count": 20
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          386.79,
+          133.01,
+          392.38
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          133.0,
+          386.79,
+          252.02,
+          392.38
+        ],
+        "character_count": 40
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          118.2,
+          393.6,
+          133.01,
+          399.19
+        ],
+        "character_count": 5
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          133.0,
+          393.6,
+          190.93,
+          399.19
+        ],
+        "character_count": 20
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          368.55,
+          257.82,
+          442.58,
+          263.41
+        ],
+        "character_count": 25
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 11.104,
+        "bbox": [
+          485.34,
+          388.0,
+          495.71,
+          401.9
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          119.29,
+          265.54,
+          292.33,
+          271.48
+        ],
+        "character_count": 55
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          287.27,
+          265.54,
+          290.42,
+          271.48
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          119.29,
+          271.83,
+          301.77,
+          277.77
+        ],
+        "character_count": 58
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          296.43,
+          271.83,
+          299.58,
+          277.77
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          119.29,
+          278.12,
+          279.75,
+          284.06
+        ],
+        "character_count": 51
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          275.05,
+          278.12,
+          278.2,
+          284.06
+        ],
+        "character_count": 1
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          119.29,
+          284.42,
+          169.63,
+          290.36
+        ],
+        "character_count": 16
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 5.244,
+        "bbox": [
+          169.61,
+          284.42,
+          282.88,
+          290.36
+        ],
+        "character_count": 36
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          193.1,
+          257.82,
+          228.64,
+          263.41
+        ],
+        "character_count": 12
+      },
+      {
+        "font": "font0000000028ee1bae",
+        "size": 4.935,
+        "bbox": [
+          188.86,
+          86.79,
+          230.32,
+          92.38
+        ],
+        "character_count": 14
+      }
+    ]
+  }
+]

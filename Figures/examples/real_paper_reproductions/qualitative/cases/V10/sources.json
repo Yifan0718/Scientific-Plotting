@@ -1,0 +1,388 @@
+{
+  "paper": {
+    "key": "real_v10",
+    "title": "SVGDreamer: Text Guided SVG Generation with Diffusion Model",
+    "authors": [
+      "Ximing Xing",
+      "Haitao Zhou",
+      "Chuang Wang",
+      "Jing Zhang",
+      "Dong Xu",
+      "Qian Yu"
+    ],
+    "year": 2024,
+    "venue": "CVPR 2024",
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xing_SVGDreamer_Text_Guided_SVG_Generation_with_Diffusion_Model_CVPR_2024_paper.pdf"
+  },
+  "examined_version": "Official CVPR 2024 open-access proceedings PDF; selected Figure 6 is on PDF page 8.",
+  "figure_number": "6",
+  "pdf_page_1based": 8,
+  "source_pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xing_SVGDreamer_Text_Guided_SVG_Generation_with_Diffusion_Model_CVPR_2024_paper.pdf",
+  "source_pdf_sha256": "bfa49d46c167980db139fbdc8701d54defdc744df67982dc93d5747d38e473c0",
+  "original_figure_bbox_pdf_pt": [
+    49,
+    392,
+    287,
+    490
+  ],
+  "original_figure_complete": true,
+  "style": "semantic_components_vs_path_accumulation",
+  "license": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Ximing Xing; Haitao Zhou; Chuang Wang; Jing Zhang; Dong Xu; Qian Yu. SVGDreamer: Text Guided SVG Generation with Diffusion Model. CVPR 2024, 2024. Figure 6.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xing_SVGDreamer_Text_Guided_SVG_Generation_with_Diffusion_Model_CVPR_2024_paper.pdf"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "decomp_0_0",
+      "file": "assets/decomp_0_0.png",
+      "meaning": "SIVE components, cell 1",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          85.1,
+          392.4,
+          125.4,
+          432.5
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          85.1,
+          392.4,
+          125.4,
+          432.5
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "f75b2f80f88ef034efad21b2e72da7b624d3b16e9d2c1bcfc49373e80aa139d9",
+      "asset_pixel_sha256": "f75b2f80f88ef034efad21b2e72da7b624d3b16e9d2c1bcfc49373e80aa139d9",
+      "asset_file_sha256": "25089772b3f094bdd56a5de1afae04bd808caf973e3eafd61c301b8e2e1fd06d",
+      "dimensions": [
+        162,
+        161
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "decomp_0_1",
+      "file": "assets/decomp_0_1.png",
+      "meaning": "SIVE components, cell 2",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          125.35,
+          392.4,
+          165.65,
+          432.5
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          125.35,
+          392.4,
+          165.65,
+          432.5
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "a5a1274560c107db55452c4e709c1e0d4de99d700e80f5efd59e57180c1173c5",
+      "asset_pixel_sha256": "a5a1274560c107db55452c4e709c1e0d4de99d700e80f5efd59e57180c1173c5",
+      "asset_file_sha256": "bb1ee83220906c6804d0b6bb9b0aa2a97c0e984d03ae4188ef8cf0465d3e58a3",
+      "dimensions": [
+        162,
+        161
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "decomp_0_2",
+      "file": "assets/decomp_0_2.png",
+      "meaning": "SIVE components, cell 3",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          165.6,
+          392.4,
+          205.9,
+          432.5
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          165.6,
+          392.4,
+          205.9,
+          432.5
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "c05e7622ed5771ee5af1c9ddd243150cf51e556c5544fd493985350c1bc1a740",
+      "asset_pixel_sha256": "c05e7622ed5771ee5af1c9ddd243150cf51e556c5544fd493985350c1bc1a740",
+      "asset_file_sha256": "27513e58b9c5d04da00075cca1d5ee8d272fd2fdb723e1d15bd22efe80edc0b2",
+      "dimensions": [
+        162,
+        161
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "decomp_0_3",
+      "file": "assets/decomp_0_3.png",
+      "meaning": "SIVE components, cell 4",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          205.85,
+          392.4,
+          246.15,
+          432.5
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          205.85,
+          392.4,
+          246.15,
+          432.5
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "9243a280e0d11a6399136cbf6daea515f12e506b297a21df670091d0bed3cd02",
+      "asset_pixel_sha256": "9243a280e0d11a6399136cbf6daea515f12e506b297a21df670091d0bed3cd02",
+      "asset_file_sha256": "99e079e2e6cd60f443cec0ce3fde6d6040af11ea474ea886d947701f427a51b7",
+      "dimensions": [
+        162,
+        161
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "decomp_0_4",
+      "file": "assets/decomp_0_4.png",
+      "meaning": "SIVE components, cell 5",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          246.1,
+          392.4,
+          286.4,
+          432.5
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          246.1,
+          392.4,
+          286.4,
+          432.5
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "962179dcd916826c7f5cc5df5d2acf12684b026748682a001168f7b83ac2fcfd",
+      "asset_pixel_sha256": "962179dcd916826c7f5cc5df5d2acf12684b026748682a001168f7b83ac2fcfd",
+      "asset_file_sha256": "3f713c375cc3607c614c3dd3ae270d74e14a97a5c5268e85b356dac0a138df7e",
+      "dimensions": [
+        162,
+        161
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "decomp_1_0",
+      "file": "assets/decomp_1_0.png",
+      "meaning": "LIVE accumulation, cell 1",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          85.1,
+          441.6,
+          125.4,
+          481.70000000000005
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          85.1,
+          441.6,
+          125.4,
+          481.70000000000005
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "3f2aeda6773f7d21323c1c3366a07bc90e44b4f656d0c2def6d967cc0491829b",
+      "asset_pixel_sha256": "3f2aeda6773f7d21323c1c3366a07bc90e44b4f656d0c2def6d967cc0491829b",
+      "asset_file_sha256": "d985c8d87ce3b583e23af78a45e36fcea7c29c17b730943f7698765c56aa7846",
+      "dimensions": [
+        162,
+        161
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "decomp_1_1",
+      "file": "assets/decomp_1_1.png",
+      "meaning": "LIVE accumulation, cell 2",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          125.35,
+          441.6,
+          165.65,
+          481.70000000000005
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          125.35,
+          441.6,
+          165.65,
+          481.70000000000005
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "5f7ecb738b049006fc49f88fa5ddbaf309969f96bfe5e13e246655a3092fc1f7",
+      "asset_pixel_sha256": "5f7ecb738b049006fc49f88fa5ddbaf309969f96bfe5e13e246655a3092fc1f7",
+      "asset_file_sha256": "1f8e8f74ff3c1cae27e36a5dbdc93aff4ecc4c93016305d605c292f44cc38659",
+      "dimensions": [
+        162,
+        161
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "decomp_1_2",
+      "file": "assets/decomp_1_2.png",
+      "meaning": "LIVE accumulation, cell 3",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          165.6,
+          441.6,
+          205.9,
+          481.70000000000005
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          165.6,
+          441.6,
+          205.9,
+          481.70000000000005
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "f1301a63b25e2e478afa36947daa544f83b9909e8fd513a8b64a92b37817088f",
+      "asset_pixel_sha256": "f1301a63b25e2e478afa36947daa544f83b9909e8fd513a8b64a92b37817088f",
+      "asset_file_sha256": "f12661ab615c02cb4bce1e1d4cb3e425041a46b925a66e3505004374693a229c",
+      "dimensions": [
+        162,
+        161
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "decomp_1_3",
+      "file": "assets/decomp_1_3.png",
+      "meaning": "LIVE accumulation, cell 4",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          205.85,
+          441.6,
+          246.15,
+          481.70000000000005
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          205.85,
+          441.6,
+          246.15,
+          481.70000000000005
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "6f385299e5dc5fa434262b76e346f5cc2c7c21ff068c7ef40ec611a41a171cb0",
+      "asset_pixel_sha256": "6f385299e5dc5fa434262b76e346f5cc2c7c21ff068c7ef40ec611a41a171cb0",
+      "asset_file_sha256": "a05a025e19cdc97d715c03b1f87fba12d994b9dcd60428750cba1ce417b7caff",
+      "dimensions": [
+        162,
+        161
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "decomp_1_4",
+      "file": "assets/decomp_1_4.png",
+      "meaning": "LIVE accumulation, cell 5",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          246.1,
+          441.6,
+          286.4,
+          481.70000000000005
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          246.1,
+          441.6,
+          286.4,
+          481.70000000000005
+        ],
+        "render_pixels_per_pdf_point": 4
+      },
+      "decoded_source_pixel_sha256": "6cfbcef92de9f38f9ead8b1769bfafcf8cb77075958034b2c4b22cc7e0b908ae",
+      "asset_pixel_sha256": "6cfbcef92de9f38f9ead8b1769bfafcf8cb77075958034b2c4b22cc7e0b908ae",
+      "asset_file_sha256": "e828f186a612a4bc10083b7c2ae7fafe3198ef5ee15aabfa15d5c0b26e346427",
+      "dimensions": [
+        162,
+        161
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "7d9b7614160f3e7ec553330ebf04d53db3bde96bc920eeca1bcd5b2a22a78a5b",
+    "bbox_pdf_pt": [
+      49.0,
+      392.0,
+      287.0,
+      490.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "native_author_prompt_text_assets": [],
+  "reconstruction_notes": [
+    "Retain the source two-row component/layer arrangement with method names in its left margin.",
+    "Keep original cell scale and use concise independent labels; no full-width heading bands."
+  ]
+}

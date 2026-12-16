@@ -1,0 +1,56 @@
+{
+  "case_id": "Q23",
+  "paper_title": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "authors": [
+    "Edward Hu",
+    "Yelong Shen",
+    "Phillip Wallis",
+    "Zeyuan Allen-Zhu",
+    "Yuanzhi Li",
+    "Shean Wang",
+    "Weizhu Chen"
+  ],
+  "year": 2021,
+  "source_url": "https://arxiv.org/abs/2106.09685v1",
+  "pdf_url": "https://arxiv.org/pdf/2106.09685v1",
+  "pdf_sha256": "38a259c1926b724363fcfbd8e5f80fcadf0dd8d9ab6944fea8c00e74fd7590b0",
+  "version": "arXiv 2106.09685v1",
+  "original_figure": "Figure 2",
+  "pdf_page_1based": 6,
+  "original_crop_pdf_bp": [
+    110,
+    394,
+    501,
+    518
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "LoRA: accuracy versus trainable parameters",
+  "chart_type": "two-panel parameter-efficiency scatter with source guides",
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "transcribed numeric annotations / calibrated source graphic coordinates"
+    },
+    {
+      "path": "extraction.json",
+      "role": "selected original PDF vector paths and explicit axis calibration"
+    }
+  ],
+  "attribution": "Reconstruction of Figure 2 in LoRA: Low-Rank Adaptation of Large Language Models (2021). Original authors: Edward Hu; Yelong Shen; Phillip Wallis; Zeyuan Allen-Zhu; Yuanzhi Li; Shean Wang; Weizhu Chen. Scientific values are attributed to the original study; the editable layout and TeX reconstruction are newly authored.",
+  "method_context_pages_1based": [
+    5,
+    6,
+    14,
+    15
+  ],
+  "original_full_figure_included": true,
+  "original_reference_policy": "Pinned source URL plus executable crop/extraction verification recipe; no complete third-party PDF redistributed.",
+  "method_context_page_roles": {
+    "5": "GPT-3 adaptation methods and common experimental setup",
+    "6": "Figure 2, its caption, and the scaling/task-performance discussion",
+    "14": "Table 7: GPT-3 adaptation training hyperparameters",
+    "15": "Appendix E.1 and Table 9: the adaptation configurations and validation results underlying Figure 2"
+  }
+}

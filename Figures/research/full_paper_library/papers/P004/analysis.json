@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:A04",
+    "source_url": "https://arxiv.org/abs/2305.10601",
+    "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/271db9922b8d1f4dd7aaef84ed5ac703-Paper-Conference.pdf",
+    "version": "official conference PDF",
+    "pdf_sha256": "6939cadebd84c8cdcc6ff3c2082b75851a86e2ef82008848d0af692f80521fa7",
+    "pdf_bytes": 716715,
+    "pdf_pages": 14
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 6,
+    "numbered_tables": 8,
+    "numbered_algorithms": 2,
+    "unnumbered_listings": 1,
+    "total_items": 17,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P004",
+  "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+  "reviewer": "reader-50f78e",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P004-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P004-V005"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P004-V006"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P004-V007"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P004-V007"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P004-V008"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P004-V005"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P004-V006"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P004-V007"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "actual_view_event": "P004-V013"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "actual_view_event": "P004-V013"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "actual_view_event": "P004-V013"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P004-V014"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P004-V014"
+    },
+    {
+      "item_id": "A1",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P004-V004"
+    },
+    {
+      "item_id": "A2",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P004-V004"
+    },
+    {
+      "item_id": "L1",
+      "kind": "listing",
+      "numbered": false,
+      "pdf_page_1based": 13,
+      "actual_view_event": "P004-V013"
+    }
+  ],
+  "section_coverage": [
+    "Abstract and Introduction",
+    "Background and formal ToT framework",
+    "Thought decomposition, generator, evaluator, BFS and DFS",
+    "All three tasks, settings, results and ablations",
+    "Related work, Discussion, Broader Impact and acknowledgements",
+    "All 44 references",
+    "Appendix A source links",
+    "Appendix B.1 zero-shot new tasks and complete prompt listing",
+    "Appendix B.2 GPT-3.5 and mixed generation/evaluation",
+    "Appendix B.3 full cost tables and discussion"
+  ],
+  "source_specific_notes": [
+    "Official conference PDF includes Appendix A and B; publisher page links no separate formal Supplemental.",
+    "Figure 1 repeats panel c; correct semantic sequence is IO, CoT, CoT-SC, ToT.",
+    "Figure 5 is a boxplot, not a mean bar chart. Repeated score SD 0.56 is not method CI.",
+    "Table 8 caption names Game of 24 but data and text specify Creative Writing.",
+    "Official repository identifies public Game of 24 trace as later 69 percent rerun; do not substitute for original 74 percent.",
+    "PDF method-figure fonts have internal names and broken text extraction; semantic text was visually read."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "c95f86d7a2cd4ceec0774dd977ccba9c446c8651cbd1434bd995c866bb08e026",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P004-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "6939cadebd84c8cdcc6ff3c2082b75851a86e2ef82008848d0af692f80521fa7",
+      "render_dpi": 135,
+      "render_sha256": "a8f96e1dffbaf2e388994602363d28e7d7184fcf1279bf04ae5ac3a4151bc611",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P004-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "6939cadebd84c8cdcc6ff3c2082b75851a86e2ef82008848d0af692f80521fa7",
+      "render_dpi": 135,
+      "render_sha256": "daeffc828517ef0b4a330e787253acad8da907e51253944631a8b430779ba0eb",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P004-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "6939cadebd84c8cdcc6ff3c2082b75851a86e2ef82008848d0af692f80521fa7",
+      "render_dpi": 135,
+      "render_sha256": "e4b983cc61abd6a87651ad31fccf58272e22f3b1c21f43347bd7aa6c0f25fc7a",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P004-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "6939cadebd84c8cdcc6ff3c2082b75851a86e2ef82008848d0af692f80521fa7",
+      "render_dpi": 135,
+      "render_sha256": "1059161a13f8fa0fc4b07264f23a53cf86141b107fb2ff27b84a4ecc0301260f",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P004-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "6939cadebd84c8cdcc6ff3c2082b75851a86e2ef82008848d0af692f80521fa7",
+      "render_dpi": 135,
+      "render_sha256": "9e9ae2af7d98c4f1f40ac973327b402795e4e3672845d14e8a27ef4819bf84e4",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P004-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "6939cadebd84c8cdcc6ff3c2082b75851a86e2ef82008848d0af692f80521fa7",
+      "render_dpi": 135,
+      "render_sha256": "997f446995f44a022e1a7be7c60544e95eaa5bae4cb10169942090003dd538dd",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P004-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "6939cadebd84c8cdcc6ff3c2082b75851a86e2ef82008848d0af692f80521fa7",
+      "render_dpi": 135,
+      "render_sha256": "3c5924e038a20ea2955da2613112b41ba580a3443cdbba1d562420c7699cf346",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P004-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "6939cadebd84c8cdcc6ff3c2082b75851a86e2ef82008848d0af692f80521fa7",
+      "render_dpi": 135,
+      "render_sha256": "f64cef94682385f4bfbd25bab3330ca3d057a47232afd7275f38811215deaba7",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

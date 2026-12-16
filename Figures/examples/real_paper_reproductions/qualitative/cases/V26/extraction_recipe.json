@@ -1,0 +1,61 @@
+{
+  "source": {
+    "title": "Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold",
+    "authors": [
+      "Xingang Pan",
+      "Ayush Tewari",
+      "Thomas Leimkühler",
+      "Lingjie Liu",
+      "Abhimitra Meka",
+      "Christian Theobalt"
+    ],
+    "year": 2023,
+    "venue": "ACM SIGGRAPH 2023 Conference Proceedings",
+    "url": "https://arxiv.org/pdf/2305.10973v2",
+    "figure": "8",
+    "page_1based": 7,
+    "pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f",
+    "figure_bbox_pdf_pt": [
+      317,
+      65,
+      561,
+      135
+    ],
+    "examined_version": "arXiv:2305.10973v2, 2024-07-17; formal publication SIGGRAPH 2023, version date is not venue year"
+  },
+  "assets": [
+    {
+      "id": "drag_0_0",
+      "file": "drag_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      }
+    },
+    {
+      "id": "drag_0_1",
+      "file": "drag_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      }
+    },
+    {
+      "id": "drag_1_0",
+      "file": "drag_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      }
+    },
+    {
+      "id": "drag_1_1",
+      "file": "drag_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

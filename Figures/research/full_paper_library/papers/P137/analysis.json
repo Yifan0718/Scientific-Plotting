@@ -1,0 +1,391 @@
+{
+  "schema_version": "1.5-full-paper-analysis-multisource-1",
+  "paper_id": "P137",
+  "title": "Searching for MobileNetV3",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "reader-47653c",
+  "source": {
+    "source_id": "main",
+    "source_url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content_ICCV_2019/papers/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.pdf",
+    "version": "ICCV2019, pp.1314–1324; fixed CVF accepted-paper version",
+    "pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+    "pdf_pages": 11
+  },
+  "sources": [
+    {
+      "source_id": "main",
+      "source_url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content_ICCV_2019/papers/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.pdf",
+      "version": "ICCV2019, pp.1314–1324; fixed CVF accepted-paper version",
+      "pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+      "pdf_pages": 11
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "text_read_coverage": [
+    {
+      "source_id": "main",
+      "pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "method": "Complete fixed-version local PDF text actually displayed and read; truncated segments reopened separately."
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related work",
+    "3 Mobile blocks",
+    "4.1 Platform-awareNAS",
+    "4.2 NetAdapt",
+    "5.1 Expensive layers",
+    "5.2 Nonlinearities",
+    "5.3 Squeeze-and-excite",
+    "5.4 Network specifications",
+    "6.1 Classification training and latency protocol",
+    "6.2 Results and ablations",
+    "6.3 Detection",
+    "6.4 Segmentation",
+    "7 Conclusions",
+    "Acknowledgements",
+    "References"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 10,
+    "numbered_tables": 8,
+    "numbered_algorithms": 0,
+    "unnumbered_figures": 0,
+    "unnumbered_tables": 0,
+    "total_items": 18,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure 1",
+      "actual_view_event": "P137-mobilenetv3_2019_p1"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure 2",
+      "actual_view_event": "P137-mobilenetv3_2019_p1"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "analysis_heading": "Figure 3",
+      "actual_view_event": "P137-mobilenetv3_2019_p3"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "analysis_heading": "Figure 4",
+      "actual_view_event": "P137-mobilenetv3_2019_p3"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Figure 5",
+      "actual_view_event": "P137-mobilenetv3_2019_p4"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "analysis_heading": "Figure 6",
+      "actual_view_event": "P137-mobilenetv3_2019_p5"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "analysis_heading": "Table 1",
+      "actual_view_event": "P137-mobilenetv3_2019_p5"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "analysis_heading": "Table 2",
+      "actual_view_event": "P137-mobilenetv3_2019_p5"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Table 3",
+      "actual_view_event": "P137-mobilenetv3_2019_p6"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Table 4",
+      "actual_view_event": "P137-mobilenetv3_2019_p6"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Figure 7",
+      "actual_view_event": "P137-mobilenetv3_2019_p6"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Table 5",
+      "actual_view_event": "P137-mobilenetv3_2019_p6"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 8",
+      "actual_view_event": "P137-mobilenetv3_2019_p7"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 9",
+      "actual_view_event": "P137-mobilenetv3_2019_p7"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Table 6",
+      "actual_view_event": "P137-mobilenetv3_2019_p7"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 10",
+      "actual_view_event": "P137-mobilenetv3_2019_p7"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Table 7",
+      "actual_view_event": "P137-mobilenetv3_2019_p8"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Table 8",
+      "actual_view_event": "P137-mobilenetv3_2019_p8"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P137-mobilenetv3_2019_p1",
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+      "render_dpi": 126,
+      "render_sha256": "616744c2afd57ef57eefcca34f72eb69a32e7b8dad7a5058a400f6d6212e1257",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete numbered figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P137-mobilenetv3_2019_p3",
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+      "render_dpi": 126,
+      "render_sha256": "35d377a8d938e9f2bd0b0fde41fc3c01d7d960517acbc4d794546ac6ec7e3793",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete numbered figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P137-mobilenetv3_2019_p4",
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+      "render_dpi": 126,
+      "render_sha256": "68c61ea1c744340ea45a8893dfdac767905cf7f853c6c58c368ed12a68ece5f9",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete numbered figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P137-mobilenetv3_2019_p5",
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+      "render_dpi": 126,
+      "render_sha256": "378f7121d0ea88674bbe0c7b759cd703ba9ca0ef845e912c89a4da5b4f532fbe",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete numbered figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P137-mobilenetv3_2019_p6",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+      "render_dpi": 126,
+      "render_sha256": "a206d668e53724d81cec764d97a1189cbdbeb7bf487a2975ce15e9634568aeb1",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete numbered figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P137-mobilenetv3_2019_p7",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+      "render_dpi": 126,
+      "render_sha256": "a9f13b51a2cea348e53b8e259d2a6ba48e7cc2b0e04e6c8da52a281c27f4268e",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete numbered figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P137-mobilenetv3_2019_p8",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+      "render_dpi": 126,
+      "render_sha256": "ed5082c17008a14ab5193d7d00cdb509e781b79558c4c435cd6f255feedf6829",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete numbered figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P137-mobilenetv3_2019_F1",
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+      "render_dpi": 288,
+      "render_sha256": "dce1c5ac8bfa87bd7ae6b72f589ab106964303377f76c0d5f99f56e20720145a",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete two-panel Figure1 enlarged",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P137-mobilenetv3_2019_F9",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+      "render_dpi": 288,
+      "render_sha256": "b3ebe103233eb37506f74cf156659beb77e982fe9fe5e81194aecb7a0f958a21",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete six-stage Figure9 enlarged",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P137-mobilenetv3_2019_F10",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "800ff1b4bb08e31daa77f6e5ca05eb091f50f2c5f1648e6a5916feb4625b2cea",
+      "render_dpi": 288,
+      "render_sha256": "096f1a64736c9ffc148f600ab6c75195a41288a8b6d6987039ee89b2600d2990",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete Figure10 including all dashed borders and tensor/operator labels",
+      "complete_display_success": true
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "03737e243f0e443ca4dc7a667c606b575a60d1768718a8ffb77e6f1b176a7048",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Andrew Howard",
+      "Mark Sandler",
+      "Grace Chu",
+      "Liang-Chieh Chen",
+      "Bo Chen",
+      "Mingxing Tan",
+      "Weijun Wang",
+      "Yukun Zhu",
+      "Ruoming Pang",
+      "Vijay Vasudevan",
+      "Quoc V. Le",
+      "Hartwig Adam"
+    ],
+    "year": 2019,
+    "venue": "ICCV2019, pp.1314–1324; fixed CVF accepted-paper version",
+    "doi": "10.1109/ICCV.2019.00140",
+    "arxiv": "1905.02244 (related; not the fixed source)",
+    "primary_metadata_url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html"
+  },
+  "source_specific_notes": [
+    "All11pages,10figures and8tables analyzed.",
+    "CVFacceptedversion distinguished from later arXivv5claims.",
+    "Q35uses all of Figure9; source marker coordinates and rounded annotations preserved separately.",
+    "Only the corrected complete Figure10crop is counted."
+  ]
+}

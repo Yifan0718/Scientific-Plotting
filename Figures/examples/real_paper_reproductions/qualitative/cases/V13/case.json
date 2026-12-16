@@ -1,0 +1,332 @@
+{
+  "id": "V13",
+  "title": "Ordered sketch strokes",
+  "style": "ordered_stroke_budget_matrix",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+    "authors": [
+      "Sagi Polaczek",
+      "Yuval Alaluf",
+      "Elad Richardson",
+      "Yael Vinker",
+      "Daniel Cohen-Or"
+    ],
+    "year": 2025,
+    "venue": "ICCV 2025",
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf",
+    "figure": "13",
+    "page_1based": 8,
+    "pdf_sha256": "ef100728dba43a834b055047f0e50f15a7e232290f0d8b89cdd632c24b2ed435",
+    "figure_bbox_pdf_pt": [
+      323,
+      294,
+      545,
+      393
+    ],
+    "examined_version": "Official ICCV 2025 open-access proceedings PDF; conference metadata verified separately from the arXiv record."
+  },
+  "scientific_brief": {
+    "question": "How does a fixed learned representation change as more ordered strokes are retained?",
+    "method_mechanism": "A single NeuralSVG network represents open paths as an ordered stroke sequence; different retained stroke budgets reveal progressively finer detail.",
+    "source_result_interpretation": "The complete flamingo and rose comparison uses 4, 8, 16 and 32 strokes.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Sagi Polaczek; Yuval Alaluf; Elad Richardson; Yael Vinker; Daniel Cohen-Or. NeuralSVG: An Implicit Representation for Text-to-Vector Generation. ICCV 2025, 2025. Figure 13.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf"
+  },
+  "size_mm": [
+    180,
+    82
+  ],
+  "assets": [
+    {
+      "id": "strokes_0_0",
+      "file": "strokes_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 26
+      },
+      "meaning": "Flamingo, 4 strokes",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "76830a062c0623c4033c3560859845fdda5a298d8ff9eee0e1f603e60a57e4b0",
+      "png_sha256": "b8d8e14095baa08b7e64eb0ab8f7c7cb7828ff4e0d2fa8476f1d15173ee5aa76"
+    },
+    {
+      "id": "strokes_0_1",
+      "file": "strokes_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 27
+      },
+      "meaning": "Flamingo, 8 strokes",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "dbeb067fb7cf57830f392b40a5ba19241fb230e3d6d810683c7412512fb2a4bd",
+      "png_sha256": "5dcac2595692cf0c603198afbe243dc0349042de576b8f7bb88778440eaacc7c"
+    },
+    {
+      "id": "strokes_0_2",
+      "file": "strokes_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 28
+      },
+      "meaning": "Flamingo, 16 strokes",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "0b6e51b6380cf374eac2e86d68ef58fd22090667d3a27cbd225e16c17d8849ac",
+      "png_sha256": "7244f5c4ed32f84cfd8e8cbc470d526237f1a78d3830d9ce6d87ff590041b030"
+    },
+    {
+      "id": "strokes_0_3",
+      "file": "strokes_0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 29
+      },
+      "meaning": "Flamingo, 32 strokes",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "13bb8219155bc9456b905938ff667b2a9eb1fcaee36ff2eb4d5117cba9db7d12",
+      "png_sha256": "1b1e86b747c45e1357f17a9495b39187d96d73b8f01cb4bd842bf1312aa55226"
+    },
+    {
+      "id": "strokes_1_0",
+      "file": "strokes_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 30
+      },
+      "meaning": "Rose, 4 strokes",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "0e5c489163ca8b84b01f8402d185ab721863fbfca1ec33cbe61512d1bf75ff00",
+      "png_sha256": "8ab0381612c813628105203a23156c8e08ba1b7c51b451c2150828a82558bf8e"
+    },
+    {
+      "id": "strokes_1_1",
+      "file": "strokes_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 31
+      },
+      "meaning": "Rose, 8 strokes",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "26cfcce19dcea6f2d9337efa53d8d7363245488897196f3c9f5a275ae78668b6",
+      "png_sha256": "d723937c3ebf7c053de56f8b7a170a71e834644f5684c5f6a45b83366c0cd9b4"
+    },
+    {
+      "id": "strokes_1_2",
+      "file": "strokes_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 32
+      },
+      "meaning": "Rose, 16 strokes",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "ec498315e8577efe45864a3abf60e3f4ceb0eeff386f1b8a8c79d67868af4bb2",
+      "png_sha256": "f53fc1eb815d56eb35b96cd83bfc538229660d2460d3dc0d1a518e8b08cf54af"
+    },
+    {
+      "id": "strokes_1_3",
+      "file": "strokes_1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 33
+      },
+      "meaning": "Rose, 32 strokes",
+      "size_hint": [
+        512,
+        512
+      ],
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "pixel_sha256": "bf3fc893031829e56479a3ab86a1e5ddec7f9555765df8a48717cf5da32f9a21",
+      "png_sha256": "2630c66c20dfaa78aaaeafe2017bb49a5e3e608fcd113574304d18ba71baf28c"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 42,
+      "y": 1,
+      "s": "4 strokes",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 80,
+      "y": 1,
+      "s": "8 strokes",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 118,
+      "y": 1,
+      "s": "16 strokes",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 156,
+      "y": 1,
+      "s": "32 strokes",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 25,
+      "s": "\"a flamingo\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "strokes_0_0",
+      "x": 25,
+      "y": 7,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_0_1",
+      "x": 63,
+      "y": 7,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_0_2",
+      "x": 101,
+      "y": 7,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_0_3",
+      "x": 139,
+      "y": 7,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 63,
+      "s": "\"a rose\"",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "strokes_1_0",
+      "x": 25,
+      "y": 45,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_1_1",
+      "x": 63,
+      "y": 45,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_1_2",
+      "x": 101,
+      "y": 45,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "type": "image",
+      "asset": "strokes_1_3",
+      "x": 139,
+      "y": 45,
+      "w": 34,
+      "h": 34
+    }
+  ],
+  "source_key": "new22",
+  "reconstruction_notes": [
+    "Give stroke counts a single shared header.",
+    "Increase the physical size of all eight original outputs without thickening or otherwise changing their faint lines."
+  ]
+}

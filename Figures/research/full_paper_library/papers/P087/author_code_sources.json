@@ -1,0 +1,19 @@
+{
+  "commit": "5dc29ae333d230a0156357f75b1b15398aeff248",
+  "repository": "https://github.com/cogtoolslab/drawings-of-THINGS-public",
+  "scope": "SDI implementation, callers and plot cells only; no full repository review",
+  "files": [
+    {
+      "path": "visualization.ipynb",
+      "sha256": "503f93423ca39d22491271221b4aea48d70432ae8613ce12f3162664c369ff09"
+    },
+    {
+      "path": "recognition-analysis.ipynb",
+      "sha256": "f69641eddffb33e2b1a019be8fa3e28e045a98282c6051eeb016ec3447719cad"
+    },
+    {
+      "path": "utils.py",
+      "sha256": "eea8f65f3fe17b1bbc7288a762429e3df115dc7b84602012be18bebaeef1e3a8"
+    }
+  ]
+}

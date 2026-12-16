@@ -1,0 +1,195 @@
+{
+  "source_pdf_sha256": "b551e77340b43c8974d1f5ee5b56a7645579077571e12865b5b0a0e9df2e9114",
+  "source_page_1based": 8,
+  "generated_utc": "2026-12-08T18:30:13.023458+00:00",
+  "assets": [
+    {
+      "asset_id": "edit_0",
+      "file": "assets/edit_0.png",
+      "meaning": "Input",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "extraction": {
+        "pdf_image_index": 4,
+        "xref": 766,
+        "source_bbox_pdf_pt": [
+          50.11224365234375,
+          83.02094268798828,
+          147.40631103515625,
+          155.991455078125
+        ],
+        "native_dimensions": [
+          512,
+          384
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "5d0f5ec0821b8725bab462d04e99fbb70823b8f22eeff402931323a4436d350a",
+      "asset_pixel_sha256": "5d0f5ec0821b8725bab462d04e99fbb70823b8f22eeff402931323a4436d350a",
+      "asset_file_sha256": "1e9c0262387f8770a11434667f45e19f16866b5e4da3682e8857fba0e2c6bdad",
+      "dimensions": [
+        512,
+        384
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "edit_1",
+      "file": "assets/edit_1.png",
+      "meaning": "Insert train",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "extraction": {
+        "pdf_image_index": 3,
+        "xref": 765,
+        "source_bbox_pdf_pt": [
+          149.53990173339844,
+          83.02094268798828,
+          246.83396911621094,
+          155.991455078125
+        ],
+        "native_dimensions": [
+          512,
+          384
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "2a0ca2c6d282f6cd5d1e1229c93d023d7aec6c1887db77116d4ce70bfea901c8",
+      "asset_pixel_sha256": "2a0ca2c6d282f6cd5d1e1229c93d023d7aec6c1887db77116d4ce70bfea901c8",
+      "asset_file_sha256": "ec69b7a5ac7b6403973fb69d780bf35a4f123be9b3eceb9ba476ad647dc1518c",
+      "dimensions": [
+        512,
+        384
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "edit_2",
+      "file": "assets/edit_2.png",
+      "meaning": "Add storm",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "extraction": {
+        "pdf_image_index": 2,
+        "xref": 764,
+        "source_bbox_pdf_pt": [
+          248.9676055908203,
+          83.02094268798828,
+          346.26165771484375,
+          155.991455078125
+        ],
+        "native_dimensions": [
+          512,
+          384
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "f327a3a5250c70ec4417b557c6dee85e374012c53e90b0a4ac002c8205389a80",
+      "asset_pixel_sha256": "f327a3a5250c70ec4417b557c6dee85e374012c53e90b0a4ac002c8205389a80",
+      "asset_file_sha256": "42b56b9f24b1a39505698aa91c9544a3ac96e80bd74afdacb66cbd79b6b6e302",
+      "dimensions": [
+        512,
+        384
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "edit_3",
+      "file": "assets/edit_3.png",
+      "meaning": "Oil pastel",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 763,
+        "source_bbox_pdf_pt": [
+          348.3952941894531,
+          83.02094268798828,
+          445.6893615722656,
+          155.991455078125
+        ],
+        "native_dimensions": [
+          512,
+          384
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "89b0be95a66651f55dd7f2b1125bda9f6688774cd80849a44e30b325f9297519",
+      "asset_pixel_sha256": "89b0be95a66651f55dd7f2b1125bda9f6688774cd80849a44e30b325f9297519",
+      "asset_file_sha256": "e99c8dcf2fdd52eda5b4ca8b8be905df63b9a1a3e9217464013bb08ed0896a8e",
+      "dimensions": [
+        512,
+        384
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "edit_4",
+      "file": "assets/edit_4.png",
+      "meaning": "Dark mood",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 762,
+        "source_bbox_pdf_pt": [
+          447.822998046875,
+          83.02094268798828,
+          545.1170654296875,
+          155.991455078125
+        ],
+        "native_dimensions": [
+          512,
+          384
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "b48417ffa005397dee7a8e2e345591e4298c270b69fa29f0ca90ada46a322694",
+      "asset_pixel_sha256": "b48417ffa005397dee7a8e2e345591e4298c270b69fa29f0ca90ada46a322694",
+      "asset_file_sha256": "13c9ba6ba8a1ffc19b66f578d10564699f4622562514e3c2fc4cd9af93e2edb6",
+      "dimensions": [
+        512,
+        384
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "5078b2259e64b217f061edf802206777b8d2237849e035e2a412bbb41d5c0510",
+    "bbox_pdf_pt": [
+      50.0,
+      72.0,
+      546.0,
+      156.5
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  }
+}

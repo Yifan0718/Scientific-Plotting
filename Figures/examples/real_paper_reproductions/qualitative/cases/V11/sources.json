@@ -1,0 +1,757 @@
+{
+  "paper": {
+    "key": "real_v11",
+    "title": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+    "authors": [
+      "Sagi Polaczek",
+      "Yuval Alaluf",
+      "Elad Richardson",
+      "Yael Vinker",
+      "Daniel Cohen-Or"
+    ],
+    "year": 2025,
+    "venue": "ICCV 2025",
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf"
+  },
+  "examined_version": "Official ICCV 2025 open-access proceedings PDF; conference metadata verified separately from the arXiv record.",
+  "figure_number": "11",
+  "pdf_page_1based": 8,
+  "source_pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf",
+  "source_pdf_sha256": "ef100728dba43a834b055047f0e50f15a7e232290f0d8b89cdd632c24b2ed435",
+  "original_figure_bbox_pdf_pt": [
+    60,
+    72,
+    292,
+    291
+  ],
+  "original_figure_complete": true,
+  "style": "palette_control_matrix",
+  "license": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Sagi Polaczek; Yuval Alaluf; Elad Richardson; Yael Vinker; Daniel Cohen-Or. NeuralSVG: An Implicit Representation for Text-to-Vector Generation. ICCV 2025, 2025. Figure 11.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "palette_0_0",
+      "file": "assets/palette_0_0.png",
+      "meaning": "Teapot, published palette 1",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 545,
+        "source_bbox_pdf_pt": [
+          60.152000427246094,
+          80.41901397705078,
+          104.69599914550781,
+          124.9630126953125
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "453da8c82f2d73d7dc317e393f6864de03988134068b7858d22e28c8e28d030a",
+      "asset_pixel_sha256": "453da8c82f2d73d7dc317e393f6864de03988134068b7858d22e28c8e28d030a",
+      "asset_file_sha256": "8b740a6d036d1f1a5da2c967b2b2c754fd0b787f9079d04bae16dec710558c3b",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_0_1",
+      "file": "assets/palette_0_1.png",
+      "meaning": "Teapot, published palette 2",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 546,
+        "source_bbox_pdf_pt": [
+          106.69200134277344,
+          80.41901397705078,
+          151.23599243164062,
+          124.9630126953125
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "6e1c4148dcd8d49f64e59e0c755ded2200f78a6cc427be5211b2e072fb75230b",
+      "asset_pixel_sha256": "6e1c4148dcd8d49f64e59e0c755ded2200f78a6cc427be5211b2e072fb75230b",
+      "asset_file_sha256": "aec2d6d72c4a987ba387504334cb5ef52ba0ff4f444943111e00c7aef48c5c24",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_0_2",
+      "file": "assets/palette_0_2.png",
+      "meaning": "Teapot, published palette 3",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "extraction": {
+        "pdf_image_index": 2,
+        "xref": 547,
+        "source_bbox_pdf_pt": [
+          153.2310028076172,
+          80.41901397705078,
+          197.77499389648438,
+          124.9630126953125
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "893574e8eb83826d699620bf0d06ca1be469ce020c61fe91dbbfacc5cdcda2ed",
+      "asset_pixel_sha256": "893574e8eb83826d699620bf0d06ca1be469ce020c61fe91dbbfacc5cdcda2ed",
+      "asset_file_sha256": "151628b6a1b636c282f6a5dc797f7a4ecdd408b8c720e069690ec6c3a6cdc46b",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_0_3",
+      "file": "assets/palette_0_3.png",
+      "meaning": "Teapot, published palette 4",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "extraction": {
+        "pdf_image_index": 3,
+        "xref": 548,
+        "source_bbox_pdf_pt": [
+          199.77000427246094,
+          80.41901397705078,
+          244.31399536132812,
+          124.9630126953125
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "d12328e8c4a06b5f0220163e6bda26e54211c50299f3a32067b7d5e5efb41472",
+      "asset_pixel_sha256": "d12328e8c4a06b5f0220163e6bda26e54211c50299f3a32067b7d5e5efb41472",
+      "asset_file_sha256": "dabf75449d4fa367ec7478d1a4b50190bfc7d9b62ad9ec9e096ea2691a56122f",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_0_4",
+      "file": "assets/palette_0_4.png",
+      "meaning": "Teapot, published palette 5",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "extraction": {
+        "pdf_image_index": 4,
+        "xref": 549,
+        "source_bbox_pdf_pt": [
+          246.3090057373047,
+          80.41901397705078,
+          290.8529968261719,
+          124.9630126953125
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "e69c024911e1e3e0d09ac98b058cf8a794f2a6b2894f53f48ecba9322ff7bb78",
+      "asset_pixel_sha256": "e69c024911e1e3e0d09ac98b058cf8a794f2a6b2894f53f48ecba9322ff7bb78",
+      "asset_file_sha256": "4bde800454848348069065e6cba26648ee896cabdcd031e2391dfb20973ea5cc",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_1_0",
+      "file": "assets/palette_1_0.png",
+      "meaning": "Knight, published palette 1",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "extraction": {
+        "pdf_image_index": 5,
+        "xref": 550,
+        "source_bbox_pdf_pt": [
+          60.152000427246094,
+          135.68402099609375,
+          104.69599914550781,
+          180.22802734375
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "c19019289b209d4742a6a7a310dc70e4b9b1a2eb066f29315177e2a0a33137b8",
+      "asset_pixel_sha256": "c19019289b209d4742a6a7a310dc70e4b9b1a2eb066f29315177e2a0a33137b8",
+      "asset_file_sha256": "da06ad8a47f204a469c6300bcd357580caf6887de74e003bd5b4d526fdd1177b",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_1_1",
+      "file": "assets/palette_1_1.png",
+      "meaning": "Knight, published palette 2",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "extraction": {
+        "pdf_image_index": 6,
+        "xref": 551,
+        "source_bbox_pdf_pt": [
+          106.69200134277344,
+          135.68402099609375,
+          151.23599243164062,
+          180.22802734375
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "973d497d93b1275feba6ecd243c3df8504aa005f1032e8e7c4fcc697ce03597c",
+      "asset_pixel_sha256": "973d497d93b1275feba6ecd243c3df8504aa005f1032e8e7c4fcc697ce03597c",
+      "asset_file_sha256": "f0df15589deef73faa324cdba6a7aba12b943971bb36cb3973a8c8d49f2ead23",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_1_2",
+      "file": "assets/palette_1_2.png",
+      "meaning": "Knight, published palette 3",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "extraction": {
+        "pdf_image_index": 7,
+        "xref": 552,
+        "source_bbox_pdf_pt": [
+          153.2310028076172,
+          135.68402099609375,
+          197.77499389648438,
+          180.22802734375
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "e676c333835e97c7befa783888669f52a4eea4ed9de39eb012e66c1aecea1c96",
+      "asset_pixel_sha256": "e676c333835e97c7befa783888669f52a4eea4ed9de39eb012e66c1aecea1c96",
+      "asset_file_sha256": "2a10835179975c58c70f4f650c4e4e487cb1f94b5f2961f8d4ea0d9ed550fa35",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_1_3",
+      "file": "assets/palette_1_3.png",
+      "meaning": "Knight, published palette 4",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "extraction": {
+        "pdf_image_index": 8,
+        "xref": 553,
+        "source_bbox_pdf_pt": [
+          199.77000427246094,
+          135.68402099609375,
+          244.31399536132812,
+          180.22802734375
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "9ee2a9cae426d9a80f52d7ff5d75dda4940a0455b431fbd3c3ee473e918baa5e",
+      "asset_pixel_sha256": "9ee2a9cae426d9a80f52d7ff5d75dda4940a0455b431fbd3c3ee473e918baa5e",
+      "asset_file_sha256": "6a667042af549477f430f701aacaa150fb34a7cdfce519d29fc9d8df26032ee0",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_1_4",
+      "file": "assets/palette_1_4.png",
+      "meaning": "Knight, published palette 5",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "extraction": {
+        "pdf_image_index": 9,
+        "xref": 554,
+        "source_bbox_pdf_pt": [
+          246.3090057373047,
+          135.68402099609375,
+          290.8529968261719,
+          180.22802734375
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "42ccdde5e57d0da3a547b5b38a3376a918b868ad9c16e38be16b910be169a597",
+      "asset_pixel_sha256": "42ccdde5e57d0da3a547b5b38a3376a918b868ad9c16e38be16b910be169a597",
+      "asset_file_sha256": "41f48720415c3df988fa6bb7740f5b6f0bd204e36d51750f6fffe945bdfcb307",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_2_0",
+      "file": "assets/palette_2_0.png",
+      "meaning": "Peacock, published palette 1",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "extraction": {
+        "pdf_image_index": 10,
+        "xref": 521,
+        "source_bbox_pdf_pt": [
+          60.152000427246094,
+          190.947998046875,
+          104.69599914550781,
+          235.49200439453125
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "bfef6ce3eb1d158e6003b3d0776a23b2612b0d324998b8d490b321fb84099b6d",
+      "asset_pixel_sha256": "bfef6ce3eb1d158e6003b3d0776a23b2612b0d324998b8d490b321fb84099b6d",
+      "asset_file_sha256": "dd31fd790e0b145e50bc0dcba2c7507dec637f861941708e05220fbdb1aa7f56",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_2_1",
+      "file": "assets/palette_2_1.png",
+      "meaning": "Peacock, published palette 2",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "extraction": {
+        "pdf_image_index": 11,
+        "xref": 522,
+        "source_bbox_pdf_pt": [
+          106.69200134277344,
+          190.947998046875,
+          151.23599243164062,
+          235.49200439453125
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "bfb8733062252222533f1fd2283d101a17d06e82e850b4df94db2f29ed5a8d2e",
+      "asset_pixel_sha256": "bfb8733062252222533f1fd2283d101a17d06e82e850b4df94db2f29ed5a8d2e",
+      "asset_file_sha256": "27a7e3e10b93b136e464b759aa5ab7b44373fea7eac41a8d7a6541faf7073c4f",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_2_2",
+      "file": "assets/palette_2_2.png",
+      "meaning": "Peacock, published palette 3",
+      "selector": {
+        "type": "native",
+        "index": 12
+      },
+      "extraction": {
+        "pdf_image_index": 12,
+        "xref": 523,
+        "source_bbox_pdf_pt": [
+          153.2310028076172,
+          190.947998046875,
+          197.77499389648438,
+          235.49200439453125
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "bc6c9d2e2da924302f48ef874adf7831a0ba5f5e674f51e49f93707c3513f7f3",
+      "asset_pixel_sha256": "bc6c9d2e2da924302f48ef874adf7831a0ba5f5e674f51e49f93707c3513f7f3",
+      "asset_file_sha256": "c4c7151b36d966006c11d8c173def45d270d0745e7e56e83bb032f338bb5df10",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_2_3",
+      "file": "assets/palette_2_3.png",
+      "meaning": "Peacock, published palette 4",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "extraction": {
+        "pdf_image_index": 13,
+        "xref": 524,
+        "source_bbox_pdf_pt": [
+          199.77000427246094,
+          190.947998046875,
+          244.31399536132812,
+          235.49200439453125
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "3ddac1f28a39b3c4fe84eaa8d9d752b7d5990bbd2acb851bcafb9dadd249de3a",
+      "asset_pixel_sha256": "3ddac1f28a39b3c4fe84eaa8d9d752b7d5990bbd2acb851bcafb9dadd249de3a",
+      "asset_file_sha256": "6a7506942a5f2caeaa66058e57859b00be1ca9c88386acb7b1f1ed78656f919b",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_2_4",
+      "file": "assets/palette_2_4.png",
+      "meaning": "Peacock, published palette 5",
+      "selector": {
+        "type": "native",
+        "index": 14
+      },
+      "extraction": {
+        "pdf_image_index": 14,
+        "xref": 525,
+        "source_bbox_pdf_pt": [
+          246.3090057373047,
+          190.947998046875,
+          290.8529968261719,
+          235.49200439453125
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "1041a36df068a9ba77b7b9735894fb0d500cd5da41d0c9ba43cefcbc231875a4",
+      "asset_pixel_sha256": "1041a36df068a9ba77b7b9735894fb0d500cd5da41d0c9ba43cefcbc231875a4",
+      "asset_file_sha256": "4d85ec449cb5ae201cd8c4421905a9a23d2913f5919dbbf7186a1c876fb9b09f",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_3_0",
+      "file": "assets/palette_3_0.png",
+      "meaning": "Cat, published palette 1",
+      "selector": {
+        "type": "native",
+        "index": 15
+      },
+      "extraction": {
+        "pdf_image_index": 15,
+        "xref": 526,
+        "source_bbox_pdf_pt": [
+          60.152000427246094,
+          246.21298217773438,
+          104.69599914550781,
+          290.7569885253906
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "0d2d0cf8dcf78e3d60a8af6534ae6aca59aeb35955ebd6aaeafaf00e7a78ad49",
+      "asset_pixel_sha256": "0d2d0cf8dcf78e3d60a8af6534ae6aca59aeb35955ebd6aaeafaf00e7a78ad49",
+      "asset_file_sha256": "f457da22b1d0951dce76165019ca02f3fc96e1c78471f060968959bac530c824",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_3_1",
+      "file": "assets/palette_3_1.png",
+      "meaning": "Cat, published palette 2",
+      "selector": {
+        "type": "native",
+        "index": 16
+      },
+      "extraction": {
+        "pdf_image_index": 16,
+        "xref": 527,
+        "source_bbox_pdf_pt": [
+          106.69100189208984,
+          246.21298217773438,
+          151.23500061035156,
+          290.7569885253906
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "3c965034193f5cd7e3357740b084ef79f659c4fc182f2d7842276775fba5d7e0",
+      "asset_pixel_sha256": "3c965034193f5cd7e3357740b084ef79f659c4fc182f2d7842276775fba5d7e0",
+      "asset_file_sha256": "0295989943befde675709298d42505595da2ad87b0ebf67022e11ce7309c03e7",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_3_2",
+      "file": "assets/palette_3_2.png",
+      "meaning": "Cat, published palette 3",
+      "selector": {
+        "type": "native",
+        "index": 17
+      },
+      "extraction": {
+        "pdf_image_index": 17,
+        "xref": 528,
+        "source_bbox_pdf_pt": [
+          153.2310028076172,
+          246.21298217773438,
+          197.77499389648438,
+          290.7569885253906
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "c0a775bfbb4a8c1e4816e98b887ff791823002133b5fc203bb22dbd4b6b33f61",
+      "asset_pixel_sha256": "c0a775bfbb4a8c1e4816e98b887ff791823002133b5fc203bb22dbd4b6b33f61",
+      "asset_file_sha256": "2474ce1644001cb4dce13d0c49fa6e07e9c887d41b7f84b72dcb3b15a7e1ee98",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_3_3",
+      "file": "assets/palette_3_3.png",
+      "meaning": "Cat, published palette 4",
+      "selector": {
+        "type": "native",
+        "index": 18
+      },
+      "extraction": {
+        "pdf_image_index": 18,
+        "xref": 529,
+        "source_bbox_pdf_pt": [
+          199.77000427246094,
+          246.21298217773438,
+          244.31399536132812,
+          290.7569885253906
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "c7c9905eb8e5d170809c0868cff9f748f4c7f81df3a267171ba114c53f2c3824",
+      "asset_pixel_sha256": "c7c9905eb8e5d170809c0868cff9f748f4c7f81df3a267171ba114c53f2c3824",
+      "asset_file_sha256": "1fba22be80590ffeacf56585b5a80c49379380867b5eda6f4ef5c9ee4520c33b",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "palette_3_4",
+      "file": "assets/palette_3_4.png",
+      "meaning": "Cat, published palette 5",
+      "selector": {
+        "type": "native",
+        "index": 19
+      },
+      "extraction": {
+        "pdf_image_index": 19,
+        "xref": 530,
+        "source_bbox_pdf_pt": [
+          246.3090057373047,
+          246.21298217773438,
+          290.8529968261719,
+          290.7569885253906
+        ],
+        "native_dimensions": [
+          512,
+          512
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "ce68637308af37148700f766df61b6de6626c55d0e02fe5a106e3182e0a83f3f",
+      "asset_pixel_sha256": "ce68637308af37148700f766df61b6de6626c55d0e02fe5a106e3182e0a83f3f",
+      "asset_file_sha256": "32bc3bbd22c72fd75b87d51d84e64b5bb6527191c96825e621d61a8c535c98c2",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "eb0372c7328fb13acc35f49dbdea9e13deb77a0acd5ce616a6b18437f1d85560",
+    "bbox_pdf_pt": [
+      60.0,
+      72.0,
+      292.0,
+      291.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "native_author_prompt_text_assets": [],
+  "reconstruction_notes": [
+    "Preserve the original full-width five-palette rows and object scale.",
+    "Retain each original prompt verbatim above its corresponding five-palette row."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "case_id": "M26",
+  "semantic_transitions": [
+    {
+      "source_object": "sketcher",
+      "target_object": "inferred_viewer",
+      "scientific_action": "Infer which sketch lets the partner identify the target in the shared candidate set"
+    },
+    {
+      "persistent_identity": "four shared objects",
+      "source_object": "sketcher_context",
+      "target_object": "viewer_context",
+      "scientific_action": "Preserve identities while independently changing screen order"
+    },
+    {
+      "persistent_identity": "same target bird",
+      "source_object": "close_context",
+      "target_object": "far_context",
+      "scientific_action": "Change the distractor context, retaining target identity"
+    }
+  ],
+  "explicit_port_edges": [
+    {
+      "source": "drawing_canvas",
+      "source_port": "right",
+      "target": "received_canvas",
+      "target_port": "left",
+      "source_xy_mm": [
+        30.7,
+        46.4
+      ],
+      "target_xy_mm": [
+        33.300000000000004,
+        46.4
+      ],
+      "path": "M30.7,46.4 L33.300000000000004,46.4",
+      "kind": "data",
+      "endpoint_check": "PASS",
+      "color_role": "muted"
+    }
+  ],
+  "all_edges_match_declared_ports": true
+}

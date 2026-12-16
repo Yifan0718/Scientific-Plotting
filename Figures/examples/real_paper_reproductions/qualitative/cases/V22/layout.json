@@ -1,0 +1,222 @@
+{
+  "size_mm": [
+    180,
+    68
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 44.5,
+      "y": 1,
+      "text": "Multiresolution hash (Ours; T = 15, 133 FPS)",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_0_0",
+      "file": "assets/nrc_0_0.png",
+      "x": 2.0,
+      "y": 11.00497936726272,
+      "w": 27.0,
+      "h": 40.11004126547456
+    },
+    {
+      "type": "text",
+      "x": 15.5,
+      "y": 6,
+      "text": "Far",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_0_1",
+      "file": "assets/nrc_0_1.png",
+      "x": 30.570944444444443,
+      "y": 11.0,
+      "w": 26.85811111111111,
+      "h": 40.12
+    },
+    {
+      "type": "text",
+      "x": 44.0,
+      "y": 6,
+      "text": "Medium",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_0_2",
+      "file": "assets/nrc_0_2.png",
+      "x": 59.08951851851852,
+      "y": 11.0,
+      "w": 26.820962962962962,
+      "h": 40.12
+    },
+    {
+      "type": "text",
+      "x": 72.5,
+      "y": 6,
+      "text": "Close",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_inset_0",
+      "file": "assets/nrc_inset_0.png",
+      "x": 2,
+      "y": 53,
+      "w": 27,
+      "h": 11.647058823529411
+    },
+    {
+      "type": "text",
+      "x": 33,
+      "y": 56,
+      "text": "Far-view detail",
+      "size": 8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "rect",
+      "x": 5.56287037037037,
+      "y": 30.317037037037036,
+      "w": 5.683666666666666,
+      "h": 2.4517777777777776,
+      "color": "#B62821",
+      "width": 0.2,
+      "fill": null
+    },
+    {
+      "type": "rect",
+      "x": 2,
+      "y": 53,
+      "w": 27,
+      "h": 11.647058823529411,
+      "color": "#B62821",
+      "width": 0.2,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 135.5,
+      "y": 1,
+      "text": "Triangle-wave encoding (147 FPS)",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_1_0",
+      "file": "assets/nrc_1_0.png",
+      "x": 93.01522222222222,
+      "y": 11.0,
+      "w": 26.969555555555555,
+      "h": 40.12
+    },
+    {
+      "type": "text",
+      "x": 106.5,
+      "y": 6,
+      "text": "Far",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_1_1",
+      "file": "assets/nrc_1_1.png",
+      "x": 121.6080925925926,
+      "y": 11.0,
+      "w": 26.783814814814814,
+      "h": 40.12
+    },
+    {
+      "type": "text",
+      "x": 135.0,
+      "y": 6,
+      "text": "Medium",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_1_2",
+      "file": "assets/nrc_1_2.png",
+      "x": 150.0,
+      "y": 11.08739726027397,
+      "w": 27.0,
+      "h": 39.945205479452056
+    },
+    {
+      "type": "text",
+      "x": 163.5,
+      "y": 6,
+      "text": "Close",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_inset_1",
+      "file": "assets/nrc_inset_1.png",
+      "x": 93,
+      "y": 53,
+      "w": 27,
+      "h": 11.647058823529411
+    },
+    {
+      "type": "text",
+      "x": 124,
+      "y": 56,
+      "text": "Far-view detail",
+      "size": 8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "rect",
+      "x": 96.5442962962963,
+      "y": 30.317037037037036,
+      "w": 5.683666666666666,
+      "h": 2.4517777777777776,
+      "color": "#B62821",
+      "width": 0.2,
+      "fill": null
+    },
+    {
+      "type": "rect",
+      "x": 93,
+      "y": 53,
+      "w": 27,
+      "h": 11.647058823529411,
+      "color": "#B62821",
+      "width": 0.2,
+      "fill": null
+    }
+  ]
+}

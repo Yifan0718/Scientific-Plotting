@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:C13",
+    "source_url": "https://arxiv.org/abs/2405.12213v1",
+    "pdf_url": "https://arxiv.org/pdf/2405.12213v1",
+    "version": "arXiv:2405.12213v1",
+    "pdf_sha256": "4ffd52120b389506f383c1be03efe72d92bb08adfb154513c01535af517b7903",
+    "pdf_bytes": 3676259,
+    "pdf_pages": 17
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "numbered_tables": 7,
+    "numbered_listings": 1,
+    "total_items": 15,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P055",
+  "title": "Octo: An Open-Source Generalist Robot Policy",
+  "reviewer": "reader-346df8",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P055-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P055-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P055-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P055-V006"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P055-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P055-V008"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "actual_view_event": "P055-V016"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P055-V007"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P055-V007"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P055-V014"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P055-V014"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "actual_view_event": "P055-V015"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "actual_view_event": "P055-V017"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "actual_view_event": "P055-V017"
+    },
+    {
+      "item_id": "L1",
+      "kind": "listing",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P055-V014"
+    }
+  ],
+  "section_coverage": [
+    "1 Introduction",
+    "2 Related work",
+    "3 Octo model, data and training",
+    "4 Experiments and design decisions",
+    "5 Discussion and future work",
+    "References",
+    "Appendix A Contributions",
+    "Appendix B Code example",
+    "Appendix C Data mixture",
+    "Appendix D Training hyperparameters",
+    "Appendix E Things that worked and did not work",
+    "Appendix F Experimental setups"
+  ],
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "supplement_check": {
+    "status": "IN_MAIN_DOCUMENT",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2405.12213v1",
+      "https://octo-models.github.io/"
+    ],
+    "finding": "Fixed v1 contains formal Appendices A-F on PDF 14-17, all fully read. Official project exposes paper/code/models/colab and demos, no additional formal written supplement PDF listed; videos not claimed watched."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "Figure 7 repeats Figure 4 with one-row rearrangement; not extra independent reproduction.",
+    "Table I 20 trials per domain conflicts with appendix bimanual 10 trials.",
+    "72% vs 20% is 52 percentage points, not relative 52%.",
+    "Readout tokens are passive readers; policy finetuning may update backbone, unlike frozen T5 encoder.",
+    "Sampling mixture weights do not equal raw dataset size.",
+    "Table VII averages 85/80/40/5 percent constrain generalization claims."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "4ecdf4969cb2a619d43fb90022bcfc66897a7a2e7b627909a2ed283e7a94fe88",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P055-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "4ffd52120b389506f383c1be03efe72d92bb08adfb154513c01535af517b7903",
+      "render_dpi": 135,
+      "render_sha256": "03e0e16b00e27ed7db941b175c6b0d08d0a83cfb0587a0f99c2386e403834a8c",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P055-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "4ffd52120b389506f383c1be03efe72d92bb08adfb154513c01535af517b7903",
+      "render_dpi": 135,
+      "render_sha256": "1668313cd9d7a5a3aa2655738c52a4d3bce66e0787ee9eb3513857c330d6fe8b",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P055-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "4ffd52120b389506f383c1be03efe72d92bb08adfb154513c01535af517b7903",
+      "render_dpi": 135,
+      "render_sha256": "e57ce97466371a884978c9734f7d76160fb0a199e3a2a7a5f019e6f9b4c049dc",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P055-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "4ffd52120b389506f383c1be03efe72d92bb08adfb154513c01535af517b7903",
+      "render_dpi": 135,
+      "render_sha256": "d34ea344e4ae3ce35b3dc9d2f1284310d25051a8379f15acadc211841992d134",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P055-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "4ffd52120b389506f383c1be03efe72d92bb08adfb154513c01535af517b7903",
+      "render_dpi": 135,
+      "render_sha256": "69ab8997bf9117601e8dc684ecb4556fbea244edf3ed6df50196b59747604b0c",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P055-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "4ffd52120b389506f383c1be03efe72d92bb08adfb154513c01535af517b7903",
+      "render_dpi": 135,
+      "render_sha256": "38dad171f9f756b1df35b5ed44a7776abe4f5d30272326e2fc39fa50eb3775b8",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P055-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "4ffd52120b389506f383c1be03efe72d92bb08adfb154513c01535af517b7903",
+      "render_dpi": 135,
+      "render_sha256": "9c62acc60d4193b7cc4476ad03acf404e17f506e2b8f7bdd2580f8eacb405e8f",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P055-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "4ffd52120b389506f383c1be03efe72d92bb08adfb154513c01535af517b7903",
+      "render_dpi": 135,
+      "render_sha256": "21c6ff39a457ebdb61039a8a55d195854766cdaefd88ff92e449ccd84b00ace1",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P055-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "4ffd52120b389506f383c1be03efe72d92bb08adfb154513c01535af517b7903",
+      "render_dpi": 135,
+      "render_sha256": "e0f7e0585ef267e806aeac7820cc0ede6e680b301cbacdf47c348e0e2fd5d2a3",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P055-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "4ffd52120b389506f383c1be03efe72d92bb08adfb154513c01535af517b7903",
+      "render_dpi": 135,
+      "render_sha256": "05d22b8fd18f154e1e03b6187448b1ae5bd5f7fb3cb9c4226ea2a59481928246",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "path_base": "recovered_project_root"
+}

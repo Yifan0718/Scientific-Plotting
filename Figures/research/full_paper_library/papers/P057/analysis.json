@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:C15",
+    "source_url": "https://arxiv.org/abs/2205.14135v1",
+    "pdf_url": "https://arxiv.org/pdf/2205.14135v1",
+    "version": "arXiv:2205.14135v1",
+    "pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+    "pdf_bytes": 2004922,
+    "pdf_pages": 31
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 4,
+    "numbered_tables": 20,
+    "numbered_algorithms": 6,
+    "total_items": 30,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P057",
+  "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+  "reviewer": "reader-346df8",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P057-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P057-V006"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P057-V009"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 26,
+      "actual_view_event": "P057-V026"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P057-V007"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P057-V008"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P057-V008"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P057-V008"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P057-V009"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P057-V009"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 28,
+      "actual_view_event": "P057-V028"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 28,
+      "actual_view_event": "P057-V028"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 28,
+      "actual_view_event": "P057-V028"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 29,
+      "actual_view_event": "P057-V029"
+    },
+    {
+      "item_id": "T11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 29,
+      "actual_view_event": "P057-V029"
+    },
+    {
+      "item_id": "T12",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 29,
+      "actual_view_event": "P057-V029"
+    },
+    {
+      "item_id": "T13",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 29,
+      "actual_view_event": "P057-V029"
+    },
+    {
+      "item_id": "T14",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 30,
+      "actual_view_event": "P057-V030"
+    },
+    {
+      "item_id": "T15",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 30,
+      "actual_view_event": "P057-V030"
+    },
+    {
+      "item_id": "T16",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 30,
+      "actual_view_event": "P057-V030"
+    },
+    {
+      "item_id": "T17",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 30,
+      "actual_view_event": "P057-V030"
+    },
+    {
+      "item_id": "T18",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 31,
+      "actual_view_event": "P057-V031"
+    },
+    {
+      "item_id": "T19",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 31,
+      "actual_view_event": "P057-V031"
+    },
+    {
+      "item_id": "T20",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 31,
+      "actual_view_event": "P057-V031"
+    },
+    {
+      "item_id": "A0",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P057-V004"
+    },
+    {
+      "item_id": "A1",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P057-V005"
+    },
+    {
+      "item_id": "A2",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "actual_view_event": "P057-V020"
+    },
+    {
+      "item_id": "A3",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "actual_view_event": "P057-V020"
+    },
+    {
+      "item_id": "A4",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 21,
+      "actual_view_event": "P057-V021"
+    },
+    {
+      "item_id": "A5",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 25,
+      "actual_view_event": "P057-V025"
+    }
+  ],
+  "section_coverage": [
+    "Abstract and introduction",
+    "2 Background and standard attention",
+    "3 Tiling/recomputation, IO complexity, block-sparse extension",
+    "4 BERT, GPT-2, LRA, long documents, Path-X/Path-256 and kernel experiments",
+    "Limitations, related discussion, references 1–91",
+    "Appendix A related work",
+    "Appendix B complete forward/backward derivation and algorithms",
+    "Appendix C correctness and IO proofs",
+    "Appendix D extensions",
+    "Appendix E full experimental settings and Tables 7–20"
+  ],
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "supplement_check": {
+    "status": "IN_MAIN_DOCUMENT",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2205.14135v1"
+    ],
+    "finding": "Selected 31-page arXiv v1 contains formal appendices A–E, including complete algorithms, proofs and full experimental tables, all actually read. No separate formal written supplement is listed for this fixed source."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "Figure 2 embedded numerical table counted once as part of full figure.",
+    "Confirmed four figures, twenty tables, algorithms numbered 0 through 5; automatic captions undercount dense appendix tables.",
+    "v1 algorithms block dimensions and proof use inconsistent Br/Bc choices; preserve source version and flag rather than silently repair.",
+    "Exact attention remains quadratic arithmetic; block-sparse extension changes operator.",
+    "Table 20 memory excludes dropout/masking; missing baseline entries have multiple implementation/length causes."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "c9a0d3afefd5e3d42380d33c18478726f74ec15762bd4b5f754154e73b5a80b8",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P057-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "2e8a6948f2365427dae0dd64237cb10e21d1bb8eafef1bac64beec6cc620c2c6",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "5ca08fc820bec2065ad8b62236d2351ac0a8c74fe4318210c30b103638528917",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "3444a96b5ae9dd9b2c2e2d36918498f599fe7ab295ecbab4408a2c698a88f0cc",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "069443d61db00a57f3c52140c8211cff14af40aad21088138a19e2c8a1905321",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "3c5ab9be66ef9b46db08123cc3e175f1a4bc47e4ec1bc37471628d73de5f8085",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "7a0e8617720f98a9ab2d0aa20958f0cd30044ae0bc72c59a051a753fa8e18805",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "7bf9cf8576a36da5fcd0bdbad8d0eff11b187993a5651e55f50ef3deb4d4285f",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V020",
+      "pdf_page_1based": 20,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "a4276516850ce299d9fd30027a1db79dae620d138eda5c04a9e696fb983286f0",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V021",
+      "pdf_page_1based": 21,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "f7f360ceced0c6889b5d626af25243483537ff0d891bf7ef696c822cf5f6db53",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V025",
+      "pdf_page_1based": 25,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "05b824167c0924a7265c2f100fe0cb5663d03c2f48ad9d9261bb0658a303a364",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V026",
+      "pdf_page_1based": 26,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "c67584ff79ea08301af0cb6c654495f19eb0dd97058e43610b1dd1bbfcdfc69b",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V028",
+      "pdf_page_1based": 28,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "9a033de1fa0e6ff1c5f45707dadee83513d4bedf2d5523d49a873a6222308a35",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V029",
+      "pdf_page_1based": 29,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "a396f8002cce345b60325feeb970c0512d5a4844313b594bc4b45ae9afe0a687",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V030",
+      "pdf_page_1based": 30,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "79a31e40fbe1f7f28e90e75d985657894ff8594da091f3b845cd4e682713ca43",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P057-V031",
+      "pdf_page_1based": 31,
+      "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+      "render_dpi": 135,
+      "render_sha256": "0136d326a41f517d06bd3227374925f9addef256823b676eafa3191db40befae",
+      "actual_display_confirmed_by": "reader-346df8",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "path_base": "recovered_project_root"
+}

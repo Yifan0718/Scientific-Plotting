@@ -1,0 +1,1630 @@
+{
+  "case_id": "M04",
+  "style": "handdrawn",
+  "canvas_mm": [
+    174,
+    88
+  ],
+  "nodes": [
+    {
+      "id": "feature_loss",
+      "center_mm": [
+        161.5,
+        40.5
+      ],
+      "size_mm": [
+        21,
+        59
+      ],
+      "kind": "paired_feature_losses",
+      "label_tex": "",
+      "targets": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "context_image",
+      "center_mm": [
+        14,
+        27
+      ],
+      "size_mm": [
+        21,
+        21
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "context_encoder",
+      "center_mm": [
+        43,
+        27
+      ],
+      "size_mm": [
+        27,
+        27
+      ],
+      "label_tex": "Context\\\\encoder\\\\$f_\\theta$",
+      "kind": "model",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "context_features",
+      "center_mm": [
+        68,
+        27
+      ],
+      "size_mm": [
+        6.199999999999999,
+        8.999999999999998
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white",
+      "children": [
+        "context_features_0_0",
+        "context_features_0_1",
+        "context_features_1_0",
+        "context_features_1_1",
+        "context_features_2_0",
+        "context_features_2_1"
+      ]
+    },
+    {
+      "id": "context_features_0_0",
+      "center_mm": [
+        66.60000000000001,
+        24.2
+      ],
+      "size_mm": [
+        2.55,
+        2.55
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "context_features_0_1",
+      "center_mm": [
+        69.4,
+        24.2
+      ],
+      "size_mm": [
+        2.55,
+        2.55
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "context_features_1_0",
+      "center_mm": [
+        66.60000000000001,
+        27.0
+      ],
+      "size_mm": [
+        2.55,
+        2.55
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "context_features_1_1",
+      "center_mm": [
+        69.4,
+        27.0
+      ],
+      "size_mm": [
+        2.55,
+        2.55
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "context_features_2_0",
+      "center_mm": [
+        66.60000000000001,
+        29.8
+      ],
+      "size_mm": [
+        2.55,
+        2.55
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "context_features_2_1",
+      "center_mm": [
+        69.4,
+        29.8
+      ],
+      "size_mm": [
+        2.55,
+        2.55
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_image",
+      "center_mm": [
+        14,
+        69
+      ],
+      "size_mm": [
+        21,
+        21
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "target_encoder",
+      "center_mm": [
+        43,
+        69
+      ],
+      "size_mm": [
+        27,
+        27
+      ],
+      "label_tex": "Target\\\\encoder\\\\$f_{\\bar\\theta}$",
+      "kind": "model",
+      "color": "ink",
+      "fill": "paper"
+    },
+    {
+      "id": "target_features",
+      "center_mm": [
+        73,
+        69
+      ],
+      "size_mm": [
+        12.6,
+        12.6
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white",
+      "children": [
+        "target_features_0_0",
+        "target_features_0_1",
+        "target_features_0_2",
+        "target_features_0_3",
+        "target_features_1_0",
+        "target_features_1_1",
+        "target_features_1_2",
+        "target_features_1_3",
+        "target_features_2_0",
+        "target_features_2_1",
+        "target_features_2_2",
+        "target_features_2_3",
+        "target_features_3_0",
+        "target_features_3_1",
+        "target_features_3_2",
+        "target_features_3_3"
+      ]
+    },
+    {
+      "id": "target_features_0_0",
+      "center_mm": [
+        68.5,
+        64.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_0_1",
+      "center_mm": [
+        71.5,
+        64.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_0_2",
+      "center_mm": [
+        74.5,
+        64.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_0_3",
+      "center_mm": [
+        77.5,
+        64.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_1_0",
+      "center_mm": [
+        68.5,
+        67.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_1_1",
+      "center_mm": [
+        71.5,
+        67.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_1_2",
+      "center_mm": [
+        74.5,
+        67.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_1_3",
+      "center_mm": [
+        77.5,
+        67.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_2_0",
+      "center_mm": [
+        68.5,
+        70.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_2_1",
+      "center_mm": [
+        71.5,
+        70.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_2_2",
+      "center_mm": [
+        74.5,
+        70.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_2_3",
+      "center_mm": [
+        77.5,
+        70.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_3_0",
+      "center_mm": [
+        68.5,
+        73.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_3_1",
+      "center_mm": [
+        71.5,
+        73.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_3_2",
+      "center_mm": [
+        74.5,
+        73.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "target_features_3_3",
+      "center_mm": [
+        77.5,
+        73.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "graysoft"
+    },
+    {
+      "id": "position1",
+      "center_mm": [
+        89,
+        19
+      ],
+      "size_mm": [
+        13,
+        12
+      ],
+      "label_tex": "$m_1$",
+      "kind": "token",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "predictor1",
+      "center_mm": [
+        114,
+        19
+      ],
+      "size_mm": [
+        29,
+        14
+      ],
+      "label_tex": "Predictor $g_\\phi$",
+      "kind": "model",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "prediction1",
+      "center_mm": [
+        140,
+        19
+      ],
+      "size_mm": [
+        6.6,
+        6.6
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white",
+      "children": [
+        "prediction1_0_0",
+        "prediction1_0_1",
+        "prediction1_1_0",
+        "prediction1_1_1"
+      ]
+    },
+    {
+      "id": "prediction1_0_0",
+      "center_mm": [
+        138.5,
+        17.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "prediction1_0_1",
+      "center_mm": [
+        141.5,
+        17.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "prediction1_1_0",
+      "center_mm": [
+        138.5,
+        20.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "prediction1_1_1",
+      "center_mm": [
+        141.5,
+        20.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "loss1",
+      "center_mm": [
+        161.5,
+        19
+      ],
+      "size_mm": [
+        12,
+        10
+      ],
+      "label_tex": "$\\ell_1$",
+      "kind": "circle",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "position2",
+      "center_mm": [
+        89,
+        40
+      ],
+      "size_mm": [
+        13,
+        12
+      ],
+      "label_tex": "$m_2$",
+      "kind": "token",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "predictor2",
+      "center_mm": [
+        114,
+        40
+      ],
+      "size_mm": [
+        29,
+        14
+      ],
+      "label_tex": "Predictor $g_\\phi$",
+      "kind": "model",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "prediction2",
+      "center_mm": [
+        140,
+        40
+      ],
+      "size_mm": [
+        6.6,
+        6.6
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white",
+      "children": [
+        "prediction2_0_0",
+        "prediction2_0_1",
+        "prediction2_1_0",
+        "prediction2_1_1"
+      ]
+    },
+    {
+      "id": "prediction2_0_0",
+      "center_mm": [
+        138.5,
+        38.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "prediction2_0_1",
+      "center_mm": [
+        141.5,
+        38.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "prediction2_1_0",
+      "center_mm": [
+        138.5,
+        41.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "prediction2_1_1",
+      "center_mm": [
+        141.5,
+        41.5
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "loss2",
+      "center_mm": [
+        161.5,
+        40
+      ],
+      "size_mm": [
+        12,
+        10
+      ],
+      "label_tex": "$\\ell_2$",
+      "kind": "circle",
+      "color": "rose",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "position3",
+      "center_mm": [
+        89,
+        61
+      ],
+      "size_mm": [
+        13,
+        12
+      ],
+      "label_tex": "$m_3$",
+      "kind": "token",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "predictor3",
+      "center_mm": [
+        114,
+        61
+      ],
+      "size_mm": [
+        29,
+        14
+      ],
+      "label_tex": "Predictor $g_\\phi$",
+      "kind": "model",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "prediction3",
+      "center_mm": [
+        140,
+        61
+      ],
+      "size_mm": [
+        6.6,
+        3.6
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white",
+      "children": [
+        "prediction3_0_0",
+        "prediction3_0_1"
+      ]
+    },
+    {
+      "id": "prediction3_0_0",
+      "center_mm": [
+        138.5,
+        61.0
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "prediction3_0_1",
+      "center_mm": [
+        141.5,
+        61.0
+      ],
+      "size_mm": [
+        2.75,
+        2.75
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "white",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "loss3",
+      "center_mm": [
+        161.5,
+        61
+      ],
+      "size_mm": [
+        12,
+        10
+      ],
+      "label_tex": "$\\ell_3$",
+      "kind": "circle",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "selected_target1",
+      "center_mm": [
+        171,
+        19
+      ],
+      "size_mm": [
+        0,
+        0
+      ],
+      "kind": "data_junction",
+      "label_tex": "$s_y^{(1)}$",
+      "from_node": "target_features",
+      "target_index": 1
+    },
+    {
+      "id": "selected_target2",
+      "center_mm": [
+        171,
+        40
+      ],
+      "size_mm": [
+        0,
+        0
+      ],
+      "kind": "data_junction",
+      "label_tex": "$s_y^{(2)}$",
+      "from_node": "target_features",
+      "target_index": 2
+    },
+    {
+      "id": "selected_target3",
+      "center_mm": [
+        171,
+        61
+      ],
+      "size_mm": [
+        0,
+        0
+      ],
+      "kind": "data_junction",
+      "label_tex": "$s_y^{(3)}$",
+      "from_node": "target_features",
+      "target_index": 3
+    }
+  ],
+  "edges": [
+    {
+      "source": "context_image",
+      "target": "context_encoder",
+      "points_mm": [
+        [
+          24.5,
+          27
+        ],
+        [
+          29.5,
+          27
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "context_encoder",
+      "target": "context_features",
+      "points_mm": [
+        [
+          56.5,
+          27
+        ],
+        [
+          64.9,
+          27
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "target_image",
+      "target": "target_encoder",
+      "points_mm": [
+        [
+          24.5,
+          69
+        ],
+        [
+          29.5,
+          69
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "target_encoder",
+      "target": "target_features",
+      "points_mm": [
+        [
+          56.5,
+          69
+        ],
+        [
+          66.7,
+          69
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "context_encoder",
+      "target": "target_encoder",
+      "points_mm": [
+        [
+          43,
+          40.5
+        ],
+        [
+          43,
+          55.5
+        ]
+      ],
+      "kind": "ema",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "context_features",
+      "target": "predictor1",
+      "points_mm": [
+        [
+          71.1,
+          27
+        ],
+        [
+          76,
+          27
+        ],
+        [
+          76,
+          9
+        ],
+        [
+          114,
+          9
+        ],
+        [
+          114,
+          12.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "n",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "position1",
+      "target": "predictor1",
+      "points_mm": [
+        [
+          95.5,
+          19
+        ],
+        [
+          99.5,
+          19
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "blue",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "predictor1",
+      "target": "prediction1",
+      "points_mm": [
+        [
+          128.5,
+          19
+        ],
+        [
+          136.7,
+          19
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "blue",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "prediction1",
+      "target": "loss1",
+      "points_mm": [
+        [
+          143.3,
+          19
+        ],
+        [
+          155.5,
+          19
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "blue",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "context_features",
+      "target": "predictor2",
+      "points_mm": [
+        [
+          71.1,
+          27
+        ],
+        [
+          76,
+          27
+        ],
+        [
+          76,
+          30
+        ],
+        [
+          114,
+          30
+        ],
+        [
+          114,
+          33.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "n",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "position2",
+      "target": "predictor2",
+      "points_mm": [
+        [
+          95.5,
+          40
+        ],
+        [
+          99.5,
+          40
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "rose",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "predictor2",
+      "target": "prediction2",
+      "points_mm": [
+        [
+          128.5,
+          40
+        ],
+        [
+          136.7,
+          40
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "rose",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "prediction2",
+      "target": "loss2",
+      "points_mm": [
+        [
+          143.3,
+          40
+        ],
+        [
+          155.5,
+          40
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "rose",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "context_features",
+      "target": "predictor3",
+      "points_mm": [
+        [
+          71.1,
+          27
+        ],
+        [
+          76,
+          27
+        ],
+        [
+          76,
+          51
+        ],
+        [
+          114,
+          51
+        ],
+        [
+          114,
+          54.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "n",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "position3",
+      "target": "predictor3",
+      "points_mm": [
+        [
+          95.5,
+          61
+        ],
+        [
+          99.5,
+          61
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "amber",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "predictor3",
+      "target": "prediction3",
+      "points_mm": [
+        [
+          128.5,
+          61
+        ],
+        [
+          136.7,
+          61
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "amber",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "prediction3",
+      "target": "loss3",
+      "points_mm": [
+        [
+          143.3,
+          61
+        ],
+        [
+          155.5,
+          61
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "amber",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "target_features",
+      "target": "selected_target1",
+      "points_mm": [
+        [
+          73,
+          75.3
+        ],
+        [
+          73,
+          83
+        ],
+        [
+          171,
+          83
+        ],
+        [
+          171,
+          19.0
+        ]
+      ],
+      "kind": "control",
+      "source_port": "s",
+      "target_port": "s",
+      "color": "muted",
+      "arrow": false,
+      "line_style": ""
+    },
+    {
+      "source": "selected_target1",
+      "target": "loss1",
+      "points_mm": [
+        [
+          171.0,
+          19
+        ],
+        [
+          167.5,
+          19
+        ]
+      ],
+      "kind": "control",
+      "source_port": "w",
+      "target_port": "e",
+      "color": "blue",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "selected_target2",
+      "target": "loss2",
+      "points_mm": [
+        [
+          171.0,
+          40
+        ],
+        [
+          167.5,
+          40
+        ]
+      ],
+      "kind": "control",
+      "source_port": "w",
+      "target_port": "e",
+      "color": "rose",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "selected_target3",
+      "target": "loss3",
+      "points_mm": [
+        [
+          171.0,
+          61
+        ],
+        [
+          167.5,
+          61
+        ]
+      ],
+      "kind": "control",
+      "source_port": "w",
+      "target_port": "e",
+      "color": "amber",
+      "arrow": true,
+      "line_style": ""
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        3,
+        5
+      ],
+      "text_tex": "Predict target representations from one context",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        43,
+        27
+      ],
+      "text_tex": "Context\\\\encoder\\\\$f_\\theta$",
+      "role": "label",
+      "width_mm": 23.8
+    },
+    {
+      "position_mm": [
+        43,
+        69
+      ],
+      "text_tex": "Target\\\\encoder\\\\$f_{\\bar\\theta}$",
+      "role": "label",
+      "width_mm": 23.8
+    },
+    {
+      "position_mm": [
+        51,
+        49
+      ],
+      "text_tex": "EMA",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        89,
+        19
+      ],
+      "text_tex": "$m_1$",
+      "role": "label",
+      "width_mm": 9.8
+    },
+    {
+      "position_mm": [
+        114,
+        19
+      ],
+      "text_tex": "Predictor $g_\\phi$",
+      "role": "small",
+      "width_mm": 25.8
+    },
+    {
+      "position_mm": [
+        161.5,
+        19
+      ],
+      "text_tex": "$\\ell_1$",
+      "role": "label",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        89,
+        40
+      ],
+      "text_tex": "$m_2$",
+      "role": "label",
+      "width_mm": 9.8
+    },
+    {
+      "position_mm": [
+        114,
+        40
+      ],
+      "text_tex": "Predictor $g_\\phi$",
+      "role": "small",
+      "width_mm": 25.8
+    },
+    {
+      "position_mm": [
+        161.5,
+        40
+      ],
+      "text_tex": "$\\ell_2$",
+      "role": "label",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        89,
+        61
+      ],
+      "text_tex": "$m_3$",
+      "role": "label",
+      "width_mm": 9.8
+    },
+    {
+      "position_mm": [
+        114,
+        61
+      ],
+      "text_tex": "Predictor $g_\\phi$",
+      "role": "small",
+      "width_mm": 25.8
+    },
+    {
+      "position_mm": [
+        161.5,
+        61
+      ],
+      "text_tex": "$\\ell_3$",
+      "role": "label",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        80,
+        11
+      ],
+      "text_tex": "Target position",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        111,
+        79
+      ],
+      "text_tex": "Select $s_y^{(j)}$ for $\\ell_j$; stop gradient",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        161,
+        7
+      ],
+      "text_tex": "$L_2$ feature loss",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [
+    {
+      "box_mm": [
+        151,
+        11,
+        21,
+        59
+      ],
+      "label_tex": ""
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/source_xref_280.png",
+      "center_mm": [
+        14,
+        27
+      ],
+      "max_size_mm": [
+        21,
+        21
+      ]
+    },
+    {
+      "path": "assets/source_xref_288.png",
+      "center_mm": [
+        14,
+        69
+      ],
+      "max_size_mm": [
+        21,
+        21
+      ]
+    }
+  ],
+  "model_port_marks": [
+    {
+      "node": "context_encoder",
+      "side": "w",
+      "position_mm": [
+        29.5,
+        27
+      ]
+    },
+    {
+      "node": "context_encoder",
+      "side": "e",
+      "position_mm": [
+        56.5,
+        27
+      ]
+    },
+    {
+      "node": "target_encoder",
+      "side": "w",
+      "position_mm": [
+        29.5,
+        69
+      ]
+    },
+    {
+      "node": "target_encoder",
+      "side": "e",
+      "position_mm": [
+        56.5,
+        69
+      ]
+    },
+    {
+      "node": "context_encoder",
+      "side": "s",
+      "position_mm": [
+        43,
+        40.5
+      ]
+    },
+    {
+      "node": "target_encoder",
+      "side": "n",
+      "position_mm": [
+        43,
+        55.5
+      ]
+    },
+    {
+      "node": "predictor1",
+      "side": "n",
+      "position_mm": [
+        114,
+        12.0
+      ]
+    },
+    {
+      "node": "predictor1",
+      "side": "w",
+      "position_mm": [
+        99.5,
+        19
+      ]
+    },
+    {
+      "node": "predictor1",
+      "side": "e",
+      "position_mm": [
+        128.5,
+        19
+      ]
+    },
+    {
+      "node": "predictor2",
+      "side": "n",
+      "position_mm": [
+        114,
+        33.0
+      ]
+    },
+    {
+      "node": "predictor2",
+      "side": "w",
+      "position_mm": [
+        99.5,
+        40
+      ]
+    },
+    {
+      "node": "predictor2",
+      "side": "e",
+      "position_mm": [
+        128.5,
+        40
+      ]
+    },
+    {
+      "node": "predictor3",
+      "side": "n",
+      "position_mm": [
+        114,
+        54.0
+      ]
+    },
+    {
+      "node": "predictor3",
+      "side": "w",
+      "position_mm": [
+        99.5,
+        61
+      ]
+    },
+    {
+      "node": "predictor3",
+      "side": "e",
+      "position_mm": [
+        128.5,
+        61
+      ]
+    }
+  ]
+}

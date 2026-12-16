@@ -1,0 +1,467 @@
+{
+  "created_utc": "2026-12-08T19:42:25.145798+00:00",
+  "policy": "Rights are evaluated for image content independently of model/code licenses. Case V05 is derived from explicitly CC BY-SA 4.0 author-website content. Other precise scopes and unresolved third-party inputs remain per case.",
+  "cases": [
+    {
+      "case_id": "V01",
+      "paper": "Suggestive Contours for Conveying Shape",
+      "figure": "1",
+      "asset_count": 2,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Doug DeCarlo; Adam Finkelstein; Szymon Rusinkiewicz; Anthony Santella. Suggestive Contours for Conveying Shape. ACM Transactions on Graphics 22(3), SIGGRAPH 2003, 2003. Figure 1.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://gfx.cs.princeton.edu/pubs/DeCarlo_2003_SCF/DeCarlo2003.pdf"
+      }
+    },
+    {
+      "case_id": "V02",
+      "paper": "Apparent Ridges for Line Drawing",
+      "figure": "1",
+      "asset_count": 5,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Tilke Judd; Frédo Durand; Edward Adelson. Apparent Ridges for Line Drawing. ACM Transactions on Graphics 26(3), SIGGRAPH 2007, 2007. Figure 1.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://people.csail.mit.edu/tjudd/apparentLines.pdf"
+      }
+    },
+    {
+      "case_id": "V03",
+      "paper": "A Non-Photorealistic Lighting Model For Automatic Technical Illustration",
+      "figure": "3–8 (complete six-figure comparison)",
+      "asset_count": 6,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Amy Gooch; Bruce Gooch; Peter Shirley; Elaine Cohen. A Non-Photorealistic Lighting Model For Automatic Technical Illustration. SIGGRAPH 1998, 1998. Figure 3–8 (complete six-figure comparison).",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://users.cs.northwestern.edu/~ago820/SIG98/gooch98.pdf"
+      }
+    },
+    {
+      "case_id": "V04",
+      "paper": "Learning to Simplify: Fully Convolutional Networks for Rough Sketch Cleanup",
+      "figure": "1",
+      "asset_count": 4,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Edgar Simo-Serra; Satoshi Iizuka; Kazuma Sasaki; Hiroshi Ishikawa. Learning to Simplify: Fully Convolutional Networks for Rough Sketch Cleanup. ACM Transactions on Graphics 35(4), SIGGRAPH 2016, 2016. Figure 1.",
+        "license_scope": "The inspected author PDF states personal/classroom copying conditions. Individual artwork rights are not assumed to be licensed by the method code.",
+        "source_url": "https://esslab.jp/~ess/publications/SimoSerraSIGGRAPH2016.pdf"
+      }
+    },
+    {
+      "case_id": "V05",
+      "paper": "IconShop: Text-Guided Vector Icon Synthesis with Autoregressive Transformers",
+      "figure": "1",
+      "asset_count": 18,
+      "rights": {
+        "status": "CC BY-SA 4.0 for author website content",
+        "attribution": "Ronghuan Wu, Wanchao Su, Kede Ma, Jing Liao. IconShop. SIGGRAPH Asia 2023. Author website teaser corresponding to Figure 1.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "evidence_url": "https://icon-shop.github.io/",
+        "source_url": "https://icon-shop.github.io/static/images/teaser.png",
+        "website_sha256": "8b5fe2e6106aff929d46ff0937e3fe93caffac2c26869a5f216025aa33ca68e1",
+        "changes": "Individual published icon panels cropped, regrouped and relabeled. No icon pixels retouched.",
+        "license_scope": "Derived website-image assets and this case reconstruction retain CC BY-SA 4.0; this does not license unrelated PDFs or code."
+      }
+    },
+    {
+      "case_id": "V06",
+      "paper": "Towards Layer-wise Image Vectorization",
+      "figure": "1",
+      "asset_count": 12,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Xu Ma; Yuqian Zhou; Xingqian Xu; Bin Sun; Valerii Filev; Nikita Orlov; Yun Fu; Humphrey Shi. Towards Layer-wise Image Vectorization. CVPR 2022, 2022. Figure 1.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Ma_Towards_Layer-Wise_Image_Vectorization_CVPR_2022_paper.pdf"
+      }
+    },
+    {
+      "case_id": "V07",
+      "paper": "CLIPasso: Semantically-Aware Object Sketching",
+      "figure": "1",
+      "asset_count": 12,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Yael Vinker; Ehsan Pajouheshgar; Jessica Y. Bo; Roman Christian Bachmann; Amit Haim Bermano; Daniel Cohen-Or; Amir Zamir; Ariel Shamir. CLIPasso: Semantically-Aware Object Sketching. ACM Transactions on Graphics 41(4), SIGGRAPH 2022, 2022. Figure 1.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://arxiv.org/pdf/2202.05822v1"
+      }
+    },
+    {
+      "case_id": "V08",
+      "paper": "CLIPascene: Scene Sketching with Different Types and Levels of Abstraction",
+      "figure": "1",
+      "asset_count": 19,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Yael Vinker; Yuval Alaluf; Daniel Cohen-Or; Ariel Shamir. CLIPascene: Scene Sketching with Different Types and Levels of Abstraction. ICCV 2023, 2023. Figure 1.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Vinker_CLIPascene_Scene_Sketching_with_Different_Types_and_Levels_of_Abstraction_ICCV_2023_paper.pdf"
+      }
+    },
+    {
+      "case_id": "V09",
+      "paper": "VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models",
+      "figure": "1",
+      "asset_count": 32,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Ajay Jain; Amber Xie; Pieter Abbeel. VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models. CVPR 2023, 2023. Figure 1.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://arxiv.org/pdf/2211.11319v1"
+      }
+    },
+    {
+      "case_id": "V10",
+      "paper": "SVGDreamer: Text Guided SVG Generation with Diffusion Model",
+      "figure": "6",
+      "asset_count": 10,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Ximing Xing; Haitao Zhou; Chuang Wang; Jing Zhang; Dong Xu; Qian Yu. SVGDreamer: Text Guided SVG Generation with Diffusion Model. CVPR 2024, 2024. Figure 6.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xing_SVGDreamer_Text_Guided_SVG_Generation_with_Diffusion_Model_CVPR_2024_paper.pdf"
+      }
+    },
+    {
+      "case_id": "V11",
+      "paper": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+      "figure": "11",
+      "asset_count": 20,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Sagi Polaczek; Yuval Alaluf; Elad Richardson; Yael Vinker; Daniel Cohen-Or. NeuralSVG: An Implicit Representation for Text-to-Vector Generation. ICCV 2025, 2025. Figure 11.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf"
+      }
+    },
+    {
+      "case_id": "V12",
+      "paper": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+      "figure": "12",
+      "asset_count": 6,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Sagi Polaczek; Yuval Alaluf; Elad Richardson; Yael Vinker; Daniel Cohen-Or. NeuralSVG: An Implicit Representation for Text-to-Vector Generation. ICCV 2025, 2025. Figure 12.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf"
+      }
+    },
+    {
+      "case_id": "V13",
+      "paper": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+      "figure": "13",
+      "asset_count": 8,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Sagi Polaczek; Yuval Alaluf; Elad Richardson; Yael Vinker; Daniel Cohen-Or. NeuralSVG: An Implicit Representation for Text-to-Vector Generation. ICCV 2025, 2025. Figure 13.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf"
+      }
+    },
+    {
+      "case_id": "V14",
+      "paper": "SwiftSketch: A Diffusion Model for Image-to-Vector Sketch Generation",
+      "figure": "1",
+      "asset_count": 12,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Ellie Arar; Yarden Frenkel; Daniel Cohen-Or; Ariel Shamir; Yael Vinker. SwiftSketch: A Diffusion Model for Image-to-Vector Sketch Generation. SIGGRAPH 2025 Conference Papers, article 82, 2025. Figure 1.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://swiftsketch.github.io/static/paper.pdf"
+      }
+    },
+    {
+      "case_id": "V15",
+      "paper": "CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders",
+      "figure": "6",
+      "asset_count": 6,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Kevin Frans; L. B. Soros; Olaf Witkowski. CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders. NeurIPS 2022, 2022. Figure 6.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf"
+      }
+    },
+    {
+      "case_id": "V16",
+      "paper": "CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders",
+      "figure": "7",
+      "asset_count": 6,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Kevin Frans; L. B. Soros; Olaf Witkowski. CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders. NeurIPS 2022, 2022. Figure 7.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf"
+      }
+    },
+    {
+      "case_id": "V17",
+      "paper": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+      "figure": "6",
+      "asset_count": 6,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Bernhard Kerbl; Georgios Kopanas; Thomas Leimkühler; George Drettakis. 3D Gaussian Splatting for Real-Time Radiance Field Rendering. ACM Transactions on Graphics 42(4), SIGGRAPH 2023, 2023. Figure 6.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf"
+      }
+    },
+    {
+      "case_id": "V18",
+      "paper": "Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields",
+      "figure": "5",
+      "asset_count": 9,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Jonathan T. Barron; Ben Mildenhall; Dor Verbin; Pratul P. Srinivasan; Peter Hedman. Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields. CVPR 2022, 2022. Figure 5.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Barron_Mip-NeRF_360_Unbounded_Anti-Aliased_Neural_Radiance_Fields_CVPR_2022_paper.pdf"
+      }
+    },
+    {
+      "case_id": "V19",
+      "paper": "Adding Conditional Control to Text-to-Image Diffusion Models",
+      "figure": "1",
+      "asset_count": 12,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Lvmin Zhang; Anyi Rao; Maneesh Agrawala. Adding Conditional Control to Text-to-Image Diffusion Models. ICCV 2023, 2023. Figure 1.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.pdf"
+      }
+    },
+    {
+      "case_id": "V20",
+      "paper": "SAM 2: Segment Anything in Images and Videos",
+      "figure": "17",
+      "asset_count": 12,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Nikhila Ravi; Valentin Gabeur; Yuan-Ting Hu; Ronghang Hu; Chaitanya Ryali; Tengyu Ma; Haitham Khedr; Roman Rädle; Chloe Rolland; Laura Gustafson; Eric Mintun; Junting Pan; Kalyan Vasudev Alwala; Nicolas Carion; Chao-Yuan Wu; Ross Girshick; Piotr Dollár; Christoph Feichtenhofer. SAM 2: Segment Anything in Images and Videos. ICLR 2025, 2025. Figure 17.",
+        "license_scope": "SA-V videos/annotations are CC BY 4.0 according to the official dataset README, but the dataset identity and rights of this particular Fig.17 sequence are not established by that statement. No automatic transfer of that dataset license is asserted.",
+        "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/45c1f6a8cbf2da59ebf2c802b4f742cd-Paper-Conference.pdf",
+        "related_license_evidence": "https://github.com/facebookresearch/sam2/blob/main/sav_dataset/README.md"
+      }
+    },
+    {
+      "case_id": "V21",
+      "paper": "Perceiver-Actor: A Multi-Task Transformer for Robotic Manipulation",
+      "figure": "1",
+      "asset_count": 15,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Mohit Shridhar; Lucas Manuelli; Dieter Fox. Perceiver-Actor: A Multi-Task Transformer for Robotic Manipulation. arXiv preprint (the inspected v1, not a claim about final proceedings typography), 2022. Figure 1.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://arxiv.org/pdf/2209.05451v1"
+      }
+    },
+    {
+      "case_id": "V22",
+      "paper": "Instant Neural Graphics Primitives with a Multiresolution Hash Encoding",
+      "figure": "9",
+      "asset_count": 8,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Thomas Müller; Alex Evans; Christoph Schied; Alexander Keller. Instant Neural Graphics Primitives with a Multiresolution Hash Encoding. ACM Transactions on Graphics 41(4), SIGGRAPH 2022, 2022. Figure 9.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf"
+      }
+    },
+    {
+      "case_id": "V23",
+      "paper": "InstructPix2Pix: Learning to Follow Image Editing Instructions",
+      "figure": "11",
+      "asset_count": 5,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Tim Brooks; Aleksander Holynski; Alexei A. Efros. InstructPix2Pix: Learning to Follow Image Editing Instructions. CVPR 2023, 2023. Figure 11.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Brooks_InstructPix2Pix_Learning_To_Follow_Image_Editing_Instructions_CVPR_2023_paper.pdf"
+      }
+    },
+    {
+      "case_id": "V24",
+      "paper": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "figure": "9",
+      "asset_count": 6,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Robin Rombach; Andreas Blattmann; Dominik Lorenz; Patrick Esser; Björn Ommer. High-Resolution Image Synthesis with Latent Diffusion Models. CVPR 2022, 2022. Figure 9.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Rombach_High-Resolution_Image_Synthesis_With_Latent_Diffusion_Models_CVPR_2022_paper.pdf"
+      }
+    },
+    {
+      "case_id": "V25",
+      "paper": "XMem: Long-Term Video Object Segmentation with an Atkinson-Shiffrin Memory Model",
+      "figure": "S5",
+      "asset_count": 25,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Ho Kei Cheng; Alexander G. Schwing. XMem: Long-Term Video Object Segmentation with an Atkinson-Shiffrin Memory Model. ECCV 2022, 2022. Figure S5.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://arxiv.org/pdf/2207.07115v2"
+      }
+    },
+    {
+      "case_id": "V26",
+      "paper": "Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold",
+      "figure": "8",
+      "asset_count": 4,
+      "rights": {
+        "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+        "attribution": "Xingang Pan; Ayush Tewari; Thomas Leimkühler; Lingjie Liu; Abhimitra Meka; Christian Theobalt. Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold. ACM SIGGRAPH 2023 Conference Proceedings, 2023. Figure 8.",
+        "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+        "source_url": "https://arxiv.org/pdf/2305.10973v2"
+      }
+    },
+    {
+      "case_id": "V27",
+      "paper": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
+      "figure": "9",
+      "asset_count": 2,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Zachary Teed; Jia Deng. RAFT: Recurrent All-Pairs Field Transforms for Optical Flow. 2003.12039v3. Figure 9.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2003.12039v3"
+      }
+    },
+    {
+      "case_id": "V28",
+      "paper": "GMFlow: Learning Optical Flow via Global Matching",
+      "figure": "6",
+      "asset_count": 28,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Haofei Xu; Jing Zhang; Jianfei Cai; Hamid Rezatofighi; Dacheng Tao. GMFlow: Learning Optical Flow via Global Matching. 2111.13680v1. Figure 6.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2111.13680v1"
+      }
+    },
+    {
+      "case_id": "V29",
+      "paper": "DUSt3R: Geometric 3D Vision Made Easy",
+      "figure": "3",
+      "asset_count": 17,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Shuzhe Wang; Vincent Leroy; Yohann Cabon; Boris Chidlovskii; Jerome Revaud. DUSt3R: Geometric 3D Vision Made Easy. 2312.14132v1. Figure 3.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2312.14132v1"
+      }
+    },
+    {
+      "case_id": "V30",
+      "paper": "Grounding Image Matching in 3D with MASt3R",
+      "figure": "4",
+      "asset_count": 5,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Vincent Leroy; Yohann Cabon; Jerome Revaud. Grounding Image Matching in 3D with MASt3R. 2406.09756v1. Figure 4.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2406.09756v1"
+      }
+    },
+    {
+      "case_id": "V31",
+      "paper": "VGGT: Visual Geometry Grounded Transformer",
+      "figure": "3",
+      "asset_count": 15,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Jianyuan Wang; Minghao Chen; Nikita Karaev; Andrea Vedaldi; Christian Rupprecht; David Novotny. VGGT: Visual Geometry Grounded Transformer. 2503.11651v1. Figure 3.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2503.11651v1"
+      }
+    },
+    {
+      "case_id": "V32",
+      "paper": "Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data",
+      "figure": "4",
+      "asset_count": 10,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Lihe Yang; Bingyi Kang; Zilong Huang; Xiaogang Xu; Jiashi Feng; Hengshuang Zhao. Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data. 2401.10891v1. Figure 4.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2401.10891v1"
+      }
+    },
+    {
+      "case_id": "V33",
+      "paper": "Depth Anything V2",
+      "figure": "6",
+      "asset_count": 6,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Lihe Yang; Bingyi Kang; Zilong Huang; Zhen Zhao; Xiaogang Xu; Jiashi Feng; Hengshuang Zhao. Depth Anything V2. 2406.09414v1. Figure 6.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2406.09414v1"
+      }
+    },
+    {
+      "case_id": "V34",
+      "paper": "CoTracker: It is Better to Track Together",
+      "figure": "6",
+      "asset_count": 12,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Nikita Karaev; Ignacio Rocco; Benjamin Graham; Natalia Neverova; Andrea Vedaldi; Christian Rupprecht. CoTracker: It is Better to Track Together. 2307.07635v1. Figure 6.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2307.07635v1"
+      }
+    },
+    {
+      "case_id": "V35",
+      "paper": "TAPIR: Tracking Any Point with per-frame Initialization and temporal Refinement",
+      "figure": "4",
+      "asset_count": 14,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Carl Doersch; Yi Yang; Mel Vecerik; Dilara Gokay; Ankush Gupta; Yusuf Aytar; Joao Carreira; Andrew Zisserman. TAPIR: Tracking Any Point with per-frame Initialization and temporal Refinement. 2306.08637v1. Figure 4.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2306.08637v1"
+      }
+    },
+    {
+      "case_id": "V36",
+      "paper": "Dynamic 3D Gaussians: Tracking by Persistent Dynamic View Synthesis",
+      "figure": "3",
+      "asset_count": 3,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Jonathon Luiten; Georgios Kopanas; Bastian Leibe; Deva Ramanan. Dynamic 3D Gaussians: Tracking by Persistent Dynamic View Synthesis. 2308.09713v1. Figure 3.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2308.09713v1"
+      }
+    },
+    {
+      "case_id": "V37",
+      "paper": "4D Gaussian Splatting for Real-Time Dynamic Scene Rendering",
+      "figure": "7",
+      "asset_count": 23,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Guanjun Wu; Taoran Yi; Jiemin Fang; Lingxi Xie; Xiaopeng Zhang; Wei Wei; Wenyu Liu; Qi Tian; Xinggang Wang. 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering. 2310.08528v1. Figure 7.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2310.08528v1"
+      }
+    },
+    {
+      "case_id": "V38",
+      "paper": "DROID-SLAM: Deep Visual SLAM for Monocular, Stereo, and RGB-D Cameras",
+      "figure": "5",
+      "asset_count": 10,
+      "rights": {
+        "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+        "attribution": "Zachary Teed; Jia Deng. DROID-SLAM: Deep Visual SLAM for Monocular, Stereo, and RGB-D Cameras. 2108.10869v1. Figure 5.",
+        "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+        "source_url": "https://arxiv.org/pdf/2108.10869v1"
+      }
+    }
+  ]
+}

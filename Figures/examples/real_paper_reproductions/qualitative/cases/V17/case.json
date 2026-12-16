@@ -1,0 +1,299 @@
+{
+  "id": "V17",
+  "title": "Training iterations and scene detail",
+  "style": "training_budget_photo_comparison",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+    "authors": [
+      "Bernhard Kerbl",
+      "Georgios Kopanas",
+      "Thomas Leimkühler",
+      "George Drettakis"
+    ],
+    "year": 2023,
+    "venue": "ACM Transactions on Graphics 42(4), SIGGRAPH 2023",
+    "url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf",
+    "figure": "6",
+    "page_1based": 8,
+    "pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+    "figure_bbox_pdf_pt": [
+      51.5,
+      188,
+      294.5,
+      337
+    ],
+    "examined_version": "Author-hosted low-size TOG 42(4) 2023 PDF (3d_gaussian_splatting_low.pdf); SHA256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How much reconstruction detail is already present after 7k versus 30k iterations?",
+    "method_mechanism": "3D Gaussian Splatting optimizes anisotropic Gaussian primitives and adaptively controls their density.",
+    "source_result_interpretation": "The train is captured well at 7k iterations (approximately 5 min), with significantly fewer background artifacts at 30k (approximately 35 min). The garden is already very high quality at 7k (approximately 8 min), and the 30k difference is barely visible. All four full views and the matched train-background details are retained.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Bernhard Kerbl; Georgios Kopanas; Thomas Leimkühler; George Drettakis. 3D Gaussian Splatting for Real-Time Radiance Field Rendering. ACM Transactions on Graphics 42(4), SIGGRAPH 2023, 2023. Figure 6.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf"
+  },
+  "size_mm": [
+    180,
+    141
+  ],
+  "assets": [
+    {
+      "id": "view_0",
+      "file": "view_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "Train 7k",
+      "size_hint": [
+        713,
+        436
+      ],
+      "pixel_dimensions": [
+        713,
+        436
+      ],
+      "pixel_sha256": "3cd16ef2e5014c5a14174ed952d0176b1bd40f4721d190c44eb5e842a033f9a2",
+      "png_sha256": "6ad957ed648d544da095fca72622f0c590b0fb0485e1f1744a5ea8f8348714d6"
+    },
+    {
+      "id": "view_1",
+      "file": "view_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "meaning": "Train 30k",
+      "size_hint": [
+        713,
+        436
+      ],
+      "pixel_dimensions": [
+        713,
+        436
+      ],
+      "pixel_sha256": "689e3870e1b6bca10d4ae1519541cf34a5652ceafb59e1bd4e7eb57e21d1017f",
+      "png_sha256": "e5aae90700eb701f40beada2f0297e83f8502ff2c2488da771364d42ca8119e8"
+    },
+    {
+      "id": "view_2",
+      "file": "view_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Garden 7k",
+      "size_hint": [
+        752,
+        458
+      ],
+      "pixel_dimensions": [
+        752,
+        458
+      ],
+      "pixel_sha256": "bab7960094511649f0d23767902460bb036f6d04666199cb95515afbc4ad9c2f",
+      "png_sha256": "6e72384b9597443b192dc445c304524cf2a3e6654f1e655a9bc0bcc414206629"
+    },
+    {
+      "id": "view_3",
+      "file": "view_3.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "Garden 30k",
+      "size_hint": [
+        752,
+        458
+      ],
+      "pixel_dimensions": [
+        752,
+        458
+      ],
+      "pixel_sha256": "ec5ea077df88b153b2a058ce7684d52f3599cd5f0fcad1199da485e17596922d",
+      "png_sha256": "bf48437516d87004a69af3251d7ef32c076b2874e80252950fe6b0119b50945c"
+    },
+    {
+      "id": "background_0",
+      "file": "background_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          480,
+          0,
+          713,
+          180
+        ]
+      },
+      "meaning": "Matched train background detail",
+      "size_hint": [
+        233,
+        180
+      ],
+      "pixel_dimensions": [
+        233,
+        180
+      ],
+      "pixel_sha256": "321a63c9bc9f9a628d3613c37888fbf552197af931d8cc9c0772d73189f73a79",
+      "png_sha256": "e2a00f4a461f82493c169c12ab65ae02312533fa438189caaa2ba706b3bbf8f2"
+    },
+    {
+      "id": "background_1",
+      "file": "background_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          480,
+          0,
+          713,
+          180
+        ]
+      },
+      "meaning": "Matched train background detail",
+      "size_hint": [
+        233,
+        180
+      ],
+      "pixel_dimensions": [
+        233,
+        180
+      ],
+      "pixel_sha256": "5c30e1bb6192c9e9004cb1baf162689091de22937be6f2eedd3a0dbf8d80a8ad",
+      "png_sha256": "db68758757e70c05d0f769e6de11d3b0e22e44b4a9575e680b69e8830c10faa7"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 52,
+      "y": 1,
+      "s": "7k iterations",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 137,
+      "y": 1,
+      "s": "30k iterations",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "view_0",
+      "x": 15,
+      "y": 7,
+      "w": 75,
+      "h": 45.862552594670404
+    },
+    {
+      "type": "image",
+      "asset": "background_0",
+      "x": 30,
+      "y": 55,
+      "w": 45,
+      "h": 34.76394849785408
+    },
+    {
+      "type": "rect",
+      "x": 65.49088359046283,
+      "y": 7,
+      "w": 24.509116409537167,
+      "h": 18.93408134642356,
+      "color": "#316B8E",
+      "width": 0.28,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "view_2",
+      "x": 15,
+      "y": 93,
+      "w": 75,
+      "h": 45.6781914893617
+    },
+    {
+      "type": "image",
+      "asset": "view_1",
+      "x": 99,
+      "y": 7,
+      "w": 75,
+      "h": 45.862552594670404
+    },
+    {
+      "type": "image",
+      "asset": "background_1",
+      "x": 114,
+      "y": 55,
+      "w": 45,
+      "h": 34.76394849785408
+    },
+    {
+      "type": "rect",
+      "x": 149.49088359046283,
+      "y": 7,
+      "w": 24.509116409537167,
+      "h": 18.93408134642356,
+      "color": "#316B8E",
+      "width": 0.28,
+      "fill": null
+    },
+    {
+      "type": "image",
+      "asset": "view_3",
+      "x": 99,
+      "y": 93,
+      "w": 75,
+      "h": 45.6781914893617
+    },
+    {
+      "type": "text",
+      "x": 2,
+      "y": 28,
+      "s": "Train",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 2,
+      "y": 68,
+      "s": "Detail",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 2,
+      "y": 115,
+      "s": "Garden",
+      "size": 8.5,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "old3dgs",
+  "reconstruction_notes": [
+    "Separate scene identity from shared iteration headers.",
+    "Add a matched train-background crop from both published images, retaining all four full outputs."
+  ]
+}

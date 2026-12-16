@@ -1,0 +1,87 @@
+{
+  "case_id": "M16",
+  "style": "standard",
+  "canvas_mm": [
+    174,
+    47
+  ],
+  "nodes": [],
+  "edges": [],
+  "texts": [
+    {
+      "position_mm": [
+        17,
+        10.5
+      ],
+      "text_tex": "$\\gamma=7$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        17,
+        21.5
+      ],
+      "text_tex": "$\\gamma=3$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        17,
+        32.5
+      ],
+      "text_tex": "Base",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        95.5,
+        43
+      ],
+      "text_tex": "Wall time",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        118,
+        9
+      ],
+      "text_tex": "$M_p$ encoder",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        152,
+        9
+      ],
+      "text_tex": "$M_q$ encoder",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        118,
+        20
+      ],
+      "text_tex": "$M_p$ decoder",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        152,
+        20
+      ],
+      "text_tex": "$M_q$ decoder",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [],
+  "assets": [],
+  "model_port_marks": []
+}

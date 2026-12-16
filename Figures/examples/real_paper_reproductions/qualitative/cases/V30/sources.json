@@ -1,0 +1,230 @@
+{
+  "paper": {
+    "key": "real_v30",
+    "title": "Grounding Image Matching in 3D with MASt3R",
+    "authors": [
+      "Vincent Leroy",
+      "Yohann Cabon",
+      "Jerome Revaud"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint arXiv:2406.09756v1",
+    "url": "https://arxiv.org/pdf/2406.09756v1"
+  },
+  "examined_version": "2406.09756v1; fixed PDF bytes, SHA-256 pinned",
+  "figure_number": "4",
+  "pdf_page_1based": 9,
+  "source_pdf_url": "https://arxiv.org/pdf/2406.09756v1",
+  "source_pdf_sha256": "5e205c3d67c6eea4085bed045daa4584709d76e7566c3d1f8ec46551095d7fbb",
+  "original_figure_bbox_pdf_pt": [
+    58.4,
+    70.8,
+    537,
+    329
+  ],
+  "original_figure_complete": true,
+  "style": "image_correspondence_asymmetric_pairs",
+  "license": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Vincent Leroy; Yohann Cabon; Jerome Revaud. Grounding Image Matching in 3D with MASt3R. 2406.09756v1. Figure 4.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2406.09756v1"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "match_pair_0",
+      "file": "assets/match_pair_0.png",
+      "meaning": "Wide-baseline playground matches",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          58.41,
+          70.87,
+          214.05,
+          173.54
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          58.41,
+          70.87,
+          214.05,
+          173.54
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "f1219334981deaa25088ddd3c00ab97795a00acbf12674c51d9e631d35406e9c",
+      "asset_pixel_sha256": "f1219334981deaa25088ddd3c00ab97795a00acbf12674c51d9e631d35406e9c",
+      "asset_file_sha256": "044cf61f59d76d43e95331d333e2108139aab9dd6a45c16c091ab290930e11a6",
+      "dimensions": [
+        624,
+        412
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "match_pair_1",
+      "file": "assets/match_pair_1.png",
+      "meaning": "Wide-baseline sculpture matches",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          219.82,
+          70.87,
+          375.46,
+          173.54
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          219.82,
+          70.87,
+          375.46,
+          173.54
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "b434a5a9a7f135a1a2f99268ef1cb25d729639d8f04664fa4fc3df35c241c8b1",
+      "asset_pixel_sha256": "b434a5a9a7f135a1a2f99268ef1cb25d729639d8f04664fa4fc3df35c241c8b1",
+      "asset_file_sha256": "8dd06b6844f8a2b4ef0fc9e4a6ba59c42149f51b441289551c7bb6eff86f2a05",
+      "dimensions": [
+        623,
+        412
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "match_pair_2",
+      "file": "assets/match_pair_2.png",
+      "meaning": "Published failure case",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          381.24,
+          70.87,
+          536.88,
+          173.54
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          381.24,
+          70.87,
+          536.88,
+          173.54
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "a4367ebb289969f376d777a66d3d5f6d402ce4e0268ca5b7a99135ae7278eefe",
+      "asset_pixel_sha256": "a4367ebb289969f376d777a66d3d5f6d402ce4e0268ca5b7a99135ae7278eefe",
+      "asset_file_sha256": "82fc42a774b98ac00bf43843248ad5986637446fefa12db518664e437fd5bcff",
+      "dimensions": [
+        624,
+        412
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "close_match_0",
+      "file": "assets/close_match_0.png",
+      "meaning": "Inscription matches on a boulder and original linked close-ups",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          59.28,
+          174.53,
+          293.29,
+          328.92
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          59.28,
+          174.53,
+          293.29,
+          328.92
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "19fe19cc5375bec2866d37749c8ebf6a08730dcee2368741f8f7e9f99f616a1b",
+      "asset_pixel_sha256": "19fe19cc5375bec2866d37749c8ebf6a08730dcee2368741f8f7e9f99f616a1b",
+      "asset_file_sha256": "8f88cf4cc21bd69a5c21541e7c9e51ade5ddb4291107196c461b7f6184938b46",
+      "dimensions": [
+        937,
+        618
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "close_match_1",
+      "file": "assets/close_match_1.png",
+      "meaning": "Shrine matches and original linked close-ups",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          301.98,
+          174.53,
+          536.0,
+          328.92
+        ],
+        "scale": 4
+      },
+      "extraction": {
+        "source_bbox_pdf_pt": [
+          301.98,
+          174.53,
+          536.0,
+          328.92
+        ],
+        "render_pixels_per_pdf_point": 4,
+        "text_only_removal_rects_pdf_pt": [],
+        "images_and_scientific_graphics_retained": true
+      },
+      "decoded_source_pixel_sha256": "26190c53ab439088152e1992d6c8ab6c8586474bf3508014c63eda45ad4a3d0a",
+      "asset_pixel_sha256": "26190c53ab439088152e1992d6c8ab6c8586474bf3508014c63eda45ad4a3d0a",
+      "asset_file_sha256": "d26c9ea0d066af862b0ef961fe1e9a19ff23bb6b5036c1ecb7f6bc6f1798b58b",
+      "dimensions": [
+        937,
+        618
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "c0f13e8f730443fa3aa58e64ff1cf0c879333184f794974a0d02bc2da491cee2",
+    "bbox_pdf_pt": [
+      58.4,
+      70.8,
+      537,
+      329
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "usage": "Comparison only; never used as a reconstructed figure panel"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "native_author_prompt_text_assets": [],
+  "reconstruction_notes": [
+    "Keep the original three small upper pairs and two large lower pairs.",
+    "Preserve correspondence lines and original close-up relationships inside each scientific output pair.",
+    "Add an explicit short failure label to the third pair and TeX group labels in narrow bands."
+  ]
+}

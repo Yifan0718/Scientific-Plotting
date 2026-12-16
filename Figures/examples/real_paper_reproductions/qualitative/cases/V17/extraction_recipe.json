@@ -1,0 +1,87 @@
+{
+  "source": {
+    "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+    "authors": [
+      "Bernhard Kerbl",
+      "Georgios Kopanas",
+      "Thomas Leimkühler",
+      "George Drettakis"
+    ],
+    "year": 2023,
+    "venue": "ACM Transactions on Graphics 42(4), SIGGRAPH 2023",
+    "url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf",
+    "figure": "6",
+    "page_1based": 8,
+    "pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+    "figure_bbox_pdf_pt": [
+      51.5,
+      188,
+      294.5,
+      337
+    ],
+    "examined_version": "Author-hosted low-size TOG 42(4) 2023 PDF (3d_gaussian_splatting_low.pdf); SHA256 pinned"
+  },
+  "assets": [
+    {
+      "id": "view_0",
+      "file": "view_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "view_1",
+      "file": "view_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    },
+    {
+      "id": "view_2",
+      "file": "view_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "view_3",
+      "file": "view_3.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      }
+    },
+    {
+      "id": "background_0",
+      "file": "background_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1,
+        "crop_px": [
+          480,
+          0,
+          713,
+          180
+        ]
+      }
+    },
+    {
+      "id": "background_1",
+      "file": "background_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          480,
+          0,
+          713,
+          180
+        ]
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

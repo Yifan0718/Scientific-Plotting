@@ -1,0 +1,208 @@
+{
+  "size_mm": [
+    180,
+    95
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 1,
+      "y": 1,
+      "text": "Shown\nframe",
+      "size": 8.3,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 35,
+      "y": 1,
+      "text": "1",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 61,
+      "y": 1,
+      "text": "2",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 87,
+      "y": 1,
+      "text": "3",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 113,
+      "y": 1,
+      "text": "4",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 139,
+      "y": 1,
+      "text": "5",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 165,
+      "y": 1,
+      "text": "6",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 24,
+      "text": "Cutie-base+",
+      "size": 8.3,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "frame_0_0",
+      "file": "assets/frame_0_0.png",
+      "x": 22.0,
+      "y": 9.00238095238095,
+      "w": 24.000000000000004,
+      "h": 38.0952380952381
+    },
+    {
+      "type": "image",
+      "asset": "frame_0_1",
+      "file": "assets/frame_0_1.png",
+      "x": 48.0,
+      "y": 9.00238095238095,
+      "w": 24.000000000000004,
+      "h": 38.0952380952381
+    },
+    {
+      "type": "image",
+      "asset": "frame_0_2",
+      "file": "assets/frame_0_2.png",
+      "x": 74.0,
+      "y": 9.032567353407291,
+      "w": 24.0,
+      "h": 38.03486529318542
+    },
+    {
+      "type": "image",
+      "asset": "frame_0_3",
+      "file": "assets/frame_0_3.png",
+      "x": 100.0,
+      "y": 9.00238095238095,
+      "w": 24.000000000000004,
+      "h": 38.0952380952381
+    },
+    {
+      "type": "image",
+      "asset": "frame_0_4",
+      "file": "assets/frame_0_4.png",
+      "x": 126.0,
+      "y": 9.00238095238095,
+      "w": 24.000000000000004,
+      "h": 38.0952380952381
+    },
+    {
+      "type": "image",
+      "asset": "frame_0_5",
+      "file": "assets/frame_0_5.png",
+      "x": 152.0,
+      "y": 9.00238095238095,
+      "w": 24.000000000000004,
+      "h": 38.0952380952381
+    },
+    {
+      "type": "text",
+      "x": 1,
+      "y": 67,
+      "text": "SAM 2",
+      "size": 8.3,
+      "anchor": "start",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "frame_1_0",
+      "file": "assets/frame_1_0.png",
+      "x": 22.0,
+      "y": 52.002380952380946,
+      "w": 24.000000000000004,
+      "h": 38.0952380952381
+    },
+    {
+      "type": "image",
+      "asset": "frame_1_1",
+      "file": "assets/frame_1_1.png",
+      "x": 48.0,
+      "y": 52.002380952380946,
+      "w": 24.000000000000004,
+      "h": 38.0952380952381
+    },
+    {
+      "type": "image",
+      "asset": "frame_1_2",
+      "file": "assets/frame_1_2.png",
+      "x": 74.0,
+      "y": 52.03256735340729,
+      "w": 24.0,
+      "h": 38.03486529318542
+    },
+    {
+      "type": "image",
+      "asset": "frame_1_3",
+      "file": "assets/frame_1_3.png",
+      "x": 100.0,
+      "y": 52.002380952380946,
+      "w": 24.000000000000004,
+      "h": 38.0952380952381
+    },
+    {
+      "type": "image",
+      "asset": "frame_1_4",
+      "file": "assets/frame_1_4.png",
+      "x": 126.0,
+      "y": 52.002380952380946,
+      "w": 24.000000000000004,
+      "h": 38.0952380952381
+    },
+    {
+      "type": "image",
+      "asset": "frame_1_5",
+      "file": "assets/frame_1_5.png",
+      "x": 152.0,
+      "y": 52.002380952380946,
+      "w": 24.000000000000004,
+      "h": 38.0952380952381
+    }
+  ]
+}

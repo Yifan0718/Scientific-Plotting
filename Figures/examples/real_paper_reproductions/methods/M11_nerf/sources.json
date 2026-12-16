@@ -1,0 +1,41 @@
+{
+  "case_id": "M11",
+  "slug": "nerf",
+  "version": "2003.08934v2",
+  "paper_title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+  "source_url": "https://arxiv.org/abs/2003.08934v2",
+  "pdf_url": "https://arxiv.org/pdf/2003.08934v2",
+  "original_figure": 2,
+  "pdf_sha256": "c7fc70b38f84cb2e42890a69a7c9b9c26ded464b221e0355031004f24fb8e727",
+  "bytes": 8274228,
+  "pages": 25,
+  "acquired_utc": "2026-12-08T17:04:17.642342+00:00",
+  "authors": "Mildenhall et al.",
+  "year": 2020,
+  "pdf_page_1based": 5,
+  "original_crop_pdf_bp": [
+    34,
+    31,
+    380,
+    143
+  ],
+  "source_kind": "original_figure",
+  "style": "scientific",
+  "original_reference_sha256": "d34487c262dee80bd2b2e1b319e1bc6b5f99cd21298a5b0ec00b8d9c78a27f18",
+  "attribution": "Reconstruction study of Mildenhall et al. (2020), Figure 2; source figure excerpt retained for comparison.",
+  "source_assets": [
+    {
+      "file": "assets/nerf_vector_geometry.pdf",
+      "source_pdf_page_1based": 5,
+      "source_crop_pdf_bp": [
+        34.0,
+        52.0,
+        380.0,
+        128.0
+      ],
+      "transform": "Remove original text layer only. Preserve every original geometry path, color/density shading, camera ray, image pixel and rendering-loss bracket; relabel and recompose with native TeX.",
+      "sha256": "ea3fe8af12bf00582af68ff9240903464dedca09a414c12d53df7ccf6317e490"
+    }
+  ],
+  "reproduction_mode": "Complete figure vector-asset recomposition with native TeX labels, mathematical notation and panel hierarchy; geometry is the cited source illustration."
+}

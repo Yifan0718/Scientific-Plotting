@@ -1,0 +1,27 @@
+{
+  "source_url": "https://openaccess.thecvf.com/content_CVPR_2020/supplemental/He_Momentum_Contrast_for_CVPR_2020_supplemental.pdf",
+  "source_sha256": "ab7cdb660cd9ca6310b454d6279eb3e265cf2ae09024940af13a6a4449902e68",
+  "pages": 2,
+  "text_read_pages_1based": [
+    1,
+    2
+  ],
+  "actually_displayed_pages_1based": [
+    1,
+    2
+  ],
+  "sections": "A.1–A.9",
+  "items": [
+    "UT2",
+    "UT3",
+    "UT4",
+    "TA1",
+    "FA1"
+  ],
+  "corresponds_to_main_version_pages": [
+    9,
+    10
+  ],
+  "additional_distinct_items": 0,
+  "content_difference": "Formal supplement omits the references that begin on main-v3 p10; appendix scientific content matches."
+}

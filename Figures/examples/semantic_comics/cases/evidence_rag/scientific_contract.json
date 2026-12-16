@@ -1,0 +1,21 @@
+{
+  "mechanism": "retrieval, explicit evidence binding, cited composition",
+  "candidate_ids": [
+    "d1",
+    "d2",
+    "d3"
+  ],
+  "bindings": {
+    "c1": [
+      "d2"
+    ],
+    "c2": [
+      "d1"
+    ]
+  },
+  "state_invariants": [
+    "d1 and d2 retain identity across all three panels",
+    "candidate d3 remains visible but is not cited"
+  ],
+  "focus": "source-to-claim traceability"
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A24",
+    "source_url": "https://doi.org/10.1145/3635636.3664261",
+    "pdf_url": "https://cogtoolslab.github.io/pdf/mccarthy_creativitycognition_2024.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "4b8d5c061b0ce345987295c6612485d13e8f82882dc02ff95207e97cafa7b02c",
+    "pdf_bytes": 2210828,
+    "pdf_pages": 8
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 4,
+    "unnumbered_listings": 2,
+    "total_items": 6,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P085",
+  "title": "Communicating Design Intent Using Drawing and Text",
+  "reviewer": "reader-857500",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "section_coverage": [
+    "All introduction methods results discussion and references",
+    "Integrated supplementary CAD DSL system prompt and full API payload",
+    "High resolution F3 panels and distance-formula visual source checked"
+  ],
+  "text_read_method": "All8pages read, actual4figures and 2unnumbered source listings; F3 top/bottom216dpi supplemental close inspection.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P085-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P085-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P085-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P085-V006"
+    },
+    {
+      "item_id": "U1",
+      "kind": "listing",
+      "numbered": false,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P085-V007"
+    },
+    {
+      "item_id": "U2",
+      "kind": "listing",
+      "numbered": false,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P085-V008"
+    }
+  ],
+  "core_150_eligible": true,
+  "supplement_check": {
+    "main_pdf_has_appendix": true,
+    "main_appendix_pages": [
+      7,
+      8
+    ],
+    "formal_separate_text_appendix_identified": false,
+    "official_pages_checked": [
+      "https://doi.org/10.1145/3635636.3664261",
+      "https://evanthebouncy.github.io/datasets/"
+    ],
+    "finding": "Published appendix included in8p author PDF; newer mrCAD is separate dataset, not a replacement supplement."
+  },
+  "reproduction_eligibility_decisions": {
+    "F1": "Task semantics and visual structure directly reproducible with source identity checks",
+    "F3": "Original real examples can be faithfully reconstructed from source geometry/assets; no invented outputs",
+    "F4": "Not eligible for numerical regeneration until fixed2024metric and interval definition verified; no guessed correction counted"
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "2c26b198016e8ce797f76f9e31f798ede781055b91737fcae0e240bbc595b0dc",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P085-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "4b8d5c061b0ce345987295c6612485d13e8f82882dc02ff95207e97cafa7b02c",
+      "render_dpi": 135,
+      "render_sha256": "0e1cf5d1486daf78b0685115899b967061c7bef9a56db2d687f23613e8fa8a70",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P085-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "4b8d5c061b0ce345987295c6612485d13e8f82882dc02ff95207e97cafa7b02c",
+      "render_dpi": 135,
+      "render_sha256": "617a00ea061faa791bdcab3df8ca2fc9bc6a6f81e7095f0a4c9b4284885c85df",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P085-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "4b8d5c061b0ce345987295c6612485d13e8f82882dc02ff95207e97cafa7b02c",
+      "render_dpi": 135,
+      "render_sha256": "e963e09f1565f33296d544fa05a3d612732fe54ebd70b2cdb3e39401ae9d4f4d",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P085-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "4b8d5c061b0ce345987295c6612485d13e8f82882dc02ff95207e97cafa7b02c",
+      "render_dpi": 135,
+      "render_sha256": "620e6e2d4dc1b21b18b06bb25631e56ba615d064ee1e5ce2267fc56fd0aba058",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P085-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "4b8d5c061b0ce345987295c6612485d13e8f82882dc02ff95207e97cafa7b02c",
+      "render_dpi": 135,
+      "render_sha256": "78f3c917366b64b174fa11b8f260007ea6811a60eaca2f8497dc9e8fb3230d48",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P085-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "4b8d5c061b0ce345987295c6612485d13e8f82882dc02ff95207e97cafa7b02c",
+      "render_dpi": 135,
+      "render_sha256": "f76cecfd18386ba2589156d450ae547e587708fb9a0fd4007c0ae73fbdb0be45",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P085-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "4b8d5c061b0ce345987295c6612485d13e8f82882dc02ff95207e97cafa7b02c",
+      "render_dpi": 135,
+      "render_sha256": "937097bb99ad3e1fc6b6493e6fc19b63e3eafc3abf7d35ddee292392647384be",
+      "actual_display_confirmed_by": "reader-857500",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

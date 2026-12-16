@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "method:M06",
+    "source_url": "https://arxiv.org/abs/1911.05722v3",
+    "pdf_url": "https://arxiv.org/pdf/1911.05722v3",
+    "version": "1911.05722v3",
+    "pdf_sha256": "ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe",
+    "pdf_bytes": 593470,
+    "pdf_pages": 12
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 4,
+    "numbered_tables": 7,
+    "unnumbered_tables": 4,
+    "numbered_algorithms": 1,
+    "total_items": 16,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P030",
+  "reviewer": "reader-51f5e2",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related work",
+    "3.1 Dictionary contrastive objective",
+    "3.2 Queue momentum and other mechanisms",
+    "3.3 Pretext task and ShuffleBN",
+    "4 Training data and schedules",
+    "4.1 Linear protocol and all ablations",
+    "4.2 Normalization and transfer schedules",
+    "4.2.1 VOC",
+    "4.2.2 COCO",
+    "4.2.3 More downstream tasks",
+    "5 Discussion and conclusion",
+    "A.1–A.9 complete appendix",
+    "Complete References1–66"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P030-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P030-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P030-V005"
+    },
+    {
+      "item_id": "FA1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P030-V010"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P030-V006"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P030-V006"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P030-V006"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P030-V007"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P030-V008"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P030-V008"
+    },
+    {
+      "item_id": "TA1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P030-V010"
+    },
+    {
+      "item_id": "UT1",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P030-V005"
+    },
+    {
+      "item_id": "UT2",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P030-V009"
+    },
+    {
+      "item_id": "UT3",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P030-V009"
+    },
+    {
+      "item_id": "UT4",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P030-V009"
+    },
+    {
+      "item_id": "A1",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P030-V004"
+    }
+  ],
+  "core_150_eligible": true,
+  "bibliographic_crosscheck": {
+    "official_fixed_version": "https://arxiv.org/abs/1911.05722v3",
+    "formal_supplement": "supplementary_reading.json",
+    "tool_references": [
+      "turn885026864view0",
+      "turn885026864view1"
+    ],
+    "source_code_execution_claimed": false
+  },
+  "reading_completed_utc": "2026-12-08T21:25:48.407583+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "9ead77207c3fd204d167b64118e5604bbc27bd604279440e4c23fc72bcca358d",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P030-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe",
+      "render_dpi": 135,
+      "render_sha256": "e1166570f67bb682d8d6f4de4e31dc18e3c1e88ed15c221d5ec0b964e4183d53",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P030-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe",
+      "render_dpi": 135,
+      "render_sha256": "3a58638daf3ebfd8023c979e2834ac8d2b2ccbc086599b85861c521fb3a79796",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P030-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe",
+      "render_dpi": 135,
+      "render_sha256": "d71ceb744defd4224842610a84199d3d7709805e2c292ac3ddc84ce0514f28f6",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P030-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe",
+      "render_dpi": 135,
+      "render_sha256": "ce9240fc1d4b79018a78738765debf0d7b39df34ee588f3b876bd04d914e51dd",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P030-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe",
+      "render_dpi": 135,
+      "render_sha256": "b595f22e7511151b0c67a24c7ae44af859b6e8154db47689d2762b7c99927ce9",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P030-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe",
+      "render_dpi": 135,
+      "render_sha256": "5090bf8ca9f16f8733c3d9fb3b801fccda665e3a2aeb0711712fb732bae0607f",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P030-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe",
+      "render_dpi": 135,
+      "render_sha256": "0940dffd05de07ea7105a80c9e59bc27c4f5a3f573e2d185025a0d615b9f36ab",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P030-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe",
+      "render_dpi": 135,
+      "render_sha256": "b73075ea5ad58368ac284182ee6613d9e1ffcbcc24a1cc5205d77b32d8b66c87",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P030-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe",
+      "render_dpi": 135,
+      "render_sha256": "cf7d25d3aa4953620ef966c9d3f09ce415b41fd0136da4c07d0347a8a07c50bb",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ],
+  "formal_materials_status": "SEPARATELY_FULLY_READ",
+  "formal_materials_basis": "See supplementary_reading.json: official standalone supplement read/crosswalked."
+}

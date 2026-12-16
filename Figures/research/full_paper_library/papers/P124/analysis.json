@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "method:M10",
+    "source_url": "https://arxiv.org/abs/1505.04597v1",
+    "pdf_url": "https://arxiv.org/pdf/1505.04597v1",
+    "version": "1505.04597v1",
+    "pdf_sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44",
+    "pdf_bytes": 1648684,
+    "pdf_pages": 8
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 4,
+    "numbered_tables": 2,
+    "total_items": 6,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P124",
+  "reviewer": "root-fullpaper-reading",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "section_coverage": [
+    "Abstract and all sections 1–5",
+    "Training and data augmentation",
+    "All three benchmark experiment descriptions",
+    "Complete references"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "pdf_page_1based": 2,
+      "actual_view_event": "P124-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P124-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P124-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P124-V007"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P124-V006"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P124-V007"
+    }
+  ],
+  "supplementary_source_check": {
+    "arxiv_version": "1505.04597v1",
+    "formal_text_appendix_listed": false,
+    "checked_sources": [
+      "author project page",
+      "Springer chapter page",
+      "arXiv abstract and full PDF"
+    ],
+    "companion_assets": [
+      "author teaser MP4",
+      "2015-10-02 Caffe/model release"
+    ],
+    "video_review_claim": "not included in full-text page coverage"
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "2df20654a130025e95507671a64d481f3cf37b74e997358751d1151e0fa3e09e",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P124-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44",
+      "render_dpi": 135,
+      "render_sha256": "d59440faf0f31d78efa3781eee1fc4c653a5c05b2424c6832c629a7c39ba97bb",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P124-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44",
+      "render_dpi": 135,
+      "render_sha256": "2c858fd451a311c4b629bacc878c57565bb4ccf9ed02cc69670afdb789d80edb",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P124-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44",
+      "render_dpi": 135,
+      "render_sha256": "cdef40168a26813395ca028432d0061dc2029156c9e75358382db1ad39eb3729",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P124-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44",
+      "render_dpi": 135,
+      "render_sha256": "cb1f1e54bd41ae7fc2d2f1af230a636e4cdec8aedbcf2f11625b4f163bd73e4a",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P124-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44",
+      "render_dpi": 135,
+      "render_sha256": "eaaf8be007be255bbbf5bc7392f4eeea38962ec6aa405a44da1e2faa14b50397",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

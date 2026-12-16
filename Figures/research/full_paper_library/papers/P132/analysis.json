@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.5-full-paper-analysis-multisource-1",
+  "paper_id": "P132",
+  "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "reader-47653c",
+  "source": {
+    "source_id": "main",
+    "source_url": "https://proceedings.mlr.press/v97/tan19a.html",
+    "pdf_url": "https://proceedings.mlr.press/v97/tan19a/tan19a.pdf",
+    "version": "ICML 2019; PMLR 97:6105–6114",
+    "pdf_sha256": "f82da3f7dfb827fe701fae2088f3653e17cb3216ef61111be1167f01dcc92137",
+    "pdf_pages": 10
+  },
+  "sources": [
+    {
+      "source_id": "main",
+      "source_url": "https://proceedings.mlr.press/v97/tan19a.html",
+      "pdf_url": "https://proceedings.mlr.press/v97/tan19a/tan19a.pdf",
+      "version": "ICML 2019; PMLR 97:6105–6114",
+      "pdf_sha256": "f82da3f7dfb827fe701fae2088f3653e17cb3216ef61111be1167f01dcc92137",
+      "pdf_pages": 10
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "text_read_coverage": [
+    {
+      "source_id": "main",
+      "pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "method": "Complete fixed-version local PDF text actually displayed and read; truncated segments reopened separately."
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related work",
+    "3.1 Formulation",
+    "3.2 Scaling dimensions",
+    "3.3 Compound scaling",
+    "4 Architecture",
+    "5.1 Existing-model scaling",
+    "5.2 ImageNet",
+    "5.3 Transfer",
+    "6 Discussion",
+    "7 Conclusion",
+    "Acknowledgements",
+    "References"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 8,
+    "numbered_tables": 6,
+    "unnumbered_figures": 0,
+    "unnumbered_tables": 0,
+    "total_items": 14,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure 1",
+      "actual_view_event": "P132-efficientnet2019_p1"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "analysis_heading": "Figure 2",
+      "actual_view_event": "P132-efficientnet2019_p2"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Figure 3",
+      "actual_view_event": "P132-efficientnet2019_p4"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "analysis_heading": "Figure 4",
+      "actual_view_event": "P132-efficientnet2019_p4"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Figure 5",
+      "actual_view_event": "P132-efficientnet2019_p6"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 6",
+      "actual_view_event": "P132-efficientnet2019_p7"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 7",
+      "actual_view_event": "P132-efficientnet2019_p8"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 8",
+      "actual_view_event": "P132-efficientnet2019_p8"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "analysis_heading": "Table 1",
+      "actual_view_event": "P132-efficientnet2019_p5"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Table 2",
+      "actual_view_event": "P132-efficientnet2019_p6"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Table 3",
+      "actual_view_event": "P132-efficientnet2019_p6"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Table 4",
+      "actual_view_event": "P132-efficientnet2019_p6"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Table 5",
+      "actual_view_event": "P132-efficientnet2019_p7"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Table 6",
+      "actual_view_event": "P132-efficientnet2019_p8"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P132-efficientnet2019_p1",
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "f82da3f7dfb827fe701fae2088f3653e17cb3216ef61111be1167f01dcc92137",
+      "render_dpi": 126,
+      "render_sha256": "ac8e5c416ce91e536e7808a2d5259154b0ae04c78515cbc19767da47854bdac4",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete scientific figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P132-efficientnet2019_p2",
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "f82da3f7dfb827fe701fae2088f3653e17cb3216ef61111be1167f01dcc92137",
+      "render_dpi": 126,
+      "render_sha256": "306b5bc71bc924c36387283e2bac05fb61a0d76c82296181b73c438319ed13f5",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete scientific figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P132-efficientnet2019_p4",
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "f82da3f7dfb827fe701fae2088f3653e17cb3216ef61111be1167f01dcc92137",
+      "render_dpi": 126,
+      "render_sha256": "b7f7e0b4e146662ef0499be44e42db98225e2e827aaa90f936235ef1b97f7b99",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete scientific figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P132-efficientnet2019_p5",
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "f82da3f7dfb827fe701fae2088f3653e17cb3216ef61111be1167f01dcc92137",
+      "render_dpi": 126,
+      "render_sha256": "e70a1a2078c57876ded684ffb2c3ab00ffdd261b12476292977df81fa8c7807b",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete scientific figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P132-efficientnet2019_p6",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "f82da3f7dfb827fe701fae2088f3653e17cb3216ef61111be1167f01dcc92137",
+      "render_dpi": 126,
+      "render_sha256": "0b44a9a19856f4acf3c87652ab3a2270748bd73bfa32d380894b10549771a6c5",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete scientific figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P132-efficientnet2019_p7",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "f82da3f7dfb827fe701fae2088f3653e17cb3216ef61111be1167f01dcc92137",
+      "render_dpi": 126,
+      "render_sha256": "c88e5fb0f7e964a5c329ecba0b885483981f989c3e5e241d92056e46fb40f8ea",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete scientific figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P132-efficientnet2019_p8",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "f82da3f7dfb827fe701fae2088f3653e17cb3216ef61111be1167f01dcc92137",
+      "render_dpi": 126,
+      "render_sha256": "52f9327e624f19f16109de85eade0cc52f5bfcc35bea924d1dc5b81b48b2fd5b",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; complete scientific figures and tables",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P132-efficientnet2019_F1",
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "f82da3f7dfb827fe701fae2088f3653e17cb3216ef61111be1167f01dcc92137",
+      "render_dpi": 288,
+      "render_sha256": "4d82b5a9ace119509081c50d30d903724df7d94e3318528415f2fe6eafe21a71",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete Figure 1 crop",
+      "complete_display_success": true
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "77bbd2f7f509692dd769216979a00b20de95300ca2b9f5c3709e70a6b49587b8",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Mingxing Tan",
+      "Quoc V. Le"
+    ],
+    "year": 2019,
+    "venue": "ICML 2019; PMLR 97:6105–6114",
+    "arxiv": "1905.11946",
+    "primary_metadata_url": "https://proceedings.mlr.press/v97/tan19a.html"
+  },
+  "source_specific_notes": [
+    "Official proceedings entry has no separately linked supplement.",
+    "Figure 1 and Table 2 contain documented B0 and GPipe differences; Q30 is pinned to complete Figure 1."
+  ]
+}

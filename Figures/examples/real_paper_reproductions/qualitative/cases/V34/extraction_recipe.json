@@ -1,0 +1,125 @@
+{
+  "source": {
+    "title": "CoTracker: It is Better to Track Together",
+    "authors": [
+      "Nikita Karaev",
+      "Ignacio Rocco",
+      "Benjamin Graham",
+      "Natalia Neverova",
+      "Andrea Vedaldi",
+      "Christian Rupprecht"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint arXiv:2307.07635v1",
+    "url": "https://arxiv.org/pdf/2307.07635v1",
+    "figure": "6",
+    "page_1based": 9,
+    "pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+    "figure_bbox_pdf_pt": [
+      107.8,
+      73.3,
+      503.5,
+      242.6
+    ],
+    "examined_version": "2307.07635v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "assets": [
+    {
+      "id": "track_0_0",
+      "file": "track_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      }
+    },
+    {
+      "id": "track_0_1",
+      "file": "track_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      }
+    },
+    {
+      "id": "track_0_2",
+      "file": "track_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      }
+    },
+    {
+      "id": "track_0_3",
+      "file": "track_0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      }
+    },
+    {
+      "id": "track_1_0",
+      "file": "track_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      }
+    },
+    {
+      "id": "track_1_1",
+      "file": "track_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      }
+    },
+    {
+      "id": "track_1_2",
+      "file": "track_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      }
+    },
+    {
+      "id": "track_1_3",
+      "file": "track_1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      }
+    },
+    {
+      "id": "track_2_0",
+      "file": "track_2_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    },
+    {
+      "id": "track_2_1",
+      "file": "track_2_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "track_2_2",
+      "file": "track_2_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "track_2_3",
+      "file": "track_2_3.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

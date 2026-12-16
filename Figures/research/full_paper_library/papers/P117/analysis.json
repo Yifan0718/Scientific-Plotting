@@ -1,0 +1,258 @@
+{
+  "paper_id": "P117",
+  "title": "CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders",
+  "reviewer": "reader-bc0300",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "actual_view_event": "P117-main-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P117-main-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P117-main-V003"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P117-main-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P117-main-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P117-main-V007"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "actual_view_event": "P117-main-V007"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "actual_view_event": "P117-main-V008"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "actual_view_event": "P117-main-V008"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "actual_view_event": "P117-main-V006"
+    },
+    {
+      "item_id": "A1",
+      "kind": "algorithm",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P117-main-V004"
+    }
+  ],
+  "section_coverage": [
+    "Main1–6",
+    "All references and checklist",
+    "Official ZIP 6figures, all7notebookcells and existingoutputs, full-time-range-sampled10.2102sno-audiovideo"
+  ],
+  "formal_materials_status": "FORMAL_SUPPLEMENT_READ",
+  "supplement_check": {
+    "status": "FORMAL_SUPPLEMENT_READ",
+    "evidence_urls": [
+      "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Supplemental-Conference.zip"
+    ],
+    "finding": "All8scientificfilesactuallyreviewed;video sampled12frames acrossentireduration;notebookreadnotrun"
+  },
+  "additional_evidence": [
+    {
+      "path": "ancillary_review.json",
+      "sha256": "97761e1e317518c0b77d1a9ce1ceb1749de225335b7b170328dbc7739e9711ec"
+    }
+  ],
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "Table1 PixelOpt .385±.009 repeated5/7rows unresolved",
+    "Notebook1000steps4augs vs paper250steps8augs",
+    "NotebookdefaultomitsCLIPinputnormalization",
+    "Finalpathrevealnotlearnedhumandrawingorder",
+    "SameCLIPoptimizedandevaluated",
+    "MainF9bottomrowtextdoesnotmatchpairlayout",
+    "StaleFigure15/Appendix/checklistreferencesnotadditionalunseenformalassets"
+  ],
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_id": "main",
+    "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf",
+    "version": "Official NeurIPS2022 12-page paper",
+    "pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+    "pdf_pages": 12,
+    "path_base": "recovered_project_root"
+  },
+  "supplementary_sources": [],
+  "source_reading_coverage": [
+    {
+      "source_id": "main",
+      "pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 9,
+    "numbered_tables": 1,
+    "numbered_algorithms": 1,
+    "total_items": 11,
+    "checked_against_full_text_and_pages": true
+  },
+  "visual_events": [
+    {
+      "event_id": "P117-main-V002",
+      "source_id": "main",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+      "render_dpi": 135,
+      "render_sha256": "67462834cfbc0c51948706ece2d18f6c5885094b08e290c2106c59598f3c472d",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P117-main-V003",
+      "source_id": "main",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+      "render_dpi": 135,
+      "render_sha256": "d30e3cf7124bbb0e2cb62396648cd3a832331314f68b92cd1e6f7d8e2c37fb5e",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P117-main-V004",
+      "source_id": "main",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+      "render_dpi": 135,
+      "render_sha256": "4de0b4034d2ca97d3f77a1c6af11733ece858987d10fae5492aa95fcd2e637e8",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P117-main-V005",
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+      "render_dpi": 135,
+      "render_sha256": "639be559a08ebae8c893bee44f84e2e0898d431ca76d5cd59eb7851a6d7f901a",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P117-main-V006",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+      "render_dpi": 135,
+      "render_sha256": "36e1cf9320c8f3fe4781ecffd6e448c7ac0cb2e48f45066ef42ad86e2b9c7939",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P117-main-V007",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+      "render_dpi": 135,
+      "render_sha256": "b6716e2a2f9c0af3ab2ce9d5c82cff12d747c66293ef574ba5b8ea37048f544d",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P117-main-V008",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+      "render_dpi": 135,
+      "render_sha256": "e9e2b445f925ab0380ce27b0683710e6b00f257ed573beda2787606375a6da3b",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "46bc360ccfe40932ab10040ad9df0c318a1ae4afbe8ba10e19b3518cb0d83680",
+  "reproduction_count_contribution": 0
+}

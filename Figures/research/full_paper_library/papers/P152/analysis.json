@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V36",
+    "source_url": "https://arxiv.org/abs/2308.09713v1",
+    "pdf_url": "https://arxiv.org/pdf/2308.09713v1",
+    "version": "2308.09713v1",
+    "pdf_sha256": "54eb0093cf68b92812d038a17c57e38b002a23f680d43aa15419c2520c251571",
+    "pdf_bytes": 10178596,
+    "pdf_pages": 11
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "numbered_tables": 3,
+    "total_items": 10,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P152",
+  "title": "Dynamic 3D Gaussians: Tracking by Persistent Dynamic View Synthesis",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related work across dynamic synthesis, tracking and reconstruction",
+    "3 Overview and test-time optimization",
+    "Dynamic 3D Gaussian parameters",
+    "Differentiable splatting",
+    "Local rigidity, rotation and isometry priors",
+    "Optimization details",
+    "3D and 2D tracking from persistent Gaussians",
+    "4 PanopticSports preparation",
+    "Metrics",
+    "Comparison protocols",
+    "PanopticSports results",
+    "Particle-NeRF results",
+    "Ablation study",
+    "Further applications",
+    "5 Limitations and conclusion",
+    "Acknowledgements",
+    "References 1–48"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "F1具体观察、迁移与核验",
+      "actual_view_event": "P152-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "F2具体观察、迁移与核验",
+      "actual_view_event": "P152-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "F3具体观察、迁移与核验",
+      "actual_view_event": "P152-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "F4具体观察、迁移与核验",
+      "actual_view_event": "P152-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "F5具体观察、迁移与核验",
+      "actual_view_event": "P152-V008"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "F6具体观察、迁移与核验",
+      "actual_view_event": "P152-V008"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "F7具体观察、迁移与核验",
+      "actual_view_event": "P152-V009"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T1具体观察、迁移与核验",
+      "actual_view_event": "P152-V007"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T2具体观察、迁移与核验",
+      "actual_view_event": "P152-V007"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T3具体观察、迁移与核验",
+      "actual_view_event": "P152-V008"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Jonathon Luiten",
+      "Georgios Kopanas",
+      "Bastian Leibe",
+      "Deva Ramanan"
+    ],
+    "venue": "3DV 2024",
+    "year": 2024,
+    "arxiv_version": "2308.09713v1"
+  },
+  "bibliographic_crosscheck": {
+    "project": "https://dynamic3dgaussians.github.io/",
+    "official_code": "https://github.com/JonathonLuiten/Dynamic3DGaussians",
+    "publication": "https://doi.org/10.1109/3DV62453.2024.00044",
+    "tool_references": [
+      "turn511383147search0",
+      "turn125628807view0",
+      "turn318520801view0"
+    ]
+  },
+  "reading_completed_utc": "2026-12-08T20:40:00.019680+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "7f0ae8b9e4b4a7950fb879ffbd60bf682925f28625ac1e8da99c41cd846faa89",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P152-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "54eb0093cf68b92812d038a17c57e38b002a23f680d43aa15419c2520c251571",
+      "render_dpi": 135,
+      "render_sha256": "0e1802a47dcdc72cc949e8d72ce6dac75c7c2d34e755281ed922caea7b668b9d",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P152-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "54eb0093cf68b92812d038a17c57e38b002a23f680d43aa15419c2520c251571",
+      "render_dpi": 135,
+      "render_sha256": "8a99c2cc32669d99e2e7ac55b12a217bf2882b5c0eb817f52ecc6226ae3eb3e9",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P152-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "54eb0093cf68b92812d038a17c57e38b002a23f680d43aa15419c2520c251571",
+      "render_dpi": 135,
+      "render_sha256": "c3cbf250f8801acfaab9daf23967e7518bb3c0b3281c59e1c055a3e4db54870e",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P152-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "54eb0093cf68b92812d038a17c57e38b002a23f680d43aa15419c2520c251571",
+      "render_dpi": 135,
+      "render_sha256": "fccb6c1bada4b5434f7e8c57f3d6f7b2d9e874a448d8eb4ad6c56c52d0e83096",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P152-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "54eb0093cf68b92812d038a17c57e38b002a23f680d43aa15419c2520c251571",
+      "render_dpi": 135,
+      "render_sha256": "0abe2a3e8365490a3a7bf5da4d182c45184c2c6e6cb233701b62a2680d36f00a",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P152-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "54eb0093cf68b92812d038a17c57e38b002a23f680d43aa15419c2520c251571",
+      "render_dpi": 135,
+      "render_sha256": "e1c972305a6c06d07657fc605dea4d499e06d11f0d93ac1e210468fc71c489e2",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

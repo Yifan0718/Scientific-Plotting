@@ -1,0 +1,158 @@
+{
+  "case_id": "M26",
+  "slug": "visual_communication",
+  "paper_id": "P082",
+  "paper_title": "Pragmatic Inference and Visual Abstraction Enable Contextual Flexibility During Visual Communication",
+  "authors": "Fan, Hawkins, Wu, and Goodman",
+  "year": 2019,
+  "doi": "10.1007/s42113-019-00058-7",
+  "source_url": "https://link.springer.com/article/10.1007/s42113-019-00058-7",
+  "pdf_url": "https://cogtoolslab.github.io/pdf/fan_cbb_2019.pdf",
+  "version": "16-page author manuscript, fixed source bytes",
+  "pdf_sha256": "b2201ed20ea23f031d1df1c5455023a59fbef01895185950de25ac9fe5df893a",
+  "original_figure": 1,
+  "pdf_page_1based": 3,
+  "original_crop_pdf_bp": [
+    82.0,
+    58.0,
+    512.0,
+    225.0
+  ],
+  "source_figure_xref": 45,
+  "source_figure_sha256": "55e8c4c39967eace981c7b5a62ea42caa20afda42478e6fcba7e7d0eccf26a31",
+  "original_reference_sha256": "643ced1508431e39cb79812c928747e434b419d4c66137272a6b4208ed6fcc68",
+  "source_assets": [
+    {
+      "file": "assets/close_context.png",
+      "sha256": "c35ee0d6aa636f7d99634cad78e511f03306c82a92cb2b31c1a5c07c5c488d03",
+      "source_image_sha256": "55e8c4c39967eace981c7b5a62ea42caa20afda42478e6fcba7e7d0eccf26a31",
+      "crop_xyxy_pixels": [
+        530,
+        50,
+        852,
+        331
+      ],
+      "source_size_pixels": [
+        1772,
+        681
+      ],
+      "operation": "Exact decoded source-image crop. No retouching, recoloring, smoothing, resampling or synthesis."
+    },
+    {
+      "file": "assets/far_context.png",
+      "sha256": "bc8de024a4c77c18d89d82910e6761d3ec2f0b35cd11639e53f9badcad6491d8",
+      "source_image_sha256": "55e8c4c39967eace981c7b5a62ea42caa20afda42478e6fcba7e7d0eccf26a31",
+      "crop_xyxy_pixels": [
+        535,
+        400,
+        857,
+        681
+      ],
+      "source_size_pixels": [
+        1772,
+        681
+      ],
+      "operation": "Exact decoded source-image crop. No retouching, recoloring, smoothing, resampling or synthesis."
+    },
+    {
+      "file": "assets/recognition_board.png",
+      "sha256": "b9ef17e6677fcc08495fd50481199d8a46b5069ca3e03a22f0965869da8a544e",
+      "source_image_sha256": "55e8c4c39967eace981c7b5a62ea42caa20afda42478e6fcba7e7d0eccf26a31",
+      "crop_xyxy_pixels": [
+        966,
+        41,
+        1605,
+        680
+      ],
+      "source_size_pixels": [
+        1772,
+        681
+      ],
+      "operation": "Exact decoded source-image crop. No retouching, recoloring, smoothing, resampling or synthesis."
+    },
+    {
+      "file": "assets/target_bird.png",
+      "sha256": "eed3c830e3486dc5289d3ae3e897f17f7b1fcadc7c8864ac1a74be72c73a1c1a",
+      "source_image_sha256": "55e8c4c39967eace981c7b5a62ea42caa20afda42478e6fcba7e7d0eccf26a31",
+      "crop_xyxy_pixels": [
+        1104,
+        183,
+        1173,
+        241
+      ],
+      "source_size_pixels": [
+        1772,
+        681
+      ],
+      "operation": "Exact decoded source-image crop. No retouching, recoloring, smoothing, resampling or synthesis."
+    },
+    {
+      "file": "assets/dog.png",
+      "sha256": "8f85b18d59e52f17dabff6223f20263382c2f4aee52985d9640d7af96331e0af",
+      "source_image_sha256": "55e8c4c39967eace981c7b5a62ea42caa20afda42478e6fcba7e7d0eccf26a31",
+      "crop_xyxy_pixels": [
+        547,
+        602,
+        613,
+        671
+      ],
+      "source_size_pixels": [
+        1772,
+        681
+      ],
+      "operation": "Exact decoded source-image crop. No retouching, recoloring, smoothing, resampling or synthesis."
+    },
+    {
+      "file": "assets/car.png",
+      "sha256": "76c7a149e0934bcf35b9a8bfcac1c3ceb7e2c45ba248ce7735700ccf68e380d5",
+      "source_image_sha256": "55e8c4c39967eace981c7b5a62ea42caa20afda42478e6fcba7e7d0eccf26a31",
+      "crop_xyxy_pixels": [
+        623,
+        611,
+        691,
+        653
+      ],
+      "source_size_pixels": [
+        1772,
+        681
+      ],
+      "operation": "Exact decoded source-image crop. No retouching, recoloring, smoothing, resampling or synthesis."
+    },
+    {
+      "file": "assets/chair.png",
+      "sha256": "d192bbdcdd695f90d1030a34712ca395191d342d23554042ff96fb4dc79b5dff",
+      "source_image_sha256": "55e8c4c39967eace981c7b5a62ea42caa20afda42478e6fcba7e7d0eccf26a31",
+      "crop_xyxy_pixels": [
+        790,
+        598,
+        844,
+        675
+      ],
+      "source_size_pixels": [
+        1772,
+        681
+      ],
+      "operation": "Exact decoded source-image crop. No retouching, recoloring, smoothing, resampling or synthesis."
+    },
+    {
+      "file": "assets/sparse_sketch.png",
+      "sha256": "67c1bfba3f74068e848a9a5375b3b39e9ac889a05c0136787dfd2a8ffe4d289b",
+      "source_image_sha256": "55e8c4c39967eace981c7b5a62ea42caa20afda42478e6fcba7e7d0eccf26a31",
+      "crop_xyxy_pixels": [
+        611,
+        418,
+        778,
+        581
+      ],
+      "source_size_pixels": [
+        1772,
+        681
+      ],
+      "operation": "Exact decoded source-image crop. No retouching, recoloring, smoothing, resampling or synthesis."
+    }
+  ],
+  "style": "handdrawn",
+  "attribution": "Complete Figure 1 reconstruction study; original experimental drawings and stimulus renders retained as attributed source assets; explanatory actors and spatial organization redrawn.",
+  "original_reference_pdf_sha256": "687d6db46d74e4630c36566226ed895bec950f67065ef06cb39132f68e240777",
+  "original_full_figure_included": true
+}

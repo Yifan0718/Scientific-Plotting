@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_b:B03",
+    "source_url": "https://hhoppe.com/proj/hatching/",
+    "pdf_url": "https://hhoppe.com/hatching.pdf",
+    "version": "Author-hosted six-page SIGGRAPH 2001 paper from Hugues Hoppe; DOI metadata and author project identify the work.",
+    "pdf_sha256": "0e43ea2695d00cbf3dfd0abf302a9564fe895fe7234eec9148710e79c5145800",
+    "pdf_bytes": 2172825,
+    "pdf_pages": 6
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 5,
+    "unnumbered_figures": 5,
+    "total_items": 10,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P093",
+  "reviewer": "root-fullpaper-reading",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "section_coverage": [
+    "Entire six-page paper including methods, equations, implementation alternatives, results, future work, acknowledgements and references",
+    "Author project text read; static paper analysis does not assert video/talk playback review"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "pdf_page_1based": 1,
+      "actual_view_event": "P093-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P093-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "pdf_page_1based": 3,
+      "actual_view_event": "P093-V003"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "pdf_page_1based": 4,
+      "actual_view_event": "P093-V004"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "pdf_page_1based": 5,
+      "actual_view_event": "P093-V005"
+    },
+    {
+      "item_id": "U1",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P093-V003"
+    },
+    {
+      "item_id": "U2",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P093-V003"
+    },
+    {
+      "item_id": "U3",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P093-V004"
+    },
+    {
+      "item_id": "U4",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P093-V005"
+    },
+    {
+      "item_id": "U5",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P093-V005"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "f2add7ad248e9ef0a99d8bdd9d4c7a69d78b73825714677ac613d3e3850eea8d",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P093-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "0e43ea2695d00cbf3dfd0abf302a9564fe895fe7234eec9148710e79c5145800",
+      "render_dpi": 135,
+      "render_sha256": "7897ca267db860405cf36bf1035e40243ee5085823a6cdd192f5684d5ef7a162",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P093-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "0e43ea2695d00cbf3dfd0abf302a9564fe895fe7234eec9148710e79c5145800",
+      "render_dpi": 135,
+      "render_sha256": "7103c54dcd13edf7d7af4a4ccb9fbf781ea682741b10b886d77eb16c47a82401",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P093-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "0e43ea2695d00cbf3dfd0abf302a9564fe895fe7234eec9148710e79c5145800",
+      "render_dpi": 135,
+      "render_sha256": "3a81bf7b076ed7b232c919c5738c216934fa3525730b479883a4d7431acba3d7",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P093-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "0e43ea2695d00cbf3dfd0abf302a9564fe895fe7234eec9148710e79c5145800",
+      "render_dpi": 135,
+      "render_sha256": "ee8b45b28d8c8b09c2f677ff4850f8926aecd53aa91036c0590199d793ac39a7",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P093-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "0e43ea2695d00cbf3dfd0abf302a9564fe895fe7234eec9148710e79c5145800",
+      "render_dpi": 135,
+      "render_sha256": "c350ab85029f799bec5eef4464353576f24791f366a0d4cfdee15e525f439190",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P093-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "0e43ea2695d00cbf3dfd0abf302a9564fe895fe7234eec9148710e79c5145800",
+      "render_dpi": 135,
+      "render_sha256": "ccfb045400bbc747454cfe8a7d1c2e8c89c9597e7fe9be02957bd94d18b09f6c",
+      "actual_display_confirmed_by": "root-fullpaper-reading",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

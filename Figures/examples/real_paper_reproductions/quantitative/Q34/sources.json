@@ -1,0 +1,53 @@
+{
+  "case_id": "Q34",
+  "paper_title": "Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour",
+  "authors": [
+    "Priya Goyal",
+    "Piotr Doll\u00e1r",
+    "Ross Girshick",
+    "Pieter Noordhuis",
+    "Lukasz Wesolowski",
+    "Aapo Kyrola",
+    "Andrew Tulloch",
+    "Yangqing Jia",
+    "Kaiming He"
+  ],
+  "year": 2017,
+  "venue": "arXiv:1706.02677v2 (2018-04-30)",
+  "source_url": "https://arxiv.org/abs/1706.02677",
+  "pdf_url": "https://arxiv.org/pdf/1706.02677v2",
+  "pdf_sha256": "761b87763b59e48c090d0ace419613ae18040acbcbccf1973a25ec5b744b6f33",
+  "version": "arXiv:1706.02677v2 (2018-04-30); exact fixed bytes identified by SHA256",
+  "original_figure": "Figure 1",
+  "pdf_page_1based": 1,
+  "original_crop_pdf_bp": [
+    306,
+    228,
+    551,
+    361
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "ImageNet validation error across minibatch sizes",
+  "chart_type": "Complete single-panel mean curve with original two-standard-deviation band",
+  "original_full_figure_included": true,
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "All recovered scientific values and original graphical elements"
+    },
+    {
+      "path": "extraction.json",
+      "role": "Exact source vector commands, axis calibration and printed text evidence"
+    }
+  ],
+  "attribution": "Reconstruction of complete Figure 1 in Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour. Scientific data and comparison belong to the original study; plotting source and TeX layout are newly authored.",
+  "full_read_library_record": "P136; see full paper and all figure/table analysis",
+  "method_context": [
+    "Section5.1 defines the per-run final-five-epoch median and five independent trials.",
+    "Sections2.1\u20132.3 specify linear learning-rate scaling, gradual warmup and localBNbatch32.",
+    "Figure3legends cross-check all mean/SDvalues from128through65536.",
+    "Section5.3notes gradient accumulation for very large batches of at least12k."
+  ]
+}

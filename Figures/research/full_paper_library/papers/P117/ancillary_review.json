@@ -1,0 +1,196 @@
+{
+  "paper_id": "P117",
+  "reviewer": "reader-bc0300",
+  "path_base": "recovered_project_root",
+  "formal_archive_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Supplemental-Conference.zip",
+  "formal_archive_sha256": "c7c3d381525da94e9122d597a68918179671392d2984777ac6436999f8918377",
+  "scientific_member_count": 8,
+  "ignored_metadata_members": "8 __MACOSX resource forks",
+  "all_scientific_members_reviewed": true,
+  "materials": [
+    {
+      "item_id": "SF1",
+      "kind": "figure",
+      "source_path": "v15_work/full_paper_library/P117/supplement/unpacked/augmentations.png",
+      "source_sha256": "37320d53193be91edc6574758b06e3c3c06796e603773534b6d20bde64cae621",
+      "actual_display_path": "v15_work/full_paper_library/P117/supplement/unpacked/augmentations.png",
+      "display_sha256": "37320d53193be91edc6574758b06e3c3c06796e603773534b6d20bde64cae621",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "review_status": "FULL_IMAGE_ACTUALLY_DISPLAYED_AND_ANALYZED",
+      "analysis_anchor": "SF1",
+      "native_to_display": "original pixels"
+    },
+    {
+      "item_id": "SF2",
+      "kind": "figure",
+      "source_path": "v15_work/full_paper_library/P117/supplement/unpacked/styles.png",
+      "source_sha256": "1b7a8a4c7b2621dfd1c4c7c918993a73d7ce1a21ab6aa2ae73f7e9bd8fdb85e0",
+      "actual_display_path": "v15_work/full_paper_library/P117/supplement/unpacked/styles_review.jpg",
+      "display_sha256": "a976c60805fdd4283b6e52cc3fc8d450713f475cb6af56d24bf5375b83416f56",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "review_status": "FULL_IMAGE_ACTUALLY_DISPLAYED_AND_ANALYZED",
+      "analysis_anchor": "SF2",
+      "native_to_display": "proportional downsample to width1800, JPEG95; original preserved"
+    },
+    {
+      "item_id": "SF3",
+      "kind": "figure",
+      "source_path": "v15_work/full_paper_library/P117/supplement/unpacked/stroke_count.png",
+      "source_sha256": "cc7d9d4f4e89cea272a9ffa206bc9ae6f263d1a6555b6f86d0b0a8029c3fcda7",
+      "actual_display_path": "v15_work/full_paper_library/P117/supplement/unpacked/stroke_count_review.jpg",
+      "display_sha256": "7c3d81790ac85e42be6e36d0062ca95a9ad77d42fb218c247ac9a512cccab6f5",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "review_status": "FULL_IMAGE_ACTUALLY_DISPLAYED_AND_ANALYZED",
+      "analysis_anchor": "SF3",
+      "native_to_display": "proportional downsample to width1800, JPEG95; original preserved"
+    },
+    {
+      "item_id": "SF4",
+      "kind": "figure",
+      "source_path": "v15_work/full_paper_library/P117/supplement/unpacked/random_seeds.png",
+      "source_sha256": "d0d5ca9a6b7e4bed44315f395e57c1529f12c71057d67c2110569336fcab9f4d",
+      "actual_display_path": "v15_work/full_paper_library/P117/supplement/unpacked/random_seeds_review.jpg",
+      "display_sha256": "2df8f4dd2cb5595735922c0e4ca5f97e1751ba768de7d76ce1b4a36b50c915d2",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "review_status": "FULL_IMAGE_ACTUALLY_DISPLAYED_AND_ANALYZED",
+      "analysis_anchor": "SF4",
+      "native_to_display": "proportional downsample to width1800, JPEG95; original preserved"
+    },
+    {
+      "item_id": "SF5",
+      "kind": "figure",
+      "source_path": "v15_work/full_paper_library/P117/supplement/unpacked/clipdraw_over_time.png",
+      "source_sha256": "01db74aec14c8df52307e12cd4874926d67eb17dacf02e2be6ae2936c1a676cf",
+      "actual_display_path": "v15_work/full_paper_library/P117/supplement/unpacked/clipdraw_over_time_review.jpg",
+      "display_sha256": "2e85fa165d080f4a6014787478781d3da53f00e6aea6805fe76ccac2fa41eb76",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "review_status": "FULL_IMAGE_ACTUALLY_DISPLAYED_AND_ANALYZED",
+      "analysis_anchor": "SF5",
+      "native_to_display": "proportional downsample to width1800, JPEG95; original preserved"
+    },
+    {
+      "item_id": "SF6",
+      "kind": "figure",
+      "source_path": "v15_work/full_paper_library/P117/supplement/unpacked/clipdraw_over_strokes.png",
+      "source_sha256": "f012de50cd5c506d393a6e2899340c86184f039ca239f9da690f2dd09d3068e7",
+      "actual_display_path": "v15_work/full_paper_library/P117/supplement/unpacked/clipdraw_over_strokes_review.jpg",
+      "display_sha256": "b1bd5d704a8ad536c27d40a53a0c57a406760819aa7f713b6cd13e6bef086a22",
+      "actual_display_confirmed_by": "reader-bc0300",
+      "review_status": "FULL_IMAGE_ACTUALLY_DISPLAYED_AND_ANALYZED",
+      "analysis_anchor": "SF6",
+      "native_to_display": "proportional downsample to width1800, JPEG95; original preserved"
+    },
+    {
+      "item_id": "C1",
+      "kind": "notebook",
+      "source_path": "v15_work/full_paper_library/P117/supplement/unpacked/CLIPDraw.ipynb",
+      "source_sha256": "a74031bbafb2ac5c161005a41a9c79ad44165c3a85a377d531333fae53965f2a",
+      "review_status": "ALL_7_CELLS_AND_EXISTING_OUTPUTS_READ_STATICALLY",
+      "executed": false,
+      "analysis_anchor": "C1"
+    },
+    {
+      "item_id": "V1",
+      "kind": "video",
+      "source_path": "v15_work/full_paper_library/P117/supplement/unpacked/clipdraw_video.mp4",
+      "source_sha256": "2ab78dea106c7279a44df92153a1a46f6d487dd36b54c88369cd739b258c45cf",
+      "duration_seconds": 10.2102,
+      "no_audio_stream": true,
+      "review_status": "FULL_TIME_RANGE_SAMPLED_VISUALLY_NOT_CONTINUOUS",
+      "frames": [
+        {
+          "timestamp_seconds": 0.0,
+          "path": "v15_work/full_paper_library/P117/supplement/video_01.jpg",
+          "sha256": "02d7d11bb77f10d4dd3dd8ee0f04d2e615316eb92a26d1a4a5d51bdbb96cf6fe",
+          "actually_displayed": true
+        },
+        {
+          "timestamp_seconds": 1.001,
+          "path": "v15_work/full_paper_library/P117/supplement/video_02.jpg",
+          "sha256": "0430762156ee30304ab3c304ba0dbb9ef8e39cef920a18a7f780f8059c544468",
+          "actually_displayed": true
+        },
+        {
+          "timestamp_seconds": 2.002,
+          "path": "v15_work/full_paper_library/P117/supplement/video_03.jpg",
+          "sha256": "a26973880209e8642805d2bee54a55ec355ed5757adde726a17cefe44bdd80a6",
+          "actually_displayed": true
+        },
+        {
+          "timestamp_seconds": 3.0029999999999997,
+          "path": "v15_work/full_paper_library/P117/supplement/video_04.jpg",
+          "sha256": "f7cecc8a3bc1f37d26e5945e11f7ea9c251a85c0c9a5b87e88995c8b4e035b7e",
+          "actually_displayed": true
+        },
+        {
+          "timestamp_seconds": 4.004,
+          "path": "v15_work/full_paper_library/P117/supplement/video_05.jpg",
+          "sha256": "aab8f4826c93cd9f859146b0236811c2dc91edca5dd9fc372ee74a1c39f76d0a",
+          "actually_displayed": true
+        },
+        {
+          "timestamp_seconds": 5.004999999999999,
+          "path": "v15_work/full_paper_library/P117/supplement/video_06.jpg",
+          "sha256": "1a2e7b4114a03b99525887bc291c1fcfe1ff4c7ab2843ef332dd9460fff5eab6",
+          "actually_displayed": true
+        },
+        {
+          "timestamp_seconds": 6.005999999999999,
+          "path": "v15_work/full_paper_library/P117/supplement/video_07.jpg",
+          "sha256": "46968e492e86dc3c54f4a600ae50ed56a2a3b2734587415c87c8a168bccfa1f8",
+          "actually_displayed": true
+        },
+        {
+          "timestamp_seconds": 7.007,
+          "path": "v15_work/full_paper_library/P117/supplement/video_08.jpg",
+          "sha256": "d2b3c2cbbc5141efb845d9510b3aa6b6f6d83874eef4ce5c6d198c03f886ed34",
+          "actually_displayed": true
+        },
+        {
+          "timestamp_seconds": 8.008,
+          "path": "v15_work/full_paper_library/P117/supplement/video_09.jpg",
+          "sha256": "523ee6467359e0940aa1ebe7380dd4cc8897db421775f9b5271185e3c47f3669",
+          "actually_displayed": true
+        },
+        {
+          "timestamp_seconds": 9.008999999999999,
+          "path": "v15_work/full_paper_library/P117/supplement/video_10.jpg",
+          "sha256": "c489c887596730d69ee10a4502f12db79e635a67928bd092889fe3c10800b7ab",
+          "actually_displayed": true
+        },
+        {
+          "timestamp_seconds": 10.009999999999998,
+          "path": "v15_work/full_paper_library/P117/supplement/video_11.jpg",
+          "sha256": "78d3c83370d8aa3e398a77aa4607141e4f86ac1626e83b474172197624cdf022",
+          "actually_displayed": true
+        },
+        {
+          "timestamp_seconds": 10.17,
+          "path": "v15_work/full_paper_library/P117/supplement/video_final.jpg",
+          "sha256": "373d3de5e617eeb1a77d402ee43828a0614b15da1313f7fceb903fccad32bfd9",
+          "actually_displayed": true
+        }
+      ],
+      "storyboards": [
+        {
+          "path": "v15_work/full_paper_library/P117/supplement/storyboard_01.jpg",
+          "sha256": "3886dceb03ab2b3d2ce81ac9a665a6c7cd4b8bc1b060ea52051b00380478b7a0"
+        },
+        {
+          "path": "v15_work/full_paper_library/P117/supplement/storyboard_02.jpg",
+          "sha256": "3cce01f0154d98f1907918ad48e05432d64ac64294eab4bde8a762e28a874716"
+        },
+        {
+          "path": "v15_work/full_paper_library/P117/supplement/storyboard_03.jpg",
+          "sha256": "ef3fd27d9f0dbcd8ec08bb97c3bc3bff867809dfe23ab99fd9a7405419efc177"
+        },
+        {
+          "path": "v15_work/full_paper_library/P117/supplement/storyboard_04.jpg",
+          "sha256": "e5b760954bc8d5571719ea43720cc3fecd9a99cda6c51f1550b95ae29bbbd81b"
+        }
+      ],
+      "analysis_anchor": "V1"
+    }
+  ],
+  "reproduction_count_contribution": 0
+}

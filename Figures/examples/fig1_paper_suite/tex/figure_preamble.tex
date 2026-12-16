@@ -1,0 +1,15 @@
+% Figure typography and precise geometry. Shared by standalone and paper builds.
+% Existing manuscripts keep their own font packages. Only demonstration wrappers
+% explicitly define PaperFontSource to opt in to the supplied example font stack.
+\ifdefined\PaperFontSource\input{\PaperFontSource}\fi
+\providecommand{\FigureTypographySource}{../figure_typography.tex}
+\input{\FigureTypographySource}
+\usepackage{graphicx,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,fit,backgrounds,matrix,shapes.geometric,shapes.symbols,decorations.pathmorphing}
+\providecommand{\Ours}{\textsc{Ours}}
+\providecommand{\FigRef}[1]{Fig.~\ref{#1}}
+\providecommand{\PaperPlotAssetPath}{.}
+% Each supplied figure selects its font and arrow tip inside its own picture.
+% Loading this preamble leaves the manuscript's other TikZ pictures unchanged.
+

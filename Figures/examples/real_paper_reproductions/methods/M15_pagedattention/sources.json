@@ -1,0 +1,36 @@
+{
+  "case_id": "M15",
+  "paper_title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+  "year": 2023,
+  "source_url": "https://arxiv.org/abs/2309.06180v1",
+  "pdf_url": "https://arxiv.org/pdf/2309.06180v1",
+  "pdf_sha256": "55b3b324d779a67c59dac2519445e3b07c14e6ff5c656fadb47a3d7b5997469e",
+  "version": "v1",
+  "original_figure": 6,
+  "pdf_page_1based": 6,
+  "original_crop_pdf_bp": [
+    54,
+    68,
+    295,
+    190
+  ],
+  "source_kind": "original_figure",
+  "original_width_mm": 85.01944444444445,
+  "attribution": "Scientific reconstruction of Efficient Memory Management for Large Language Model Serving with PagedAttention, original Fig. 6; no new experimental run is represented.",
+  "authors": [
+    "Woosuk Kwon",
+    "Zhuohan Li",
+    "Siyuan Zhuang",
+    "Ying Sheng",
+    "Lianmin Zheng",
+    "Cody Hao Yu",
+    "Joseph E. Gonzalez",
+    "Hao Zhang",
+    "Ion Stoica"
+  ],
+  "style": "semantic handdrawn memory-page mapping",
+  "source_assets": [],
+  "method_reading": "Section 4.2 and 4.3; Figure 6, page 6",
+  "original_reference_sha256": "271c2b435e92cafc874d30ddad92b0845983f93524e920da1324b37b697fb8ae",
+  "license_status": "Primary paper attribution and exact source identity retained; no third-party full PDF redistributed."
+}

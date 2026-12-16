@@ -1,0 +1,19 @@
+{
+  "source_repository": "https://github.com/cvpr-org/author-kit",
+  "commit": "7f4a6a18cf2f4b283560fb92aced3137af65bc9f",
+  "fetched_at_utc": "2026-12-08T06:32:33.409570+00:00",
+  "files": [
+    {
+      "path": "vendor/cvpr/cvpr.sty",
+      "source_url": "https://raw.githubusercontent.com/cvpr-org/author-kit/7f4a6a18cf2f4b283560fb92aced3137af65bc9f/cvpr.sty",
+      "sha256": "f60b3b8be7fc31fc71e275f5f614571eb68ed652c0f8afc383da295dcc1b918f",
+      "bytes": 18141
+    },
+    {
+      "path": "vendor/cvpr/README.md",
+      "source_url": "https://raw.githubusercontent.com/cvpr-org/author-kit/7f4a6a18cf2f4b283560fb92aced3137af65bc9f/README.md",
+      "sha256": "34428771054a4c40e9a47488cc156b3b5777155bcc193406368b7ab8f3982db3",
+      "bytes": 2045
+    }
+  ]
+}

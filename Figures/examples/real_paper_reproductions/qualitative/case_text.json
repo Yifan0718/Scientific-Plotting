@@ -1,0 +1,192 @@
+{
+  "V01": {
+    "caption": "Contours alone and contours augmented with suggestive contours for the same bust and viewpoint.",
+    "body": "Suggestive contours add view-dependent interior curves that would become contours under a nearby change of viewpoint. The added facial curves describe the brow, eye and cheek while leaving large uninformative regions open.",
+    "interpretation": "The full-bust pair establishes both global silhouette and internal facial cues. Extra enlarged face crops would expose the publication raster's limited line resolution without adding a new experimental condition, so the comparison keeps the source's compact pair."
+  },
+  "V02": {
+    "caption": "The same bust rendered as a shaded surface and with four feature-line selections. Apparent ridges describe visible form through view-dependent curvature.",
+    "body": "Apparent ridges select maxima of a view-dependent curvature measure. Compared with contours alone, the additional lines expose the eyes, mouth and hair, while the ridge-and-valley alternative produces a different distribution of internal detail.",
+    "interpretation": "The five images compare line-selection rules on one shape and view. Density alone is not the criterion: location, continuity and relevance to shape are the meaningful visual differences."
+  },
+  "V03": {
+    "caption": "Six lighting conditions for the same dinosaur claw model. Top: diffuse ($k\\sb d=1$, $k\\sb a=0$), edges and highlights, and Phong with edges ($k\\sb d=0.5$, $k\\sb a=0.1$). Bottom: approximately constant luminance, luminance and hue ($b=0.4$, $y=0.4$, $\\alpha=0.2$, $\\beta=0.6$), and retuned luminance and hue ($b=0.55$, $y=0.3$, $\\alpha=0.25$, $\\beta=0.5$). The technical tones reserve dark values for edges and bright values for highlights while retaining shape cues.",
+    "body": "Technical illumination allocates dark tones to edges, bright tones to highlights and intermediate warm/cool tones to surfaces. The dinosaur claw model shows how hue and luminance variation reveal adjacent surfaces that become difficult to distinguish in conventional shadow.",
+    "interpretation": "All six conditions use the same geometric subject. Grouping conventional shading and technical tone models makes the role of each tone component easier to compare."
+  },
+  "V04": {
+    "caption": "Rough sketches and cleaned, vectorized outputs for two complex drawings. The model consolidates multiple exploratory strokes into coherent lines.",
+    "body": "The sketch-simplification model maps rough raster drawings to cleaner line representations. Subsequent vectorization produces the displayed clean drawings, retaining the major subjects and scene structure while removing much of the repeated construction stroke texture.",
+    "interpretation": "The street scene tests dense structure and intersecting objects; the girl-and-horse example tests long organic contours. Both full pairs are needed to show those distinct forms of simplification."
+  },
+  "V05": {
+    "caption": "Text-conditioned vector icons from keyword lists and sentences. The examples include both outlined symbols and filled silhouettes.",
+    "body": "IconShop predicts vector commands from textual descriptions. Keyword lists identify compact concepts, while sentence prompts specify objects and relationships such as a moon with a star or a bridge over water.",
+    "interpretation": "The eighteen icons cover two text-conditioning forms. Their line and fill treatments belong to the generated vector outputs, rather than an overlay added by the figure layout."
+  },
+  "V06": {
+    "caption": "LIVE reconstructs images layer by layer, moving from coarse structure to finer details with few paths. The illustration and photograph use different path budgets; N gives the number of paths above each reconstruction, and each sequence progresses from left to right.",
+    "body": "LIVE constructs an image through progressively optimized vector layers. At small budgets the results represent large regions; increasing the path budget adds smaller parts and finer boundary structure, with substantially different budgets required for the illustration and photograph.",
+    "interpretation": "Each row includes its input and five increasing budgets. The counts are not interchangeable across rows, so they are attached to the appropriate image type."
+  },
+  "V07": {
+    "caption": "Object abstraction with CLIPasso. Ordered sketch sequences retain characteristic form with fewer strokes; the right-hand pairs show sketches from artwork inputs.",
+    "body": "CLIPasso optimizes vector strokes to align a sketch with the input image in a semantic feature space. Even with only a few strokes, the flamingo and horse remain recognizable in both identity and structure. The artwork examples preserve the horns of the bull and the bent posture of the seated figure.",
+    "interpretation": "The two ordered object sequences and two artwork pairs are different tests of abstraction. Stroke-count values are not supplied for every teaser panel, so only the demonstrated order is labeled."
+  },
+  "V08": {
+    "caption": "Scene sketching with separate fidelity and simplicity controls. Five input/sketch pairs accompany a two-axis abstraction matrix for the house scene. Blue outlines link the house sketch to its matrix setting.",
+    "body": "CLIPascene extends semantic sketch abstraction to complete scenes. Fidelity changes the relation to the source arrangement, while simplicity changes the amount of retained stroke detail; the house matrix varies those controls separately.",
+    "interpretation": "The five scene pairs establish range, and the nine-cell matrix isolates control behavior on one scene. Both parts are needed to distinguish generalization across inputs from variation within an input."
+  },
+  "V09": {
+    "caption": "VectorFusion improves vector-image fidelity and consistency with the text prompt by directly optimizing paths with a distillation-based diffusion loss. Under eight original prompts, the rows show raster Stable Diffusion, its LIVE vectorization, VectorFusion fine-tuning of those vectors, and VectorFusion from scratch.",
+    "body": "Auto-tracing a Stable Diffusion raster image loses details that are difficult to express within a compact vector representation. VectorFusion directly optimizes vector paths using a text-conditioned diffusion prior, improving fidelity and consistency with the prompt. The initialized and from-scratch variants retain this semantic optimization in vector space.",
+    "interpretation": "Each column refers to the same prompt concept across four procedures. The published fine-tuned outputs are kept in their original columns even where their semantic correspondence is unexpected; that is a property of the evidence, not a layout correction."
+  },
+  "V10": {
+    "caption": "Semantic component separation with SIVE and cumulative path layers from LIVE vectorization of a GlyphControl raster input. SIVE exposes the background and foreground objects: Foreground 1 is the astronaut and Foreground 2 is the planet. The glyphs are manually added and are not generated by SIVE. LIVE distributes 128 paths across four layers, with 32 paths per layer.",
+    "body": "SIVE organizes a vector scene into semantically meaningful components. The astronaut and planet can be isolated from the background, supporting independent editing of the foreground objects. The LIVE sequence shows successive accumulated paths of a raster-to-vector result; its four layers each contain 32 paths.",
+    "interpretation": "The two rows use different source examples and answer an editability question, not a paired pixel-accuracy comparison. Separately identifying the glyph avoids attributing manual typography to the generator."
+  },
+  "V11": {
+    "caption": "NeuralSVG palette conditioning for four objects. Columns index five background-color conditions and their associated foreground palettes.",
+    "body": "NeuralSVG conditions its learned vector representation on background color. The teapot, knight, peacock and cat maintain their overall object structure while foreground colors change with the condition.",
+    "interpretation": "Each of the four original prompts accompanies its five background-color conditions. Correspondence is preserved within each object row without implying that different objects use identical background colors."
+  },
+  "V12": {
+    "caption": "Aspect-ratio adaptation in NeuralSVG. Each object compares a square source with naive squeezing and a learned 4:1 output.",
+    "body": "Conditioning the learned vector representation on aspect ratio changes object geometry for a wide canvas. Naive squeezing distorts the square dog and car, while the conditioned outputs reorganize their forms within the requested 4:1 proportions.",
+    "interpretation": "The square and wide images must retain their native geometric aspect ratios. Resizing every cell to a square would remove the variable being demonstrated."
+  },
+  "V13": {
+    "caption": "NeuralSVG generates line sketches with varying numbers of ordered strokes using a single network. Flamingo and rose examples use 4, 8, 16 and 32 strokes.",
+    "body": "A single NeuralSVG network represents sketches as open paths in an ordered stroke sequence. The first strokes capture the desired concept, and increasing the retained stroke count adds body and petal details while preserving the established pose or coarse form.",
+    "interpretation": "The faint lines are part of the method output. The comparison evaluates which features appear as the budget changes; contrast enhancement would introduce a second uncontrolled variable."
+  },
+  "V14": {
+    "caption": "Stroke-space denoising with SwiftSketch. Six displayed states progress toward a bicycle sketch; three image/sketch pairs illustrate conditioning on object appearance.",
+    "body": "SwiftSketch models a denoising process over vector-stroke coordinates. The sequence evolves from disordered curves to a recognizable bicycle, while the astronaut, statue and rabbit examples show the relation between an input image and a generated object sketch.",
+    "interpretation": "The six states are shown in order, without invented step counts or elapsed times. Their PDF resources contain different transparency masks, which must be distinguished even when the underlying black image planes share a pixel digest."
+  },
+  "V15": {
+    "caption": "CLIPDraw outputs for six original cat prompts. Changing the style description changes both the image texture and the representation of the underlying subject, from a cartoon-like drawing to a wireframe cat in perspective.",
+    "body": "CLIPDraw optimizes colored curves to align a rendered image with a text embedding. Changing a style term shifts the result toward different visual conventions, including woodblock, watercolor and wireframe representations of the same object concept.",
+    "interpretation": "The result is a style-conditioned synthesis comparison, not a photograph collection. The label Photograph identifies the requested style rather than claiming that the generated curve image is a camera photograph."
+  },
+  "V16": {
+    "caption": "CLIPDraw outputs for \"The Eiffel Tower\" with 16, 32, 64, 128, 256 and 512 strokes. Increasing the stroke count produces drawings of increasing realism: the higher-budget results capture 3D depth, background content and shading.",
+    "body": "The number of optimized curves controls the capacity available to CLIPDraw. Low-stroke drawings express the tower with a few basic lines; increasing the count produces more detailed and realistic drawings, including the tower structure, background colors and complex lighting.",
+    "interpretation": "All six budgets are distinct source conditions. Preserve their exact counts, order and output pixels so the change in represented detail and realism remains visible."
+  },
+  "V17": {
+    "caption": "3D Gaussian Splatting at 7k and 30k optimization iterations. The train is captured well at 7k iterations (approximately 5 min); by 30k iterations (approximately 35 min), its background artifacts are significantly reduced. The garden is already very high quality at 7k iterations (approximately 8 min), with barely visible change by 30k. Matched train-background details accompany all four full views.",
+    "body": "3D Gaussian Splatting optimizes anisotropic Gaussian primitives with adaptive density control. The train comparison shows further optimization from 7k to 30k iterations significantly reducing background artifacts. The garden already reaches very high quality at 7k iterations. The reported training times are scene-specific: approximately 5 and 35 min for the train at 7k and 30k iterations, respectively, and approximately 8 min for the garden at 7k iterations.",
+    "interpretation": "The train is captured well at 7k iterations (approximately 5 min), with significantly fewer background artifacts at 30k (approximately 35 min). The garden is already very high quality at 7k (approximately 8 min), and the 30k difference is barely visible. All four full views and the matched train-background details are retained."
+  },
+  "V18": {
+    "caption": "Mip-NeRF 360 distortion regularization suppresses floaters and prevents background surfaces from collapsing towards the camera. RGB views, depth maps and matched depth details compare no distortion loss, no distortion loss with density noise, and distortion regularization. The noise-injection baseline only partially eliminates the artifacts and reduces reconstruction quality, including detail in the depths of distant trees.",
+    "body": "Mip-NeRF 360 penalizes dispersed density along rays with a distortion loss. Its regularizer suppresses semi-transparent floaters and prevents background collapse towards the camera. The depth maps make these artifacts visible, including the collapsed background at the lower left of the unregularized view. Mildenhall et al.'s density-noise approach only partially removes the artifacts and reduces reconstruction quality, as shown by the loss of depth detail in distant trees.",
+    "interpretation": "The original comparison establishes that distortion regularization suppresses floaters and prevents background collapse more effectively than density-noise injection. Noise only partially eliminates those artifacts and reduces reconstruction quality; the distant-tree depths show the lost detail. RGB, full depth maps and matched depth crops retain the same three conditions."
+  },
+  "V19": {
+    "caption": "ControlNet generation with Stable Diffusion using Canny-edge and human-pose conditions. The two default samples and each shared custom-prompt pair use the same spatial condition within their row. Default uses \"a high-quality, detailed, and professional image\".",
+    "body": "ControlNet adds trainable conditioning branches to the pretrained Stable Diffusion model. Fixed edge or pose inputs constrain spatial structure while textual prompts vary appearance, scene context and subject identity.",
+    "interpretation": "ControlNet supplies spatial control to Stable Diffusion. Each row contains one condition and five outputs. Two default samples and two samples from the same custom prompt demonstrate variation within a prompt, rather than five different conditioning maps."
+  },
+  "V20": {
+    "caption": "Video object segmentation with Cutie-base+ and SAM 2. The initial shirt mask defines the target; columns 1–6 denote the chronological order of the displayed frames.",
+    "body": "SAM 2 combines prompt-conditioned mask prediction with memory of previous observations. Starting from a mask on the shirt alone, Cutie-base+ propagates the mask to the whole person, whereas SAM 2 keeps it restricted to the target shirt as pose and visibility change.",
+    "interpretation": "The six columns are displayed-order indices, not source-video frame numbers or a claim of consecutive temporal sampling. Original overlays are required to judge the scope difference."
+  },
+  "V21": {
+    "caption": "Language-conditioned multi-task 6-DoF manipulation with PerAct. Panels (a--j) show 10 of the 18 simulated RLBench tasks, which include pose and semantic variations. Panels (k--o) show 5 of the 7 real-world tasks performed with a Franka Panda by a multi-task agent trained with just 53 demonstrations. Each image retains its complete original language instruction.",
+    "body": "PerAct represents observations and actions with 3D voxels and uses a language-conditioned Perceiver model to ground goals in 6-DoF actions. The simulated multi-task experiments cover 18 RLBench tasks with pose and semantic variations. A separate real-world multi-task agent is trained from scratch on 7 Franka Panda tasks with a total of just 53 demonstrations. The figure presents 10 simulated tasks and 5 real-world tasks from these experiments.",
+    "interpretation": "PerAct is a language-conditioned multi-task agent for 6-DoF manipulation. The figure shows 10 of 18 RLBench tasks and 5 of 7 Franka Panda tasks; the real-world multi-task agent uses just 53 demonstrations. The full source instructions preserve object identity, color, number, target location and tool conditions for all 15 images."
+  },
+  "V22": {
+    "caption": "Multiresolution hash encoding substantially improves neural radiance-cache quality with only a small throughput cost: 133 versus 147 FPS for the triangle-wave encoding of Müller et al. (2021) at $1920\\times1080$ pixels. The far, medium and close views follow a smooth camera move toward detailed shadows, showing online adaptation to the currently viewed scale. Matched far-view details are shown below the corresponding wide views.",
+    "body": "Multiresolution hash encoding supplies spatial features that let the neural radiance cache resolve substantially finer lighting detail than triangle-wave encoding. During a camera move lasting only a few seconds, the cache continually learns from sparse camera paths and adapts to the scale of the content currently in view. The far-to-close sequence makes this online adaptation visible. The reported $1920\\times1080$ comparison runs at 133 FPS for hash encoding and 147 FPS for triangle-wave encoding, retaining real-time rendering with a small throughput cost.",
+    "interpretation": "The native source images extend beyond their displayed PDF clipping windows. Reconstruction follows those visible windows and ties each enlarged sign region to the same underlying far-view pixels, rather than using an unrelated crop."
+  },
+  "V23": {
+    "caption": "Sequential image editing with InstructPix2Pix. Four instructions are applied recurrently to the evolving landscape, producing compounded edits.",
+    "body": "InstructPix2Pix conditions a diffusion model on both an image and an editing instruction. The train introduced in the first edit persists while later instructions add a storm, change the rendering style and darken the scene.",
+    "interpretation": "Every output becomes the input for the next displayed edit. A linear sequence with explicit arrows conveys that dependence more accurately than an unordered set of independent image edits."
+  },
+  "V24": {
+    "caption": "ImageNet-Val super-resolution from 64 to 256 pixels with bicubic interpolation, LDM-SR and SR3. SR3 results are from Saharia et al. Matched red boxes identify corresponding cat-face and wheel regions within each example.",
+    "body": "Latent diffusion performs conditional generation in a compressed image representation. LDM-SR has an advantage in rendering realistic textures, while SR3 can synthesize more coherent fine structures.",
+    "interpretation": "The native publication images already contain the original thin red ROI annotations, which are preserved without redundant vector overlays. The complete three-method by two-example grid keeps the original image scale."
+  },
+  "V25": {
+    "caption": "XMem is the most accurate overall on the cans sequence compared with JOINT, AFB-URR and STCN. The manually annotated first frame is the input; the displayed frames are 0, 680, 1062, 1793 and 3980. Red identifies the Dr. Pepper can and green the Coca-Cola can. The later color-tone change is caused by the camera's auto white balance.",
+    "body": "XMem combines sensory, working and long-term memory. The cans are completely occluded by a towel after frame 1793 and reappear about 2000 frames later. JOINT misses the Coca-Cola can after occlusion but retains the Dr. Pepper can with help from the first reference frame. AFB-URR mixes up the cans early and fails after they reappear because eager feature compression lowers its modeling capability. STCN inserts memory infrequently to avoid memory explosion, reducing accuracy when changes occur. XMem is the most accurate overall across the displayed sequence.",
+    "interpretation": "The source cans comparison includes JOINT, AFB-URR, STCN and XMem at frames 0, 680, 1062, 1793 and 3980. After complete towel occlusion following frame 1793, the cans reappear about 2000 frames later. JOINT loses Coca-Cola while retaining Dr. Pepper with the first reference frame; AFB-URR confuses the identities and then loses both because of eager compression; STCN is less accurate during changes because of infrequent memory insertion. XMem is the most accurate overall. The change in color tone comes from camera auto white balance."
+  },
+  "V26": {
+    "caption": "DragGAN editing with and without a head-region mask. Red points indicate handles and blue points indicate targets. With the head marked as the movable region, the rest of the dog remains almost unchanged; without the mask, the manipulation moves the whole body.",
+    "body": "DragGAN uses feature-space motion supervision and point tracking. A binary mask specifies the movable region. When the dog's head is masked, the other regions remain almost fixed and only the head moves. Without the mask, the whole dog's body moves. The mask reduces ambiguity in the point-based manipulation and keeps selected regions fixed.",
+    "interpretation": "The four source images compare input and output under two spatial constraints. The head-region mask leaves the other regions almost unchanged and only the head moves; the unrestricted manipulation moves the whole body. Original point controls and mask overlays are preserved."
+  },
+  "V27": {
+    "caption": "Learned convex upsampling improves accuracy near motion boundaries and lets RAFT recover the flow of small, fast-moving objects such as the birds shown here. Bilinear interpolation smooths the bird-shaped flow region, whereas the learned convex combination recovers a sharper boundary. The outlined windows refer to the same spatial region in both flow fields.",
+    "body": "RAFT iteratively refines optical flow using an all-pairs correlation volume. Its convex upsampling module predicts image-dependent weights over nine coarse-resolution neighbours, allowing the high-resolution field to retain motion discontinuities and small moving structures.",
+    "interpretation": "The original bird example shows a sharper small-object flow region with convex upsampling than with bilinear interpolation. The figure is a qualitative upsampling ablation, without an accompanying numeric error map."
+  },
+  "V28": {
+    "caption": "Flow propagation in GMFlow significantly improves occluded and out-of-boundary regions. Each column shows one image pair, its ground-truth flow, predictions without and with propagation, and their corresponding error visualizations. The propagation layer reduces errors where direct matching has no reliable correspondence.",
+    "body": "Global feature matching supplies direct flow estimates for visible correspondences. GMFlow then propagates these estimates according to feature self-similarity in the first image, which supplies motion information to unmatched locations. The published error maps expose the difference between the two propagation conditions.",
+    "interpretation": "The seven-row comparison contains the real image pair, ground-truth flow, predicted flows with and without propagation, and the corresponding published error visualizations. Flow propagation significantly improves the estimates in occluded and out-of-boundary regions."
+  },
+  "V29": {
+    "caption": "DUSt3R predicts 3D pointmaps directly from image pairs in two unseen scenes. Left: two RGB inputs, their depth and confidence maps, and the raw pairwise reconstruction. Right: three displayed views and their maps accompany the globally aligned object reconstruction. Camera frustums indicate the recovered viewing geometry.",
+    "body": "DUSt3R predicts dense 3D pointmaps for a pair of images in a common coordinate frame, together with confidence maps. Nearest-neighbour search in this shared 3D space yields pixel correspondences. Global alignment reconciles pairwise predictions across a larger image collection. The examples distinguish a direct pair prediction from the multiview aligned scene.",
+    "interpretation": "The left St Peter scene is the raw output of one image pair. The right object scene is globally aligned; three RGB/depth/confidence examples are shown alongside a reconstruction containing more camera frustums. The displayed examples are not asserted to be the complete input camera set."
+  },
+  "V30": {
+    "caption": "MASt3R matching examples on Map-free. The upper row contains three pairs with strong viewpoint changes; the third pair is a failure case. The lower pairs show detailed matches in locally ambiguous regions, with the corresponding close-ups linked to their source images. A subset of the estimated correspondences is displayed.",
+    "body": "MASt3R grounds image matching in predicted 3D geometry and learns local feature maps for accurate correspondences. The examples show successful matching across substantial viewpoint and appearance changes, as well as a failure under a difficult view change. The larger pairs reveal dense matches in regions that are challenging for isolated local keypoints.",
+    "interpretation": "The first two top pairs show strong viewpoint changes; the third is explicitly a failure. The two larger lower pairs expose local matching details that are difficult for local-keypoint methods. Only the subset of correspondences plotted by the authors is visible."
+  },
+  "V31": {
+    "caption": "VGGT preserves the 3D geometry of an oil-painting scene where DUSt3R produces an almost planar reconstruction. With two photographs sharing no overlapping content, VGGT recovers the scene and DUSt3R fails. VGGT also reconstructs the repeated-texture pyramid scene at high quality from 32 views, taking less than 0.6 s versus more than 200 s for DUSt3R. The comparison stops at 32 views because DUSt3R exhausts memory beyond that count.",
+    "body": "VGGT alternates attention within each frame and across all frames to jointly infer camera parameters, depth, pointmaps and tracks. This feed-forward model reconstructs the depicted scene geometry from a single painting and from two non-overlapping photographs, where the corresponding DUSt3R reconstructions are nearly planar or fail to recover the scene. For the 32-view pyramid example, VGGT preserves the repeated scene structure at high quality and produces its prediction in under 0.6 s, compared with over 200 s for DUSt3R. The displayed frame range reflects the baseline memory limit reported by the authors.",
+    "interpretation": "The source explicitly reports VGGT recovering painting geometry versus a slightly distorted DUSt3R plane, successful two-view scene recovery without overlap versus DUSt3R failure, and high-quality repeated-texture reconstruction. The 32-view times are <0.6 s and >200 s, respectively; examples above 32 frames are absent because DUSt3R runs out of memory."
+  },
+  "V32": {
+    "caption": "Depth Anything produces more accurate depth maps than MiDaS and better depth-conditioned ControlNet images, using a ControlNet trained on MiDaS depth. The roundabout and graffiti examples pair each input with both depth predictions and their corresponding synthesized outputs. The recovered depth structure guides the road geometry and fence layout.",
+    "body": "Depth Anything uses diverse unlabelled images, strong training perturbations and semantic feature constraints to improve monocular depth estimation. Its more accurate depth maps provide better geometric control for the synthesized images shown here. Both methods condition the same ControlNet trained on MiDaS depth, so the comparison demonstrates the benefit of replacing its conditioning maps with Depth Anything predictions.",
+    "interpretation": "The source explicitly reports that Depth Anything depth predictions are more accurate than MiDaS and produce better synthesis, even when both maps condition ControlNet trained with MiDaS depth. These Figure 4 examples are distinct from the separately retrained Depth Anything ControlNet."
+  },
+  "V33": {
+    "caption": "Synthetic-to-real depth failures and the effect of unlabelled real images. For each scene, the input is followed by the synthetic-only DINOv2-G prediction and the result incorporating unlabelled real images. The latter restores far depth for the sky and improves the consistency of the head and body.",
+    "body": "Precise synthetic depth alone does not provide the scene diversity of real photographs. Depth Anything V2 bridges this gap by transferring a synthetic-trained teacher to large-scale unlabelled real images and training on the resulting pseudo-labels. The sky and human examples show the depth-ordering errors that motivate this step.",
+    "interpretation": "The synthetic-only DINOv2-G teacher misorders sky depth and predicts inconsistent head/body depth. The original figure also contains two results with unlabelled real images; those source insets are retained as independent comparison panels."
+  },
+  "V34": {
+    "caption": "Point trajectories during a passing-car occlusion. PIPs incorrectly tracks many points, which become stuck on the front of the car or the image side after occlusion. RAFT predictions are less noisy but also fail to handle occlusion, leaving points stuck on the car. CoTracker produces cleaner tracks that are more linear than PIPs tracks. This is accurate because the primary motion is a homography and the observer does not translate.",
+    "body": "CoTracker estimates trajectories and visibility jointly for multiple points. Attention across points supplies context during occlusion, while temporal attention and unrolled windows maintain continuity. In this comparison, RAFT reduces noise relative to PIPs but still loses points during occlusion. CoTracker produces cleaner, more linear trajectories; the primary motion is homographic because the observer does not translate.",
+    "interpretation": "PIPs tracks become stuck on the front of the car or the image side when occluded. RAFT is less noisy but also fails on occlusion and leaves points stuck on the car. CoTracker produces cleaner tracks and tracks that are more linear than those of PIPs, accurately reflecting the primary homographic motion because the observer does not translate."
+  },
+  "V35": {
+    "caption": "TAPIR shows far fewer failures than TAP-Net and PIPs in the street and indoor shop sequences. PIPs loses many street-scene points after a pedestrian occludes most of the view; TAP-Net fails in the indoor shop sequence. Top images specify queries and each method is shown at two later times. Filled circles are predicted positions and segment ends are ground truth. Crosses mark ground-truth occlusion; hollow circles mark visible ground-truth points predicted as occluded.",
+    "body": "TAPIR initializes candidate locations independently in each frame and refines their trajectories with local feature correlations and temporal information. Its predictions retain substantially more reliable tracks through the street occlusion and the indoor shop sequence. The authors suggest that the TAP-Net failure in the shop may arise because textureless clothing is difficult to match without temporal continuity. All methods still output positions for points predicted as occluded; the ground-truth glyphs distinguish position errors from visibility errors.",
+    "interpretation": "The source reports PIPs losing many points after a pedestrian occludes most of the street scene and TAP-Net failing in the indoor shop sequence. The possible explanation for the latter is difficulty matching textureless clothing without temporal continuity; preserve this author qualifier. TAPIR has far fewer failures. Preserve all point identities and ground-truth visibility glyphs exactly."
+  },
+  "V36": {
+    "caption": "Persistent rotation tracking with Dynamic 3D Gaussians. Left-facing coloured vectors are attached to 3% of the Gaussians in the first frame. In the later frames, the same vectors translate and rotate with their Gaussian elements as the person moves, showing that the approach correctly models 6-DoF motion.",
+    "body": "The scene is represented by persistent oriented Gaussians whose centres and rotations vary over time. Local rigidity, rotational similarity and long-term isometry couple neighbouring elements. The attached vectors make rotation visible in addition to translation, showing that the approach correctly models six-degree-of-freedom motion.",
+    "interpretation": "The original visualization attaches left-facing coloured vectors to 3% of Gaussians in the first frame. In the two later frames the same vectors move and rotate with their Gaussians, showing that the approach correctly models 6-DoF motion."
+  },
+  "V37": {
+    "caption": "4D-GS preserves fine object details more faithfully than TiNeuVox and static 3D-GS on the Cookie, Chicken and Lemon HyperNeRF examples. The aligned method columns compare all three methods with ground truth. The close-ups highlight the cookie and hand structure, the curved red surface in Chicken and the lemon boundary, exposing the detail loss in the baseline reconstructions.",
+    "body": "4D Gaussian Splatting combines canonical Gaussian primitives with a compact deformation field that predicts time-dependent position and shape changes. Static 3D-GS does not represent the dynamic motion, which causes a significant reduction in rendering quality. TiNeuVox also struggles to recover intricate object details in these examples, while 4D-GS preserves them. The full views and their original close-ups show the resulting improvements in dynamic scene appearance.",
+    "interpretation": "The complete source compares ground truth, TiNeuVox, static 3D-GS and 4D-GS on Cookie, Chicken and Lemon HyperNeRF scenes. The authors explicitly report that TiNeuVox struggles with intricate object details while their method preserves them; the inability of static 3D-GS to model dynamic motion causes a significant reduction in rendering quality. Preserve all original detail windows and the source-native integrated 3D-GS Lemon close-up together with its separate source vector border."
+  },
+  "V38": {
+    "caption": "DROID-SLAM keyframe estimates on two examples from the TartanAir validation split. Columns show the keyframe image, estimated depth, optical flow and the x- and y-component confidence weights. The spatially varying weights identify where each correspondence component contributes to dense bundle adjustment.",
+    "body": "DROID-SLAM predicts a correction to the current dense correspondence field and a positive confidence weight for each coordinate. Dense bundle adjustment uses these weights in its geometric objective to jointly refine camera poses and pixelwise inverse depth. The visualizations distinguish the scene estimates from the two confidence channels.",
+    "interpretation": "The two examples from the TartanAir validation split show keyframe RGB, depth, optical flow and separate x/y confidence visualizations. These weights enter the geometric residual; no numeric colour scale or calibrated confidence probability is stated for this figure."
+  }
+}

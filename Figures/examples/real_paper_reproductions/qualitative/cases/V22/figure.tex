@@ -1,0 +1,35 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,68);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont \bfseries ] at (44.5,1) {Multiresolution hash (Ours; T = 15, 133 FPS)};
+\node[anchor=north west,inner sep=0pt] at (2.0,11.00497936726272) {\includegraphics[width=27.0mm,height=40.11004126547456mm]{assets/nrc_0_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (15.5,6) {Far};
+\node[anchor=north west,inner sep=0pt] at (30.570944444444443,11.0) {\includegraphics[width=26.85811111111111mm,height=40.12mm]{assets/nrc_0_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (44.0,6) {Medium};
+\node[anchor=north west,inner sep=0pt] at (59.08951851851852,11.0) {\includegraphics[width=26.820962962962962mm,height=40.12mm]{assets/nrc_0_2.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (72.5,6) {Close};
+\node[anchor=north west,inner sep=0pt] at (2,53) {\includegraphics[width=27mm,height=11.647058823529411mm]{assets/nrc_inset_0.png}};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (33,56) {Far-view detail};
+\draw[draw={rgb,255:red,182;green,40;blue,33},line width=0.2mm] (5.56287037037037,30.317037037037036) rectangle (11.246537037037037,32.76881481481481);
+\draw[draw={rgb,255:red,182;green,40;blue,33},line width=0.2mm] (2,53) rectangle (29,64.6470588235294);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont \bfseries ] at (135.5,1) {Triangle-wave encoding (147 FPS)};
+\node[anchor=north west,inner sep=0pt] at (93.01522222222222,11.0) {\includegraphics[width=26.969555555555555mm,height=40.12mm]{assets/nrc_1_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (106.5,6) {Far};
+\node[anchor=north west,inner sep=0pt] at (121.6080925925926,11.0) {\includegraphics[width=26.783814814814814mm,height=40.12mm]{assets/nrc_1_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (135.0,6) {Medium};
+\node[anchor=north west,inner sep=0pt] at (150.0,11.08739726027397) {\includegraphics[width=27.0mm,height=39.945205479452056mm]{assets/nrc_1_2.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (163.5,6) {Close};
+\node[anchor=north west,inner sep=0pt] at (93,53) {\includegraphics[width=27mm,height=11.647058823529411mm]{assets/nrc_inset_1.png}};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (124,56) {Far-view detail};
+\draw[draw={rgb,255:red,182;green,40;blue,33},line width=0.2mm] (96.5442962962963,30.317037037037036) rectangle (102.22796296296296,32.76881481481481);
+\draw[draw={rgb,255:red,182;green,40;blue,33},line width=0.2mm] (93,53) rectangle (120,64.6470588235294);
+\end{tikzpicture}
+\end{document}

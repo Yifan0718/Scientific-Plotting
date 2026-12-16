@@ -1,0 +1,27 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,146);
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{9}{10.35}\selectfont \bfseries ] at (1,1) {"a dog"};
+\node[anchor=north west,inner sep=0pt] at (1,12.5) {\includegraphics[width=52mm,height=52mm]{assets/aspect_0_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (27,66.5) {Square source};
+\node[anchor=north west,inner sep=0pt] at (67,9) {\includegraphics[width=112mm,height=28mm]{assets/aspect_0_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont ] at (59.5,16) {Naive\\4:1};
+\node[anchor=north west,inner sep=0pt] at (67,40) {\includegraphics[width=112mm,height=28mm]{assets/aspect_0_2.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont \bfseries ] at (59.5,47) {Learned\\4:1};
+\node[anchor=north west,inner sep=0pt,align=left,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{9}{10.35}\selectfont \bfseries ] at (1,74) {"a sports car"};
+\node[anchor=north west,inner sep=0pt] at (1,85.5) {\includegraphics[width=52mm,height=52mm]{assets/aspect_1_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8}{9.2}\selectfont ] at (27,139.5) {Square source};
+\node[anchor=north west,inner sep=0pt] at (67,82) {\includegraphics[width=112mm,height=28mm]{assets/aspect_1_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont ] at (59.5,89) {Naive\\4:1};
+\node[anchor=north west,inner sep=0pt] at (67,113) {\includegraphics[width=112mm,height=28mm]{assets/aspect_1_2.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{7.8}{8.969999999999999}\selectfont \bfseries ] at (59.5,120) {Learned\\4:1};
+\end{tikzpicture}
+\end{document}

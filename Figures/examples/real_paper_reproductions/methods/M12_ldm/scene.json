@@ -1,0 +1,967 @@
+{
+  "case_id": "M12",
+  "style": "standard",
+  "canvas_mm": [
+    174,
+    92
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "center_mm": [
+        11,
+        20
+      ],
+      "size_mm": [
+        13,
+        14
+      ],
+      "label_tex": "$x$",
+      "kind": "document",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "enc",
+      "center_mm": [
+        31,
+        20
+      ],
+      "size_mm": [
+        15,
+        19
+      ],
+      "label_tex": "$\\mathcal E$",
+      "kind": "trapezoid",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "z",
+      "center_mm": [
+        52,
+        20
+      ],
+      "size_mm": [
+        9,
+        16
+      ],
+      "label_tex": "$z$",
+      "kind": "stack",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "diffuse",
+      "center_mm": [
+        88,
+        20
+      ],
+      "size_mm": [
+        47,
+        10
+      ],
+      "label_tex": "Forward diffusion",
+      "kind": "box",
+      "color": "ink",
+      "fill": "paper"
+    },
+    {
+      "id": "zT",
+      "center_mm": [
+        129,
+        20
+      ],
+      "size_mm": [
+        9,
+        16
+      ],
+      "label_tex": "$z_T$",
+      "kind": "stack",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "zt",
+      "center_mm": [
+        129,
+        49
+      ],
+      "size_mm": [
+        10,
+        16
+      ],
+      "label_tex": "$z_t$",
+      "kind": "stack",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "previous",
+      "center_mm": [
+        52,
+        49
+      ],
+      "size_mm": [
+        12,
+        17
+      ],
+      "label_tex": "$z_{t-1}$",
+      "kind": "stack",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "attn0",
+      "center_mm": [
+        73,
+        52
+      ],
+      "size_mm": [
+        11,
+        12
+      ],
+      "label_tex": "$Q$\\\\$K,V$",
+      "kind": "box",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "attn1",
+      "center_mm": [
+        86,
+        52
+      ],
+      "size_mm": [
+        11,
+        12
+      ],
+      "label_tex": "$Q$\\\\$K,V$",
+      "kind": "box",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "attn2",
+      "center_mm": [
+        100,
+        52
+      ],
+      "size_mm": [
+        11,
+        12
+      ],
+      "label_tex": "$Q$\\\\$K,V$",
+      "kind": "box",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "attn3",
+      "center_mm": [
+        113,
+        52
+      ],
+      "size_mm": [
+        11,
+        12
+      ],
+      "label_tex": "$Q$\\\\$K,V$",
+      "kind": "box",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "unet",
+      "center_mm": [
+        92.5,
+        49
+      ],
+      "size_mm": [
+        55,
+        33
+      ],
+      "kind": "denoising_network",
+      "label_tex": "$\\epsilon_\\theta$",
+      "cross_attention_sites": 4,
+      "skip_links": 3
+    },
+    {
+      "id": "condition",
+      "center_mm": [
+        155,
+        20
+      ],
+      "size_mm": [
+        31,
+        22
+      ],
+      "label_tex": "Text / maps\\\\images / features",
+      "kind": "document",
+      "color": "ink",
+      "fill": "paper"
+    },
+    {
+      "id": "condition_encoder",
+      "center_mm": [
+        155,
+        43
+      ],
+      "size_mm": [
+        29,
+        17
+      ],
+      "label_tex": "Encoder $\\tau_\\theta$",
+      "kind": "model",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "switch",
+      "center_mm": [
+        145,
+        68
+      ],
+      "size_mm": [
+        7,
+        6
+      ],
+      "label_tex": "",
+      "kind": "box",
+      "color": "violet",
+      "fill": "white"
+    },
+    {
+      "id": "switch_port0",
+      "center_mm": [
+        142.5,
+        68
+      ],
+      "size_mm": [
+        0.7,
+        0.7
+      ],
+      "label_tex": "",
+      "kind": "point",
+      "color": "violet",
+      "fill": "violet"
+    },
+    {
+      "id": "switch_port1",
+      "center_mm": [
+        145,
+        66
+      ],
+      "size_mm": [
+        0.7,
+        0.7
+      ],
+      "label_tex": "",
+      "kind": "point",
+      "color": "violet",
+      "fill": "violet"
+    },
+    {
+      "id": "switch_port2",
+      "center_mm": [
+        147.5,
+        68
+      ],
+      "size_mm": [
+        0.7,
+        0.7
+      ],
+      "label_tex": "",
+      "kind": "point",
+      "color": "violet",
+      "fill": "violet"
+    },
+    {
+      "id": "z0",
+      "center_mm": [
+        52,
+        82
+      ],
+      "size_mm": [
+        10,
+        10
+      ],
+      "label_tex": "$z_0$",
+      "kind": "stack",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "dec",
+      "center_mm": [
+        31,
+        82
+      ],
+      "size_mm": [
+        15,
+        14
+      ],
+      "label_tex": "$\\mathcal D$",
+      "kind": "trapezoid",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "output",
+      "center_mm": [
+        11,
+        82
+      ],
+      "size_mm": [
+        13,
+        12
+      ],
+      "label_tex": "$\\tilde x$",
+      "kind": "document",
+      "color": "ink",
+      "fill": "rosesoft"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input",
+      "target": "enc",
+      "points_mm": [
+        [
+          17.5,
+          20
+        ],
+        [
+          23.5,
+          20
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "enc",
+      "target": "z",
+      "points_mm": [
+        [
+          38.5,
+          20
+        ],
+        [
+          47.5,
+          20
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "z",
+      "target": "diffuse",
+      "points_mm": [
+        [
+          56.5,
+          20
+        ],
+        [
+          64.5,
+          20
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "diffuse",
+      "target": "zT",
+      "points_mm": [
+        [
+          111.5,
+          20
+        ],
+        [
+          124.5,
+          20
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "zT",
+      "target": "zt",
+      "points_mm": [
+        [
+          129,
+          28.0
+        ],
+        [
+          129,
+          41.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "zt",
+      "target": "unet",
+      "points_mm": [
+        [
+          124.0,
+          49
+        ],
+        [
+          120.0,
+          49
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "e",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "unet",
+      "target": "previous",
+      "points_mm": [
+        [
+          65.0,
+          49
+        ],
+        [
+          58.0,
+          49
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "e",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "previous",
+      "target": "zt",
+      "points_mm": [
+        [
+          52,
+          57.5
+        ],
+        [
+          52,
+          75
+        ],
+        [
+          129,
+          75
+        ],
+        [
+          129,
+          57.0
+        ]
+      ],
+      "kind": "control",
+      "source_port": "s",
+      "target_port": "s",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "previous",
+      "target": "z0",
+      "points_mm": [
+        [
+          52,
+          57.5
+        ],
+        [
+          52,
+          77.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "z0",
+      "target": "dec",
+      "points_mm": [
+        [
+          47.0,
+          82
+        ],
+        [
+          38.5,
+          82
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "e",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "dec",
+      "target": "output",
+      "points_mm": [
+        [
+          23.5,
+          82
+        ],
+        [
+          17.5,
+          82
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "e",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "condition",
+      "target": "condition_encoder",
+      "points_mm": [
+        [
+          155,
+          31.0
+        ],
+        [
+          155,
+          34.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "violet",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "condition_encoder",
+      "target": "switch",
+      "points_mm": [
+        [
+          155,
+          51.5
+        ],
+        [
+          155,
+          68
+        ],
+        [
+          148.5,
+          68
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "e",
+      "color": "violet",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "switch",
+      "target": "attn0",
+      "points_mm": [
+        [
+          141.5,
+          68
+        ],
+        [
+          73,
+          68
+        ],
+        [
+          73,
+          58.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "s",
+      "color": "violet",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "switch",
+      "target": "attn1",
+      "points_mm": [
+        [
+          141.5,
+          68
+        ],
+        [
+          86,
+          68
+        ],
+        [
+          86,
+          58.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "s",
+      "color": "violet",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "switch",
+      "target": "attn2",
+      "points_mm": [
+        [
+          141.5,
+          68
+        ],
+        [
+          100,
+          68
+        ],
+        [
+          100,
+          58.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "s",
+      "color": "violet",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "switch",
+      "target": "attn3",
+      "points_mm": [
+        [
+          141.5,
+          68
+        ],
+        [
+          113,
+          68
+        ],
+        [
+          113,
+          58.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "s",
+      "color": "violet",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "switch",
+      "target": "zt",
+      "points_mm": [
+        [
+          145,
+          65.0
+        ],
+        [
+          145,
+          56
+        ],
+        [
+          137.5,
+          56
+        ],
+        [
+          137.5,
+          49
+        ],
+        [
+          134.0,
+          49
+        ]
+      ],
+      "kind": "control",
+      "source_port": "n",
+      "target_port": "e",
+      "color": "violet",
+      "arrow": true,
+      "line_style": ""
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        88,
+        10
+      ],
+      "text_tex": "Latent space",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        16,
+        5
+      ],
+      "text_tex": "Pixel space",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        155,
+        5
+      ],
+      "text_tex": "Conditioning",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        11,
+        20
+      ],
+      "text_tex": "$x$",
+      "role": "label",
+      "width_mm": 9.8
+    },
+    {
+      "position_mm": [
+        31,
+        20
+      ],
+      "text_tex": "$\\mathcal E$",
+      "role": "label",
+      "width_mm": 11.8
+    },
+    {
+      "position_mm": [
+        52,
+        20
+      ],
+      "text_tex": "$z$",
+      "role": "label",
+      "width_mm": 5.8
+    },
+    {
+      "position_mm": [
+        88,
+        20
+      ],
+      "text_tex": "Forward diffusion",
+      "role": "small",
+      "width_mm": 43.8
+    },
+    {
+      "position_mm": [
+        129,
+        20
+      ],
+      "text_tex": "$z_T$",
+      "role": "label",
+      "width_mm": 5.8
+    },
+    {
+      "position_mm": [
+        129,
+        49
+      ],
+      "text_tex": "$z_t$",
+      "role": "label",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        52,
+        49
+      ],
+      "text_tex": "$z_{t-1}$",
+      "role": "small",
+      "width_mm": 8.8
+    },
+    {
+      "position_mm": [
+        92.5,
+        34.5
+      ],
+      "text_tex": "Denoising U-Net $\\epsilon_\\theta$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        73,
+        52
+      ],
+      "text_tex": "$Q$\\\\$K,V$",
+      "role": "small",
+      "width_mm": 7.8
+    },
+    {
+      "position_mm": [
+        86,
+        52
+      ],
+      "text_tex": "$Q$\\\\$K,V$",
+      "role": "small",
+      "width_mm": 7.8
+    },
+    {
+      "position_mm": [
+        100,
+        52
+      ],
+      "text_tex": "$Q$\\\\$K,V$",
+      "role": "small",
+      "width_mm": 7.8
+    },
+    {
+      "position_mm": [
+        113,
+        52
+      ],
+      "text_tex": "$Q$\\\\$K,V$",
+      "role": "small",
+      "width_mm": 7.8
+    },
+    {
+      "position_mm": [
+        155,
+        20
+      ],
+      "text_tex": "Text / maps\\\\images / features",
+      "role": "small",
+      "width_mm": 27.8
+    },
+    {
+      "position_mm": [
+        155,
+        43
+      ],
+      "text_tex": "Encoder $\\tau_\\theta$",
+      "role": "small",
+      "width_mm": 25.8
+    },
+    {
+      "position_mm": [
+        52,
+        82
+      ],
+      "text_tex": "$z_0$",
+      "role": "label",
+      "width_mm": 6.8
+    },
+    {
+      "position_mm": [
+        31,
+        82
+      ],
+      "text_tex": "$\\mathcal D$",
+      "role": "label",
+      "width_mm": 11.8
+    },
+    {
+      "position_mm": [
+        11,
+        82
+      ],
+      "text_tex": "$\\tilde x$",
+      "role": "label",
+      "width_mm": 9.8
+    },
+    {
+      "position_mm": [
+        91,
+        72
+      ],
+      "text_tex": "Repeat denoising",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        138.8,
+        53.8
+      ],
+      "text_tex": "Concat",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        156,
+        77
+      ],
+      "text_tex": "Switch",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        91,
+        83
+      ],
+      "text_tex": "$Q$: latent; $K,V$: condition",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [
+    {
+      "box_mm": [
+        43,
+        6,
+        94,
+        82
+      ],
+      "label_tex": ""
+    },
+    {
+      "box_mm": [
+        65,
+        31,
+        55,
+        33
+      ],
+      "label_tex": ""
+    }
+  ],
+  "assets": [],
+  "model_port_marks": []
+}

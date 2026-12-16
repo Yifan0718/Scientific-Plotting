@@ -1,0 +1,410 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:C02",
+    "source_url": "https://arxiv.org/abs/1911.08265v1",
+    "pdf_url": "https://arxiv.org/pdf/1911.08265v1",
+    "version": "arXiv:1911.08265v1",
+    "pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+    "pdf_bytes": 2701646,
+    "pdf_pages": 21
+  },
+  "paper_id": "P044",
+  "title": "Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model",
+  "reviewer": "reader-c36075",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P044-R003",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P044-R005",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P044-R007",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P044-R006",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b"
+    },
+    {
+      "item_id": "SuppF1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "actual_view_event": "P044-R016",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b"
+    },
+    {
+      "item_id": "SuppT1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "actual_view_event": "P044-R017",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b"
+    },
+    {
+      "item_id": "SuppT2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "actual_view_event": "P044-R018",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b"
+    },
+    {
+      "item_id": "SuppF2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "actual_view_event": "P044-R019",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b"
+    },
+    {
+      "item_id": "SuppF3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "actual_view_event": "P044-R020",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b"
+    },
+    {
+      "item_id": "SuppF4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 21,
+      "actual_view_event": "P044-R021",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b"
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "Introduction and related work",
+    "MuZero Algorithm",
+    "Evaluation",
+    "Conclusions",
+    "References",
+    "Methods A-I",
+    "Figures S1-S4",
+    "Tables S1-S2",
+    "all 614 lines of formal pseudocode.py",
+    "all 9 ancillary JSON datasets parsed and inspected"
+  ],
+  "formal_materials_status": "SEPARATELY_FULLY_READ",
+  "supplement_check": {
+    "status": "SEPARATELY_FULLY_READ",
+    "evidence_urls": [
+      "https://arxiv.org/abs/1911.08265v1"
+    ],
+    "finding": "All 21 pages including Methods A-I/S1-S4/S1-S2 and all 10 official ancillary files; pseudocode fully read, numeric files fully parsed and structure/result consistency inspected. No separate formal supplement PDF listed for fixed v1."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "S2 lacks cross-entropy minus sign; code uses softmax_cross_entropy",
+    "Released repeatability data has eight Ms Pac-Man runs versus caption ten",
+    "Pseudocode includes explicit stubs and traversal inconsistency; not runnable validated implementation"
+  ],
+  "confirmed_inventory": {
+    "total_items": 10,
+    "numbered_figures": 7,
+    "numbered_tables": 3,
+    "checked_against_full_text_and_pages": true
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "9a9b183c5f58f2a0a17021fb706e4c2cb0c03aea3d1296aceed1d76f7692fe20",
+  "visual_events": [
+    {
+      "event_id": "P044-R003",
+      "source_id": "main_paper",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_dpi": 130,
+      "render_sha256": "59e308f85e0a47a314004b81611a2952a679d521043fc5ec77032985dba05458",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-R005",
+      "source_id": "main_paper",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_dpi": 130,
+      "render_sha256": "af8839ac988f6593f30bed41d24d50acbd56a2f2eaa279c98b516060619821ac",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-R006",
+      "source_id": "main_paper",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_dpi": 130,
+      "render_sha256": "f15b4850e3aa29819183f3caa641f7e142b71b673c900c760842323ab96ebdb0",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-R007",
+      "source_id": "main_paper",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_dpi": 130,
+      "render_sha256": "bb88d3d306164199d555f461367074c95be1fc0853d879670e03d8e430e5a100",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-R016",
+      "source_id": "main_paper",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_dpi": 130,
+      "render_sha256": "dffcfd5f460e4341088283dcec4d9d264aa1fae580c34e0a7831f1a8c640757e",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-R017",
+      "source_id": "main_paper",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_dpi": 130,
+      "render_sha256": "cdaf240afbaa12fba19be8979704dbc9dc39caf3c1c5f936681204615ab5ff04",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-R018",
+      "source_id": "main_paper",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_dpi": 130,
+      "render_sha256": "6846be90c80973446ad8e4264171535ecd41f368b2db4386a66058d7f9633f96",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-R019",
+      "source_id": "main_paper",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_dpi": 130,
+      "render_sha256": "cfcb9c613ec0c5ea5c959cc5db6f548b15423c581b7fe76d43bd83a72f870dca",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-R020",
+      "source_id": "main_paper",
+      "pdf_page_1based": 20,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_dpi": 130,
+      "render_sha256": "a303edfc3f990ada6daa08763324f03edcdbee1c23d00d51bc7b24fc295c78dc",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-R021",
+      "source_id": "main_paper",
+      "pdf_page_1based": 21,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_dpi": 130,
+      "render_sha256": "019ae5187221cd440fd760ede015ef6d95d0044c6bd8f044e65745cdd2cb1f01",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-S4-detail-1",
+      "source_id": "main_paper",
+      "pdf_page_1based": 21,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_sha256": "1f9928322c5b3b10bf27a67c0d3d7f5f242536c3bc9e39c98a2c2a3d74726873",
+      "render_dpi": 187.2,
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "S4 consecutive row groups; all 57 panels covered with overlap",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-S4-detail-2",
+      "source_id": "main_paper",
+      "pdf_page_1based": 21,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_sha256": "ff59c0c9bb44afa2e775c62482c742b7dada4028205695ff4f404104d98badd3",
+      "render_dpi": 187.2,
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "S4 consecutive row groups; all 57 panels covered with overlap",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P044-S4-detail-3",
+      "source_id": "main_paper",
+      "pdf_page_1based": 21,
+      "source_pdf_sha256": "971eb94abb7a8d9afc2fe758a06dba2f6dabbbcfb0a5b52c2d84c2011513ee3b",
+      "render_sha256": "101f6067292541f872c2e7637c37b122f925ffdbb74b96a843c980a0d34fe183",
+      "render_dpi": 187.2,
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "S4 consecutive row groups; all 57 panels covered with overlap",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "reproduction_count_contribution": 0,
+  "path_base": "recovered_project_root",
+  "supplementary_sources": [
+    {
+      "url": "https://arxiv.org/src/1911.08265v1/anc/atari_evaluations.json",
+      "file": "project/v15_work/full_paper_library/P044/ancillary/atari_evaluations.json",
+      "bytes": 71024,
+      "sha256": "76835642cdcaab3b865fb2f982f546b7eae06fe10d91b9fd9ec732ab43e4c26d",
+      "source_id": "ancillary_atari_evaluations.json",
+      "path_base": "workspace_root",
+      "coverage": "All JSON parsed; schema, traces and result consistency inspected; no claim to manual literal-by-literal reading"
+    },
+    {
+      "url": "https://arxiv.org/src/1911.08265v1/anc/atari_repeatability.json",
+      "file": "project/v15_work/full_paper_library/P044/ancillary/atari_repeatability.json",
+      "bytes": 26033,
+      "sha256": "6759c682875d2f9bc262f3e99dea406eff33779f25b52c34e58f10cb09200564",
+      "source_id": "ancillary_atari_repeatability.json",
+      "path_base": "workspace_root",
+      "coverage": "All JSON parsed; schema, traces and result consistency inspected; no claim to manual literal-by-literal reading"
+    },
+    {
+      "url": "https://arxiv.org/src/1911.08265v1/anc/atari_results.json",
+      "file": "project/v15_work/full_paper_library/P044/ancillary/atari_results.json",
+      "bytes": 16237,
+      "sha256": "0ff9ddb48fb79ab4fbcb45c3471f33ebceeecf5b3869349c15dcf8fcc7e6dd91",
+      "source_id": "ancillary_atari_results.json",
+      "path_base": "workspace_root",
+      "coverage": "All JSON parsed; schema, traces and result consistency inspected; no claim to manual literal-by-literal reading"
+    },
+    {
+      "url": "https://arxiv.org/src/1911.08265v1/anc/atari_scaling.json",
+      "file": "project/v15_work/full_paper_library/P044/ancillary/atari_scaling.json",
+      "bytes": 2216,
+      "sha256": "e7c7328aaf523336d41426a80eefea8206447441221dffb8883d36f9b595a02c",
+      "source_id": "ancillary_atari_scaling.json",
+      "path_base": "workspace_root",
+      "coverage": "All JSON parsed; schema, traces and result consistency inspected; no claim to manual literal-by-literal reading"
+    },
+    {
+      "url": "https://arxiv.org/src/1911.08265v1/anc/atari_trainX_evalX.json",
+      "file": "project/v15_work/full_paper_library/P044/ancillary/atari_trainX_evalX.json",
+      "bytes": 10424,
+      "sha256": "224878b9649f0e7a0a28aa25aa90739702ba1b9d17b8851efd220ae529ba67c1",
+      "source_id": "ancillary_atari_trainX_evalX.json",
+      "path_base": "workspace_root",
+      "coverage": "All JSON parsed; schema, traces and result consistency inspected; no claim to manual literal-by-literal reading"
+    },
+    {
+      "url": "https://arxiv.org/src/1911.08265v1/anc/board_game_elos.json",
+      "file": "project/v15_work/full_paper_library/P044/ancillary/board_game_elos.json",
+      "bytes": 2313,
+      "sha256": "7723e61a5ba6905b90a21055e469cfed02953b514e7f98a67137efde782e6606",
+      "source_id": "ancillary_board_game_elos.json",
+      "path_base": "workspace_root",
+      "coverage": "All JSON parsed; schema, traces and result consistency inspected; no claim to manual literal-by-literal reading"
+    },
+    {
+      "url": "https://arxiv.org/src/1911.08265v1/anc/go_policy_improvement.json",
+      "file": "project/v15_work/full_paper_library/P044/ancillary/go_policy_improvement.json",
+      "bytes": 2289,
+      "sha256": "18d78799395d6d4660a62392160d4ea06094aa8619c6cad93d8c48ad2e6f2b0d",
+      "source_id": "ancillary_go_policy_improvement.json",
+      "path_base": "workspace_root",
+      "coverage": "All JSON parsed; schema, traces and result consistency inspected; no claim to manual literal-by-literal reading"
+    },
+    {
+      "url": "https://arxiv.org/src/1911.08265v1/anc/go_scaling.json",
+      "file": "project/v15_work/full_paper_library/P044/ancillary/go_scaling.json",
+      "bytes": 1763,
+      "sha256": "cadc12c6083531105591b4f405642e0260082ac53793b8ec59573355a45375e3",
+      "source_id": "ancillary_go_scaling.json",
+      "path_base": "workspace_root",
+      "coverage": "All JSON parsed; schema, traces and result consistency inspected; no claim to manual literal-by-literal reading"
+    },
+    {
+      "url": "https://arxiv.org/src/1911.08265v1/anc/pseudocode.py",
+      "file": "project/v15_work/full_paper_library/P044/ancillary/pseudocode.py",
+      "bytes": 19429,
+      "sha256": "bbfb6e4e1df23998188c324eda44047125e62462e2ec050656b204e8d99bdfc6",
+      "source_id": "ancillary_pseudocode.py",
+      "path_base": "workspace_root",
+      "coverage": "All 614 lines read"
+    },
+    {
+      "url": "https://arxiv.org/src/1911.08265v1/anc/qlearning_pacman_ablations.json",
+      "file": "project/v15_work/full_paper_library/P044/ancillary/qlearning_pacman_ablations.json",
+      "bytes": 454,
+      "sha256": "bbf9f0e0a9fdd64e69567fbce3aaf265d5a585b05a70ba0c46a147ccd938918d",
+      "source_id": "ancillary_qlearning_pacman_ablations.json",
+      "path_base": "workspace_root",
+      "coverage": "All JSON parsed; schema, traces and result consistency inspected; no claim to manual literal-by-literal reading"
+    }
+  ],
+  "ancillary_data_review": {
+    "path": "project/v15_work/full_paper_library/P044/ancillary_data_review.json",
+    "path_base": "workspace_root",
+    "sha256": "cec792857e371d41569122f7600e9231534a3781bf55804df28328ca88ef819e"
+  }
+}

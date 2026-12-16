@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:B11",
+    "source_url": "https://nvlabs.github.io/instant-ngp/",
+    "pdf_url": "https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf",
+    "version": "Author-hosted TOG 41(4) 2022 manuscript (mueller2022instant.pdf); SHA256 pinned",
+    "pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+    "pdf_bytes": 17686120,
+    "pdf_pages": 15
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 13,
+    "numbered_tables": 3,
+    "unnumbered_figures": 1,
+    "unnumbered_tables": 1,
+    "total_items": 18,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P031",
+  "reviewer": "reader-51f5e2",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related work",
+    "3 Hash encoding and parameters",
+    "4 GPU implementation and optimization",
+    "5.1 Gigapixel images",
+    "5.2 SDF",
+    "5.3 NRC",
+    "5.4 NeRF",
+    "6 Discussion and preliminary cloud application",
+    "7 Conclusion and acknowledgments",
+    "Complete References",
+    "A Smooth interpolation",
+    "B NGLOD implementation",
+    "C.1–C.2 SDF training generation",
+    "D Frequency MLP baselines",
+    "E.1–E.3 ray marching occupancy and rays vs batch size"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P031-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P031-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P031-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P031-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P031-V005"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P031-V007"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P031-V008"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P031-V008"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P031-V008"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P031-V009"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P031-V009"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P031-V010"
+    },
+    {
+      "item_id": "F13",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "actual_view_event": "P031-V011"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P031-V004"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P031-V010"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "actual_view_event": "P031-V015"
+    },
+    {
+      "item_id": "UF1",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P031-V007"
+    },
+    {
+      "item_id": "UT1",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P031-V014"
+    }
+  ],
+  "core_150_eligible": true,
+  "bibliographic_crosscheck": {
+    "official_fixed_pdf": "https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf",
+    "official_project": "https://nvlabs.github.io/instant-ngp/",
+    "tool_references": [
+      "turn680734707view0"
+    ],
+    "formal_appendices": "A–E included pp13–15 and fully read; no additional PDF linked from official project page",
+    "additional_project_videos": "Not watched; no media/temporal performance verification claimed",
+    "source_code_execution_claimed": false,
+    "spherical_harmonics_convention": {
+      "url": "https://raw.githubusercontent.com/NVlabs/tiny-cuda-nn/master/include/tiny-cuda-nn/encodings/spherical_harmonics.h",
+      "sha256": "2a7e475b3bce2308fb6874b2d3eab8f57b94edf69e038f08d8084b95013975e2",
+      "relevant_read": "constructor degree * degree output dimensions confirms 16 for degree=4"
+    }
+  },
+  "reading_completed_utc": "2026-12-08T21:32:14.604646+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "0a53128915fc2c31719e5086bde23b32498bc5cdf7653c6567fee863f27c3187",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P031-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+      "render_dpi": 135,
+      "render_sha256": "2874a77c382de261ef28650e0547596e5e23236eb0cdf72104fd546dfd368384",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P031-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+      "render_dpi": 135,
+      "render_sha256": "738879bdece25aa0076fa60e04a41e33964d7d22c6964228e3b7926b8c4d5787",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P031-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+      "render_dpi": 135,
+      "render_sha256": "9687ce6a23bed0de622c8111555ae8b5fa0a513d825cd9e110af2c72dd051790",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P031-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+      "render_dpi": 135,
+      "render_sha256": "2c5dfdd0d162f599da2f4f39fddcdc0ba9ea259909be9ba61c83f9c20c3580da",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P031-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+      "render_dpi": 135,
+      "render_sha256": "8d1f7518f5072f20e4e9d67234d038d864598427c85d418746f76e01348a0df0",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P031-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+      "render_dpi": 135,
+      "render_sha256": "908443ecba6e62091a0bc6b42012d3735664d9b5ea5700204487abbc3ee696d1",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P031-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+      "render_dpi": 135,
+      "render_sha256": "a82eaabd4b255752027f80dc5707eda463bfdd17014d2040502da086ba9271a3",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P031-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+      "render_dpi": 135,
+      "render_sha256": "1cd94769c37e92ef0dbc50507c85c5dfaa2c68800f25c9b4f2643afbd8bad9ee",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P031-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+      "render_dpi": 135,
+      "render_sha256": "d8cd2bc20dda98bab89a702be4cf9f6176d2f3d2e59c0326382b1301018ff340",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P031-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+      "render_dpi": 135,
+      "render_sha256": "fa8a1471b3ec49f3c1c5b951db0bb816d79d2c64f7e4678ad960a8568f657980",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P031-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+      "render_dpi": 135,
+      "render_sha256": "0a158a2625fb7aad7813b1a7e244201e29b3f711eefb412fa3cda6673648542a",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ],
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "formal_materials_basis": "Official author-hosted full PDF includes all identified written appendices; official project/publication pages checked. Extra demonstration videos were not claimed watched."
+}

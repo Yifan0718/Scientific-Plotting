@@ -1,0 +1,456 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:B05",
+    "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/9a6a435e75419a836fe47ab6793623e6-Abstract-Conference.html",
+    "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/9a6a435e75419a836fe47ab6793623e6-Paper-Conference.pdf",
+    "version": "official publisher/author PDF, SHA256 pinned",
+    "pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+    "pdf_bytes": 3676214,
+    "pdf_pages": 18
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "numbered_tables": 5,
+    "unnumbered_listings": 1,
+    "total_items": 13,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P025",
+  "title": "InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning",
+  "reviewer": "reader-faa3a1",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P025-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P025-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P025-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P025-V008"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P025-V014",
+      "actual_view_events": [
+        "P025-V014",
+        "P025-SV001"
+      ],
+      "duplicate_source_occurrences": [
+        {
+          "source_pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+          "pdf_page_1based": 1,
+          "original_label": "Figure1",
+          "count_contribution": 0
+        }
+      ]
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "actual_view_event": "P025-V015",
+      "actual_view_events": [
+        "P025-V015",
+        "P025-SV002"
+      ],
+      "duplicate_source_occurrences": [
+        {
+          "source_pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+          "pdf_page_1based": 2,
+          "original_label": "Figure2",
+          "count_contribution": 0
+        }
+      ]
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "actual_view_event": "P025-V016",
+      "actual_view_events": [
+        "P025-V016",
+        "P025-SV003"
+      ],
+      "duplicate_source_occurrences": [
+        {
+          "source_pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+          "pdf_page_1based": 3,
+          "original_label": "Figure3",
+          "count_contribution": 0
+        }
+      ]
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P025-V007"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P025-V007"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P025-V009"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "actual_view_event": "P025-V017",
+      "actual_view_events": [
+        "P025-V017",
+        "P025-SV004"
+      ],
+      "duplicate_source_occurrences": [
+        {
+          "source_pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+          "pdf_page_1based": 4,
+          "original_label": "Table1",
+          "count_contribution": 0
+        }
+      ]
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "actual_view_event": "P025-V018",
+      "actual_view_events": [
+        "P025-V018",
+        "P025-SV005"
+      ],
+      "duplicate_source_occurrences": [
+        {
+          "source_pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+          "pdf_page_1based": 5,
+          "original_label": "Table2",
+          "count_contribution": 0
+        }
+      ]
+    },
+    {
+      "item_id": "UL1",
+      "kind": "listing",
+      "numbered": false,
+      "pdf_page_1based": 18,
+      "actual_view_event": "P025-V018"
+    }
+  ],
+  "section_coverage": [
+    "Introduction",
+    "2.1 Tasks and Datasets",
+    "2.2 Training/evaluation",
+    "2.3 Instruction-aware feature extraction",
+    "2.4 Data balancing",
+    "2.5 Inference",
+    "2.6 Implementation",
+    "3.1-3.5 Experiments and analysis",
+    "Related Work",
+    "Conclusion",
+    "Acknowledgments and references",
+    "Appendices A-E",
+    "Formal supplement A-D and all references"
+  ],
+  "formal_materials_status": "SEPARATELY_FULLY_READ",
+  "supplement_check": {
+    "status": "SEPARATELY_FULLY_READ",
+    "evidence_urls": [
+      "https://proceedings.neurips.cc/paper_files/paper/2023/hash/9a6a435e75419a836fe47ab6793623e6-Abstract-Conference.html",
+      "https://proceedings.neurips.cc/paper_files/paper/2023/file/9a6a435e75419a836fe47ab6793623e6-Supplemental-Conference.pdf"
+    ],
+    "finding": "18-page main with A-E plus separate6-page formal supplement both fully read; supplemental3 figures2 tables repeat integrated appendix and count once; main AppendixE unique."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "T1 VSR baseline68.2 exceeds all InstructBLIP values despite all-SOTA claim.",
+    "T1 mean relative improvement and shared-dataset count do not reproduce stated prose; numerical checks retained.",
+    "F4 bar axes begin40/60; do not interpret bar-length ratios.",
+    "T2 held-in average uses4 datasets; F4 all held-in; do not mix averages.",
+    "T3 FlanT5 AOKVQA direct val57.6->57.1 declines.",
+    "F2 has26 task-dataset entries, T4 has21 unique data-source names.",
+    "Formal supplement repeats A-D; do not add duplicate scientific items."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "79a949a82d9f4ed44ed109854500abcec3ee4f21b52c9360c9ed33857de6aa66",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P025-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "render_dpi": 135,
+      "render_sha256": "99c44868509627697e015ff5b60c1466d618a30ccf2f29c068bfd3258a3dbfc9",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "render_dpi": 135,
+      "render_sha256": "35a0189df9f16c37e49f16df4dec4b4c7a0a34a3c22b0ce28dc02836e9fece82",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "render_dpi": 135,
+      "render_sha256": "56556f20987f36b627e8916f3870b65ad2dc711ad1bb2c92aec7295ce896bb9d",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "render_dpi": 135,
+      "render_sha256": "6b7549a0bb8ce8d95d21f39c8afc155dd1748778497fbfb986e6301f5fbedfa9",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "render_dpi": 135,
+      "render_sha256": "ee7bd4b43d79c5565d1c1af2376c21c72e46d3d5720b7de3badf63c50e3134e1",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "render_dpi": 135,
+      "render_sha256": "7e4269f9441cd388f70c423b6b2c51c3d9aa36efdcc7da53229d3fab41d238ec",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "render_dpi": 135,
+      "render_sha256": "832ca28de24c829c1bfdb5304ba31fdc10b9380ec147ea883e10fb84f404d3f6",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "render_dpi": 135,
+      "render_sha256": "0f0410947ce2b5634400de95b1e05b0a8dbd51de33a08d72ec6412c7681a7eb4",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "render_dpi": 135,
+      "render_sha256": "853afba91a83eabeee56677a7980cd3bb8df341ee353231a8a2339d3901d85f3",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "render_dpi": 135,
+      "render_sha256": "e7df0fa82ce665da207d1f1663cbc94b5b12240bb7dbd73bcb6be5a56d1641d2",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-V018",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "render_dpi": 135,
+      "render_sha256": "aaa816a1ee2e352dbe1a4bbe5f61d623b9ea80cb457715dbc5991548bb2d1ae4",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole page; every figure/table assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-SV001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+      "render_dpi": 135,
+      "render_sha256": "81d12ff8379e943cfe16c2fa376691577345c358d7afea477a9d660b29029896",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole formal supplementary page; figure/table visually assessed; duplicate source of integrated appendix item",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-SV002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+      "render_dpi": 135,
+      "render_sha256": "6141b9a24c2ae03883ddac1fa5f108e87eb38dbeb0df56c181a33cb32e95bff5",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole formal supplementary page; figure/table visually assessed; duplicate source of integrated appendix item",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-SV003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+      "render_dpi": 135,
+      "render_sha256": "195c4941862d3360b83b156bf92faebc5cf6e1f3e9548da970bc5fa2f1943070",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole formal supplementary page; figure/table visually assessed; duplicate source of integrated appendix item",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-SV004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+      "render_dpi": 135,
+      "render_sha256": "e7f859c126a88bee0faf9470bad4fe96b634c80bfb7100e52451718df416dc7a",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole formal supplementary page; figure/table visually assessed; duplicate source of integrated appendix item",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P025-SV005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+      "render_dpi": 135,
+      "render_sha256": "c5fe4e47b0a9595fa933a046761043407b1f2c21e16579c7b12cdd1a85a7c094",
+      "actual_display_confirmed_by": "reader-faa3a1",
+      "display_scope": "whole formal supplementary page; figure/table visually assessed; duplicate source of integrated appendix item",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "supplementary_sources": [
+    {
+      "source_id": "P025-supplement",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/9a6a435e75419a836fe47ab6793623e6-Supplemental-Conference.pdf",
+      "pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+      "pdf_pages": 6,
+      "path_base": "recovered_project_root",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "reviewer": "reader-faa3a1"
+    }
+  ],
+  "source_reading_coverage": [
+    {
+      "source_pdf_sha256": "8edbb803afc19738f921decc6e8da6eea7bc9731e3486cfb1f4d906c72251811",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "reviewer": "reader-faa3a1"
+    },
+    {
+      "source_id": "P025-supplement",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/9a6a435e75419a836fe47ab6793623e6-Supplemental-Conference.pdf",
+      "pdf_sha256": "eaadbfae5007d4d127245c25b3835620e2275e4047b6ae5c29fc84e294f60263",
+      "pdf_pages": 6,
+      "path_base": "recovered_project_root",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "reviewer": "reader-faa3a1"
+    }
+  ],
+  "counting_notes": "7 figures+5 tables+1 listing; repeated formal supplement occurrences do not increase unique item count."
+}

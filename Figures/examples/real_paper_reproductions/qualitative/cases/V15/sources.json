@@ -1,0 +1,337 @@
+{
+  "paper": {
+    "key": "real_v15",
+    "title": "CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders",
+    "authors": [
+      "Kevin Frans",
+      "L. B. Soros",
+      "Olaf Witkowski"
+    ],
+    "year": 2022,
+    "venue": "NeurIPS 2022",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf"
+  },
+  "examined_version": "Official NeurIPS 2022 conference PDF, 12 pages; arXiv began in 2021, while the cited publication year is 2022.",
+  "figure_number": "6",
+  "pdf_page_1based": 7,
+  "source_pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf",
+  "source_pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+  "original_figure_bbox_pdf_pt": [
+    108,
+    72,
+    504,
+    154
+  ],
+  "original_figure_complete": true,
+  "style": "text_style_contact_sheet",
+  "license": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Kevin Frans; L. B. Soros; Olaf Witkowski. CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders. NeurIPS 2022, 2022. Figure 6.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "cat_style_0",
+      "file": "assets/cat_style_0.png",
+      "meaning": "Drawing",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          10,
+          8,
+          356,
+          354
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 135,
+        "source_bbox_pdf_pt": [
+          108.0,
+          71.99983215332031,
+          503.9917907714844,
+          153.94097900390625
+        ],
+        "native_dimensions": [
+          2310,
+          478
+        ],
+        "soft_mask_xref": 142,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          10,
+          8,
+          356,
+          354
+        ]
+      },
+      "decoded_source_pixel_sha256": "387417d1bc778b0c68f12c77fa6697e3a5b7984e39aea858e57c6577e093e400",
+      "asset_pixel_sha256": "e8d058476c958c46f232da43b45a91d95687958fe775e2b5a90df93567c57e58",
+      "asset_file_sha256": "872501db316e05989f3633d4a985288f8ca2bfcf7a1e016281e2da960ffa83ee",
+      "dimensions": [
+        346,
+        346
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "cat_style_1",
+      "file": "assets/cat_style_1.png",
+      "meaning": "Photograph",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          398,
+          8,
+          745,
+          354
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 135,
+        "source_bbox_pdf_pt": [
+          108.0,
+          71.99983215332031,
+          503.9917907714844,
+          153.94097900390625
+        ],
+        "native_dimensions": [
+          2310,
+          478
+        ],
+        "soft_mask_xref": 142,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          398,
+          8,
+          745,
+          354
+        ]
+      },
+      "decoded_source_pixel_sha256": "387417d1bc778b0c68f12c77fa6697e3a5b7984e39aea858e57c6577e093e400",
+      "asset_pixel_sha256": "a30d4b921bc040181ef3438131e91a1a05d69114790924381e0f8e871cab5a47",
+      "asset_file_sha256": "ad7fe803a4ff8556117b2102d11a99dfbe3afa8e36212cf50df662bf0826ecd0",
+      "dimensions": [
+        347,
+        346
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "cat_style_2",
+      "file": "assets/cat_style_2.png",
+      "meaning": "3D render",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          787,
+          8,
+          1134,
+          354
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 135,
+        "source_bbox_pdf_pt": [
+          108.0,
+          71.99983215332031,
+          503.9917907714844,
+          153.94097900390625
+        ],
+        "native_dimensions": [
+          2310,
+          478
+        ],
+        "soft_mask_xref": 142,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          787,
+          8,
+          1134,
+          354
+        ]
+      },
+      "decoded_source_pixel_sha256": "387417d1bc778b0c68f12c77fa6697e3a5b7984e39aea858e57c6577e093e400",
+      "asset_pixel_sha256": "abca59e31c7ebf3245c52c079ac42fd68f021f1efe633319ee18a9124f5bb2de",
+      "asset_file_sha256": "a0093c2119450025b47202514fe53f679beb370260587b2c5806543a019347bc",
+      "dimensions": [
+        347,
+        346
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "cat_style_3",
+      "file": "assets/cat_style_3.png",
+      "meaning": "Woodblock",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1175,
+          6,
+          1521,
+          352
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 135,
+        "source_bbox_pdf_pt": [
+          108.0,
+          71.99983215332031,
+          503.9917907714844,
+          153.94097900390625
+        ],
+        "native_dimensions": [
+          2310,
+          478
+        ],
+        "soft_mask_xref": 142,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1175,
+          6,
+          1521,
+          352
+        ]
+      },
+      "decoded_source_pixel_sha256": "387417d1bc778b0c68f12c77fa6697e3a5b7984e39aea858e57c6577e093e400",
+      "asset_pixel_sha256": "3c1d9246f9462331285f3012a25d8f938cf09ed5f4f31ee76d2be55e6e43844f",
+      "asset_file_sha256": "096bd7d0806e8decbdb7de22938b52512341a789fb0d58c7197fa8083e82e8da",
+      "dimensions": [
+        346,
+        346
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "cat_style_4",
+      "file": "assets/cat_style_4.png",
+      "meaning": "Watercolor",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1563,
+          5,
+          1910,
+          352
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 135,
+        "source_bbox_pdf_pt": [
+          108.0,
+          71.99983215332031,
+          503.9917907714844,
+          153.94097900390625
+        ],
+        "native_dimensions": [
+          2310,
+          478
+        ],
+        "soft_mask_xref": 142,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1563,
+          5,
+          1910,
+          352
+        ]
+      },
+      "decoded_source_pixel_sha256": "387417d1bc778b0c68f12c77fa6697e3a5b7984e39aea858e57c6577e093e400",
+      "asset_pixel_sha256": "6973b6a1bfca2de1b9d71ac986d864caea1c62bd790913832cc4b258c2632ebd",
+      "asset_file_sha256": "941ea0cc30f262378feff0b60d81124cb01f01436219cd7a945d5ed3206bcbca",
+      "dimensions": [
+        347,
+        347
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "cat_style_5",
+      "file": "assets/cat_style_5.png",
+      "meaning": "Wireframe",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1952,
+          4,
+          2299,
+          350
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 135,
+        "source_bbox_pdf_pt": [
+          108.0,
+          71.99983215332031,
+          503.9917907714844,
+          153.94097900390625
+        ],
+        "native_dimensions": [
+          2310,
+          478
+        ],
+        "soft_mask_xref": 142,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1952,
+          4,
+          2299,
+          350
+        ]
+      },
+      "decoded_source_pixel_sha256": "387417d1bc778b0c68f12c77fa6697e3a5b7984e39aea858e57c6577e093e400",
+      "asset_pixel_sha256": "8518f29fc4aad76b1304153305dd9dc830f8816933c9db77ba1ab646ba46eec6",
+      "asset_file_sha256": "9c2255a32f1b4b566e3d67616190652528476fc0286a6e20ee02a061aac43b81",
+      "dimensions": [
+        347,
+        346
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "6731fe997fe7d6f723d2c78b004f0d3254c06c7bb08e170f1b06c20d2d54f8cb",
+    "bbox_pdf_pt": [
+      108.0,
+      72.0,
+      504.0,
+      154.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "native_author_prompt_text_assets": [],
+  "reconstruction_notes": [
+    "Keep the source compact six-style strip and essentially the same object scale.",
+    "Retain all six original prompt strings in native TeX below their matching scientific outputs."
+  ]
+}

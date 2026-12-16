@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "paper_id": "P126",
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "root",
+  "source": {
+    "source_tag": "addition:bert",
+    "source_url": "https://arxiv.org/abs/1810.04805v2",
+    "pdf_url": "https://arxiv.org/pdf/1810.04805v2",
+    "version": "1810.04805v2",
+    "pdf_sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+    "pdf_bytes": 775166,
+    "pdf_pages": 16
+  },
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3 BERT",
+    "3.1 Pre-training",
+    "3.2 Fine-tuning",
+    "4.1 GLUE",
+    "4.2 SQuAD v1.1",
+    "4.3 SQuAD v2.0",
+    "4.4 SWAG",
+    "5.1 Pre-training tasks",
+    "5.2 Model size",
+    "5.3 Feature-based approach",
+    "6 Conclusion",
+    "References",
+    "Appendix A.1-A.5",
+    "Appendix B.1",
+    "Appendix C.1-C.2"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 5,
+    "numbered_tables": 8,
+    "unnumbered_tables": 0,
+    "total_items": 13,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "analysis_heading": "预训练与微调共享视觉身份",
+      "actual_view_event": "P126-V003"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "嵌入求和按 token 对齐",
+      "actual_view_event": "P126-V005"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "上下文可达性的架构对照",
+      "actual_view_event": "P126-V013"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "四种任务接口的同构小倍图",
+      "actual_view_event": "P126-V015"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "训练步数与下游收益",
+      "actual_view_event": "P126-V016"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "跨任务结果的共同阅读行",
+      "actual_view_event": "P126-V006"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "同一问答任务中的模型配置分组",
+      "actual_view_event": "P126-V007"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "含无答案问题的问答结果",
+      "actual_view_event": "P126-V007"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "常识选择任务的紧凑比较",
+      "actual_view_event": "P126-V007"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "预训练任务的机制消融",
+      "actual_view_event": "P126-V008"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "模型规模与表现",
+      "actual_view_event": "P126-V009"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "微调与特征使用方式",
+      "actual_view_event": "P126-V009"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "掩码策略的成分与结果",
+      "actual_view_event": "P126-V016"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P126-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+      "render_dpi": 135,
+      "render_sha256": "6f422bdb632141489cdcbfef1149d12ff912759c00232dd60b0c54e9f4cf3ede",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure and table assessed"
+    },
+    {
+      "event_id": "P126-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+      "render_dpi": 135,
+      "render_sha256": "8b058631e04cd1cd360c40194ae48fd1b1b5ad106e42a1dc2c39d4d00880661c",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure and table assessed"
+    },
+    {
+      "event_id": "P126-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+      "render_dpi": 135,
+      "render_sha256": "4c41b19a452c8247c62ffff99109ca8c0a7698e554a441a8156892d36a366970",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure and table assessed"
+    },
+    {
+      "event_id": "P126-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+      "render_dpi": 135,
+      "render_sha256": "d533c03799346b28fb940ebaaac141c674dac3379b933ce6b0635fd8756f3aea",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure and table assessed"
+    },
+    {
+      "event_id": "P126-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+      "render_dpi": 135,
+      "render_sha256": "f0a20b6986d5bc32aa4b1bd10e865811cafb338675638d89009d78cc7d7fd8e2",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure and table assessed"
+    },
+    {
+      "event_id": "P126-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+      "render_dpi": 135,
+      "render_sha256": "f5478420b4f7c48e4f5467f590ab1b4e0df445876d1743be9287b956f0784c95",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure and table assessed"
+    },
+    {
+      "event_id": "P126-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+      "render_dpi": 135,
+      "render_sha256": "5821cfbffaebeb2f21d2fb11bd6089230b0cce586d076e7b6f4492c2043583e9",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure and table assessed"
+    },
+    {
+      "event_id": "P126-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+      "render_dpi": 135,
+      "render_sha256": "e4410f6bae1a5e6b8d5734050f755558586cee07a44dbb8daa4fc9278a16bb52",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure and table assessed"
+    },
+    {
+      "event_id": "P126-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+      "render_dpi": 135,
+      "render_sha256": "80bf076ea3efe889d203841fea0993930df0b9fff3d73a28779e7851462d8da0",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; every figure and table assessed"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "d7da88920c699273e657ed720b67d51b0eec45018ea45b05267a80b31a14dfb5",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Jacob Devlin",
+      "Ming-Wei Chang",
+      "Kenton Lee",
+      "Kristina Toutanova"
+    ],
+    "venue": "NAACL-HLT 2019",
+    "year": 2019,
+    "doi": "10.18653/v1/N19-1423"
+  },
+  "bibliographic_crosscheck": {
+    "official_proceedings_url": "https://aclanthology.org/N19-1423/",
+    "verified": "Title, authors, venue and DOI; actual reading uses pinned arXiv v2."
+  },
+  "primary_metric_crosscheck": {
+    "url": "https://aclanthology.org/W18-5446.pdf",
+    "locator": "Table 2",
+    "finding": "CoLA uses Matthews correlation, scaled by 100; do not propagate BERT caption generalization as accuracy."
+  }
+}

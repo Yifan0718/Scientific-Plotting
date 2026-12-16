@@ -1,0 +1,137 @@
+{
+  "points": [
+    {
+      "model": "R101",
+      "regime": "SimCLR 100 epochs",
+      "x": 42.60550765733797,
+      "y": 66.63999879189014,
+      "path_index": 3396
+    },
+    {
+      "model": "R101(2x)",
+      "regime": "SimCLR 100 epochs",
+      "x": 169.98182059212004,
+      "y": 71.37999930965151,
+      "path_index": 3397
+    },
+    {
+      "model": "R152",
+      "regime": "SimCLR 100 epochs",
+      "x": 58.29527432395074,
+      "y": 67.62999995685323,
+      "path_index": 3398
+    },
+    {
+      "model": "R152(2x)",
+      "regime": "SimCLR 100 epochs",
+      "x": 232.55646609770804,
+      "y": 71.99999913706438,
+      "path_index": 3399
+    },
+    {
+      "model": "R18",
+      "regime": "SimCLR 100 epochs",
+      "x": 11.190545091236539,
+      "y": 50.43999879189013,
+      "path_index": 3400
+    },
+    {
+      "model": "R18(2x)",
+      "regime": "SimCLR 100 epochs",
+      "x": 44.70419864297065,
+      "y": 59.529998662449785,
+      "path_index": 3401
+    },
+    {
+      "model": "R18(4x)",
+      "regime": "SimCLR 100 epochs",
+      "x": 178.70112212779097,
+      "y": 65.7099984035691,
+      "path_index": 3402
+    },
+    {
+      "model": "R34",
+      "regime": "SimCLR 100 epochs",
+      "x": 21.30613670203393,
+      "y": 54.539998360422324,
+      "path_index": 3403
+    },
+    {
+      "model": "R34(2x)",
+      "regime": "SimCLR 100 epochs",
+      "x": 85.1368831005065,
+      "y": 62.6599981878352,
+      "path_index": 3404
+    },
+    {
+      "model": "R34(4x)",
+      "regime": "SimCLR 100 epochs",
+      "x": 340.37235048669726,
+      "y": 68.29999870559656,
+      "path_index": 3405
+    },
+    {
+      "model": "R50",
+      "regime": "SimCLR 100 epochs",
+      "x": 23.561312862032118,
+      "y": 64.48999987055966,
+      "path_index": 3406
+    },
+    {
+      "model": "R50(2x)",
+      "regime": "SimCLR 100 epochs",
+      "x": 94.01347006015614,
+      "y": 69.67999844671589,
+      "path_index": 3407
+    },
+    {
+      "model": "R50(4x)",
+      "regime": "SimCLR 100 epochs",
+      "x": 375.5908267144338,
+      "y": 72.81999853300945,
+      "path_index": 3408
+    },
+    {
+      "model": "R50",
+      "regime": "Supervised",
+      "x": 25.999964433350524,
+      "y": 76.50000043146781,
+      "path_index": 3409
+    },
+    {
+      "model": "R50(2x)",
+      "regime": "Supervised",
+      "x": 93.99993856669636,
+      "y": 77.80000086293562,
+      "path_index": 3410
+    },
+    {
+      "model": "R50(4x)",
+      "regime": "Supervised",
+      "x": 374.9999515000234,
+      "y": 78.40000086293563,
+      "path_index": 3411
+    },
+    {
+      "model": "R50",
+      "regime": "SimCLR 1000 epochs",
+      "x": 23.999995150002345,
+      "y": 69.30000040916013,
+      "path_index": 3412
+    },
+    {
+      "model": "R50(2x)",
+      "regime": "SimCLR 1000 epochs",
+      "x": 94.0000113166612,
+      "y": 74.20000084062795,
+      "path_index": 3413
+    },
+    {
+      "model": "R50(4x)",
+      "regime": "SimCLR 1000 epochs",
+      "x": 375.00002424998826,
+      "y": 76.50000040916014,
+      "path_index": 3414
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,90);
+\node[anchor=north west,inner sep=0pt] at (5,6) {\includegraphics[width=82mm,height=82mm]{assets/bust_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{9}{10.35}\selectfont \bfseries ] at (46,1) {Contours only};
+\node[anchor=north west,inner sep=0pt] at (93,6) {\includegraphics[width=82mm,height=82mm]{assets/bust_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{9}{10.35}\selectfont \bfseries ] at (134,1) {+ Suggestive contours};
+\end{tikzpicture}
+\end{document}

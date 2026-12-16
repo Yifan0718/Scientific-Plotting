@@ -1,0 +1,402 @@
+{
+  "id": "V33",
+  "title": "Bridging synthetic-to-real depth errors",
+  "style": "depth_domain_gap_six_panel_strip",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source_key": "new12_V33",
+  "source": {
+    "title": "Depth Anything V2",
+    "authors": [
+      "Lihe Yang",
+      "Bingyi Kang",
+      "Zilong Huang",
+      "Zhen Zhao",
+      "Xiaogang Xu",
+      "Jiashi Feng",
+      "Hengshuang Zhao"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint arXiv:2406.09414v1",
+    "url": "https://arxiv.org/pdf/2406.09414v1",
+    "figure": "6",
+    "page_1based": 5,
+    "pdf_sha256": "6031fe5024ff11235aad194564c220fbeb4a3a13b118f3f28824d5536abbdc10",
+    "figure_bbox_pdf_pt": [
+      108,
+      191.3,
+      504.4,
+      255.3
+    ],
+    "examined_version": "2406.09414v1; fixed PDF bytes, SHA-256 pinned"
+  },
+  "scientific_brief": {
+    "question": "Why is a synthetic-only depth teacher insufficient for real sky and human examples?",
+    "method_mechanism": "Depth Anything V2 first trains a large teacher on precise synthetic depth, uses it to annotate unlabelled real images, and trains student models on the pseudo-labelled real-image collection.",
+    "source_result_interpretation": "The synthetic-only DINOv2-G teacher misorders sky depth and predicts inconsistent head/body depth. The original figure also contains two results with unlabelled real images; those source insets are retained as independent comparison panels.",
+    "redrawing_scope": "Preserve the complete published figure at panel level; reconstruct its labels, hierarchy and geometry independently. Published scientific outputs are selected without generating new model results.",
+    "uncomputed_metrics": "No numerical error, uncertainty calibration, model score or new experimental metric is inferred from display pixels.",
+    "source_annotation_handling": "Three white focus arrows are independently redrawn at the same normalized target locations as the source PDF annotations, pointing to sky and head/body depth errors. The six depth/RGB assets remain unedited."
+  },
+  "rights": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Lihe Yang; Bingyi Kang; Zilong Huang; Zhen Zhao; Xiaogang Xu; Jiashi Feng; Hengshuang Zhao. Depth Anything V2. 2406.09414v1. Figure 6.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2406.09414v1"
+  },
+  "size_mm": [
+    180,
+    33.5
+  ],
+  "assets": [
+    {
+      "id": "domain_0_0",
+      "file": "domain_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "meaning": "Input RGB, example 1",
+      "size_hint": [
+        1879,
+        1252
+      ],
+      "pixel_dimensions": [
+        1879,
+        1252
+      ],
+      "pixel_sha256": "bddc2a6001389cf9747f695b34814abe8453662de7b6391fc4371c549e0690e9",
+      "png_sha256": "6ba715c51ab2a9e7e557a0e6a0d62dcb2e589f28a1c7eaaef7dfa4395363c694"
+    },
+    {
+      "id": "domain_0_1",
+      "file": "domain_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "meaning": "Synthetic-only DINOv2-G depth, example 1",
+      "size_hint": [
+        1878,
+        1252
+      ],
+      "pixel_dimensions": [
+        1878,
+        1252
+      ],
+      "pixel_sha256": "1828f9a21b3ea469515c23de9cb29d83b69456532c4e080dd3f72f69885d893c",
+      "png_sha256": "fb6f521e56cec4269afb6e9a72a11eb578444ca6bcee4a0742dab7579eec9700"
+    },
+    {
+      "id": "domain_0_2",
+      "file": "domain_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 12
+      },
+      "meaning": "Published depth with unlabelled real images, example 1",
+      "size_hint": [
+        792,
+        528
+      ],
+      "pixel_dimensions": [
+        792,
+        528
+      ],
+      "pixel_sha256": "ab37d069116d818828f93908288de9a2b1ef75a17fa87efacc0223dd245a0472",
+      "png_sha256": "1f182e90bcbf0bad61d0ad12ee9b273f7bdcc1ce6eb8715693a2435b03f546ec"
+    },
+    {
+      "id": "domain_1_0",
+      "file": "domain_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "meaning": "Input RGB, example 2",
+      "size_hint": [
+        1873,
+        1251
+      ],
+      "pixel_dimensions": [
+        1873,
+        1251
+      ],
+      "pixel_sha256": "84aab86d35f7f0f370946e886dba70511ec4a5d3ec0158e36c47b76032e61177",
+      "png_sha256": "475e2c8a3b6525357cd49bab9dd8df98418310f4d0be332d33cb6116a6dfda5b"
+    },
+    {
+      "id": "domain_1_1",
+      "file": "domain_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "meaning": "Synthetic-only DINOv2-G depth, example 2",
+      "size_hint": [
+        1872,
+        1247
+      ],
+      "pixel_dimensions": [
+        1872,
+        1247
+      ],
+      "pixel_sha256": "080d8be2b53711fce78e12d65fa5d37988e431209d832639c8f42716e75076cb",
+      "png_sha256": "f8e6d43a36840a4940ab289f1b99f4cc5d97fd60b4fbc2e2ceb7dc0e72c5a2e8"
+    },
+    {
+      "id": "domain_1_2",
+      "file": "domain_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "meaning": "Published depth with unlabelled real images, example 2",
+      "size_hint": [
+        792,
+        530
+      ],
+      "pixel_dimensions": [
+        792,
+        530
+      ],
+      "pixel_sha256": "036616f72ad461e3460380d312e64efcb94ed84563bea8dcd0078825cc919145",
+      "png_sha256": "83e257b30de353cfda414cb933701039271bd9ca8c918497e8271358392a4a41"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 44.8,
+      "y": 0.6,
+      "s": "Sky",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 15.1,
+      "y": 5.4,
+      "s": "Input\nimage",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "domain_0_0",
+      "x": 1.0,
+      "y": 13.1,
+      "w": 28.2,
+      "h": 18.8
+    },
+    {
+      "type": "text",
+      "x": 44.7,
+      "y": 5.4,
+      "s": "Synthetic\nonly",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "domain_0_1",
+      "x": 30.6,
+      "y": 13.1,
+      "w": 28.2,
+      "h": 18.8
+    },
+    {
+      "type": "text",
+      "x": 74.3,
+      "y": 5.4,
+      "s": "+ Unlabelled\nreal images",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "domain_0_2",
+      "x": 60.2,
+      "y": 13.1,
+      "w": 28.2,
+      "h": 18.8
+    },
+    {
+      "type": "text",
+      "x": 134.8,
+      "y": 0.6,
+      "s": "Head and body",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 105.1,
+      "y": 5.4,
+      "s": "Input\nimage",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "domain_1_0",
+      "x": 91.0,
+      "y": 13.1,
+      "w": 28.2,
+      "h": 18.8
+    },
+    {
+      "type": "text",
+      "x": 134.7,
+      "y": 5.4,
+      "s": "Synthetic\nonly",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "domain_1_1",
+      "x": 120.6,
+      "y": 13.1,
+      "w": 28.2,
+      "h": 18.8
+    },
+    {
+      "type": "text",
+      "x": 164.29999999999998,
+      "y": 5.4,
+      "s": "+ Unlabelled\nreal images",
+      "size": 7.8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "domain_1_2",
+      "x": 150.2,
+      "y": 13.1,
+      "w": 28.2,
+      "h": 18.8
+    },
+    {
+      "type": "line",
+      "x1": 89.7,
+      "y1": 0.8,
+      "x2": 89.7,
+      "y2": 32.8,
+      "color": "#AEB5BD",
+      "width": 0.18,
+      "arrow": false
+    },
+    {
+      "type": "line",
+      "x1": 35.11649874055416,
+      "y1": 19.359760705289677,
+      "x2": 36.5963476070529,
+      "y2": 17.791120906801005,
+      "color": "#FFFFFF",
+      "width": 0.1,
+      "arrow": false
+    },
+    {
+      "type": "line",
+      "x1": 36.5963476070529,
+      "y1": 17.791120906801005,
+      "x2": 36.07866291700277,
+      "y2": 17.990124830600767,
+      "color": "#FFFFFF",
+      "width": 0.1,
+      "arrow": false
+    },
+    {
+      "type": "line",
+      "x1": 36.5963476070529,
+      "y1": 17.791120906801005,
+      "x2": 36.427811870207314,
+      "y2": 18.31951063551071,
+      "color": "#FFFFFF",
+      "width": 0.1,
+      "arrow": false
+    },
+    {
+      "type": "line",
+      "x1": 39.64483627204031,
+      "y1": 28.20925692695214,
+      "x2": 38.16498740554157,
+      "y2": 29.718702770780865,
+      "color": "#FFFFFF",
+      "width": 0.1,
+      "arrow": false
+    },
+    {
+      "type": "line",
+      "x1": 38.16498740554157,
+      "y1": 29.718702770780865,
+      "x2": 38.686400592399295,
+      "y2": 29.52968348983083,
+      "color": "#FFFFFF",
+      "width": 0.1,
+      "arrow": false
+    },
+    {
+      "type": "line",
+      "x1": 38.16498740554157,
+      "y1": 29.718702770780865,
+      "x2": 38.343645629609895,
+      "y2": 29.193649212586323,
+      "color": "#FFFFFF",
+      "width": 0.1,
+      "arrow": false
+    },
+    {
+      "type": "line",
+      "x1": 129.2427476105451,
+      "y1": 23.068799243618027,
+      "x2": 131.13834681230963,
+      "y2": 22.387425149700597,
+      "color": "#FFFFFF",
+      "width": 0.1,
+      "arrow": false
+    },
+    {
+      "type": "line",
+      "x1": 131.13834681230963,
+      "y1": 22.387425149700597,
+      "x2": 130.58663796573973,
+      "y2": 22.330703472922455,
+      "color": "#FFFFFF",
+      "width": 0.1,
+      "arrow": false
+    },
+    {
+      "type": "line",
+      "x1": 131.13834681230963,
+      "y1": 22.387425149700597,
+      "x2": 130.74900355968674,
+      "y2": 22.782408480534986,
+      "color": "#FFFFFF",
+      "width": 0.1,
+      "arrow": false
+    }
+  ],
+  "reconstruction_notes": [
+    "Keep the original very compact two-example strip at nearly its original height.",
+    "Bring each source inset into the same input/synthetic-only/+real-images order, without enlarging the overall figure.",
+    "Preserve the colour mapping; use exact condition labels rather than a fabricated numeric depth bar."
+  ]
+}

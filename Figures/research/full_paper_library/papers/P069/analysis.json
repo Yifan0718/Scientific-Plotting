@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A07",
+    "source_url": "https://doi.org/10.1109/TVCG.2012.220",
+    "pdf_url": "https://tobias.isenberg.cc/personal/papers/Boukhelifa_2012_ESV.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "9c612e868913ea2b63b9f35415bf16dc943d92f58b847bd0133d16193fa60708",
+    "pdf_bytes": 1226466,
+    "pdf_pages": 10
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 11,
+    "numbered_tables": 2,
+    "total_items": 13,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P069",
+  "title": "Evaluating Sketchiness as a Visual Variable for the Depiction of Qualitative Uncertainty",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "section_coverage": [
+    "Abstract, introduction and all related work",
+    "Empirical drawing collection and two generation models",
+    "Generated-shape quality study",
+    "All three intuitiveness studies",
+    "Magnitude study: hypotheses, tasks, preprocessing, errors, levels, clustering, validation and model",
+    "Preference task, results, contexts, design guidance and limitations",
+    "All 57 references",
+    "Official 25 participant-facing HTML forms and readme inspected; no formal supplemental PDF in archive"
+  ],
+  "text_read_method": "All main-PDF page text displayed in complete batches and all figure/table pages actually displayed; table 1 additionally viewed at 300 dpi. Companion HTML participant-facing strings read; exact repeated strings collapsed in latter forms.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P069-V003"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P069-V003"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P069-V003"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P069-V004"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P069-V004"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P069-V005"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P069-V005"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P069-V006"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P069-V007"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P069-V007"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P069-V007"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P069-V007"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P069-V008"
+    }
+  ],
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P069/pages/T1_300dpi.png",
+      "sha256": "b38c40620a9049280b19a7fb513e76d3bf7f1e43ba95b5d9de6633fa79569a3b",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    }
+  ],
+  "supplement_check": {
+    "official_url": "https://aviz.saclay.inria.fr/Research/UncertaintySketchy",
+    "archive_url": "https://aviz.saclay.inria.fr/wiki/uploads/Research/sketchy_uncertainty_studies.zip",
+    "archive_sha256": "02b19105d0794002d10a93f4d56467fd6199faad8e4a72d0ced57a32535a9d88",
+    "archive_files": {
+      "image_files": 279,
+      "html_forms": 25,
+      "readme": 1,
+      "pdf": 0
+    },
+    "main_pdf_has_appendix": false,
+    "formal_separate_supplement_pdf_listed": false,
+    "full_participant_facing_text_of_25_forms_read": true,
+    "stimulus_dataset_scope": "Inventory checked, not claimed every dataset image was displayed; all figures/tables in formal paper were displayed.",
+    "earlier_technical_report": "RR-7910 listed as separate Other Reference, not counted as this article appendix or added full-reading paper."
+  },
+  "verification_notes": [
+    "Table 1 grayscale cluster list omits level 15, visually confirmed at 300 dpi.",
+    "Preference section has inconsistent participant/trial counts (129; 192; 155/80.7%).",
+    "Companion blur-prime instructions retain squiggly line wording.",
+    "Empirical scope is uncertainty encoding, not general semantic comic superiority/inferiority."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "ad54c984271c915d85ba6d80401ed1ed343e9888d7b12d8e4cd1f0d12f81be71",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P069-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "9c612e868913ea2b63b9f35415bf16dc943d92f58b847bd0133d16193fa60708",
+      "render_dpi": 135,
+      "render_sha256": "9735991d33c258eec525d6e9229ab725aa02823e15225fbed6887f59dcba69e9",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P069-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "9c612e868913ea2b63b9f35415bf16dc943d92f58b847bd0133d16193fa60708",
+      "render_dpi": 135,
+      "render_sha256": "faa9d6669b7ef6a02e49d0f05071cab2c45f272c150a9fa041500e26f604fd3f",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P069-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "9c612e868913ea2b63b9f35415bf16dc943d92f58b847bd0133d16193fa60708",
+      "render_dpi": 135,
+      "render_sha256": "410a4b07c453f548a5aa0d08abe2201e64e787e090227740384a8634e616440a",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P069-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "9c612e868913ea2b63b9f35415bf16dc943d92f58b847bd0133d16193fa60708",
+      "render_dpi": 135,
+      "render_sha256": "dc68900f773239cd4c7cb49f85d29337860e5abc60bf4f3f05134a7732051001",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P069-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "9c612e868913ea2b63b9f35415bf16dc943d92f58b847bd0133d16193fa60708",
+      "render_dpi": 135,
+      "render_sha256": "6ed8f4a0140755570ce25b78926ad4281958d3f9411843dcd76802baa90b8108",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P069-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "9c612e868913ea2b63b9f35415bf16dc943d92f58b847bd0133d16193fa60708",
+      "render_dpi": 135,
+      "render_sha256": "7479850389bfa8cf7f78e02408cbf1fdc22100436c80e6c32362f4cbbf4525e9",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

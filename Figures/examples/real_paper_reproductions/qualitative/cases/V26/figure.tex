@@ -1,0 +1,23 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,56);
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{9}{10.35}\selectfont \bfseries ] at (44.5,1) {Head mask};
+\node[anchor=north west,inner sep=0pt] at (1.0,11) {\includegraphics[width=42.5mm,height=42.5mm]{assets/drag_0_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.2}{9.429999999999998}\selectfont ] at (22.25,6) {Input};
+\node[anchor=north west,inner sep=0pt] at (45.5,11) {\includegraphics[width=42.5mm,height=42.5mm]{assets/drag_0_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.2}{9.429999999999998}\selectfont ] at (66.75,6) {Output};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{9}{10.35}\selectfont \bfseries ] at (135.5,1) {No mask};
+\node[anchor=north west,inner sep=0pt] at (92.0,11) {\includegraphics[width=42.5mm,height=42.5mm]{assets/drag_1_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.2}{9.429999999999998}\selectfont ] at (113.25,6) {Input};
+\node[anchor=north west,inner sep=0pt] at (136.5,11) {\includegraphics[width=42.5mm,height=42.5mm]{assets/drag_1_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.2}{9.429999999999998}\selectfont ] at (157.75,6) {Output};
+\end{tikzpicture}
+\end{document}

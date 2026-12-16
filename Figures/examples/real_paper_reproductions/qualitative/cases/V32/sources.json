@@ -1,0 +1,444 @@
+{
+  "paper": {
+    "key": "real_v32",
+    "title": "Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data",
+    "authors": [
+      "Lihe Yang",
+      "Bingyi Kang",
+      "Zilong Huang",
+      "Xiaogang Xu",
+      "Jiashi Feng",
+      "Hengshuang Zhao"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint arXiv:2401.10891v1",
+    "url": "https://arxiv.org/pdf/2401.10891v1"
+  },
+  "examined_version": "2401.10891v1; fixed PDF bytes, SHA-256 pinned",
+  "figure_number": "4",
+  "pdf_page_1based": 8,
+  "source_pdf_url": "https://arxiv.org/pdf/2401.10891v1",
+  "source_pdf_sha256": "ed511ae85c70284bc2f06bbf0813989a39ce9e81991e9c830e26760de1094e9e",
+  "original_figure_bbox_pdf_pt": [
+    309,
+    71.8,
+    545.8,
+    190.2
+  ],
+  "original_figure_complete": true,
+  "style": "depth_conditioned_generation",
+  "license": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Lihe Yang; Bingyi Kang; Zilong Huang; Xiaogang Xu; Jiashi Feng; Hengshuang Zhao. Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data. 2401.10891v1. Figure 4.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2401.10891v1"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "input_roundabout",
+      "file": "assets/input_roundabout.png",
+      "meaning": "Shared roundabout input",
+      "selector": {
+        "type": "native",
+        "index": 15
+      },
+      "extraction": {
+        "pdf_image_index": 15,
+        "xref": 526,
+        "source_bbox_pdf_pt": [
+          338.978515625,
+          72.03982543945312,
+          396.3951416015625,
+          106.6063232421875
+        ],
+        "native_dimensions": [
+          211,
+          155
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "1b3c4e09394b5f1cfe32f195b8f85e19462dcabd7be71bdbb0e9be1cd2d6e12e",
+      "asset_pixel_sha256": "1b3c4e09394b5f1cfe32f195b8f85e19462dcabd7be71bdbb0e9be1cd2d6e12e",
+      "asset_file_sha256": "d93c8798f677da051ec74789555be3d86682d1355250e8d7d1eeea55a191306c",
+      "dimensions": [
+        211,
+        155
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "input_graffiti",
+      "file": "assets/input_graffiti.png",
+      "meaning": "Shared graffiti input; exact bottom-left source-composite quadrant visible in the paper",
+      "selector": {
+        "type": "native",
+        "index": 12,
+        "crop_px": [
+          0,
+          181,
+          247,
+          333
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 12,
+        "xref": 525,
+        "source_bbox_pdf_pt": [
+          458.38287353515625,
+          31.080474853515625,
+          576.2496337890625,
+          106.50829315185547
+        ],
+        "native_dimensions": [
+          508,
+          333
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          0,
+          181,
+          247,
+          333
+        ]
+      },
+      "decoded_source_pixel_sha256": "c52a81979ea3400a34952af3557865b5a189b1103674aad9bfc46b69e589b46b",
+      "asset_pixel_sha256": "14ad4b794bd2e90a712358eb2c898b178b9e2073b41fd9470757b4039e5901ee",
+      "asset_file_sha256": "8d2975494c2cacff55cfa7e12ab7b61492404c34e001944c97b04052bd36c098",
+      "dimensions": [
+        247,
+        152
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "depth_round_0",
+      "file": "assets/depth_round_0.png",
+      "meaning": "Depth Anything roundabout depth",
+      "selector": {
+        "type": "native",
+        "index": 16
+      },
+      "extraction": {
+        "pdf_image_index": 16,
+        "xref": 527,
+        "source_bbox_pdf_pt": [
+          309.1158752441406,
+          108.74319458007812,
+          366.140869140625,
+          142.95819091796875
+        ],
+        "native_dimensions": [
+          244,
+          150
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "40dbfebf1adea34f6e60667ad59ba641687a2c2b44e1b77f3e38d6f47b197f1d",
+      "asset_pixel_sha256": "40dbfebf1adea34f6e60667ad59ba641687a2c2b44e1b77f3e38d6f47b197f1d",
+      "asset_file_sha256": "5df1bf925daa9264194c2b215d745bc5432fa00eafa133f60f8ac0bd748e92cc",
+      "dimensions": [
+        244,
+        150
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "depth_round_1",
+      "file": "assets/depth_round_1.png",
+      "meaning": "MiDaS roundabout depth",
+      "selector": {
+        "type": "native",
+        "index": 17
+      },
+      "extraction": {
+        "pdf_image_index": 17,
+        "xref": 528,
+        "source_bbox_pdf_pt": [
+          368.9387512207031,
+          108.74319458007812,
+          425.9637451171875,
+          142.95819091796875
+        ],
+        "native_dimensions": [
+          244,
+          150
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "aaebc7e0486b90190c363e6b5fad5311addee6b8d910322d7d5ca7521765c6e1",
+      "asset_pixel_sha256": "aaebc7e0486b90190c363e6b5fad5311addee6b8d910322d7d5ca7521765c6e1",
+      "asset_file_sha256": "5a3b183cf410e9a6b6816d60958e4f600e7b25899bd92d5e2892a1a0a68b374a",
+      "dimensions": [
+        244,
+        150
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "depth_wall_0",
+      "file": "assets/depth_wall_0.png",
+      "meaning": "Depth Anything graffiti depth; bottom-right source quadrant",
+      "selector": {
+        "type": "native",
+        "index": 13,
+        "crop_px": [
+          261,
+          181,
+          508,
+          333
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 13,
+        "xref": 525,
+        "source_bbox_pdf_pt": [
+          367.9638671875,
+          67.3763427734375,
+          486.0572814941406,
+          143.2394256591797
+        ],
+        "native_dimensions": [
+          508,
+          333
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          261,
+          181,
+          508,
+          333
+        ]
+      },
+      "decoded_source_pixel_sha256": "c52a81979ea3400a34952af3557865b5a189b1103674aad9bfc46b69e589b46b",
+      "asset_pixel_sha256": "d226f41c3fa7ea9749486a6cff3a4bd0194cb6b612a11e0d21f0391ca607ee60",
+      "asset_file_sha256": "69fdd4519c2706e758888cf0a19ab1f1db994aa0c8e0da440530b91617154ab6",
+      "dimensions": [
+        247,
+        152
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "depth_wall_1",
+      "file": "assets/depth_wall_1.png",
+      "meaning": "MiDaS graffiti depth; top-right source quadrant",
+      "selector": {
+        "type": "native",
+        "index": 14,
+        "crop_px": [
+          261,
+          0,
+          508,
+          152
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 14,
+        "xref": 525,
+        "source_bbox_pdf_pt": [
+          427.5882873535156,
+          108.70999145507812,
+          545.8273315429688,
+          183.82179260253906
+        ],
+        "native_dimensions": [
+          508,
+          333
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          261,
+          0,
+          508,
+          152
+        ]
+      },
+      "decoded_source_pixel_sha256": "c52a81979ea3400a34952af3557865b5a189b1103674aad9bfc46b69e589b46b",
+      "asset_pixel_sha256": "6c9130f2a1e5ddb06f2fbe4fa46f09925b77bbc48fcd67b2dd429e3793c30436",
+      "asset_file_sha256": "e116287646d5549873cd2d106d9594cc33349421e3494e7fd7d1275a3acf145b",
+      "dimensions": [
+        247,
+        152
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "generated_0",
+      "file": "assets/generated_0.png",
+      "meaning": "ControlNet roundabout from Depth Anything",
+      "selector": {
+        "type": "native",
+        "index": 19
+      },
+      "extraction": {
+        "pdf_image_index": 19,
+        "xref": 530,
+        "source_bbox_pdf_pt": [
+          309.1158752441406,
+          145.28482055664062,
+          366.140869140625,
+          179.49981689453125
+        ],
+        "native_dimensions": [
+          244,
+          150
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "d9b82fd77f672a21123ca09030b33c47d54e9ba16972418fb928f156c5732f51",
+      "asset_pixel_sha256": "d9b82fd77f672a21123ca09030b33c47d54e9ba16972418fb928f156c5732f51",
+      "asset_file_sha256": "87a82d8396744887c026f0955a02fe11b1f0ee0b7ab3a6a0df17080c111b4237",
+      "dimensions": [
+        244,
+        150
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "generated_1",
+      "file": "assets/generated_1.png",
+      "meaning": "ControlNet roundabout from MiDaS",
+      "selector": {
+        "type": "native",
+        "index": 18
+      },
+      "extraction": {
+        "pdf_image_index": 18,
+        "xref": 529,
+        "source_bbox_pdf_pt": [
+          368.9387512207031,
+          145.28482055664062,
+          425.9637451171875,
+          179.49981689453125
+        ],
+        "native_dimensions": [
+          244,
+          150
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "8bffcf18998c15b568fabb9a5d9e9617de3f402ecae81c85dc5637ac20a399c0",
+      "asset_pixel_sha256": "8bffcf18998c15b568fabb9a5d9e9617de3f402ecae81c85dc5637ac20a399c0",
+      "asset_file_sha256": "21f3f29378f4f6dddd5f471f818a0429ebe4ac8ab788cbf1dd53f2ee4ea956d9",
+      "dimensions": [
+        244,
+        150
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "generated_2",
+      "file": "assets/generated_2.png",
+      "meaning": "ControlNet graffiti from Depth Anything",
+      "selector": {
+        "type": "native",
+        "index": 20
+      },
+      "extraction": {
+        "pdf_image_index": 20,
+        "xref": 531,
+        "source_bbox_pdf_pt": [
+          428.7613830566406,
+          145.28482055664062,
+          485.786376953125,
+          179.49981689453125
+        ],
+        "native_dimensions": [
+          244,
+          150
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "bbfead6be32f3639fa511e937eddff2eb33a10a906e66f71744de45ea4a33d52",
+      "asset_pixel_sha256": "bbfead6be32f3639fa511e937eddff2eb33a10a906e66f71744de45ea4a33d52",
+      "asset_file_sha256": "f178c56b3b5816a01be501a30ee137ce10cf05f6e0ff5c12e4528be3b02eee6f",
+      "dimensions": [
+        244,
+        150
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "generated_3",
+      "file": "assets/generated_3.png",
+      "meaning": "ControlNet graffiti from MiDaS",
+      "selector": {
+        "type": "native",
+        "index": 21
+      },
+      "extraction": {
+        "pdf_image_index": 21,
+        "xref": 532,
+        "source_bbox_pdf_pt": [
+          489.29779052734375,
+          145.28482055664062,
+          544.8971557617188,
+          179.49981689453125
+        ],
+        "native_dimensions": [
+          244,
+          150
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "ef88daf92601680c243fe707c16c779d719c7440a14aa1f47bcbe3d3ec08ff37",
+      "asset_pixel_sha256": "ef88daf92601680c243fe707c16c779d719c7440a14aa1f47bcbe3d3ec08ff37",
+      "asset_file_sha256": "6c2fd2e2e40c356f9cd5cce88f916532d57f75ef4d01f1a462deed4b9cc5b656",
+      "dimensions": [
+        244,
+        150
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "24c0ac148fbcf6abed717404208be3a52b6eddad3ea470381421af46ef754fa7",
+    "bbox_pdf_pt": [
+      309,
+      71.8,
+      545.8,
+      190.2
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "usage": "Comparison only; never used as a reconstructed figure panel"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "native_author_prompt_text_assets": [],
+  "reconstruction_notes": [
+    "Retain two shared-input groups with aligned depth and generated-image columns.",
+    "Extract the precise visible graffiti input/depth quadrants from the source composite image.",
+    "Use method labels once for each pair of depth and ControlNet outputs."
+  ]
+}

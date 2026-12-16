@@ -1,0 +1,3 @@
+QLoRA adapter placement affects LLaMA 7B performance after Alpaca finetuning. Applying LoRA to all linear layers in the transformer blocks is critical to matching sixteen-bit full-finetuning performance in this comparison. Restricting adapters to feed-forward or attention layers gives lower ROUGE-L. The comparison also includes sixteen-bit finetuning with tuned Alpaca hyperparameters and the Stanford Alpaca configuration. Individual seed results show both the placement effect and variation between runs.
+
+\textbf{Source.} QLoRA: Efficient Finetuning of Quantized LLMs (2023), Figure 2, PDF page 6. \href{https://arxiv.org/abs/2305.14314v1}{Primary paper}.

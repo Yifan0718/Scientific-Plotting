@@ -1,0 +1,145 @@
+{
+  "size_mm": [
+    180,
+    35
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 18.0,
+      "y": 1,
+      "text": "Input",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "edit_0",
+      "file": "assets/edit_0.png",
+      "x": 2.0,
+      "y": 7,
+      "w": 32.5,
+      "h": 24.375
+    },
+    {
+      "type": "line",
+      "x1": 34.7,
+      "y1": 19,
+      "x2": 36.7,
+      "y2": 19,
+      "color": "#AEB5BD",
+      "width": 0.2,
+      "arrow": true
+    },
+    {
+      "type": "text",
+      "x": 53.2,
+      "y": 1,
+      "text": "Insert a train",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "edit_1",
+      "file": "assets/edit_1.png",
+      "x": 37.2,
+      "y": 7,
+      "w": 32.5,
+      "h": 24.375
+    },
+    {
+      "type": "line",
+      "x1": 69.9,
+      "y1": 19,
+      "x2": 71.9,
+      "y2": 19,
+      "color": "#AEB5BD",
+      "width": 0.2,
+      "arrow": true
+    },
+    {
+      "type": "text",
+      "x": 88.4,
+      "y": 1,
+      "text": "Add an eerie\nthunderstorm",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "edit_2",
+      "file": "assets/edit_2.png",
+      "x": 72.4,
+      "y": 7,
+      "w": 32.5,
+      "h": 24.375
+    },
+    {
+      "type": "line",
+      "x1": 105.10000000000001,
+      "y1": 19,
+      "x2": 107.10000000000001,
+      "y2": 19,
+      "color": "#AEB5BD",
+      "width": 0.2,
+      "arrow": true
+    },
+    {
+      "type": "text",
+      "x": 123.60000000000001,
+      "y": 1,
+      "text": "Turn into an oil\npastel drawing",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "edit_3",
+      "file": "assets/edit_3.png",
+      "x": 107.60000000000001,
+      "y": 7,
+      "w": 32.5,
+      "h": 24.375
+    },
+    {
+      "type": "line",
+      "x1": 140.3,
+      "y1": 19,
+      "x2": 142.3,
+      "y2": 19,
+      "color": "#AEB5BD",
+      "width": 0.2,
+      "arrow": true
+    },
+    {
+      "type": "text",
+      "x": 158.8,
+      "y": 1,
+      "text": "Give it a dark\ncreepy vibe",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "edit_4",
+      "file": "assets/edit_4.png",
+      "x": 142.8,
+      "y": 7,
+      "w": 32.5,
+      "h": 24.375
+    }
+  ]
+}

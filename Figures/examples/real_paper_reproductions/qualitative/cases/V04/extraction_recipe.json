@@ -1,0 +1,71 @@
+{
+  "source": {
+    "title": "Learning to Simplify: Fully Convolutional Networks for Rough Sketch Cleanup",
+    "authors": [
+      "Edgar Simo-Serra",
+      "Satoshi Iizuka",
+      "Kazuma Sasaki",
+      "Hiroshi Ishikawa"
+    ],
+    "year": 2016,
+    "venue": "ACM Transactions on Graphics 35(4), SIGGRAPH 2016",
+    "url": "https://esslab.jp/~ess/publications/SimoSerraSIGGRAPH2016.pdf",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "1a91fdcc5732648f8bc714264aca9177db19fb62bae844420451f703d2d25025",
+    "figure_bbox_pdf_pt": [
+      54,
+      142,
+      559,
+      319
+    ],
+    "examined_version": "Author-hosted SIGGRAPH 2016 paper from ESSLab."
+  },
+  "assets": [
+    {
+      "id": "street_input",
+      "file": "street_input.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    },
+    {
+      "id": "street_clean",
+      "file": "street_clean.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          195.5,
+          142.8,
+          334,
+          318.7
+        ],
+        "scale": 4
+      }
+    },
+    {
+      "id": "horse_input",
+      "file": "horse_input.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "horse_clean",
+      "file": "horse_clean.png",
+      "selector": {
+        "type": "pdf_region",
+        "bbox_pdf_pt": [
+          451,
+          142.8,
+          559,
+          318.7
+        ],
+        "scale": 4
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

@@ -1,0 +1,46 @@
+{
+  "case_id": "Q01",
+  "paper_title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+  "authors": [
+    "Junnan Li",
+    "Dongxu Li",
+    "Silvio Savarese",
+    "Steven Hoi"
+  ],
+  "year": 2023,
+  "source_url": "https://proceedings.mlr.press/v202/li23q.html",
+  "pdf_url": "https://proceedings.mlr.press/v202/li23q/li23q.pdf",
+  "pdf_sha256": "d59913d16edf1dc7e661ca3510c6efaa2b001146840d2e464a7fde980d088dd2",
+  "version": "official publisher/author PDF, SHA256 pinned",
+  "original_figure": "Figure 5",
+  "pdf_page_1based": 7,
+  "original_crop_pdf_bp": [
+    54,
+    254,
+    291,
+    375
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "BLIP-2: representation-learning ablation",
+  "chart_type": "two-panel learning curves",
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "transcribed numeric annotations / calibrated source graphic coordinates"
+    },
+    {
+      "path": "extraction.json",
+      "role": "selected original PDF vector paths and explicit axis calibration"
+    }
+  ],
+  "attribution": "Reconstruction of Figure 5 in BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models (2023). Original authors: Junnan Li; Dongxu Li; Silvio Savarese; Steven Hoi. Scientific values are attributed to the original study; the editable layout and TeX reconstruction are newly authored.",
+  "method_context_pages_1based": [
+    3,
+    4,
+    7
+  ],
+  "original_full_figure_included": true,
+  "original_reference_policy": "Pinned source URL plus executable crop/extraction verification recipe; no complete third-party PDF redistributed."
+}

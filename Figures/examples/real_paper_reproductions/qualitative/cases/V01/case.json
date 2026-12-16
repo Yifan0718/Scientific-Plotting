@@ -1,0 +1,129 @@
+{
+  "id": "V01",
+  "title": "Contours and internal shape cues",
+  "style": "npr_contour_pair",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "Suggestive Contours for Conveying Shape",
+    "authors": [
+      "Doug DeCarlo",
+      "Adam Finkelstein",
+      "Szymon Rusinkiewicz",
+      "Anthony Santella"
+    ],
+    "year": 2003,
+    "venue": "ACM Transactions on Graphics 22(3), SIGGRAPH 2003",
+    "url": "https://gfx.cs.princeton.edu/pubs/DeCarlo_2003_SCF/DeCarlo2003.pdf",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "2b5f67b4ff5c3c58f817ede106cbf51e8f2c40503676b81e54f5a584d2f069ce",
+    "figure_bbox_pdf_pt": [
+      318,
+      136,
+      555,
+      246
+    ],
+    "examined_version": "Author-hosted eight-page SIGGRAPH 2003 paper at Princeton."
+  },
+  "scientific_brief": {
+    "question": "How do suggestive contours add shape information beyond the silhouette?",
+    "method_mechanism": "The method adds view-dependent interior curves where a nearby view would reveal contours.",
+    "source_result_interpretation": "The published bust pair exposes facial form through additional sparse interior lines; it is a qualitative rendering comparison.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Doug DeCarlo; Adam Finkelstein; Szymon Rusinkiewicz; Anthony Santella. Suggestive Contours for Conveying Shape. ACM Transactions on Graphics 22(3), SIGGRAPH 2003, 2003. Figure 1.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://gfx.cs.princeton.edu/pubs/DeCarlo_2003_SCF/DeCarlo2003.pdf"
+  },
+  "size_mm": [
+    180,
+    90
+  ],
+  "assets": [
+    {
+      "id": "bust_0",
+      "file": "bust_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "Published bust: contours only",
+      "size_hint": [
+        600,
+        600
+      ],
+      "pixel_dimensions": [
+        600,
+        600
+      ],
+      "pixel_sha256": "a0af03b7de809076bb3013e5ef0c836aff9923883045e7326b9ae0b883e8a67d",
+      "png_sha256": "9bbba743bf375e6ca88c5c663c30fbc4a94559c0f5f18430791100e611b647d8"
+    },
+    {
+      "id": "bust_1",
+      "file": "bust_1.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Published bust: contours plus suggestive contours",
+      "size_hint": [
+        600,
+        600
+      ],
+      "pixel_dimensions": [
+        600,
+        600
+      ],
+      "pixel_sha256": "29e328a80dc768fd8ee7d881089b4647143070c02f9a8eda48d104c3f7cb3610",
+      "png_sha256": "da9b060fe61d177c471518a0b8cc98d80c590d2b70ae483527ab1d93968bc403"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "image",
+      "asset": "bust_0",
+      "x": 5,
+      "y": 6,
+      "w": 82,
+      "h": 82
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 1,
+      "s": "Contours only",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "bust_1",
+      "x": 93,
+      "y": 6,
+      "w": 82,
+      "h": 82
+    },
+    {
+      "type": "text",
+      "x": 134,
+      "y": 1,
+      "s": "+ Suggestive contours",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "new04",
+  "reconstruction_notes": [
+    "Keep the original compact full-bust pair and approximately its image scale.",
+    "Add exact condition labels only; omit extra zooms because the native raster line resolution does not justify enlarging the face."
+  ]
+}

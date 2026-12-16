@@ -1,0 +1,5 @@
+Howard et al. combine hardware-aware architecture search with layer adaptation and manual structural improvements. Figure~\ref{fig:Q35} follows the complete sequence of model changes on one large Pixel 1 CPU core using TFLite. The squeeze-and-excitation bottleneck is set to one quarter of the expansion width. An optimized piecewise implementation of hard-swish reduces its runtime cost. NetAdapt then adapts the network to a lower-latency configuration.
+
+The compact first and last stages reduce latency while maintaining accuracy. The authors report almost no loss of accuracy for the efficient last stage; reducing the initial filter bank from 32 to 16 maintains the same accuracy. Progress in this plane is upward for higher accuracy and leftward for lower latency.
+
+\textbf{Source.} Searching for MobileNetV3, 2019, Figure 9. \href{https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html}{Primary paper.}

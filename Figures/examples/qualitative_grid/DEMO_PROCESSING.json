@@ -1,0 +1,43 @@
+{
+  "identity": "Controlled blur illustration, with original public photographs as references.",
+  "operations": [
+    {
+      "file": "assets/demo/camera_baseline.png",
+      "sha256": "a9ef66b97e68660e0fa4e945fa55bd66e474cd379bc2e9e2a60b9bbcc8adee6e",
+      "reference": "assets/reference/camera.png",
+      "reference_sha256": "b0793d2adda0fa6ae899c03989482bff9a42d3d5690fc7e3648f2795d730c23a",
+      "operation": "Pillow.ImageFilter.GaussianBlur",
+      "radius_pixels": 2.6,
+      "role": "Controlled image-processing demonstration"
+    },
+    {
+      "file": "assets/demo/camera_ours.png",
+      "sha256": "041a8d7b101e8d617ae2568b8d99cf89fcf6926980b425708580e2b6b6deb94c",
+      "reference": "assets/reference/camera.png",
+      "reference_sha256": "b0793d2adda0fa6ae899c03989482bff9a42d3d5690fc7e3648f2795d730c23a",
+      "operation": "Pillow.ImageFilter.GaussianBlur",
+      "radius_pixels": 0.45,
+      "role": "Controlled image-processing demonstration"
+    },
+    {
+      "file": "assets/demo/astronaut_baseline.png",
+      "sha256": "dbc2bd97c05f32586b24a5f437228336ebc160adb45a11b7ed22fe0385304823",
+      "reference": "assets/reference/astronaut.png",
+      "reference_sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+      "operation": "Pillow.ImageFilter.GaussianBlur",
+      "radius_pixels": 2.6,
+      "role": "Controlled image-processing demonstration"
+    },
+    {
+      "file": "assets/demo/astronaut_ours.png",
+      "sha256": "72468a102fae34bbbef2c8acffd63a8799da5ad3b7e23070c17a31d410f8e8c4",
+      "reference": "assets/reference/astronaut.png",
+      "reference_sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+      "operation": "Pillow.ImageFilter.GaussianBlur",
+      "radius_pixels": 0.45,
+      "role": "Controlled image-processing demonstration"
+    }
+  ],
+  "reference_sources": "ASSET_SOURCES.json",
+  "Pillow": "13.0.0"
+}

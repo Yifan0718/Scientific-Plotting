@@ -1,0 +1,110 @@
+{
+  "source": {
+    "title": "CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders",
+    "authors": [
+      "Kevin Frans",
+      "L. B. Soros",
+      "Olaf Witkowski"
+    ],
+    "year": 2022,
+    "venue": "NeurIPS 2022",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/21f76686538a5f06dc431efea5f475f5-Paper-Conference.pdf",
+    "figure": "6",
+    "page_1based": 7,
+    "pdf_sha256": "1b78fa84ee885b3d1de08b3ee9143c18af0aa9c20a1b61b03fc53eccb3194fd5",
+    "figure_bbox_pdf_pt": [
+      108,
+      72,
+      504,
+      154
+    ],
+    "examined_version": "Official NeurIPS 2022 conference PDF, 12 pages; arXiv began in 2021, while the cited publication year is 2022."
+  },
+  "assets": [
+    {
+      "id": "cat_style_0",
+      "file": "cat_style_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          10,
+          8,
+          356,
+          354
+        ]
+      }
+    },
+    {
+      "id": "cat_style_1",
+      "file": "cat_style_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          398,
+          8,
+          745,
+          354
+        ]
+      }
+    },
+    {
+      "id": "cat_style_2",
+      "file": "cat_style_2.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          787,
+          8,
+          1134,
+          354
+        ]
+      }
+    },
+    {
+      "id": "cat_style_3",
+      "file": "cat_style_3.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1175,
+          6,
+          1521,
+          352
+        ]
+      }
+    },
+    {
+      "id": "cat_style_4",
+      "file": "cat_style_4.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1563,
+          5,
+          1910,
+          352
+        ]
+      }
+    },
+    {
+      "id": "cat_style_5",
+      "file": "cat_style_5.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1952,
+          4,
+          2299,
+          350
+        ]
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

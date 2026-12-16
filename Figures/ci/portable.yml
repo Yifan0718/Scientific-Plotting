@@ -1,0 +1,45 @@
+name: Portable scientific figure rebuild
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'Figures/examples/**'
+      - 'Figures/tools/**'
+      - 'Figures/requirements*.txt'
+      - '.github/workflows/portable.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ['3.11', '3.12']
+    runs-on: ${{ matrix.os }}
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install exact drawing and verification dependencies
+        run: python -m pip install -r Figures/requirements-verification.txt
+      - name: Test release record validation
+        run: python -X utf8 Figures/tools/tests/test_release_gate.py
+      - name: Test portable file handling
+        run: python -X utf8 Figures/tools/tests/test_portability.py
+      - name: Rebuild examples in a new Unicode and space path
+        run: python -X utf8 Figures/tools/run_examples.py --output-dir "${{ runner.temp }}/figure checks 中文" --verify --independent-svg
+      - name: Preserve actual logs and exports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: figure-checks-${{ matrix.os }}-py${{ matrix.python }}
+          path: ${{ runner.temp }}/figure checks 中文
+          if-no-files-found: error

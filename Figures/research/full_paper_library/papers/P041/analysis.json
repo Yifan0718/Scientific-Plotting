@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:X02",
+    "source_url": "https://openreview.net/forum?id=rJXMpikCZ",
+    "pdf_url": "https://arxiv.org/pdf/1710.10903v3",
+    "version": "arXiv:1710.10903v3, 2018-02-04; PDF states Published as a conference paper at ICLR 2018",
+    "pdf_sha256": "a7d811a44e1c65bf27da3a01859f23a8edbe33b8f96114b4b5066aedb078f284",
+    "pdf_bytes": 1637828,
+    "pdf_pages": 12
+  },
+  "paper_id": "P041",
+  "title": "Graph Attention Networks",
+  "reviewer": "reader-c36075",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P041-R004",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "a7d811a44e1c65bf27da3a01859f23a8edbe33b8f96114b4b5066aedb078f284"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P041-R009",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "a7d811a44e1c65bf27da3a01859f23a8edbe33b8f96114b4b5066aedb078f284"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P041-R006",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "a7d811a44e1c65bf27da3a01859f23a8edbe33b8f96114b4b5066aedb078f284"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P041-R008",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "a7d811a44e1c65bf27da3a01859f23a8edbe33b8f96114b4b5066aedb078f284"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P041-R008",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "a7d811a44e1c65bf27da3a01859f23a8edbe33b8f96114b4b5066aedb078f284"
+    }
+  ],
+  "section_coverage": [
+    "Abstract and introduction including complete related-work comparison",
+    "2.1 Graph attentional layer: equations 1–6",
+    "2.2 comparisons, implementation and limitations",
+    "3.1 datasets, 3.2 baselines, 3.3 setup, 3.4 results",
+    "Conclusion, acknowledgements, complete references pages10–12"
+  ],
+  "formal_materials_status": "NO_SEPARATE_FORMAL_MATERIAL",
+  "formal_materials_basis": "Fixed v3 PDF ends in references on page12. Author project and official repository list paper/code and no separate formal supplement; inspected current resource links. OpenReview challenge page was not used as evidence.",
+  "supplement_check": {
+    "status": "NO_SEPARATE_FORMAL_MATERIAL",
+    "evidence_urls": [
+      "https://petar-v.com/GAT/",
+      "https://github.com/PetarV-/GAT"
+    ],
+    "tool_refs": [
+      "turn416667794view0",
+      "turn416667794view1"
+    ],
+    "finding": "Author resource list links arXiv paper and code; no separate formal supplementary document listed. Subsequent application papers excluded from this item."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "Figure2 caption defines summed bidirectional across-head coefficients; prose mentions averaged strengths, retained caption definition for visual interpretation.",
+    "Pubmed79.0 tie preserved; PPI constant-attention control kept distinct from GraphSAGE architecture control."
+  ],
+  "confirmed_inventory": {
+    "total_items": 5,
+    "numbered_figures": 2,
+    "numbered_tables": 3,
+    "checked_against_full_text_and_pages": true
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "ba70f2bbd9443ff8f9de6ec3888ef565d923667bca3b7c7dd4091180c825f3d9",
+  "visual_events": [
+    {
+      "event_id": "P041-R004",
+      "source_id": "main_paper",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "a7d811a44e1c65bf27da3a01859f23a8edbe33b8f96114b4b5066aedb078f284",
+      "render_dpi": 130,
+      "render_sha256": "f00d082f1dfe695b2e95a3d824a55422aa76e094191c1c49f156467c55631a33",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P041-R006",
+      "source_id": "main_paper",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "a7d811a44e1c65bf27da3a01859f23a8edbe33b8f96114b4b5066aedb078f284",
+      "render_dpi": 130,
+      "render_sha256": "f72a794e31814fabf03754773d869100b7b1f7bdaae5d3fe13052d3ee872e178",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P041-R008",
+      "source_id": "main_paper",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "a7d811a44e1c65bf27da3a01859f23a8edbe33b8f96114b4b5066aedb078f284",
+      "render_dpi": 130,
+      "render_sha256": "4a875940742a8f2d0a9ddd3f9fbce4cf947cd24ef7701398acceb2d47180c214",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P041-R009",
+      "source_id": "main_paper",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "a7d811a44e1c65bf27da3a01859f23a8edbe33b8f96114b4b5066aedb078f284",
+      "render_dpi": 130,
+      "render_sha256": "566e0238dcccc7e62af8bd9b6a426611df1edbc969e0f3b0d6b8770eade68ca7",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "reproduction_count_contribution": 0,
+  "path_base": "recovered_project_root"
+}

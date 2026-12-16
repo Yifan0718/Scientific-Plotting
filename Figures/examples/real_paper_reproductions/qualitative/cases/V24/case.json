@@ -1,0 +1,249 @@
+{
+  "id": "V24",
+  "title": "Super-resolution texture and structure",
+  "style": "super_resolution_shared_roi_grid",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "authors": [
+      "Robin Rombach",
+      "Andreas Blattmann",
+      "Dominik Lorenz",
+      "Patrick Esser",
+      "Björn Ommer"
+    ],
+    "year": 2022,
+    "venue": "CVPR 2022",
+    "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Rombach_High-Resolution_Image_Synthesis_With_Latent_Diffusion_Models_CVPR_2022_paper.pdf",
+    "figure": "9",
+    "page_1based": 7,
+    "pdf_sha256": "5e2b3a5c07d5ed193d5d115270c8a601732c6d8a25dc25fa0c9448dac53c9a82",
+    "figure_bbox_pdf_pt": [
+      309,
+      72,
+      541,
+      237
+    ],
+    "examined_version": "official publisher/author PDF, SHA256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How do super-resolution methods differ in texture and fine structure for the same inputs?",
+    "method_mechanism": "The latent diffusion model performs conditional generation in a compressed image representation.",
+    "source_result_interpretation": "The source compares bicubic interpolation, LDM-SR and SR3 on two images. The paper attributes texture realism to LDM-SR and more coherent fine structure in some examples to SR3.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels.",
+    "source_annotation_handling": "The published native images already contain the thin red ROI outlines. Preserve those original pixel annotations without overlaying redundant vector outlines. The complete six-panel comparison is retained without an additional row of detail crops."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Robin Rombach; Andreas Blattmann; Dominik Lorenz; Patrick Esser; Björn Ommer. High-Resolution Image Synthesis with Latent Diffusion Models. CVPR 2022, 2022. Figure 9.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Rombach_High-Resolution_Image_Synthesis_With_Latent_Diffusion_Models_CVPR_2022_paper.pdf"
+  },
+  "size_mm": [
+    180,
+    126
+  ],
+  "assets": [
+    {
+      "id": "sr_0_0",
+      "file": "sr_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "Cat Bicubic",
+      "size_hint": [
+        311,
+        311
+      ],
+      "pixel_dimensions": [
+        311,
+        311
+      ],
+      "pixel_sha256": "427571199d75cfd2ccf8cfc0521d7c997639c1b5efbd1fb206c423162fa2b51a",
+      "png_sha256": "9cd307fc2ed6d28928a342f9ec9733a687a1b96ad9ca4a649c39d8149eae5d6c"
+    },
+    {
+      "id": "sr_0_1",
+      "file": "sr_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Cat LDM-SR",
+      "size_hint": [
+        256,
+        256
+      ],
+      "pixel_dimensions": [
+        256,
+        256
+      ],
+      "pixel_sha256": "d6d0a79e054de2f20f23964bf00dd86ecbb2f85bf51efb124db60d9fd269cee0",
+      "png_sha256": "dc4e922e126462dafb7bea0f63aeb047c68dced383cde0af7fb8c512a16fc258"
+    },
+    {
+      "id": "sr_0_2",
+      "file": "sr_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "Cat SR3",
+      "size_hint": [
+        311,
+        311
+      ],
+      "pixel_dimensions": [
+        311,
+        311
+      ],
+      "pixel_sha256": "20c73b73cb0635c7c437b44b44d7929c18e8c0c30d37e790f52ba828238ef4c5",
+      "png_sha256": "a1dd4420a2d9120e4f18a421e0d0b3b79acf1a100c3b96606be4e2d8f96a8150"
+    },
+    {
+      "id": "sr_1_0",
+      "file": "sr_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "Vehicle Bicubic",
+      "size_hint": [
+        311,
+        311
+      ],
+      "pixel_dimensions": [
+        311,
+        311
+      ],
+      "pixel_sha256": "d57b42fe3266890753393a063482a73ef60deb3b8c83235c6eab6939150c7a91",
+      "png_sha256": "4a7254928ae429039a50b169fc3bb742bd9cda07e1f36b91031fb4de0fa40add"
+    },
+    {
+      "id": "sr_1_1",
+      "file": "sr_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "meaning": "Vehicle LDM-SR",
+      "size_hint": [
+        256,
+        256
+      ],
+      "pixel_dimensions": [
+        256,
+        256
+      ],
+      "pixel_sha256": "a4c97eb67b5c74584ca4f974441be48de3e283bae42278f43775c6787aaa87fd",
+      "png_sha256": "60afeeffaf67bc0dea2b84f85fed96c57bff030b5cc239a0be6e1e48faeb3b4f"
+    },
+    {
+      "id": "sr_1_2",
+      "file": "sr_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "meaning": "Vehicle SR3",
+      "size_hint": [
+        311,
+        311
+      ],
+      "pixel_dimensions": [
+        311,
+        311
+      ],
+      "pixel_sha256": "57ac6b43d0b31b5f4fd93bfcd9fb4cda7a682a64d9b211a1603f6b575f4a3b93",
+      "png_sha256": "1db8ba28de8cedf4f8c3d09607903469b8144ae537b6977906be93014dc27152"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 30,
+      "y": 1,
+      "s": "Bicubic",
+      "size": 9,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 90,
+      "y": 1,
+      "s": "LDM-SR",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 150,
+      "y": 1,
+      "s": "SR3",
+      "size": 9,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "sr_0_0",
+      "x": 1.5,
+      "y": 7,
+      "w": 57,
+      "h": 57.0
+    },
+    {
+      "type": "image",
+      "asset": "sr_0_1",
+      "x": 61.5,
+      "y": 7,
+      "w": 57,
+      "h": 57.0
+    },
+    {
+      "type": "image",
+      "asset": "sr_0_2",
+      "x": 121.5,
+      "y": 7,
+      "w": 57,
+      "h": 57.0
+    },
+    {
+      "type": "image",
+      "asset": "sr_1_0",
+      "x": 1.5,
+      "y": 66,
+      "w": 57,
+      "h": 57.0
+    },
+    {
+      "type": "image",
+      "asset": "sr_1_1",
+      "x": 61.5,
+      "y": 66,
+      "w": 57,
+      "h": 57.0
+    },
+    {
+      "type": "image",
+      "asset": "sr_1_2",
+      "x": 121.5,
+      "y": 66,
+      "w": 57,
+      "h": 57.0
+    }
+  ],
+  "source_key": "oldldm",
+  "reconstruction_notes": [
+    "Keep the original complete three-method by two-example grid and nearly its original image scale.",
+    "Preserve the ROI outlines embedded in the original image assets, avoiding duplicate vector outlines and an unnecessary second grid of zooms."
+  ]
+}

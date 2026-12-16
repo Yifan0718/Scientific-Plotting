@@ -1,0 +1,47 @@
+{
+  "status": "FORMAL_SUPPLEMENT_FULLY_READ",
+  "source_url": "https://static-content.springer.com/esm/art%3A10.3758%2Fs13428-025-02887-w/MediaObjects/13428_2025_2887_MOESM1_ESM.pdf",
+  "pdf_sha256": "8d2118a713f9eea562f5bd10d886fa7ea96d437f6e641867c5de305ec7b0a559",
+  "pages": 2,
+  "text_read_pages_1based": [
+    1,
+    2
+  ],
+  "actually_displayed_pages_1based": [
+    1,
+    2
+  ],
+  "reviewer": "root-fullpaper-reading",
+  "items": [
+    {
+      "item_id": "SF1",
+      "kind": "figure",
+      "pdf_page_1based": 1,
+      "printed_page": 54,
+      "actual_view_event": "P087-SV001"
+    },
+    {
+      "item_id": "SF2",
+      "kind": "figure",
+      "pdf_page_1based": 2,
+      "printed_page": 55,
+      "actual_view_event": "P087-SV002"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P087-SV001",
+      "pdf_page_1based": 1,
+      "render_sha256": "750ef0e9034addad74ee90d9e7b83e818af3f4b46ba1766c27e9009265e84a66",
+      "render_dpi": 135,
+      "actual_display_confirmed_by": "root-fullpaper-reading"
+    },
+    {
+      "event_id": "P087-SV002",
+      "pdf_page_1based": 2,
+      "render_sha256": "e0bd1381ded1f4857225daebb239969a828c6a06cadc333198c0d9f0762ebe24",
+      "render_dpi": 135,
+      "actual_display_confirmed_by": "root-fullpaper-reading"
+    }
+  ]
+}

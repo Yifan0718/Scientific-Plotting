@@ -1,0 +1,752 @@
+{
+  "case_id": "M05",
+  "style": "lineart",
+  "canvas_mm": [
+    174,
+    63
+  ],
+  "nodes": [
+    {
+      "id": "image",
+      "center_mm": [
+        10,
+        32
+      ],
+      "size_mm": [
+        13,
+        17
+      ],
+      "label_tex": "Image\\\\$x$",
+      "kind": "document",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "viewo",
+      "center_mm": [
+        37,
+        18
+      ],
+      "size_mm": [
+        18,
+        12
+      ],
+      "label_tex": "$v$",
+      "kind": "document",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "enco",
+      "center_mm": [
+        67,
+        18
+      ],
+      "size_mm": [
+        27,
+        13
+      ],
+      "label_tex": "Encoder\\\\$f_\\theta$",
+      "kind": "model",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "repo",
+      "center_mm": [
+        94,
+        18
+      ],
+      "size_mm": [
+        10,
+        10
+      ],
+      "label_tex": "$y_\\theta$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "projo",
+      "center_mm": [
+        116,
+        18
+      ],
+      "size_mm": [
+        23,
+        13
+      ],
+      "label_tex": "Projector\\\\$g_\\theta$",
+      "kind": "model",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "zo",
+      "center_mm": [
+        138,
+        18
+      ],
+      "size_mm": [
+        10,
+        10
+      ],
+      "label_tex": "$z_\\theta$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "viewt",
+      "center_mm": [
+        37,
+        47
+      ],
+      "size_mm": [
+        18,
+        12
+      ],
+      "label_tex": "$v^\\prime$",
+      "kind": "document",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "enct",
+      "center_mm": [
+        67,
+        47
+      ],
+      "size_mm": [
+        27,
+        13
+      ],
+      "label_tex": "Encoder\\\\$f_\\xi$",
+      "kind": "model",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "rept",
+      "center_mm": [
+        94,
+        47
+      ],
+      "size_mm": [
+        10,
+        10
+      ],
+      "label_tex": "$y_\\xi^\\prime$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "projt",
+      "center_mm": [
+        116,
+        47
+      ],
+      "size_mm": [
+        23,
+        13
+      ],
+      "label_tex": "Projector\\\\$g_\\xi$",
+      "kind": "model",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "zt",
+      "center_mm": [
+        138,
+        47
+      ],
+      "size_mm": [
+        10,
+        10
+      ],
+      "label_tex": "$z_\\xi^\\prime$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "predictor",
+      "center_mm": [
+        160,
+        18
+      ],
+      "size_mm": [
+        23,
+        13
+      ],
+      "label_tex": "Predictor\\\\$q_\\theta$",
+      "kind": "model",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "sg",
+      "center_mm": [
+        160,
+        47
+      ],
+      "size_mm": [
+        23,
+        13
+      ],
+      "label_tex": "Stop gradient",
+      "kind": "box",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "loss",
+      "center_mm": [
+        160,
+        32
+      ],
+      "size_mm": [
+        9,
+        8
+      ],
+      "label_tex": "$\\mathcal L$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    }
+  ],
+  "edges": [
+    {
+      "source": "viewo",
+      "target": "enco",
+      "points_mm": [
+        [
+          46.0,
+          18
+        ],
+        [
+          53.5,
+          18
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "enco",
+      "target": "repo",
+      "points_mm": [
+        [
+          80.5,
+          18
+        ],
+        [
+          89.0,
+          18
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "repo",
+      "target": "projo",
+      "points_mm": [
+        [
+          99.0,
+          18
+        ],
+        [
+          104.5,
+          18
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projo",
+      "target": "zo",
+      "points_mm": [
+        [
+          127.5,
+          18
+        ],
+        [
+          133.0,
+          18
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "viewt",
+      "target": "enct",
+      "points_mm": [
+        [
+          46.0,
+          47
+        ],
+        [
+          53.5,
+          47
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "enct",
+      "target": "rept",
+      "points_mm": [
+        [
+          80.5,
+          47
+        ],
+        [
+          89.0,
+          47
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "rept",
+      "target": "projt",
+      "points_mm": [
+        [
+          99.0,
+          47
+        ],
+        [
+          104.5,
+          47
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projt",
+      "target": "zt",
+      "points_mm": [
+        [
+          127.5,
+          47
+        ],
+        [
+          133.0,
+          47
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "image",
+      "target": "viewo",
+      "points_mm": [
+        [
+          16.5,
+          32
+        ],
+        [
+          24,
+          32
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          28.0,
+          18
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "image",
+      "target": "viewt",
+      "points_mm": [
+        [
+          16.5,
+          32
+        ],
+        [
+          24,
+          32
+        ],
+        [
+          24,
+          47
+        ],
+        [
+          28.0,
+          47
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "zo",
+      "target": "predictor",
+      "points_mm": [
+        [
+          143.0,
+          18
+        ],
+        [
+          148.5,
+          18
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "zt",
+      "target": "sg",
+      "points_mm": [
+        [
+          143.0,
+          47
+        ],
+        [
+          148.5,
+          47
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "predictor",
+      "target": "loss",
+      "points_mm": [
+        [
+          160,
+          24.5
+        ],
+        [
+          160,
+          28.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "sg",
+      "target": "loss",
+      "points_mm": [
+        [
+          160,
+          40.5
+        ],
+        [
+          160,
+          36.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "enco",
+      "target": "enct",
+      "points_mm": [
+        [
+          67,
+          24.5
+        ],
+        [
+          67,
+          40.5
+        ]
+      ],
+      "kind": "ema",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projo",
+      "target": "projt",
+      "points_mm": [
+        [
+          116,
+          24.5
+        ],
+        [
+          116,
+          40.5
+        ]
+      ],
+      "kind": "ema",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        35,
+        5
+      ],
+      "text_tex": "Online branch",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        35,
+        60
+      ],
+      "text_tex": "Target branch",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        10,
+        32
+      ],
+      "text_tex": "Image\\\\$x$",
+      "role": "label",
+      "width_mm": 9.8
+    },
+    {
+      "position_mm": [
+        37,
+        18
+      ],
+      "text_tex": "$v$",
+      "role": "label",
+      "width_mm": 14.8
+    },
+    {
+      "position_mm": [
+        67,
+        18
+      ],
+      "text_tex": "Encoder\\\\$f_\\theta$",
+      "role": "label",
+      "width_mm": 23.8
+    },
+    {
+      "position_mm": [
+        94,
+        18
+      ],
+      "text_tex": "$y_\\theta$",
+      "role": "label",
+      "width_mm": 8.8
+    },
+    {
+      "position_mm": [
+        116,
+        18
+      ],
+      "text_tex": "Projector\\\\$g_\\theta$",
+      "role": "label",
+      "width_mm": 19.8
+    },
+    {
+      "position_mm": [
+        138,
+        18
+      ],
+      "text_tex": "$z_\\theta$",
+      "role": "label",
+      "width_mm": 8.8
+    },
+    {
+      "position_mm": [
+        37,
+        47
+      ],
+      "text_tex": "$v^\\prime$",
+      "role": "label",
+      "width_mm": 14.8
+    },
+    {
+      "position_mm": [
+        67,
+        47
+      ],
+      "text_tex": "Encoder\\\\$f_\\xi$",
+      "role": "label",
+      "width_mm": 23.8
+    },
+    {
+      "position_mm": [
+        94,
+        47
+      ],
+      "text_tex": "$y_\\xi^\\prime$",
+      "role": "label",
+      "width_mm": 8.8
+    },
+    {
+      "position_mm": [
+        116,
+        47
+      ],
+      "text_tex": "Projector\\\\$g_\\xi$",
+      "role": "label",
+      "width_mm": 19.8
+    },
+    {
+      "position_mm": [
+        138,
+        47
+      ],
+      "text_tex": "$z_\\xi^\\prime$",
+      "role": "label",
+      "width_mm": 8.8
+    },
+    {
+      "position_mm": [
+        160,
+        18
+      ],
+      "text_tex": "Predictor\\\\$q_\\theta$",
+      "role": "label",
+      "width_mm": 19.8
+    },
+    {
+      "position_mm": [
+        160,
+        47
+      ],
+      "text_tex": "Stop gradient",
+      "role": "small",
+      "width_mm": 19.8
+    },
+    {
+      "position_mm": [
+        160,
+        32
+      ],
+      "text_tex": "$\\mathcal L$",
+      "role": "label",
+      "width_mm": 7.8
+    },
+    {
+      "position_mm": [
+        26,
+        23
+      ],
+      "text_tex": "$t$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        26,
+        41
+      ],
+      "text_tex": "$t^\\prime$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        77,
+        32
+      ],
+      "text_tex": "EMA",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        126,
+        32
+      ],
+      "text_tex": "EMA",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        94,
+        5
+      ],
+      "text_tex": "Representation",
+      "role": "small",
+      "width_mm": 25
+    }
+  ],
+  "groups": [],
+  "assets": [],
+  "model_port_marks": []
+}

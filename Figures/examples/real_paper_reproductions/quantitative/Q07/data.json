@@ -1,0 +1,60 @@
+{
+  "points": [
+    {
+      "method": "Direct",
+      "benchmark": "Public",
+      "x": 80.29851544955012,
+      "y": 0.5511613404058895,
+      "path_index": 266
+    },
+    {
+      "method": "CoT",
+      "benchmark": "Public",
+      "x": 328.34838164050296,
+      "y": 0.5986624457928325,
+      "path_index": 267
+    },
+    {
+      "method": "ReAct",
+      "benchmark": "Public",
+      "x": 3575.33513335245,
+      "y": 0.5828070923354558,
+      "path_index": 268
+    },
+    {
+      "method": "ReWOO",
+      "benchmark": "Public",
+      "x": 1297.216038938113,
+      "y": 0.6089517619219762,
+      "path_index": 269
+    },
+    {
+      "method": "Direct",
+      "benchmark": "Curated",
+      "x": 52.25663534082773,
+      "y": 0.5270270348121274,
+      "path_index": 270
+    },
+    {
+      "method": "CoT",
+      "benchmark": "Curated",
+      "x": 227.45938469359444,
+      "y": 0.6081080672363309,
+      "path_index": 271
+    },
+    {
+      "method": "ReAct",
+      "benchmark": "Curated",
+      "x": 1840.346699502862,
+      "y": 0.6486485474423435,
+      "path_index": 272
+    },
+    {
+      "method": "ReWOO",
+      "benchmark": "Curated",
+      "x": 1048.8782549974087,
+      "y": 0.702702689078777,
+      "path_index": 273
+    }
+  ]
+}

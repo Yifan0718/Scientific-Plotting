@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A18",
+    "source_url": "https://doi.org/10.1186/s41235-016-0031-6",
+    "pdf_url": "https://cognitiveresearchjournal.springeropen.com/track/pdf/10.1186/s41235-016-0031-6",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "7f55cdcee18052f325da5b1d449e294209c85a4b23b58db4c6232ce408e5e91d",
+    "pdf_bytes": 1294164,
+    "pdf_pages": 14
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "numbered_tables": 1,
+    "total_items": 8,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P079",
+  "title": "Creating visual explanations improves learning",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "section_coverage": [
+    "All introduction and theory of visual learning, generative explanations, spatial ability and testing",
+    "Both experiments complete participants, materials, procedures, coding and allresults",
+    "General discussion, complete conclusion, authorship/declarations and allreferences",
+    "OfficialAdditionalfile1all36post-testquestions"
+  ],
+  "text_read_method": "All14 mainpage texts readfully;all7F1Tactuallydisplayed;F1/F4detail300dpi.OfficialDOCconverted8pages,alltextreadandallpagescontactsheetactualview.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P079-V005"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P079-V005"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P079-V006"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P079-V007"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P079-V007"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P079-V010"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P079-V010"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "actual_view_event": "P079-V011"
+    }
+  ],
+  "formal_supplement_documents": [
+    {
+      "document_role": "official_Additional_file_1_posttests",
+      "url": "https://static-content.springer.com/esm/art%3A10.1186%2Fs41235-016-0031-6/MediaObjects/41235_2016_31_MOESM1_ESM.doc",
+      "original_file_sha256": "5a0fe1d07f52669034721dbf33b6ce06ed92d0c6e5b9e3293290a3d767edf3b7",
+      "original_bytes": 45056,
+      "original_format": "DOC",
+      "reading_conversion": "LibreOfficeWriterPDF,isolatedprofile;8renderedpages,lastblank",
+      "reading_pdf_sha256": "8eca853a65a1a2320453be656c99793e0c480dabeaf53f5c63bd4bdbc5910f51",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "all36questions_read": true,
+      "numbered_figures": 0,
+      "numbered_tables": 0,
+      "analysis_sections": [
+        "SUP1",
+        "SUP2",
+        "SUP3"
+      ],
+      "actual_view_evidence": {
+        "path": "research/full_paper_library/P079/supplement/all_pages_contact.png",
+        "sha256": "9700d215f7948e1aaf7c27b5bd55687dbbecf2a54c921f21b3b780e4f95e352c",
+        "view": "all8convertedpagescontactsheet; fulltextreadseparately"
+      }
+    }
+  ],
+  "supplement_check": {
+    "formal_separate_text_appendix_identified": true,
+    "formal_text_complete": true,
+    "official_pages_checked": [
+      "https://link.springer.com/article/10.1186/s41235-016-0031-6"
+    ],
+    "scope": "AllofficialAdditionalfile1read;nootherformalfilelisted."
+  },
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P079/details/F1_300dpi.png",
+      "sha256": "4f6b6c94279e30501508e91e48b58d0c70cf3af3c64f9e871146f49db1787ae2",
+      "dpi": 300,
+      "actual_display": "tools.view_image"
+    },
+    {
+      "image": "research/full_paper_library/P079/details/F4_explanation_300dpi.png",
+      "sha256": "33a42d279230ffdd8bfd1a34434a9fa8f89697d799ad257c06b4e23bdfd39610",
+      "dpi": 300,
+      "actual_display": "tools.view_image"
+    }
+  ],
+  "verification_notes": [
+    "F1barpositionsandT1scorescannotbereconciledbydeclared16pointscale.",
+    "F(1,124)=4.094->p0.045185485284823725(scips.stats.f.sf),notreportedp<.01.",
+    "Errorbarsemanticsnotdefinedintheprovidedmain/supplement.",
+    "Metaphoricvisualexampleswerenotaseparatelytestedcondition."
+  ],
+  "core_150_eligible": true,
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "faf12b2af0b3b97122866aa3a78587bf10648f74940586207ebc9091ad2e985a",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P079-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "7f55cdcee18052f325da5b1d449e294209c85a4b23b58db4c6232ce408e5e91d",
+      "render_dpi": 135,
+      "render_sha256": "2cf01ea456bd7f3830fe3dcd4e27c9ecca5fbb2e7cb8903094dd45d50e165415",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P079-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "7f55cdcee18052f325da5b1d449e294209c85a4b23b58db4c6232ce408e5e91d",
+      "render_dpi": 135,
+      "render_sha256": "d1cc8307825ca509ba59c1b334a982b77eb69aa92a48b4f5c3f24c039f1cf300",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P079-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "7f55cdcee18052f325da5b1d449e294209c85a4b23b58db4c6232ce408e5e91d",
+      "render_dpi": 135,
+      "render_sha256": "b47fabd95a8373920720bb7dbced0c1f907766b3eaf1306b2e1e2b4815558491",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P079-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "7f55cdcee18052f325da5b1d449e294209c85a4b23b58db4c6232ce408e5e91d",
+      "render_dpi": 135,
+      "render_sha256": "1af9047d26562184f69a955815fbfaf9edd04c5500940ec4ff20488091fb136c",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P079-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "7f55cdcee18052f325da5b1d449e294209c85a4b23b58db4c6232ce408e5e91d",
+      "render_dpi": 135,
+      "render_sha256": "c953b3c61e041a70282ccaaa41b7aad70def2882fa2f30b32bf92cdcf9150f28",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

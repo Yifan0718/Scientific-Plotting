@@ -1,0 +1,179 @@
+{
+  "source": {
+    "title": "CLIPascene: Scene Sketching with Different Types and Levels of Abstraction",
+    "authors": [
+      "Yael Vinker",
+      "Yuval Alaluf",
+      "Daniel Cohen-Or",
+      "Ariel Shamir"
+    ],
+    "year": 2023,
+    "venue": "ICCV 2023",
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Vinker_CLIPascene_Scene_Sketching_with_Different_Types_and_Levels_of_Abstraction_ICCV_2023_paper.pdf",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "d9fe5ce2a636158013afe76442a514f3caa4028af720e8b264977f7b9a34c76d",
+    "figure_bbox_pdf_pt": [
+      55,
+      201,
+      539,
+      353
+    ],
+    "examined_version": "Official ICCV 2023 open-access proceedings PDF; ICCV is the canonical venue, not CVPR."
+  },
+  "assets": [
+    {
+      "id": "photo_0",
+      "file": "photo_0.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "sketch_0",
+      "file": "sketch_0.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "photo_1",
+      "file": "photo_1.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      }
+    },
+    {
+      "id": "sketch_1",
+      "file": "sketch_1.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      }
+    },
+    {
+      "id": "photo_2",
+      "file": "photo_2.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      }
+    },
+    {
+      "id": "sketch_2",
+      "file": "sketch_2.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      }
+    },
+    {
+      "id": "photo_3",
+      "file": "photo_3.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      }
+    },
+    {
+      "id": "sketch_3",
+      "file": "sketch_3.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      }
+    },
+    {
+      "id": "photo_4",
+      "file": "photo_4.png",
+      "selector": {
+        "type": "native",
+        "index": 31
+      }
+    },
+    {
+      "id": "sketch_4",
+      "file": "sketch_4.png",
+      "selector": {
+        "type": "native",
+        "index": 34
+      }
+    },
+    {
+      "id": "matrix_0_0",
+      "file": "matrix_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      }
+    },
+    {
+      "id": "matrix_0_1",
+      "file": "matrix_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 19
+      }
+    },
+    {
+      "id": "matrix_0_2",
+      "file": "matrix_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 26
+      }
+    },
+    {
+      "id": "matrix_1_0",
+      "file": "matrix_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 15
+      }
+    },
+    {
+      "id": "matrix_1_1",
+      "file": "matrix_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 22
+      }
+    },
+    {
+      "id": "matrix_1_2",
+      "file": "matrix_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 28
+      }
+    },
+    {
+      "id": "matrix_2_0",
+      "file": "matrix_2_0.png",
+      "selector": {
+        "type": "native",
+        "index": 17
+      }
+    },
+    {
+      "id": "matrix_2_1",
+      "file": "matrix_2_1.png",
+      "selector": {
+        "type": "native",
+        "index": 24
+      }
+    },
+    {
+      "id": "matrix_2_2",
+      "file": "matrix_2_2.png",
+      "selector": {
+        "type": "native",
+        "index": 30
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

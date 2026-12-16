@@ -1,0 +1,459 @@
+{
+  "id": "V22",
+  "title": "Radiance caching across viewing scales",
+  "style": "neural_radiance_cache_view_scale_comparison",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "Instant Neural Graphics Primitives with a Multiresolution Hash Encoding",
+    "authors": [
+      "Thomas Müller",
+      "Alex Evans",
+      "Christoph Schied",
+      "Alexander Keller"
+    ],
+    "year": 2022,
+    "venue": "ACM Transactions on Graphics 41(4), SIGGRAPH 2022",
+    "url": "https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf",
+    "figure": "9",
+    "page_1based": 8,
+    "pdf_sha256": "b3631fa8f707fe81d7dd4dfb6f8d35cf1bbd13ffd7fb1f457495c837ab00d93a",
+    "figure_bbox_pdf_pt": [
+      51.5,
+      498,
+      561,
+      644
+    ],
+    "examined_version": "Author-hosted TOG 41(4) 2022 manuscript (mueller2022instant.pdf); SHA256 pinned"
+  },
+  "scientific_brief": {
+    "question": "How does hash encoding affect cached lighting detail as the camera moves closer?",
+    "method_mechanism": "Instant-NGP uses multiresolution hash features as the input encoding for a neural radiance cache trained online.",
+    "source_result_interpretation": "The author reports substantially improved neural radiance-cache quality from multiresolution hash encoding with a mild performance cost (133 versus 147 FPS at 1920×1080). The far-to-close camera motion demonstrates online adaptation: continual learning from sparse camera paths resolves intricate lighting detail at the currently observed scale.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Thomas Müller; Alex Evans; Christoph Schied; Alexander Keller. Instant Neural Graphics Primitives with a Multiresolution Hash Encoding. ACM Transactions on Graphics 41(4), SIGGRAPH 2022, 2022. Figure 9.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf"
+  },
+  "size_mm": [
+    180,
+    68
+  ],
+  "assets": [
+    {
+      "id": "nrc_0_0",
+      "file": "nrc_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 32,
+        "crop_px": [
+          393,
+          0,
+          1120,
+          1080
+        ]
+      },
+      "meaning": "Multiresolution hash far view",
+      "size_hint": [
+        727,
+        1080
+      ],
+      "pixel_dimensions": [
+        727,
+        1080
+      ],
+      "pixel_sha256": "3a04f075f171fa2af1cd2e249b019f5fb4b5e1a1630cbfea2521aea33df5e7a3",
+      "png_sha256": "c891beb2ee5bd6e11957c2662c7cd013a745e44c2d70efb2260d0f43b16906f9"
+    },
+    {
+      "id": "nrc_0_1",
+      "file": "nrc_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 34,
+        "crop_px": [
+          601,
+          0,
+          1324,
+          1080
+        ]
+      },
+      "meaning": "Multiresolution hash medium view",
+      "size_hint": [
+        723,
+        1080
+      ],
+      "pixel_dimensions": [
+        723,
+        1080
+      ],
+      "pixel_sha256": "5917378f8e162c32665d7e2cce1bbc32890323590250b39d190075bc3fb14691",
+      "png_sha256": "a5070645bc0b34ba0f874f1d85c8c2ae920268d69afc3236b8841909b910c1d0"
+    },
+    {
+      "id": "nrc_0_2",
+      "file": "nrc_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 35,
+        "crop_px": [
+          603,
+          0,
+          1325,
+          1080
+        ]
+      },
+      "meaning": "Multiresolution hash close view",
+      "size_hint": [
+        722,
+        1080
+      ],
+      "pixel_dimensions": [
+        722,
+        1080
+      ],
+      "pixel_sha256": "487e2bcd75e9ed2a9bfacb0da19168dce599f247b8596d9be043a5b75171446a",
+      "png_sha256": "76a2eafc6bf9c991c0b9f9e6439671780dd0c6fb70a9fbefee2ba4097fcc5937"
+    },
+    {
+      "id": "nrc_inset_0",
+      "file": "nrc_inset_0.png",
+      "selector": {
+        "type": "native",
+        "index": 33,
+        "crop_px": [
+          489,
+          520,
+          642,
+          586
+        ]
+      },
+      "meaning": "Multiresolution hash original far-view enlarged region",
+      "size_hint": [
+        153,
+        66
+      ],
+      "pixel_dimensions": [
+        153,
+        66
+      ],
+      "pixel_sha256": "1d3fa3b5309bf7bf17530f771f79aae0a024426a9cc4bde3a463cf3a88443b58",
+      "png_sha256": "b05a88d60e0c4e1ce17ff19b1cd4a7b8f8df488156c0b51407a32e2e68e6e126"
+    },
+    {
+      "id": "nrc_1_0",
+      "file": "nrc_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 36,
+        "crop_px": [
+          395,
+          0,
+          1121,
+          1080
+        ]
+      },
+      "meaning": "Triangle-wave encoding far view",
+      "size_hint": [
+        726,
+        1080
+      ],
+      "pixel_dimensions": [
+        726,
+        1080
+      ],
+      "pixel_sha256": "5f61381b2590a6e4ed8610a298a251686439ac2f975153f1f3067d35c323b88e",
+      "png_sha256": "9c2e90838d28d9c47593f15295202dd7d428109370f733ce23a3a0763142582f"
+    },
+    {
+      "id": "nrc_1_1",
+      "file": "nrc_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 38,
+        "crop_px": [
+          604,
+          0,
+          1325,
+          1080
+        ]
+      },
+      "meaning": "Triangle-wave encoding medium view",
+      "size_hint": [
+        721,
+        1080
+      ],
+      "pixel_dimensions": [
+        721,
+        1080
+      ],
+      "pixel_sha256": "d064e86e036420edfe972f7014f451e1ea7a814e3ca998a8d1cca1f94ed953fe",
+      "png_sha256": "790b15ed90a53ae4f6f67f471c381089b7b192cb781a201fdbff3a5ffe502d00"
+    },
+    {
+      "id": "nrc_1_2",
+      "file": "nrc_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 39,
+        "crop_px": [
+          605,
+          0,
+          1335,
+          1080
+        ]
+      },
+      "meaning": "Triangle-wave encoding close view",
+      "size_hint": [
+        730,
+        1080
+      ],
+      "pixel_dimensions": [
+        730,
+        1080
+      ],
+      "pixel_sha256": "36f831b329c7b41184a0e66a30bbb290dfb17aa0df7112faabe5244c518be536",
+      "png_sha256": "40a61e22e3a82c6f930ad19b788f352ed01a5fb4cd109bfc6015223d35be629a"
+    },
+    {
+      "id": "nrc_inset_1",
+      "file": "nrc_inset_1.png",
+      "selector": {
+        "type": "native",
+        "index": 37,
+        "crop_px": [
+          490,
+          520,
+          643,
+          586
+        ]
+      },
+      "meaning": "Triangle-wave encoding original far-view enlarged region",
+      "size_hint": [
+        153,
+        66
+      ],
+      "pixel_dimensions": [
+        153,
+        66
+      ],
+      "pixel_sha256": "bbbce2223d71026e5d8607dc5544d68a0d63b966dc4a80dc8a820f858f9803bd",
+      "png_sha256": "0abc9da8173b9438a442c38808b31f1b3f9a93a3bf034b6766b3ee2c5c6bb7ec"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 44.5,
+      "y": 1,
+      "s": "Multiresolution hash (Ours; T = 15, 133 FPS)",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_0_0",
+      "x": 2.0,
+      "y": 11.00497936726272,
+      "w": 27.0,
+      "h": 40.11004126547456
+    },
+    {
+      "type": "text",
+      "x": 15.5,
+      "y": 6,
+      "s": "Far",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_0_1",
+      "x": 30.570944444444443,
+      "y": 11.0,
+      "w": 26.85811111111111,
+      "h": 40.12
+    },
+    {
+      "type": "text",
+      "x": 44.0,
+      "y": 6,
+      "s": "Medium",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_0_2",
+      "x": 59.08951851851852,
+      "y": 11.0,
+      "w": 26.820962962962962,
+      "h": 40.12
+    },
+    {
+      "type": "text",
+      "x": 72.5,
+      "y": 6,
+      "s": "Close",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_inset_0",
+      "x": 2,
+      "y": 53,
+      "w": 27,
+      "h": 11.647058823529411
+    },
+    {
+      "type": "text",
+      "x": 33,
+      "y": 56,
+      "s": "Far-view detail",
+      "size": 8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "rect",
+      "x": 5.56287037037037,
+      "y": 30.317037037037036,
+      "w": 5.683666666666666,
+      "h": 2.4517777777777776,
+      "color": "#B62821",
+      "width": 0.2,
+      "fill": null
+    },
+    {
+      "type": "rect",
+      "x": 2,
+      "y": 53,
+      "w": 27,
+      "h": 11.647058823529411,
+      "color": "#B62821",
+      "width": 0.2,
+      "fill": null
+    },
+    {
+      "type": "text",
+      "x": 135.5,
+      "y": 1,
+      "s": "Triangle-wave encoding (147 FPS)",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_1_0",
+      "x": 93.01522222222222,
+      "y": 11.0,
+      "w": 26.969555555555555,
+      "h": 40.12
+    },
+    {
+      "type": "text",
+      "x": 106.5,
+      "y": 6,
+      "s": "Far",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_1_1",
+      "x": 121.6080925925926,
+      "y": 11.0,
+      "w": 26.783814814814814,
+      "h": 40.12
+    },
+    {
+      "type": "text",
+      "x": 135.0,
+      "y": 6,
+      "s": "Medium",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_1_2",
+      "x": 150.0,
+      "y": 11.08739726027397,
+      "w": 27.0,
+      "h": 39.945205479452056
+    },
+    {
+      "type": "text",
+      "x": 163.5,
+      "y": 6,
+      "s": "Close",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "nrc_inset_1",
+      "x": 93,
+      "y": 53,
+      "w": 27,
+      "h": 11.647058823529411
+    },
+    {
+      "type": "text",
+      "x": 124,
+      "y": 56,
+      "s": "Far-view detail",
+      "size": 8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "rect",
+      "x": 96.5442962962963,
+      "y": 30.317037037037036,
+      "w": 5.683666666666666,
+      "h": 2.4517777777777776,
+      "color": "#B62821",
+      "width": 0.2,
+      "fill": null
+    },
+    {
+      "type": "rect",
+      "x": 93,
+      "y": 53,
+      "w": 27,
+      "h": 11.647058823529411,
+      "color": "#B62821",
+      "width": 0.2,
+      "fill": null
+    }
+  ],
+  "source_key": "oldngp",
+  "reconstruction_notes": [
+    "Keep the source side-by-side encoding groups, each with three viewing scales.",
+    "Move only the far-view insets below their source images to avoid occlusion; keep original timing annotations and linked ROIs."
+  ]
+}

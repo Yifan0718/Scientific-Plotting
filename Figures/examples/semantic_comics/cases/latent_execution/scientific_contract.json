@@ -1,0 +1,22 @@
+{
+  "mechanism": "world-model search retained; state-conditioned executor decodes active plan code",
+  "inputs": [
+    "goal",
+    "observation",
+    "current state",
+    "ordered planned codes"
+  ],
+  "outputs": [
+    "action",
+    "new state",
+    "new observation"
+  ],
+  "state_invariants": [
+    "codes remain ordered",
+    "active code is selected from plan, not always code3",
+    "state and observation are parallel environment outputs"
+  ],
+  "focus": "planned code and current state meet at explicit independent ports",
+  "illustrated_active_plan_index": 2,
+  "plan_index_symbol": "j(t)"
+}

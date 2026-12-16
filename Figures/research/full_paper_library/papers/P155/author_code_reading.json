@@ -1,0 +1,190 @@
+{
+  "commit": "75ecbdc2ce197564ed77c21a4492ae89ccab0ca8",
+  "files": [
+    {
+      "path": "README.rst",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/README.rst",
+      "bytes": 231,
+      "sha256": "b0ebda2886e0a3411be0b1a8eea90a0e6008536003c9b9ba0b72c6e433c197a5",
+      "git_blob_sha": "7d43c15aafc12309f3994ecdc2f1913b899a42dd",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/README.rst",
+      "review_note": "Supporting material identity and source DOI read",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "convert.sh",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/convert.sh",
+      "bytes": 429,
+      "sha256": "083e5ade6e4fd74422c06812e60ce54955a907c89dbafdfa633144af567026f1",
+      "git_blob_sha": "58892fcbe3cffce9fc77c40393fdb3d0a38c24f6",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/convert.sh",
+      "review_note": "PDF crop→PS/EPS-named→300dpi TIFF conversion; not executed",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "figure-1.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/figure-1.py",
+      "bytes": 6228,
+      "sha256": "84a2bcea741dc9e6ba6ff7323af9f72af4fd79f94e5f72319cf8b8420319f697",
+      "git_blob_sha": "806c784aa9e35b8986859b1c619a06961147cd3f",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/figure-1.py",
+      "review_note": "All4approximate series; maleprostate220000 exceeds axis200000; comments reversed not data assignments",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "figure-2.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/figure-2.py",
+      "bytes": 3005,
+      "sha256": "aeea1b2e5d394e3ed8edac6ba1f7be17f257ffa5bc5784fc019de343782d7fe7",
+      "git_blob_sha": "c635f9cce296e3a0145fc47bce46e7114d5f3937",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/figure-2.py",
+      "review_note": "Syntheticcheckerboard→discmask→halfretina→cachedindexmapping; Python2division and floatshape",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "figure-3.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/figure-3.py",
+      "bytes": 2755,
+      "sha256": "256f5a71aee02b449533182d0ceb02d9598a399ba6fde9232ffa11916639f704",
+      "git_blob_sha": "74c714d398bb108bc376b55b8913ff3ac5771d64",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/figure-3.py",
+      "review_note": "Seed11 250Euler trajectories dt.05 T35;rightfirst9;oldxrange/set_axis_bgcolor",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "figure-4-left.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/figure-4-left.py",
+      "bytes": 196,
+      "sha256": "5a0ae7235918bc1110f097ccddf4afd6abb3cb3be6528b85622ca9f9604a62f1",
+      "git_blob_sha": "da9f08df117d3cdddeb08d98938eb841f5c9602d",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/figure-4-left.py",
+      "review_note": "Unconfigured sine/cosine plot on256samples",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "figure-4-right.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/figure-4-right.py",
+      "bytes": 1703,
+      "sha256": "904bffaf1ebf6db72d7664932a7e1c5749ad07020519ed2f72aa933cb5998439",
+      "git_blob_sha": "853a7c28804e7ffe1b07d30507abe2e568d0031e",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/figure-4-right.py",
+      "review_note": "Explicitspines/math ticks/annotations at2pi3;separatePDF",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "figure-5.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/figure-5.py",
+      "bytes": 2227,
+      "sha256": "cb8d47786a72b99f6765dcbb476acd9c90328f7de6f265242b86b101b5ec524e",
+      "git_blob_sha": "6f7b122ba240771b0fdff65d957f5a51e73594b7",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/figure-5.py",
+      "review_note": "Shared syntheticnormalizedsignal; slicesdifferenty .3/.2/.1",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "figure-6.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/figure-6.py",
+      "bytes": 1685,
+      "sha256": "84d49d0335eeedd5de7b4567e575b180dde4d79ce04fce4b792494c5d973b562",
+      "git_blob_sha": "0f4ad07da91b9d378d06a3911694a68169a9f1d9",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/figure-6.py",
+      "review_note": "Area sqrtmapping vslinear radius; codebar transformdoesnotliteralcaption0–100/80–100",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "figure-7.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/figure-7.py",
+      "bytes": 1701,
+      "sha256": "e28dcf37481df4471557ebfa33e0716397d98899997657a4bf83dd237d7dd45d",
+      "git_blob_sha": "9ad1feed9ea371f08c813cd12663db39ebcd6266",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/figure-7.py",
+      "review_note": "Seven32point randomseries;smallmultiples;grayrangecaptionmismatchcalculated",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "figure-8.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/figure-8.py",
+      "bytes": 1976,
+      "sha256": "da165aae4231f2b478db75e256d0fc90406f47cef6abaa5afd61a5d3822713da",
+      "git_blob_sha": "83a40b5f292d52ed31954cae95f02576e90021d2",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/figure-8.py",
+      "review_note": "Hypotheticalanalyticuncannyvalley x²−5exp(−5(x−2)²), xkcdstyle",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "graphics.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/graphics.py",
+      "bytes": 7643,
+      "sha256": "9efb54a2bb605b4554059bb679b22240df155014bcabb861811eed7633f0d5ed",
+      "git_blob_sha": "34c19f1426c0fd35ebe63c6d01ce6f1972acc28d",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/graphics.py",
+      "review_note": "Allpolar/logpolarframes, units,imshow defaults read",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "helper.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/helper.py",
+      "bytes": 4345,
+      "sha256": "7c2f8a560e925f9407f5a60bb1529c7b17a7ff5d98c7fe6ed02bf76e7e2b919c",
+      "git_blob_sha": "865ba901d682a9e1358f6d459e19f03beaaa7099",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/helper.py",
+      "review_note": "Allutilityfunctionsread; unusedstimulusundefinedcartesian/shape,intensityunused",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "parameters.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/parameters.py",
+      "bytes": 2328,
+      "sha256": "b534b739a0849a0bfbf9b11d40adf895c4e6d84ff1bbfb0368b887020335245c",
+      "git_blob_sha": "b505e7c16158d3956871ddc81f0001439c0ab8bf",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/parameters.py",
+      "review_note": "AllshapesandDNFparametersread, shapesstoredfloat",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "projections.py",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/projections.py",
+      "bytes": 4116,
+      "sha256": "d05e11a6c3ad92ed445bd9ee967b8b5235ea65ef37a94ca2bc0b3e7a749deac6",
+      "git_blob_sha": "c5773477a8f03b2f79c338d0c1cd047f0b900db2",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/projections.py",
+      "review_note": "A3Bx1.4By1.8logpolar;cachedmappingandfallbackgenerationread",
+      "review_status": "FULL_TEXT_READ_STATIC_NOT_EXECUTED"
+    },
+    {
+      "path": "retina (4096,2048) - colliculus (512,512).npy",
+      "url": "https://raw.githubusercontent.com/rougier/ten-rules/75ecbdc2ce197564ed77c21a4492ae89ccab0ca8/retina%20%284096%2C2048%29%20-%20colliculus%20%28512%2C512%29.npy",
+      "bytes": 4194384,
+      "sha256": "f8093f36b1dae745a60456440e736a32905f660e8e673baa47841a0731871d37",
+      "git_blob_sha": "20229eee1d27753325fcf6e4c59fc72614c07a77",
+      "relative_project_path": "v15_work/full_paper_library/P155/supplement/retina (4096,2048) - colliculus (512,512).npy",
+      "review_note": "Fullarrayloadedwithallow_pickleFalse;shape/range/finite/boundschecked, notimage",
+      "review_status": "FULL_ARRAY_INSPECTED"
+    }
+  ],
+  "paper_id": "P155",
+  "reviewer": "reader-bc0300",
+  "path_base": "recovered_project_root",
+  "all16filesreviewed": true,
+  "git_blob_and_sha256_verified": true,
+  "executed_figure_scripts": false,
+  "array_summary": {
+    "shape": [
+      512,
+      512,
+      2
+    ],
+    "dtype": "int64",
+    "min_channels": [
+      0,
+      0
+    ],
+    "max_channels": [
+      4095,
+      2047
+    ],
+    "all_finite": true,
+    "valid_indices": true
+  },
+  "reproduction_count_contribution": 0
+}

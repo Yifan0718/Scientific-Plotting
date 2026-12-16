@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A15",
+    "source_url": "https://doi.org/10.1145/3173574.3173909",
+    "pdf_url": "https://cse.hkust.edu.hk/~huamin/chi_yun_2018.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "efe4d86ec793b1db4c47bd120906af7d2e5a7316f346506f22705c88b91cbdb0",
+    "pdf_bytes": 1996943,
+    "pdf_pages": 12
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 8,
+    "numbered_tables": 3,
+    "total_items": 11,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P076",
+  "title": "InfoNice: Easy Creation of Information Graphics",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "section_coverage": [
+    "Abstract, introduction, motivating scenario, related work",
+    "All design considerations, mark binding, bounds, repetition and UI",
+    "Implementation, complete in-lab study and end-user survey",
+    "All discussion subsections, conclusion, acknowledgement and 41 references"
+  ],
+  "text_read_method": "All 12 full-page texts read completely; all eight numbered figures and three tables actually viewed; F2 all a–k at enlarged resolution and F6 separately checked.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P076-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P076-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P076-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P076-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P076-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P076-V007"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P076-V008"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P076-V010"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P076-V005"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P076-V009"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P076-V009"
+    }
+  ],
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P076/details/F2_abc_300dpi.png",
+      "sha256": "7e3fc5fae84dfd5360c44d14cc179762d943850fc63fbe534d4007e6f52bbe8d",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P076/details/F2_def_300dpi.png",
+      "sha256": "f5565ac31c341a1004f9ffcb6e1bc9951a533510e9533c9c25836f1d3b33b6c9",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P076/details/F2_ghi_300dpi.png",
+      "sha256": "978fdccfb8853185d96c816895a607e786b9c1957bb09421a25426be7de56387",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P076/details/F2_jki_300dpi.png",
+      "sha256": "82d466711fb53bcab70d3fd9170928a8bff413c2bdb1048e2ac838d1d2e0e0b3",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P076/details/F6_300dpi.png",
+      "sha256": "704ff021f35934e14716283413f4651952f456f97a17de4c9d9b0faa777a44e1",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    }
+  ],
+  "supplement_check": {
+    "main_pdf_has_appendix": false,
+    "formal_separate_text_appendix_identified": false,
+    "official_pages_checked": [
+      "https://www.microsoft.com/en-us/research/publication/infonice-easy-creation-of-information-graphics/",
+      "https://www.microsoft.com/en-us/research/project/infonice/overview/",
+      "https://doi.org/10.1145/3173574.3173909"
+    ],
+    "notes": "Official publication and project pages checked; DOI portal inaccessible. No separate formal text supplement identified or cited in main paper. Product tutorials and changing product gallery not claimed wholly reviewed."
+  },
+  "verification_notes": [
+    "F6 p5 difference 4.97 conflicts with absent completed DDG output unless an undisclosed handling rule exists; do not impute.",
+    "F2d aspect-ratio issue is explicitly discussed by source authors.",
+    "F2k actual image uses fill within stable people outlines; not described as arbitrary width scaling.",
+    "Participant-produced praise/cry icons are not accepted as scientific baseline mockery."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "4c8508923117fa5ea387e9f6b57e27edefe7c1ac851399cf07ff34fed9bb795e",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P076-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "efe4d86ec793b1db4c47bd120906af7d2e5a7316f346506f22705c88b91cbdb0",
+      "render_dpi": 135,
+      "render_sha256": "82f76d7de096f12daa378e1de40cfc37d33ccb1fe592c08d4c99093e0dc601b8",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P076-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "efe4d86ec793b1db4c47bd120906af7d2e5a7316f346506f22705c88b91cbdb0",
+      "render_dpi": 135,
+      "render_sha256": "36830a19e2739d8dd3ce4dc4948a25228de182953090af6cd36e7e9887176d95",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P076-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "efe4d86ec793b1db4c47bd120906af7d2e5a7316f346506f22705c88b91cbdb0",
+      "render_dpi": 135,
+      "render_sha256": "ee5678af476e488191c13662dc7542b0b56f69276131075b238d50e16fb1d75b",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P076-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "efe4d86ec793b1db4c47bd120906af7d2e5a7316f346506f22705c88b91cbdb0",
+      "render_dpi": 135,
+      "render_sha256": "c7a87778d199110c06b16c6acc3af227b31898f10c219d53646f7dd466ea269f",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P076-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "efe4d86ec793b1db4c47bd120906af7d2e5a7316f346506f22705c88b91cbdb0",
+      "render_dpi": 135,
+      "render_sha256": "2046877fa4f9f26adefb0085f02726ba87d09835eaa03bd1225beb58cb3363ac",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P076-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "efe4d86ec793b1db4c47bd120906af7d2e5a7316f346506f22705c88b91cbdb0",
+      "render_dpi": 135,
+      "render_sha256": "067a6fa77192b160e53e84a3d45ed9f3d73ffb7e88825b627a81e7fdcd301712",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P076-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "efe4d86ec793b1db4c47bd120906af7d2e5a7316f346506f22705c88b91cbdb0",
+      "render_dpi": 135,
+      "render_sha256": "d356bc14b07d28adc55e3910a7703e4de0b6c9dc7a64df4bb4ccec224a570267",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P076-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "efe4d86ec793b1db4c47bd120906af7d2e5a7316f346506f22705c88b91cbdb0",
+      "render_dpi": 135,
+      "render_sha256": "bdaa81941ce796617791195e84678942b1b6d2dddc84d758dee02c46150a99dc",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

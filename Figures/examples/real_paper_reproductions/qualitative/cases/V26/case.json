@@ -1,0 +1,225 @@
+{
+  "id": "V26",
+  "title": "Local edit control with an explicit mask",
+  "style": "spatial_edit_mask_ablation",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold",
+    "authors": [
+      "Xingang Pan",
+      "Ayush Tewari",
+      "Thomas Leimkühler",
+      "Lingjie Liu",
+      "Abhimitra Meka",
+      "Christian Theobalt"
+    ],
+    "year": 2023,
+    "venue": "ACM SIGGRAPH 2023 Conference Proceedings",
+    "url": "https://arxiv.org/pdf/2305.10973v2",
+    "figure": "8",
+    "page_1based": 7,
+    "pdf_sha256": "1f32ce05d389fc5cadb34519295f597459bba08b1805c3ed6e3983749b70b86f",
+    "figure_bbox_pdf_pt": [
+      317,
+      65,
+      561,
+      135
+    ],
+    "examined_version": "arXiv:2305.10973v2, 2024-07-17; formal publication SIGGRAPH 2023, version date is not venue year"
+  },
+  "scientific_brief": {
+    "question": "Does restricting the editable region keep unrelated body structure stable during point-based manipulation?",
+    "method_mechanism": "DragGAN combines feature-space motion supervision and point tracking; a mask limits where the image may change.",
+    "source_result_interpretation": "The four source images compare input and output under two spatial constraints. The head-region mask leaves the other regions almost unchanged and only the head moves; the unrestricted manipulation moves the whole body. Original point controls and mask overlays are preserved.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Xingang Pan; Ayush Tewari; Thomas Leimkühler; Lingjie Liu; Abhimitra Meka; Christian Theobalt. Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold. ACM SIGGRAPH 2023 Conference Proceedings, 2023. Figure 8.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://arxiv.org/pdf/2305.10973v2"
+  },
+  "size_mm": [
+    180,
+    56
+  ],
+  "assets": [
+    {
+      "id": "drag_0_0",
+      "file": "drag_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "meaning": "Head mask input and point controls",
+      "size_hint": [
+        635,
+        635
+      ],
+      "pixel_dimensions": [
+        635,
+        635
+      ],
+      "pixel_sha256": "8e9e025eedb6aba61ad64c6bce1dc8ad5b50d292e617dbc0e78ef93875397871",
+      "png_sha256": "bca598e6d00128621728a94b4b3fa527defac00710afb750dadd3986c2c08474"
+    },
+    {
+      "id": "drag_0_1",
+      "file": "drag_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "meaning": "Head mask edited output",
+      "size_hint": [
+        635,
+        635
+      ],
+      "pixel_dimensions": [
+        635,
+        635
+      ],
+      "pixel_sha256": "b0aa7f4a5b9e0627eb23dd63b468d40cab4ec7b3210574c5dd47382853b197fc",
+      "png_sha256": "e8fa5c4957aeba6a64c6a67fae9ca6ded52f7f3521b0faffbb34e472f3495923"
+    },
+    {
+      "id": "drag_1_0",
+      "file": "drag_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "meaning": "No mask input and point controls",
+      "size_hint": [
+        666,
+        666
+      ],
+      "pixel_dimensions": [
+        666,
+        666
+      ],
+      "pixel_sha256": "5b4426a172600cc70f1728d9c09c3b419e055bbd8965f8cf8e908fb2dabd0f18",
+      "png_sha256": "78562cba184a85855a8c967b09f615f04775427cff3d89f32b94822fcb8c1945"
+    },
+    {
+      "id": "drag_1_1",
+      "file": "drag_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "meaning": "No mask edited output",
+      "size_hint": [
+        635,
+        635
+      ],
+      "pixel_dimensions": [
+        635,
+        635
+      ],
+      "pixel_sha256": "537f4190fd9d1980014ad09cc26f2738062042a0b600abce22b9e8f00ed9bcea",
+      "png_sha256": "56c9c2988fc10d56793d2f1cdb2be9eac15b1f1a65b22ecee5d533ce3df91b93"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 44.5,
+      "y": 1,
+      "s": "Head mask",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "drag_0_0",
+      "x": 1.0,
+      "y": 11,
+      "w": 42.5,
+      "h": 42.5
+    },
+    {
+      "type": "text",
+      "x": 22.25,
+      "y": 6,
+      "s": "Input",
+      "size": 8.2,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "drag_0_1",
+      "x": 45.5,
+      "y": 11,
+      "w": 42.5,
+      "h": 42.5
+    },
+    {
+      "type": "text",
+      "x": 66.75,
+      "y": 6,
+      "s": "Output",
+      "size": 8.2,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 135.5,
+      "y": 1,
+      "s": "No mask",
+      "size": 9,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "drag_1_0",
+      "x": 92.0,
+      "y": 11,
+      "w": 42.5,
+      "h": 42.5
+    },
+    {
+      "type": "text",
+      "x": 113.25,
+      "y": 6,
+      "s": "Input",
+      "size": 8.2,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "drag_1_1",
+      "x": 136.5,
+      "y": 11,
+      "w": 42.5,
+      "h": 42.5
+    },
+    {
+      "type": "text",
+      "x": 157.75,
+      "y": 6,
+      "s": "Output",
+      "size": 8.2,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ],
+  "source_key": "olddrag",
+  "reconstruction_notes": [
+    "Retain the source compact four-image strip with two adjacent mask conditions.",
+    "Add local input/output sublabels within each pair; preserve point controls, masks and source image scale."
+  ]
+}

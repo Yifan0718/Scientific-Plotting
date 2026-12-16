@@ -1,0 +1,103 @@
+{
+  "components": [
+    "Model",
+    "Adapters",
+    "Weight gradient",
+    "Optimizer",
+    "Input gradient"
+  ],
+  "models": [
+    {
+      "model": "7B",
+      "total_GB_label": 6.9,
+      "fractions": [
+        0.7347561108576702,
+        0.042682938057588174,
+        0.0396340875405251,
+        0.16768299863141908,
+        0.015243864912797429
+      ],
+      "printed_MB_labels": {
+        "Model": 5046,
+        "Adapters": 288,
+        "Optimizer": 1152
+      },
+      "path_indices": [
+        7,
+        15,
+        23,
+        31,
+        39
+      ]
+    },
+    {
+      "model": "13B",
+      "total_GB_label": 11.3,
+      "fractions": [
+        0.7499999757704676,
+        0.03963418445865458,
+        0.03963413599958984,
+        0.16158539451542245,
+        0.00914630925586551
+      ],
+      "printed_MB_labels": {
+        "Model": 8476,
+        "Adapters": 450,
+        "Optimizer": 1800
+      },
+      "path_indices": [
+        9,
+        17,
+        25,
+        33,
+        41
+      ]
+    },
+    {
+      "model": "33B",
+      "total_GB_label": 24.7,
+      "fractions": [
+        0.7804878025141919,
+        0.03658533394159151,
+        0.03658543085972099,
+        0.1402438770275636,
+        0.006097555656931919
+      ],
+      "printed_MB_labels": {
+        "Model": 19302,
+        "Adapters": 877.5,
+        "Optimizer": 3510
+      },
+      "path_indices": [
+        11,
+        19,
+        27,
+        35,
+        43
+      ]
+    },
+    {
+      "model": "65B",
+      "total_GB_label": 45.0,
+      "fractions": [
+        0.8079268756589827,
+        0.030487778284659595,
+        0.033536580342657926,
+        0.1250000121147662,
+        0.0030487535989335906
+      ],
+      "printed_MB_labels": {
+        "Model": 37074,
+        "Adapters": 1440,
+        "Optimizer": 5760
+      },
+      "path_indices": [
+        13,
+        21,
+        29,
+        37,
+        45
+      ]
+    }
+  ]
+}

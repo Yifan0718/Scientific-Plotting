@@ -1,0 +1,1330 @@
+{
+  "case_id": "M02",
+  "style": "standard",
+  "canvas_mm": [
+    174,
+    90
+  ],
+  "nodes": [
+    {
+      "id": "image",
+      "center_mm": [
+        16,
+        71
+      ],
+      "size_mm": [
+        24,
+        24
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "patches",
+      "center_mm": [
+        71,
+        77
+      ],
+      "size_mm": [
+        74,
+        8
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "projection",
+      "center_mm": [
+        71,
+        62
+      ],
+      "size_mm": [
+        75,
+        10
+      ],
+      "label_tex": "Linear projection of flattened patches",
+      "kind": "box",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "token0",
+      "center_mm": [
+        36.0,
+        47
+      ],
+      "size_mm": [
+        6.3,
+        8
+      ],
+      "label_tex": "0",
+      "kind": "token",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "token1",
+      "center_mm": [
+        43.8,
+        47
+      ],
+      "size_mm": [
+        6.3,
+        8
+      ],
+      "label_tex": "1",
+      "kind": "token",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "token2",
+      "center_mm": [
+        51.6,
+        47
+      ],
+      "size_mm": [
+        6.3,
+        8
+      ],
+      "label_tex": "2",
+      "kind": "token",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "token3",
+      "center_mm": [
+        59.4,
+        47
+      ],
+      "size_mm": [
+        6.3,
+        8
+      ],
+      "label_tex": "3",
+      "kind": "token",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "token4",
+      "center_mm": [
+        67.2,
+        47
+      ],
+      "size_mm": [
+        6.3,
+        8
+      ],
+      "label_tex": "4",
+      "kind": "token",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "token5",
+      "center_mm": [
+        75.0,
+        47
+      ],
+      "size_mm": [
+        6.3,
+        8
+      ],
+      "label_tex": "5",
+      "kind": "token",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "token6",
+      "center_mm": [
+        82.8,
+        47
+      ],
+      "size_mm": [
+        6.3,
+        8
+      ],
+      "label_tex": "6",
+      "kind": "token",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "token7",
+      "center_mm": [
+        90.6,
+        47
+      ],
+      "size_mm": [
+        6.3,
+        8
+      ],
+      "label_tex": "7",
+      "kind": "token",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "token8",
+      "center_mm": [
+        98.4,
+        47
+      ],
+      "size_mm": [
+        6.3,
+        8
+      ],
+      "label_tex": "8",
+      "kind": "token",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "token9",
+      "center_mm": [
+        106.2,
+        47
+      ],
+      "size_mm": [
+        6.3,
+        8
+      ],
+      "label_tex": "9",
+      "kind": "token",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "encoder",
+      "center_mm": [
+        71,
+        31
+      ],
+      "size_mm": [
+        76,
+        12
+      ],
+      "label_tex": "Transformer encoder",
+      "kind": "model",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "head",
+      "center_mm": [
+        36,
+        15
+      ],
+      "size_mm": [
+        28,
+        10
+      ],
+      "label_tex": "MLP head",
+      "kind": "box",
+      "color": "ink",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "class",
+      "center_mm": [
+        11,
+        15
+      ],
+      "size_mm": [
+        17,
+        12
+      ],
+      "label_tex": "Class",
+      "kind": "document",
+      "color": "ink",
+      "fill": "paper"
+    },
+    {
+      "id": "embedded",
+      "center_mm": [
+        143,
+        83
+      ],
+      "size_mm": [
+        35,
+        8
+      ],
+      "label_tex": "Embedded patches",
+      "kind": "box",
+      "color": "ink",
+      "fill": "rosesoft"
+    },
+    {
+      "id": "norm1",
+      "center_mm": [
+        143,
+        71
+      ],
+      "size_mm": [
+        35,
+        8
+      ],
+      "label_tex": "Norm",
+      "kind": "box",
+      "color": "ink",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "attn",
+      "center_mm": [
+        143,
+        59
+      ],
+      "size_mm": [
+        35,
+        8
+      ],
+      "label_tex": "Multi-head attention",
+      "kind": "box",
+      "color": "ink",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "sum1",
+      "center_mm": [
+        143,
+        48
+      ],
+      "size_mm": [
+        5,
+        5
+      ],
+      "label_tex": "$+$",
+      "kind": "sum",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "norm2",
+      "center_mm": [
+        143,
+        37
+      ],
+      "size_mm": [
+        35,
+        8
+      ],
+      "label_tex": "Norm",
+      "kind": "box",
+      "color": "ink",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "mlp",
+      "center_mm": [
+        143,
+        26
+      ],
+      "size_mm": [
+        35,
+        8
+      ],
+      "label_tex": "MLP",
+      "kind": "box",
+      "color": "ink",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "sum2",
+      "center_mm": [
+        143,
+        15
+      ],
+      "size_mm": [
+        5,
+        5
+      ],
+      "label_tex": "$+$",
+      "kind": "sum",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "skip_attn_input",
+      "center_mm": [
+        143,
+        77.5
+      ],
+      "size_mm": [
+        0,
+        0
+      ],
+      "kind": "data_junction",
+      "label_tex": "",
+      "from_node": "embedded"
+    },
+    {
+      "id": "skip_mlp_input",
+      "center_mm": [
+        143,
+        43.5
+      ],
+      "size_mm": [
+        0,
+        0
+      ],
+      "kind": "data_junction",
+      "label_tex": "",
+      "from_node": "sum1"
+    },
+    {
+      "id": "layer_output",
+      "center_mm": [
+        143,
+        7
+      ],
+      "size_mm": [
+        0,
+        0
+      ],
+      "kind": "output_port",
+      "label_tex": ""
+    }
+  ],
+  "edges": [
+    {
+      "source": "image",
+      "target": "patches",
+      "points_mm": [
+        [
+          28.0,
+          71
+        ],
+        [
+          31,
+          71
+        ],
+        [
+          31,
+          77
+        ],
+        [
+          34.0,
+          77
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "patches",
+      "target": "projection",
+      "points_mm": [
+        [
+          71,
+          73.0
+        ],
+        [
+          71,
+          67.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "token0",
+      "target": "encoder",
+      "points_mm": [
+        [
+          36.0,
+          43.0
+        ],
+        [
+          36.0,
+          37.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projection",
+      "target": "token1",
+      "points_mm": [
+        [
+          43.8,
+          57.0
+        ],
+        [
+          43.8,
+          51.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "token1",
+      "target": "encoder",
+      "points_mm": [
+        [
+          43.8,
+          43.0
+        ],
+        [
+          43.8,
+          37.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projection",
+      "target": "token2",
+      "points_mm": [
+        [
+          51.6,
+          57.0
+        ],
+        [
+          51.6,
+          51.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "token2",
+      "target": "encoder",
+      "points_mm": [
+        [
+          51.6,
+          43.0
+        ],
+        [
+          51.6,
+          37.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projection",
+      "target": "token3",
+      "points_mm": [
+        [
+          59.4,
+          57.0
+        ],
+        [
+          59.4,
+          51.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "token3",
+      "target": "encoder",
+      "points_mm": [
+        [
+          59.4,
+          43.0
+        ],
+        [
+          59.4,
+          37.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projection",
+      "target": "token4",
+      "points_mm": [
+        [
+          67.2,
+          57.0
+        ],
+        [
+          67.2,
+          51.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "token4",
+      "target": "encoder",
+      "points_mm": [
+        [
+          67.2,
+          43.0
+        ],
+        [
+          67.2,
+          37.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projection",
+      "target": "token5",
+      "points_mm": [
+        [
+          75.0,
+          57.0
+        ],
+        [
+          75.0,
+          51.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "token5",
+      "target": "encoder",
+      "points_mm": [
+        [
+          75.0,
+          43.0
+        ],
+        [
+          75.0,
+          37.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projection",
+      "target": "token6",
+      "points_mm": [
+        [
+          82.8,
+          57.0
+        ],
+        [
+          82.8,
+          51.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "token6",
+      "target": "encoder",
+      "points_mm": [
+        [
+          82.8,
+          43.0
+        ],
+        [
+          82.8,
+          37.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projection",
+      "target": "token7",
+      "points_mm": [
+        [
+          90.6,
+          57.0
+        ],
+        [
+          90.6,
+          51.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "token7",
+      "target": "encoder",
+      "points_mm": [
+        [
+          90.6,
+          43.0
+        ],
+        [
+          90.6,
+          37.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projection",
+      "target": "token8",
+      "points_mm": [
+        [
+          98.4,
+          57.0
+        ],
+        [
+          98.4,
+          51.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "token8",
+      "target": "encoder",
+      "points_mm": [
+        [
+          98.4,
+          43.0
+        ],
+        [
+          98.4,
+          37.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projection",
+      "target": "token9",
+      "points_mm": [
+        [
+          106.2,
+          57.0
+        ],
+        [
+          106.2,
+          51.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "token9",
+      "target": "encoder",
+      "points_mm": [
+        [
+          106.2,
+          43.0
+        ],
+        [
+          106.2,
+          37.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "encoder",
+      "target": "head",
+      "points_mm": [
+        [
+          36,
+          25.0
+        ],
+        [
+          36,
+          20.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "head",
+      "target": "class",
+      "points_mm": [
+        [
+          22.0,
+          15
+        ],
+        [
+          19.5,
+          15
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "e",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "embedded",
+      "target": "norm1",
+      "points_mm": [
+        [
+          143,
+          79.0
+        ],
+        [
+          143,
+          75.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "norm1",
+      "target": "attn",
+      "points_mm": [
+        [
+          143,
+          67.0
+        ],
+        [
+          143,
+          63.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "attn",
+      "target": "sum1",
+      "points_mm": [
+        [
+          143,
+          55.0
+        ],
+        [
+          143,
+          50.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "sum1",
+      "target": "norm2",
+      "points_mm": [
+        [
+          143,
+          45.5
+        ],
+        [
+          143,
+          41.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "norm2",
+      "target": "mlp",
+      "points_mm": [
+        [
+          143,
+          33.0
+        ],
+        [
+          143,
+          30.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "mlp",
+      "target": "sum2",
+      "points_mm": [
+        [
+          143,
+          22.0
+        ],
+        [
+          143,
+          17.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "skip_attn_input",
+      "target": "sum1",
+      "points_mm": [
+        [
+          143.0,
+          77.5
+        ],
+        [
+          166,
+          77.5
+        ],
+        [
+          166,
+          48
+        ],
+        [
+          145.5,
+          48
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "e",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "skip_mlp_input",
+      "target": "sum2",
+      "points_mm": [
+        [
+          143.0,
+          43.5
+        ],
+        [
+          166,
+          43.5
+        ],
+        [
+          166,
+          15
+        ],
+        [
+          145.5,
+          15
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "e",
+      "color": "muted",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "sum2",
+      "target": "layer_output",
+      "points_mm": [
+        [
+          143,
+          12.5
+        ],
+        [
+          143,
+          7.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        71,
+        62
+      ],
+      "text_tex": "Linear projection of flattened patches",
+      "role": "small",
+      "width_mm": 71.8
+    },
+    {
+      "position_mm": [
+        36.0,
+        47
+      ],
+      "text_tex": "0",
+      "role": "small",
+      "width_mm": 3.0999999999999996
+    },
+    {
+      "position_mm": [
+        43.8,
+        47
+      ],
+      "text_tex": "1",
+      "role": "small",
+      "width_mm": 3.0999999999999996
+    },
+    {
+      "position_mm": [
+        51.6,
+        47
+      ],
+      "text_tex": "2",
+      "role": "small",
+      "width_mm": 3.0999999999999996
+    },
+    {
+      "position_mm": [
+        59.4,
+        47
+      ],
+      "text_tex": "3",
+      "role": "small",
+      "width_mm": 3.0999999999999996
+    },
+    {
+      "position_mm": [
+        67.2,
+        47
+      ],
+      "text_tex": "4",
+      "role": "small",
+      "width_mm": 3.0999999999999996
+    },
+    {
+      "position_mm": [
+        75.0,
+        47
+      ],
+      "text_tex": "5",
+      "role": "small",
+      "width_mm": 3.0999999999999996
+    },
+    {
+      "position_mm": [
+        82.8,
+        47
+      ],
+      "text_tex": "6",
+      "role": "small",
+      "width_mm": 3.0999999999999996
+    },
+    {
+      "position_mm": [
+        90.6,
+        47
+      ],
+      "text_tex": "7",
+      "role": "small",
+      "width_mm": 3.0999999999999996
+    },
+    {
+      "position_mm": [
+        98.4,
+        47
+      ],
+      "text_tex": "8",
+      "role": "small",
+      "width_mm": 3.0999999999999996
+    },
+    {
+      "position_mm": [
+        106.2,
+        47
+      ],
+      "text_tex": "9",
+      "role": "small",
+      "width_mm": 3.0999999999999996
+    },
+    {
+      "position_mm": [
+        71,
+        31
+      ],
+      "text_tex": "Transformer encoder",
+      "role": "label",
+      "width_mm": 72.8
+    },
+    {
+      "position_mm": [
+        36,
+        15
+      ],
+      "text_tex": "MLP head",
+      "role": "label",
+      "width_mm": 24.8
+    },
+    {
+      "position_mm": [
+        11,
+        15
+      ],
+      "text_tex": "Class",
+      "role": "label",
+      "width_mm": 13.8
+    },
+    {
+      "position_mm": [
+        11,
+        48
+      ],
+      "text_tex": "Patch +\\\\position",
+      "role": "small",
+      "width_mm": 20
+    },
+    {
+      "position_mm": [
+        38,
+        88
+      ],
+      "text_tex": "0: learned class token",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        31.5,
+        22.5
+      ],
+      "text_tex": "0",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        143,
+        83
+      ],
+      "text_tex": "Embedded patches",
+      "role": "small",
+      "width_mm": 31.8
+    },
+    {
+      "position_mm": [
+        143,
+        71
+      ],
+      "text_tex": "Norm",
+      "role": "small",
+      "width_mm": 31.8
+    },
+    {
+      "position_mm": [
+        143,
+        59
+      ],
+      "text_tex": "Multi-head attention",
+      "role": "small",
+      "width_mm": 31.8
+    },
+    {
+      "position_mm": [
+        143,
+        48
+      ],
+      "text_tex": "$+$",
+      "role": "label",
+      "width_mm": 3.8
+    },
+    {
+      "position_mm": [
+        143,
+        37
+      ],
+      "text_tex": "Norm",
+      "role": "small",
+      "width_mm": 31.8
+    },
+    {
+      "position_mm": [
+        143,
+        26
+      ],
+      "text_tex": "MLP",
+      "role": "small",
+      "width_mm": 31.8
+    },
+    {
+      "position_mm": [
+        143,
+        15
+      ],
+      "text_tex": "$+$",
+      "role": "label",
+      "width_mm": 3.8
+    },
+    {
+      "position_mm": [
+        124,
+        17
+      ],
+      "text_tex": "$L\\times$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        143,
+        3.4
+      ],
+      "text_tex": "Transformer encoder",
+      "role": "panel",
+      "width_mm": null
+    }
+  ],
+  "groups": [
+    {
+      "box_mm": [
+        118,
+        9,
+        53,
+        69.5
+      ],
+      "label_tex": ""
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/source_xref_309.png",
+      "center_mm": [
+        16,
+        71
+      ],
+      "max_size_mm": [
+        24,
+        24
+      ]
+    },
+    {
+      "path": "assets/source_xref_310.png",
+      "center_mm": [
+        71,
+        77
+      ],
+      "max_size_mm": [
+        74,
+        8
+      ]
+    }
+  ],
+  "model_port_marks": []
+}

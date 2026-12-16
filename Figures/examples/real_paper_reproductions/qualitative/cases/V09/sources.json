@@ -1,0 +1,1583 @@
+{
+  "paper": {
+    "key": "real_v09",
+    "title": "VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models",
+    "authors": [
+      "Ajay Jain",
+      "Amber Xie",
+      "Pieter Abbeel"
+    ],
+    "year": 2023,
+    "venue": "CVPR 2023",
+    "url": "https://arxiv.org/pdf/2211.11319v1"
+  },
+  "examined_version": "arXiv:2211.11319v1, 21 November 2022, 13 PDF pages; formal venue CVPR 2023.",
+  "figure_number": "1",
+  "pdf_page_1based": 1,
+  "source_pdf_url": "https://arxiv.org/pdf/2211.11319v1",
+  "source_pdf_sha256": "297122a09d0d365f3a6abe6495467875261b42daa0203ac5661522ac0c07c39a",
+  "original_figure_bbox_pdf_pt": [
+    49,
+    153,
+    547,
+    397
+  ],
+  "original_figure_complete": true,
+  "style": "text_to_svg_method_by_prompt_matrix",
+  "license": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Ajay Jain; Amber Xie; Pieter Abbeel. VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models. CVPR 2023, 2023. Figure 1.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://arxiv.org/pdf/2211.11319v1"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "method0_prompt0",
+      "file": "assets/method0_prompt0.png",
+      "meaning": "Method row 1, prompt column 1: Tower",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          807,
+          334,
+          1319,
+          846
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          807,
+          334,
+          1319,
+          846
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "29589e283de5746fa4b1d36f837044af443aea6ae036bb3a63c279c89c7e57c9",
+      "asset_file_sha256": "23ddf47c8c726b98c849d1370bfa3a428ec693bef2f37073591b8fad6f89eb42",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method0_prompt1",
+      "file": "assets/method0_prompt1.png",
+      "meaning": "Method row 1, prompt column 2: Horse + car",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1327,
+          334,
+          1839,
+          846
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1327,
+          334,
+          1839,
+          846
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "9df808a4aa6b49a390b890aee9113bdb82467e2f5051e30c97732d7206cfdcf6",
+      "asset_file_sha256": "de8656d5455e571754a161e038dda468d693074ef04a584b98b01b055c44fc73",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method0_prompt2",
+      "file": "assets/method0_prompt2.png",
+      "meaning": "Method row 1, prompt column 3: Avocado chair",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1847,
+          334,
+          2359,
+          846
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1847,
+          334,
+          2359,
+          846
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "5ba560ea603e5e13a24e67c9ff820a0e227ff3b0f28c91d9dd211496fbcfc834",
+      "asset_file_sha256": "33b4b7c10c94fe631ace7b36e08f1f71e992b1efc5b738520a3e01ebe99bcd2c",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method0_prompt3",
+      "file": "assets/method0_prompt3.png",
+      "meaning": "Method row 1, prompt column 4: Knight",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2367,
+          334,
+          2879,
+          846
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          2367,
+          334,
+          2879,
+          846
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "952f695c8b2dbf3b84e0ed5e42549b64352fd3251cee4adfa9cb2093744e1a5f",
+      "asset_file_sha256": "114ddfe1ea687fd7f030d7dd79d43d0d50a0d45929d1433967ee7eda8738ba25",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method0_prompt4",
+      "file": "assets/method0_prompt4.png",
+      "meaning": "Method row 1, prompt column 5: Shiba",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2887,
+          334,
+          3399,
+          846
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          2887,
+          334,
+          3399,
+          846
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "7df8aac5d6b887083eaadb18210015ccd57f07fd709b8636c718a7df3605ea11",
+      "asset_file_sha256": "f929514f1f989221a17ad1d81f244b60bac10ed0c1f2b44840efe0e0a638df04",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method0_prompt5",
+      "file": "assets/method0_prompt5.png",
+      "meaning": "Method row 1, prompt column 6: Fox cellist",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3407,
+          334,
+          3919,
+          846
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          3407,
+          334,
+          3919,
+          846
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "6f0889bcbf3b5681ae466e52369437ba6c63d1e33e76206a28d26fb62aca2f06",
+      "asset_file_sha256": "fec84889222a03ef7443a58127c0b434b17037c1d018d7180afc29815c4e79ea",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method0_prompt6",
+      "file": "assets/method0_prompt6.png",
+      "meaning": "Method row 1, prompt column 7: Pyramids",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3927,
+          334,
+          4439,
+          846
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          3927,
+          334,
+          4439,
+          846
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "5a7a503329374d0471110e2cd48c2b82f18ec09b6471c04c91c2f10bca4b6508",
+      "asset_file_sha256": "99dd059a4a54c6a992a81a8ffd0a49884456b64e16aebe76cb57a507b3c6d6b4",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method0_prompt7",
+      "file": "assets/method0_prompt7.png",
+      "meaning": "Method row 1, prompt column 8: Bicycle",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          4447,
+          334,
+          4959,
+          846
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          4447,
+          334,
+          4959,
+          846
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "c16387d26e528fe4a3c764d48734f8fd8fb19790aab609f203def92e06083af6",
+      "asset_file_sha256": "4111dc99dbf5824f61527e69c4b5dd458ee5691555527024fcf411a5e59e3344",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method1_prompt0",
+      "file": "assets/method1_prompt0.png",
+      "meaning": "Method row 2, prompt column 1: Tower",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          807,
+          854,
+          1319,
+          1366
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          807,
+          854,
+          1319,
+          1366
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "fce3eac7386163dad8cc87e2c0b0ba284dea6a289da7ee5bb85432c32b166646",
+      "asset_file_sha256": "904d54095ae0a9a9767a34a4ac4b028bd85bb7aca05cf5868fc386e1b0579a74",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method1_prompt1",
+      "file": "assets/method1_prompt1.png",
+      "meaning": "Method row 2, prompt column 2: Horse + car",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1327,
+          854,
+          1839,
+          1366
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1327,
+          854,
+          1839,
+          1366
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "2c73ee2be7c1810165641821219f507d8416790935d34b35424ff9af8b74e9da",
+      "asset_file_sha256": "ce008369fcba5d11bc6d3c60256c392f26f392db0270accdcdea3b45b75e008b",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method1_prompt2",
+      "file": "assets/method1_prompt2.png",
+      "meaning": "Method row 2, prompt column 3: Avocado chair",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1847,
+          854,
+          2359,
+          1366
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1847,
+          854,
+          2359,
+          1366
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "971ddcbff4495d4e31df913934d00460622c3b3882cd3f9adfa37614e047c3dd",
+      "asset_file_sha256": "499d8c4d04f121aab218197edbb761120801f56193fffa0c686a42c77ac7dfd6",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method1_prompt3",
+      "file": "assets/method1_prompt3.png",
+      "meaning": "Method row 2, prompt column 4: Knight",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2367,
+          854,
+          2879,
+          1366
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          2367,
+          854,
+          2879,
+          1366
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "ab6dd9a213b0e52d109c12232639d25c0a2b5c7780a79bd614354b7a5f10577f",
+      "asset_file_sha256": "65082526eeb933c703457e2ac74e134b36880cd59152d4761dd8fd0d4c3d8e2c",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method1_prompt4",
+      "file": "assets/method1_prompt4.png",
+      "meaning": "Method row 2, prompt column 5: Shiba",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2887,
+          854,
+          3399,
+          1366
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          2887,
+          854,
+          3399,
+          1366
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "5825104e8803794c2f0e2667921e1f4e636cb15d2d7c29870bf08c496451c5b4",
+      "asset_file_sha256": "95c77f0c2f58d07eb59fe903b058adef370adcd8acc481393753fcdf5fe6b05e",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method1_prompt5",
+      "file": "assets/method1_prompt5.png",
+      "meaning": "Method row 2, prompt column 6: Fox cellist",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3407,
+          854,
+          3919,
+          1366
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          3407,
+          854,
+          3919,
+          1366
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "0596251e10a86cde8043161a089fdc55532583525d99c161ef1a5694fefe6257",
+      "asset_file_sha256": "6dbed537fa2974b5199ba9dbe607363e9a19943acce4373de21127c7ed2ec812",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method1_prompt6",
+      "file": "assets/method1_prompt6.png",
+      "meaning": "Method row 2, prompt column 7: Pyramids",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3927,
+          854,
+          4439,
+          1366
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          3927,
+          854,
+          4439,
+          1366
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "b6c5e41fd33a2827ab466bb73b585a3f7023840be3d80682115ea3c59af6ac69",
+      "asset_file_sha256": "f9c625e263996d35e7119422f5cbb697753b667d84323ccce90a04ec8202b9b6",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method1_prompt7",
+      "file": "assets/method1_prompt7.png",
+      "meaning": "Method row 2, prompt column 8: Bicycle",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          4447,
+          854,
+          4959,
+          1366
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          4447,
+          854,
+          4959,
+          1366
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "38c4ba7db9628e2686f57db5dcb8e10116a39ae8cb8c638539f697449c50001a",
+      "asset_file_sha256": "473fd1d9f5ca1bfa9f35d7ca29ee0e15c75866ce9e0820ea21e0acc70c83c8c0",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method2_prompt0",
+      "file": "assets/method2_prompt0.png",
+      "meaning": "Method row 3, prompt column 1: Tower",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          807,
+          1374,
+          1319,
+          1886
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          807,
+          1374,
+          1319,
+          1886
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "977d5c776a50da854025d6030a1173ad1cd2a72e6ef2689dfd670aaa976073fb",
+      "asset_file_sha256": "c1f0958f6025eacf729bc4c6cbedaa17ce93b3b632bd238f189b2daaf37fa477",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method2_prompt1",
+      "file": "assets/method2_prompt1.png",
+      "meaning": "Method row 3, prompt column 2: Horse + car",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1327,
+          1374,
+          1839,
+          1886
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1327,
+          1374,
+          1839,
+          1886
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "2a8e05ad640b4c0138f5d90e046123f5fdbfa6b449991e87ec40525538561c90",
+      "asset_file_sha256": "9665be5e889f62095c50f262d2ec2f2e1f8e8c9b024c40609602695c7fbf7f9d",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method2_prompt2",
+      "file": "assets/method2_prompt2.png",
+      "meaning": "Method row 3, prompt column 3: Avocado chair",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1847,
+          1374,
+          2359,
+          1886
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1847,
+          1374,
+          2359,
+          1886
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "78bcf3732b3e5026a4e5e5fbd8cd2dee8b3350ef401bcd0802b506421022fe7e",
+      "asset_file_sha256": "3b0536cb0317fac93c7eafffc67fa8589a33d5c98c5c5cc5b06ea92830069dd5",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method2_prompt3",
+      "file": "assets/method2_prompt3.png",
+      "meaning": "Method row 3, prompt column 4: Knight",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2367,
+          1374,
+          2879,
+          1886
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          2367,
+          1374,
+          2879,
+          1886
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "741ddb5330de2194d9d22eb6875a06c4c48d70130ca8e818be701b491f56942a",
+      "asset_file_sha256": "cc5ad07d3be74e707bee51c24f6bac5acbb9a295da2729d079c66cd8399de5a9",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method2_prompt4",
+      "file": "assets/method2_prompt4.png",
+      "meaning": "Method row 3, prompt column 5: Shiba",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2887,
+          1374,
+          3399,
+          1886
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          2887,
+          1374,
+          3399,
+          1886
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "3fdfa781276ad14ebc40cc903c6007c43841412bcc5d587e2ca42ea832a83fe9",
+      "asset_file_sha256": "4741d81c6c5cd0c1d081898cfcea0c1078d7ca1cd9c479997ebbfb5b8e76550f",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method2_prompt5",
+      "file": "assets/method2_prompt5.png",
+      "meaning": "Method row 3, prompt column 6: Fox cellist",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3407,
+          1374,
+          3919,
+          1886
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          3407,
+          1374,
+          3919,
+          1886
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "50c0f1ed08cb880d275e2517e7f228b6b93811a49b443bcb27e50c0d3860bf5d",
+      "asset_file_sha256": "24a728009ccef42ea81dd6580adeda13c3df2fc8f60d78305360999aa5eba79b",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method2_prompt6",
+      "file": "assets/method2_prompt6.png",
+      "meaning": "Method row 3, prompt column 7: Pyramids",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3927,
+          1374,
+          4439,
+          1886
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          3927,
+          1374,
+          4439,
+          1886
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "122858e924b6b9208012a59e605870fdbdd2a1c6f14c1bbe318bf10c52066c23",
+      "asset_file_sha256": "7ba6d2e85e8077f68b05fbacd0771d12e94352473c084fe2461565f0d4f0ac47",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method2_prompt7",
+      "file": "assets/method2_prompt7.png",
+      "meaning": "Method row 3, prompt column 8: Bicycle",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          4447,
+          1374,
+          4959,
+          1886
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          4447,
+          1374,
+          4959,
+          1886
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "4c5f92357dc17a323c8569b4e3722daf30563d3a09acb94849b83f2dd704023a",
+      "asset_file_sha256": "7fd73b804d01e8aa3edacb66f1da70ad24cd7bdb551ed89c187dbaba132f4128",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method3_prompt0",
+      "file": "assets/method3_prompt0.png",
+      "meaning": "Method row 4, prompt column 1: Tower",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          807,
+          1894,
+          1319,
+          2406
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          807,
+          1894,
+          1319,
+          2406
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "8af60506948d7c2fafbdb73ac73c85e6767a1300aaf5eac919caebe670814ee3",
+      "asset_file_sha256": "2bd938fd7414de1377039d92b4a3a1ef7eee6bb7d8a8ab87f2d9a247b3675f16",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method3_prompt1",
+      "file": "assets/method3_prompt1.png",
+      "meaning": "Method row 4, prompt column 2: Horse + car",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1327,
+          1894,
+          1839,
+          2406
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1327,
+          1894,
+          1839,
+          2406
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "a3b252da249d5807f1d55d15ff98bdd6875036b9650f145489bb019a54b65d9e",
+      "asset_file_sha256": "fd4385e61659e7eccde2ed6b55a2fe8ec3243a27ee3e904cdbf8db466bbe7bd4",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method3_prompt2",
+      "file": "assets/method3_prompt2.png",
+      "meaning": "Method row 4, prompt column 3: Avocado chair",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          1847,
+          1894,
+          2359,
+          2406
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          1847,
+          1894,
+          2359,
+          2406
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "810e8eed22a36220b49800ceb21cad28be5e5e0dbb09635d549c114f35fbf3cb",
+      "asset_file_sha256": "f4212471618008b8b2241b31987e7186266ff89b15a4d57c910c7314eaa40634",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method3_prompt3",
+      "file": "assets/method3_prompt3.png",
+      "meaning": "Method row 4, prompt column 4: Knight",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2367,
+          1894,
+          2879,
+          2406
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          2367,
+          1894,
+          2879,
+          2406
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "6629dfdc3f6a464085f6779b0227ecbf917c95d6b4229d4689dfdc935932762a",
+      "asset_file_sha256": "9b47f395d62abed3c90b450f03945d2f9d835577651d92c8fe70d7b9801338f9",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method3_prompt4",
+      "file": "assets/method3_prompt4.png",
+      "meaning": "Method row 4, prompt column 5: Shiba",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          2887,
+          1894,
+          3399,
+          2406
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          2887,
+          1894,
+          3399,
+          2406
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "7e2683cc3b9717f7a530debbb431cc629fdbb876a83d52696b95b5e94fb267c3",
+      "asset_file_sha256": "372202a06fe19667ad45f1bcfafb05ad337801447a09f5057d393547c7bb2c59",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method3_prompt5",
+      "file": "assets/method3_prompt5.png",
+      "meaning": "Method row 4, prompt column 6: Fox cellist",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3407,
+          1894,
+          3919,
+          2406
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          3407,
+          1894,
+          3919,
+          2406
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "a69fe15d07004ce10f918e66bb7cb04c50666c1164b341545bcadb40bd8cf873",
+      "asset_file_sha256": "0144dc2b1ed29c79e8f0bd63126519c19cb681d74deaf24a4d3b9409bcc2565d",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method3_prompt6",
+      "file": "assets/method3_prompt6.png",
+      "meaning": "Method row 4, prompt column 7: Pyramids",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          3927,
+          1894,
+          4439,
+          2406
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          3927,
+          1894,
+          4439,
+          2406
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "4faa0246696c0d14f2095926b02cabe619f04af607b12154b3e1f8a959576138",
+      "asset_file_sha256": "e9b819f16a296d13b48d18d4e94682a6068bda486286fec451b4164a2b62b171",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    },
+    {
+      "asset_id": "method3_prompt7",
+      "file": "assets/method3_prompt7.png",
+      "meaning": "Method row 4, prompt column 8: Bicycle",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          4447,
+          1894,
+          4959,
+          2406
+        ]
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 112,
+        "source_bbox_pdf_pt": [
+          48.979461669921875,
+          152.9649200439453,
+          546.18212890625,
+          396.9717712402344
+        ],
+        "native_dimensions": [
+          4978,
+          2443
+        ],
+        "soft_mask_xref": 161,
+        "explicit_xref_override": null,
+        "resource_name": null,
+        "crop_px": [
+          4447,
+          1894,
+          4959,
+          2406
+        ]
+      },
+      "decoded_source_pixel_sha256": "a5ec73fb9ffd5562543b8ae3ffa53c7a557c4005b040e52d912db7ca19a9aa01",
+      "asset_pixel_sha256": "aa0f183989b9f6ea7c37ab480689aaee40e838776c75cc68cd20aa192767c777",
+      "asset_file_sha256": "84aade857c7c1560fcee1789ece10def84141534c6c0ad0a76da482d086a68ce",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "none; selection/cropping only; source alpha if any composited on white"
+    }
+  ],
+  "native_author_prompt_text_assets": [
+    {
+      "asset_id": "japanese_prompt",
+      "file": "assets/japanese_prompt.png",
+      "meaning": "Exact original Japanese author input 自転車, rendered as embedded native PDF text; PNG is browser preview only.",
+      "asset_file_sha256": "61dc6dfe27b3b1476145334006055d69b161766f71d092b73caccf7ea5493303",
+      "asset_pixel_sha256": "07a2eda47e0d2e9b398630ae93887b70e601745e23b7e7fbff6c8488896676e8",
+      "dimensions": [
+        212,
+        68
+      ],
+      "pixel_identity_verified": false,
+      "scientific_image_output": false,
+      "pixel_edits": "Not an extracted scientific output: deterministic preview of the exact native-text PDF.",
+      "native_text_asset": {
+        "expected_text": "自転車",
+        "preview_dpi": 600,
+        "pdf_sha256": "424197900f52a828c14fee37567e7367e37f331b9a3b528723e951020c4bbc39",
+        "tex_sha256": "530ca87573816838570c9e3f33a096816e4486872ccfc45189cc5351c2808a26",
+        "metadata_sha256": "6a8aca565f71110e25b3e09e4fec3fdc683c0e11f6e375728c69aaa5b0c389e4",
+        "source_pdf_sha256": "297122a09d0d365f3a6abe6495467875261b42daa0203ac5661522ac0c07c39a",
+        "source_pdf_page_1based": 1
+      }
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "2c40208e9594c761de3de12a7aa0b6f570711e9eac001fbce0ab49e896f1efef",
+    "bbox_pdf_pt": [
+      49.0,
+      153.0,
+      547.0,
+      397.0
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "caption_regions_excluded": [],
+    "usage": "comparison only; never placed in the reconstructed figure"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "reconstruction_notes": [
+    "Extract each of the 32 scientific output cells separately.",
+    "Retain every original prompt verbatim, including relations and the Japanese prompt; coordinate native row and column text."
+  ]
+}

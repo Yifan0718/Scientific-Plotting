@@ -1,0 +1,56 @@
+{
+  "case_id": "M21",
+  "paper_title": "Decision Transformer: Reinforcement Learning via Sequence Modeling",
+  "year": 2021,
+  "source_url": "https://arxiv.org/abs/2106.01345v1",
+  "pdf_url": "https://arxiv.org/pdf/2106.01345v1",
+  "pdf_sha256": "58ebbc02e9cade623ce2c36ee725afc3756290820c6c5e60e88bd7c381371b24",
+  "version": "v1",
+  "original_figure": 1,
+  "pdf_page_1based": 1,
+  "original_crop_pdf_bp": [
+    108,
+    453,
+    504,
+    640
+  ],
+  "source_kind": "original_figure",
+  "original_width_mm": 139.7,
+  "attribution": "Scientific reconstruction of Decision Transformer: Reinforcement Learning via Sequence Modeling, original Fig. 1; no new experimental run is represented.",
+  "source_assets": [
+    {
+      "path": "assets/atari_frame.jpeg",
+      "pdf_xref": 170,
+      "pdf_page_1based": 1,
+      "dimensions_px": [
+        480,
+        360
+      ],
+      "sha256": "a201c41bd8f059f3be440f8ff67157a8b2675f273c51ae0a49254c7db7eda8cc",
+      "extraction": "PyMuPDF Document.extract_image; embedded image bytes, no crop, no recoloring, no generative operation",
+      "placements_pdf_bp": [
+        [
+          318.391357421875,
+          588.29345703125,
+          375.9615173339844,
+          623.8168334960938
+        ]
+      ]
+    }
+  ],
+  "authors": [
+    "Lili Chen",
+    "Kevin Lu",
+    "Aravind Rajeswaran",
+    "Kimin Lee",
+    "Aditya Grover",
+    "Michael Laskin",
+    "Pieter Abbeel",
+    "Aravind Srinivas",
+    "Igor Mordatch"
+  ],
+  "style": "standard sequence-model architecture",
+  "method_reading": "Figure 1, PDF page 1; Section 3, PDF pages 4–5: trajectory representation and Eq. (2) on p. 4; architecture, training and Algorithm 1 on p. 5",
+  "original_reference_sha256": "b61b0d59ba8135ef7eada22447fc55e45115b98af3c35a861e5aa43412739f56",
+  "license_status": "Primary paper attribution and exact source identity retained; no third-party full PDF redistributed."
+}

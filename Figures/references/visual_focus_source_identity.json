@@ -1,0 +1,74 @@
+{
+  "inspection_date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "scope": "Figure-page research; not full-paper reproduction",
+  "pdf_files_redistributed": false,
+  "records": [
+    {
+      "title": "Restormer",
+      "version": "CVPR 2022 CVF publication",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Zamir_Restormer_Efficient_Transformer_for_High-Resolution_Image_Restoration_CVPR_2022_paper.pdf",
+      "pdf_sha256": "dd4e58b67d5a1628f7a140b1132c8b80e5a188153adea268b94c85fee039ddf8",
+      "pdf_bytes": 7635953,
+      "page_count": 12,
+      "actually_viewed": [
+        {
+          "pdf_page_1based": 1,
+          "render_sha256": "3d246593cea41e9178217befbf7aee2dfa281d16f5e57c9e86428faf8604a157",
+          "method": "Downloaded original PDF; rendered with PyMuPDF; root inspected rendered PNG using view_image",
+          "render_name": "restormer_page_1.png"
+        },
+        {
+          "pdf_page_1based": 3,
+          "render_sha256": "fbf37d76faf3ef5f017dd3a6d12ea01c6edbc38cd4c1dd9980f9e5a7220a3838",
+          "method": "Downloaded original PDF; rendered with PyMuPDF; root inspected rendered PNG using view_image",
+          "render_name": "restormer_page_3.png"
+        },
+        {
+          "pdf_page_1based": 6,
+          "render_sha256": "9af3267bd239cdde135a5ff4d5a53577cb4f32f37fc73e9e68c86e623bf048a5",
+          "method": "Downloaded original PDF; rendered with PyMuPDF; root inspected rendered PNG using view_image",
+          "render_name": "restormer_page_6.png"
+        }
+      ]
+    },
+    {
+      "title": "EfficientViT",
+      "version": "ICCV 2023 CVF publication",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Cai_EfficientViT_Lightweight_Multi-Scale_Attention_for_High-Resolution_Dense_Prediction_ICCV_2023_paper.pdf",
+      "pdf_sha256": "e4af18e019ff428075ad50dfccfa4ef4dd660868e2ad1e5164ea9ce458043a8d",
+      "pdf_bytes": 6721096,
+      "page_count": 12,
+      "actually_viewed": [
+        {
+          "pdf_page_1based": 1,
+          "render_sha256": "85561150b5189fa2445db1e6f0ac7a3a83adb0e21ac88afe099a43f386bd0402",
+          "method": "Downloaded original PDF; rendered with PyMuPDF; root inspected rendered PNG using view_image",
+          "render_name": "efficientvit_page_1.png"
+        },
+        {
+          "pdf_page_1based": 2,
+          "render_sha256": "c170b9ad219017b48ea627f94a8d7c31897681e5915253cc3ab0dbf4c9c997c6",
+          "method": "Downloaded original PDF; rendered with PyMuPDF; root inspected rendered PNG using view_image",
+          "render_name": "efficientvit_page_2.png"
+        }
+      ]
+    },
+    {
+      "title": "EfficientViT",
+      "version": "arXiv v3, 2023-04-06, MIT mirror",
+      "source_url": "https://cap.csail.mit.edu/sites/default/files/research-pdfs/2205.14756.pdf",
+      "pdf_sha256": "b5c53d8748212419d86d78e3ef63b46f76f065b02a516825d68ab77789c6f0f8",
+      "pdf_bytes": 1061950,
+      "page_count": 10,
+      "actually_viewed": [
+        {
+          "pdf_page_1based": 2,
+          "render_sha256": "a4851bb79c277f9ee64d3df645e09c8b03bd5f65a06ae8b3d0b3967c99c74a39",
+          "method": "Downloaded original PDF; rendered with PyMuPDF; root inspected rendered PNG using view_image",
+          "render_name": "efficientvit_v3_page_2.png"
+        }
+      ]
+    }
+  ]
+}

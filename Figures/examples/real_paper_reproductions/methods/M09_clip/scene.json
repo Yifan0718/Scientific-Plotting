@@ -1,0 +1,897 @@
+{
+  "case_id": "M09",
+  "style": "standard",
+  "canvas_mm": [
+    174,
+    99
+  ],
+  "nodes": [
+    {
+      "id": "text",
+      "center_mm": [
+        16,
+        23
+      ],
+      "size_mm": [
+        25,
+        18
+      ],
+      "label_tex": "Pepper the\\\\aussie pup",
+      "kind": "document",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "text_encoder",
+      "center_mm": [
+        49,
+        23
+      ],
+      "size_mm": [
+        27,
+        19
+      ],
+      "label_tex": "Text\\\\encoder",
+      "kind": "trapezoid",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "image",
+      "center_mm": [
+        16,
+        82
+      ],
+      "size_mm": [
+        19,
+        19
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "image_encoder",
+      "center_mm": [
+        16,
+        57
+      ],
+      "size_mm": [
+        27,
+        19
+      ],
+      "label_tex": "Image\\\\encoder",
+      "kind": "trapezoid",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "matrix",
+      "center_mm": [
+        51,
+        59
+      ],
+      "size_mm": [
+        31,
+        31
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim00",
+      "center_mm": [
+        39.4,
+        47.4
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "sim01",
+      "center_mm": [
+        47.15,
+        47.4
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim02",
+      "center_mm": [
+        54.9,
+        47.4
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim03",
+      "center_mm": [
+        62.65,
+        47.4
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim10",
+      "center_mm": [
+        39.4,
+        55.15
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim11",
+      "center_mm": [
+        47.15,
+        55.15
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "sim12",
+      "center_mm": [
+        54.9,
+        55.15
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim13",
+      "center_mm": [
+        62.65,
+        55.15
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim20",
+      "center_mm": [
+        39.4,
+        62.9
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim21",
+      "center_mm": [
+        47.15,
+        62.9
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim22",
+      "center_mm": [
+        54.9,
+        62.9
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "sim23",
+      "center_mm": [
+        62.65,
+        62.9
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim30",
+      "center_mm": [
+        39.4,
+        70.65
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim31",
+      "center_mm": [
+        47.15,
+        70.65
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim32",
+      "center_mm": [
+        54.9,
+        70.65
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "white"
+    },
+    {
+      "id": "sim33",
+      "center_mm": [
+        62.65,
+        70.65
+      ],
+      "size_mm": [
+        7.5,
+        7.5
+      ],
+      "label_tex": "",
+      "kind": "data",
+      "color": "rule",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "labels",
+      "center_mm": [
+        90,
+        26
+      ],
+      "size_mm": [
+        22,
+        30
+      ],
+      "label_tex": "plane\\\\car\\\\dog\\\\bird",
+      "kind": "document",
+      "color": "ink",
+      "fill": "paper"
+    },
+    {
+      "id": "prompts",
+      "center_mm": [
+        120,
+        26
+      ],
+      "size_mm": [
+        30,
+        18
+      ],
+      "label_tex": "A photo of\\\\a \\{label\\}.",
+      "kind": "document",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "text_encoder_test",
+      "center_mm": [
+        153,
+        26
+      ],
+      "size_mm": [
+        28,
+        20
+      ],
+      "label_tex": "Text\\\\encoder",
+      "kind": "trapezoid",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "classifier",
+      "center_mm": [
+        151,
+        49
+      ],
+      "size_mm": [
+        39,
+        11
+      ],
+      "label_tex": "$T_{\\rm plane}\\quad T_{\\rm car}\\quad T_{\\rm dog}\\quad T_{\\rm bird}$",
+      "kind": "data",
+      "color": "violet",
+      "fill": "violetsoft"
+    },
+    {
+      "id": "test_image",
+      "center_mm": [
+        90,
+        79
+      ],
+      "size_mm": [
+        19,
+        19
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    },
+    {
+      "id": "image_encoder_test",
+      "center_mm": [
+        119,
+        79
+      ],
+      "size_mm": [
+        27,
+        19
+      ],
+      "label_tex": "Image\\\\encoder",
+      "kind": "trapezoid",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "similarity",
+      "center_mm": [
+        151,
+        78
+      ],
+      "size_mm": [
+        29,
+        15
+      ],
+      "label_tex": "Similarity",
+      "kind": "box",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "prediction",
+      "center_mm": [
+        151,
+        94
+      ],
+      "size_mm": [
+        29,
+        7
+      ],
+      "label_tex": "dog",
+      "kind": "document",
+      "color": "amber",
+      "fill": "ambersoft"
+    }
+  ],
+  "edges": [
+    {
+      "source": "text",
+      "target": "text_encoder",
+      "points_mm": [
+        [
+          28.5,
+          23
+        ],
+        [
+          35.5,
+          23
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "image",
+      "target": "image_encoder",
+      "points_mm": [
+        [
+          16,
+          72.5
+        ],
+        [
+          16,
+          64.3625
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "image_encoder",
+      "target": "matrix",
+      "points_mm": [
+        [
+          29.5,
+          57
+        ],
+        [
+          35.5,
+          59
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "text_encoder",
+      "target": "matrix",
+      "points_mm": [
+        [
+          49,
+          30.3625
+        ],
+        [
+          49,
+          35
+        ],
+        [
+          51,
+          35
+        ],
+        [
+          51,
+          43.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "violet",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "labels",
+      "target": "prompts",
+      "points_mm": [
+        [
+          101.0,
+          26
+        ],
+        [
+          105.0,
+          26
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "prompts",
+      "target": "text_encoder_test",
+      "points_mm": [
+        [
+          135.0,
+          26
+        ],
+        [
+          139.0,
+          26
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "text_encoder_test",
+      "target": "classifier",
+      "points_mm": [
+        [
+          153,
+          33.75
+        ],
+        [
+          151,
+          43.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "violet",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "test_image",
+      "target": "image_encoder_test",
+      "points_mm": [
+        [
+          99.5,
+          79
+        ],
+        [
+          105.5,
+          79
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "image_encoder_test",
+      "target": "similarity",
+      "points_mm": [
+        [
+          132.5,
+          79
+        ],
+        [
+          136.5,
+          78
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "teal",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "classifier",
+      "target": "similarity",
+      "points_mm": [
+        [
+          151,
+          54.5
+        ],
+        [
+          151,
+          70.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "violet",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "similarity",
+      "target": "prediction",
+      "points_mm": [
+        [
+          151,
+          85.5
+        ],
+        [
+          151,
+          90.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "s",
+      "target_port": "n",
+      "color": "amber",
+      "arrow": true,
+      "line_style": ""
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        3,
+        5
+      ],
+      "text_tex": "(a) Contrastive pre-training",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        80,
+        5
+      ],
+      "text_tex": "(b) Build a classifier from label text",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        80,
+        62
+      ],
+      "text_tex": "(c) Zero-shot prediction",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        16,
+        23
+      ],
+      "text_tex": "Pepper the\\\\aussie pup",
+      "role": "small",
+      "width_mm": 21.8
+    },
+    {
+      "position_mm": [
+        49,
+        23
+      ],
+      "text_tex": "Text\\\\encoder",
+      "role": "label",
+      "width_mm": 23.8
+    },
+    {
+      "position_mm": [
+        16,
+        57
+      ],
+      "text_tex": "Image\\\\encoder",
+      "role": "label",
+      "width_mm": 23.8
+    },
+    {
+      "position_mm": [
+        39.4,
+        40
+      ],
+      "text_tex": "$T_1$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        32,
+        47.4
+      ],
+      "text_tex": "$I_1$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        47.15,
+        40
+      ],
+      "text_tex": "$T_2$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        32,
+        55.15
+      ],
+      "text_tex": "$I_2$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        54.9,
+        40
+      ],
+      "text_tex": "$T_3$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        32,
+        62.9
+      ],
+      "text_tex": "$I_3$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        62.65,
+        40
+      ],
+      "text_tex": "$T_N$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        32,
+        70.65
+      ],
+      "text_tex": "$I_N$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        51,
+        83
+      ],
+      "text_tex": "Similarity $I_i^{\\mathsf T}T_j$\\\\Diagonal: matched pairs",
+      "role": "small",
+      "width_mm": 45
+    },
+    {
+      "position_mm": [
+        90,
+        26
+      ],
+      "text_tex": "plane\\\\car\\\\dog\\\\bird",
+      "role": "label",
+      "width_mm": 18.8
+    },
+    {
+      "position_mm": [
+        120,
+        26
+      ],
+      "text_tex": "A photo of\\\\a \\{label\\}.",
+      "role": "small",
+      "width_mm": 26.8
+    },
+    {
+      "position_mm": [
+        153,
+        26
+      ],
+      "text_tex": "Text\\\\encoder",
+      "role": "label",
+      "width_mm": 24.8
+    },
+    {
+      "position_mm": [
+        151,
+        49
+      ],
+      "text_tex": "$T_{\\rm plane}\\quad T_{\\rm car}\\quad T_{\\rm dog}\\quad T_{\\rm bird}$",
+      "role": "small",
+      "width_mm": 35.8
+    },
+    {
+      "position_mm": [
+        119,
+        79
+      ],
+      "text_tex": "Image\\\\encoder",
+      "role": "label",
+      "width_mm": 23.8
+    },
+    {
+      "position_mm": [
+        151,
+        78
+      ],
+      "text_tex": "Similarity",
+      "role": "label",
+      "width_mm": 25.8
+    },
+    {
+      "position_mm": [
+        151,
+        94
+      ],
+      "text_tex": "dog",
+      "role": "small",
+      "width_mm": 25.8
+    }
+  ],
+  "groups": [],
+  "assets": [
+    {
+      "path": "assets/source_xref_113.png",
+      "center_mm": [
+        16,
+        82
+      ],
+      "max_size_mm": [
+        19,
+        19
+      ]
+    },
+    {
+      "path": "assets/source_xref_114.png",
+      "center_mm": [
+        90,
+        79
+      ],
+      "max_size_mm": [
+        19,
+        19
+      ]
+    }
+  ],
+  "model_port_marks": []
+}

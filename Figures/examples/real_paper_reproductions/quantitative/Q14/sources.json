@@ -1,0 +1,57 @@
+{
+  "case_id": "Q14",
+  "paper_title": "Self-Refine: Iterative Refinement with Self-Feedback",
+  "authors": [
+    "Aman Madaan",
+    "Niket Tandon",
+    "Prakhar Gupta",
+    "Skyler Hallinan",
+    "Luyu Gao",
+    "Sarah Wiegreffe",
+    "Uri Alon",
+    "Nouha Dziri",
+    "Shrimai Prabhumoye",
+    "Yiming Yang",
+    "Shashank Gupta",
+    "Bodhisattwa Prasad Majumder",
+    "Katherine Hermann",
+    "Sean Welleck",
+    "Amir Yazdanbakhsh",
+    "Peter Clark"
+  ],
+  "year": 2023,
+  "source_url": "https://arxiv.org/abs/2303.17651",
+  "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/91edff07232fb1b55a505a9e9f6c0ff3-Paper-Conference.pdf",
+  "pdf_sha256": "a07dfc5ada4ff818c77812dd581065a4e3e40f5736f2f36a97787a66da6e7825",
+  "version": "official conference PDF",
+  "original_figure": "Figure 15",
+  "pdf_page_1based": 42,
+  "original_crop_pdf_bp": [
+    184,
+    75,
+    427,
+    280
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "Self-Refine: GSM8k refinement trajectory",
+  "chart_type": "five-point annotated accuracy curve",
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "transcribed numeric annotations / calibrated source graphic coordinates"
+    },
+    {
+      "path": "extraction.json",
+      "role": "selected original PDF vector paths and explicit axis calibration"
+    }
+  ],
+  "attribution": "Reconstruction of Figure 15 in Self-Refine: Iterative Refinement with Self-Feedback (2023). Original authors: Aman Madaan; Niket Tandon; Prakhar Gupta; Skyler Hallinan; Luyu Gao; Sarah Wiegreffe; Uri Alon; Nouha Dziri; Shrimai Prabhumoye; Yiming Yang; Shashank Gupta; Bodhisattwa Prasad Majumder; Katherine Hermann; Sean Welleck; Amir Yazdanbakhsh; Peter Clark. Scientific values are attributed to the original study; the editable layout and TeX reconstruction are newly authored.",
+  "method_context_pages_1based": [
+    41,
+    42
+  ],
+  "original_full_figure_included": true,
+  "original_reference_policy": "Pinned source URL plus executable crop/extraction verification recipe; no complete third-party PDF redistributed."
+}

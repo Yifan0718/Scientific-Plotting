@@ -1,0 +1,152 @@
+{
+  "retrieved_at": "2026-12-08T08:18:58.687973+00:00",
+  "papers": [
+    {
+      "id": "react",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "venue": "ICLR 2023 camera-ready arXiv v3",
+      "source_url": "https://arxiv.org/pdf/2210.03629v3",
+      "path": "papers/react.pdf",
+      "bytes": 633805,
+      "sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "pages": 33,
+      "figure_locations": [
+        {
+          "pdf_page": 2,
+          "labels": [
+            "Figure 1: (1) Comparison of 4 prompting methods, (a) Standard, (b) Chain-of-thought (CoT, Reason Only), (c) Act-only, and (d) ReAct (Reason+Act), solving a HotpotQA (Yang et al., 2018) question. (2) Comparison of (a) Act-only and (b) ReAct prompting to solve an AlfWorld (Shridhar et al., 2020b) game. In both domains, we omit in-context examples in the prompt, and only show task"
+          ]
+        },
+        {
+          "pdf_page": 5,
+          "labels": [
+            "Figure 2: PaLM-540B prompting results with respect to number of CoT-SC samples used. search reformulation (\u201cmaybe I can search/look up x instead\u201d), and synthesize the \ufb01nal answer (\u201c...so the answer is x\u201d). See Appendix C for more details."
+          ]
+        },
+        {
+          "pdf_page": 7,
+          "labels": [
+            "Figure 3: Scaling results for prompting and \ufb01netuning on HotPotQA with ReAct (ours) and baselines. 4 DECISION MAKING TASKS We also test ReAct on two language-based interactive decision-making tasks, ALFWorld and"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "byol",
+      "title": "Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning",
+      "venue": "NeurIPS 2020",
+      "source_url": "https://proceedings.neurips.cc/paper/2020/file/f3ada80d5c4ee70142b17b8192b2958e-Paper.pdf",
+      "path": "papers/byol.pdf",
+      "bytes": 812358,
+      "sha256": "d6a3c810134ffdddabe827689499cf5b4802227a381fe09795f637263af2f97d",
+      "pages": 14,
+      "figure_locations": [
+        {
+          "pdf_page": 1,
+          "labels": [
+            "Figure 1: Performance of BYOL on ImageNet (lin- ear evaluation) using ResNet-50 and our best ar- chitecture ResNet-200 (2\u00d7), compared to other unsupervised and supervised (Sup.) baselines [8]."
+          ]
+        },
+        {
+          "pdf_page": 4,
+          "labels": [
+            "Figure 2: BYOL\u2019s architecture. BYOL minimizes a similarity loss between q\u03b8(z\u03b8) and sg(z\u2032 \u03be), where \u03b8 are the trained weights, \u03be are an exponential moving average of \u03b8 and sg means stop-gradient. At the end of training, everything but f\u03b8 is discarded, and y\u03b8 is used as the image representation.",
+            "Figure 2. BYOL\u2019s dynamics are summarized as \u03b8 \u2190optimizer \u0000\u03b8, \u2207\u03b8LBYOL \u03b8,\u03be , \u03b7"
+          ]
+        },
+        {
+          "pdf_page": 8,
+          "labels": [
+            "Figure 3: Decrease in top-1 accuracy (in % points) of BYOL and our own reproduction of SimCLR at 300 epochs, under linear evaluation on ImageNet. improve its predictions. Therefore, even if augmented views of a same image share the same color histogram, BYOL is still incentivized to retain additional features in its representation. For that reason,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mae",
+      "title": "Masked Autoencoders Are Scalable Vision Learners",
+      "venue": "CVPR 2022",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf",
+      "path": "papers/mae.pdf",
+      "bytes": 1737112,
+      "sha256": "81bbc64bc197a64362927010470e46601a0f0311aa4c2014a355dfff0e5b3b6c",
+      "pages": 10,
+      "figure_locations": [
+        {
+          "pdf_page": 1,
+          "labels": [
+            "Figure 1. Our MAE architecture. During pre-training, a large random subset of image patches (e.g., 75%) is masked out. The encoder is applied to the small subset of visible patches. Mask tokens are introduced after the encoder, and the full set of en-"
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "labels": [
+            "Figure 2. Example results on ImageNet validation images. For each triplet, we show the masked image (left), our MAE reconstruction\u2020 (middle), and the ground-truth (right). The masking ratio is 80%, leaving only 39 out of 196 patches. More examples are in the appendix. \u2020As no loss is computed on visible patches, the model output on visible patches is qualitatively worse. One can simply overlay the output with the visible patches to improve visual quality. We intentionally opt not to do this, so we can more comprehensively demonstrate the method\u2019s behavior.",
+            "Figure 3. Example results on COCO validation images, using an MAE trained on ImageNet (the same model weights as in Figure 2). Observe the reconstructions on the two right-most examples, which, although different from the ground truth, are semantically plausible. derstanding of parts, objects, and scenes. To overcome this difference and encourage learning useful features, we show"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ijepa",
+      "title": "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
+      "venue": "CVPR 2023",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Assran_Self-Supervised_Learning_From_Images_With_a_Joint-Embedding_Predictive_Architecture_CVPR_2023_paper.pdf",
+      "path": "papers/ijepa.pdf",
+      "bytes": 3139823,
+      "sha256": "2e2a21dfb20b087eb2a1d95ce8a7dab687c344f68cde91cfa02e03337e93b1a2",
+      "pages": 11,
+      "figure_locations": [
+        {
+          "pdf_page": 1,
+          "labels": [
+            "Figure 1. ImageNet Linear Evaluation. The I-JEPA method learns semantic image representations without using any view data augmentations during pretraining. By predicting in representation space, I-JEPA produces semantic representations while using less"
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "labels": [
+            "Figure 2. Common architectures for self-supervised learning, in which the system learns to capture the relationships between its inputs. The objective is to assign a high energy (large scaler value) to incompatible inputs, and to assign a low energy (low scaler value) to compat- ible inputs. (a) Joint-Embedding Architectures learn to output similar embeddings for compatible inputs x, y and dissimilar embeddings for incompatible inputs. (b) Generative Architectures learn to directly reconstruct a signal y from a compatible signal x, using a decoder"
+          ]
+        },
+        {
+          "pdf_page": 3,
+          "labels": [
+            "Figure 3. I-JEPA. The Image-based Joint-Embedding Predictive Architecture uses a single context block to predict the represen- tations of various target blocks originating from the same image. The context encoder is a Vision Transformer (ViT), which only",
+            "Figure 3. The overall objective is as follows: given a context block, predict the representations of various target blocks in the same image. We use a Vision Transformer [28] (ViT) ar- chitecture for the context-encoder, target-encoder, and pre-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ddpm",
+      "title": "Denoising Diffusion Probabilistic Models",
+      "venue": "NeurIPS 2020",
+      "source_url": "https://proceedings.neurips.cc/paper/2020/file/4c5bcfec8584af0d967f1ab10179ca4b-Paper.pdf",
+      "path": "papers/ddpm.pdf",
+      "bytes": 33025164,
+      "sha256": "cb471d4c0063cad56f8d74b6a72fa7dad1677f8423a0a81349487a63bb58d3de",
+      "pages": 12,
+      "figure_locations": [
+        {
+          "pdf_page": 1,
+          "labels": [
+            "Figure 1: Generated samples on CelebA-HQ 256 \u00d7 256 (left) and unconditional CIFAR10 (right) 34th Conference on Neural Information Processing Systems (NeurIPS 2020), Vancouver, Canada."
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "labels": [
+            "Figure 2: The directed graphical model considered in this work. This paper presents progress in diffusion probabilistic models [53]. A diffusion probabilistic model (which we will call a \u201cdiffusion model\u201d for brevity) is a parameterized Markov chain trained using variational inference to produce samples matching the data after \ufb01nite time. Transitions of this chain"
+          ]
+        },
+        {
+          "pdf_page": 6,
+          "labels": [
+            "Figure 3: LSUN Church samples. FID=7.89 Figure 4: LSUN Bedroom samples. FID=4.90 Algorithm 3 Sending x0 1: Send xT \u223cq(xT |x0) using p(xT )"
+          ]
+        }
+      ]
+    }
+  ]
+}

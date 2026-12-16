@@ -1,0 +1,17 @@
+{
+  "mechanism": "execution-guided program revision",
+  "artifact_id": "P",
+  "initial_expression": "x + 1",
+  "revised_expression": "2 * x",
+  "test_input": 2,
+  "expected_output": 4,
+  "initial_observed_output": 3,
+  "revised_observed_output": 4,
+  "state_invariants": [
+    "same input and expected output",
+    "same program identity across revisions",
+    "observed outputs recomputed from code"
+  ],
+  "focus": "execution evidence directs a targeted edit",
+  "classification": "temporal semantic storyboard"
+}

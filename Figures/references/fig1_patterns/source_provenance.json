@@ -1,0 +1,664 @@
+{
+  "schema_version": "1.0",
+  "research_date": "2026-12-08",
+  "papers": [
+    {
+      "id": "react",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "venue": "ICLR 2023 camera-ready arXiv v3",
+      "source_url": "https://arxiv.org/pdf/2210.03629v3",
+      "path": "papers/react.pdf",
+      "bytes": 633805,
+      "sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "pages": 33,
+      "figure_locations": [
+        {
+          "pdf_page": 2,
+          "labels": [
+            "Figure 1: (1) Comparison of 4 prompting methods, (a) Standard, (b) Chain-of-thought (CoT, Reason Only), (c) Act-only, and (d) ReAct (Reason+Act), solving a HotpotQA (Yang et al., 2018) question. (2) Comparison of (a) Act-only and (b) ReAct prompting to solve an AlfWorld (Shridhar et al., 2020b) game. In both domains, we omit in-context examples in the prompt, and only show task"
+          ]
+        },
+        {
+          "pdf_page": 5,
+          "labels": [
+            "Figure 2: PaLM-540B prompting results with respect to number of CoT-SC samples used. search reformulation (“maybe I can search/look up x instead”), and synthesize the ﬁnal answer (“...so the answer is x”). See Appendix C for more details."
+          ]
+        },
+        {
+          "pdf_page": 7,
+          "labels": [
+            "Figure 3: Scaling results for prompting and ﬁnetuning on HotPotQA with ReAct (ours) and baselines. 4 DECISION MAKING TASKS We also test ReAct on two language-based interactive decision-making tasks, ALFWorld and"
+          ]
+        }
+      ],
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/papers/react.pdf",
+      "web_refs": [
+        "turn320619230view2",
+        "turn152272098view0"
+      ],
+      "first_figure": {
+        "figure": 1,
+        "pdf_page": 2,
+        "role": "same-input prompting trace comparison"
+      },
+      "other_inspected": []
+    },
+    {
+      "id": "byol",
+      "title": "Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning",
+      "venue": "NeurIPS 2020",
+      "source_url": "https://proceedings.neurips.cc/paper/2020/file/f3ada80d5c4ee70142b17b8192b2958e-Paper.pdf",
+      "path": "papers/byol.pdf",
+      "bytes": 812358,
+      "sha256": "d6a3c810134ffdddabe827689499cf5b4802227a381fe09795f637263af2f97d",
+      "pages": 14,
+      "figure_locations": [
+        {
+          "pdf_page": 1,
+          "labels": [
+            "Figure 1: Performance of BYOL on ImageNet (lin- ear evaluation) using ResNet-50 and our best ar- chitecture ResNet-200 (2×), compared to other unsupervised and supervised (Sup.) baselines [8]."
+          ]
+        },
+        {
+          "pdf_page": 4,
+          "labels": [
+            "Figure 2: BYOL’s architecture. BYOL minimizes a similarity loss between qθ(zθ) and sg(z′ ξ), where θ are the trained weights, ξ are an exponential moving average of θ and sg means stop-gradient. At the end of training, everything but fθ is discarded, and yθ is used as the image representation.",
+            "Figure 2. BYOL’s dynamics are summarized as θ ←optimizer \u0000θ, ∇θLBYOL θ,ξ , η"
+          ]
+        },
+        {
+          "pdf_page": 8,
+          "labels": [
+            "Figure 3: Decrease in top-1 accuracy (in % points) of BYOL and our own reproduction of SimCLR at 300 epochs, under linear evaluation on ImageNet. improve its predictions. Therefore, even if augmented views of a same image share the same color histogram, BYOL is still incentivized to retain additional features in its representation. For that reason,"
+          ]
+        }
+      ],
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/papers/byol.pdf",
+      "web_refs": [
+        "turn552107631search7",
+        "turn552107631search5"
+      ],
+      "first_figure": {
+        "figure": 1,
+        "pdf_page": 1,
+        "role": "accuracy–parameters evidence"
+      },
+      "other_inspected": [
+        {
+          "figure": 2,
+          "pdf_page": 4,
+          "role": "aligned online–target lanes"
+        }
+      ]
+    },
+    {
+      "id": "mae",
+      "title": "Masked Autoencoders Are Scalable Vision Learners",
+      "venue": "CVPR 2022",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf",
+      "path": "papers/mae.pdf",
+      "bytes": 1737112,
+      "sha256": "81bbc64bc197a64362927010470e46601a0f0311aa4c2014a355dfff0e5b3b6c",
+      "pages": 10,
+      "figure_locations": [
+        {
+          "pdf_page": 1,
+          "labels": [
+            "Figure 1. Our MAE architecture. During pre-training, a large random subset of image patches (e.g., 75%) is masked out. The encoder is applied to the small subset of visible patches. Mask tokens are introduced after the encoder, and the full set of en-"
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "labels": [
+            "Figure 2. Example results on ImageNet validation images. For each triplet, we show the masked image (left), our MAE reconstruction† (middle), and the ground-truth (right). The masking ratio is 80%, leaving only 39 out of 196 patches. More examples are in the appendix. †As no loss is computed on visible patches, the model output on visible patches is qualitatively worse. One can simply overlay the output with the visible patches to improve visual quality. We intentionally opt not to do this, so we can more comprehensively demonstrate the method’s behavior.",
+            "Figure 3. Example results on COCO validation images, using an MAE trained on ImageNet (the same model weights as in Figure 2). Observe the reconstructions on the two right-most examples, which, although different from the ground truth, are semantically plausible. derstanding of parts, objects, and scenes. To overcome this difference and encourage learning useful features, we show"
+          ]
+        }
+      ],
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/papers/mae.pdf",
+      "web_refs": [
+        "turn552107631search6",
+        "turn552107631search8"
+      ],
+      "first_figure": {
+        "figure": 1,
+        "pdf_page": 1,
+        "role": "asymmetric method architecture"
+      },
+      "other_inspected": [
+        {
+          "figure": "2–3",
+          "pdf_page": 2,
+          "role": "aligned qualitative triplets"
+        }
+      ]
+    },
+    {
+      "id": "ijepa",
+      "title": "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
+      "venue": "CVPR 2023",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Assran_Self-Supervised_Learning_From_Images_With_a_Joint-Embedding_Predictive_Architecture_CVPR_2023_paper.pdf",
+      "path": "papers/ijepa.pdf",
+      "bytes": 3139823,
+      "sha256": "2e2a21dfb20b087eb2a1d95ce8a7dab687c344f68cde91cfa02e03337e93b1a2",
+      "pages": 11,
+      "figure_locations": [
+        {
+          "pdf_page": 1,
+          "labels": [
+            "Figure 1. ImageNet Linear Evaluation. The I-JEPA method learns semantic image representations without using any view data augmentations during pretraining. By predicting in representation space, I-JEPA produces semantic representations while using less"
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "labels": [
+            "Figure 2. Common architectures for self-supervised learning, in which the system learns to capture the relationships between its inputs. The objective is to assign a high energy (large scaler value) to incompatible inputs, and to assign a low energy (low scaler value) to compat- ible inputs. (a) Joint-Embedding Architectures learn to output similar embeddings for compatible inputs x, y and dissimilar embeddings for incompatible inputs. (b) Generative Architectures learn to directly reconstruct a signal y from a compatible signal x, using a decoder"
+          ]
+        },
+        {
+          "pdf_page": 3,
+          "labels": [
+            "Figure 3. I-JEPA. The Image-based Joint-Embedding Predictive Architecture uses a single context block to predict the represen- tations of various target blocks originating from the same image. The context encoder is a Vision Transformer (ViT), which only",
+            "Figure 3. The overall objective is as follows: given a context block, predict the representations of various target blocks in the same image. We use a Vision Transformer [28] (ViT) ar- chitecture for the context-encoder, target-encoder, and pre-"
+          ]
+        }
+      ],
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/papers/ijepa.pdf",
+      "web_refs": [
+        "turn552107631search2"
+      ],
+      "first_figure": {
+        "figure": 1,
+        "pdf_page": 1,
+        "role": "efficiency–accuracy evidence"
+      },
+      "other_inspected": [
+        {
+          "figure": 2,
+          "pdf_page": 2,
+          "role": "paradigm comparison"
+        },
+        {
+          "figure": 3,
+          "pdf_page": 3,
+          "role": "context–target architecture with positional target objects"
+        }
+      ]
+    },
+    {
+      "id": "ddpm",
+      "title": "Denoising Diffusion Probabilistic Models",
+      "venue": "NeurIPS 2020",
+      "source_url": "https://proceedings.neurips.cc/paper/2020/file/4c5bcfec8584af0d967f1ab10179ca4b-Paper.pdf",
+      "path": "papers/ddpm.pdf",
+      "bytes": 33025164,
+      "sha256": "cb471d4c0063cad56f8d74b6a72fa7dad1677f8423a0a81349487a63bb58d3de",
+      "pages": 12,
+      "figure_locations": [
+        {
+          "pdf_page": 1,
+          "labels": [
+            "Figure 1: Generated samples on CelebA-HQ 256 × 256 (left) and unconditional CIFAR10 (right) 34th Conference on Neural Information Processing Systems (NeurIPS 2020), Vancouver, Canada."
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "labels": [
+            "Figure 2: The directed graphical model considered in this work. This paper presents progress in diffusion probabilistic models [53]. A diffusion probabilistic model (which we will call a “diffusion model” for brevity) is a parameterized Markov chain trained using variational inference to produce samples matching the data after ﬁnite time. Transitions of this chain"
+          ]
+        },
+        {
+          "pdf_page": 6,
+          "labels": [
+            "Figure 3: LSUN Church samples. FID=7.89 Figure 4: LSUN Bedroom samples. FID=4.90 Algorithm 3 Sending x0 1: Send xT ∼q(xT |x0) using p(xT )"
+          ]
+        }
+      ],
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/papers/ddpm.pdf",
+      "web_refs": [
+        "turn879501901search0",
+        "turn966603903view2"
+      ],
+      "first_figure": {
+        "figure": 1,
+        "pdf_page": 1,
+        "role": "generated sample teaser"
+      },
+      "other_inspected": [
+        {
+          "figure": 2,
+          "pdf_page": 2,
+          "role": "forward/reverse state transitions"
+        },
+        {
+          "algorithm": "1–2",
+          "pdf_page": 4,
+          "role": "training and sampling in TeX"
+        }
+      ]
+    },
+    {
+      "id": "sam",
+      "title": "Segment Anything",
+      "venue": "ICCV 2023",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Kirillov_Segment_Anything_ICCV_2023_paper.pdf",
+      "web_refs": [
+        "turn437884545search6"
+      ],
+      "path": "archive/v13_work/font_research/sam.pdf",
+      "sha256": "77992e7a518edcaf5200a750299b98f99de051066f7c1dac357e6baf8ce068bb",
+      "bytes": 10985226,
+      "first_figure": {
+        "figure": 1,
+        "pdf_page": 1,
+        "role": "task–model–data contributions"
+      },
+      "other_inspected": [
+        {
+          "figure": 4,
+          "pdf_page": 5,
+          "role": "promptable segmentation architecture"
+        }
+      ]
+    },
+    {
+      "id": "restormer",
+      "title": "Restormer: Efficient Transformer for High-Resolution Image Restoration",
+      "venue": "CVPR 2022",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Zamir_Restormer_Efficient_Transformer_for_High-Resolution_Image_Restoration_CVPR_2022_paper.pdf",
+      "web_refs": [
+        "turn172167526search24",
+        "turn172167526search28"
+      ],
+      "path": "archive/v12_work/references/restormer.pdf",
+      "sha256": "dd4e58b67d5a1628f7a140b1132c8b80e5a188153adea268b94c85fee039ddf8",
+      "bytes": 7635953,
+      "first_figure": {
+        "figure": 1,
+        "pdf_page": 1,
+        "role": "quality–compute evidence"
+      },
+      "other_inspected": [
+        {
+          "figure": 2,
+          "pdf_page": 3,
+          "role": "multiscale overview with module expansions"
+        }
+      ]
+    },
+    {
+      "id": "dit",
+      "title": "Scalable Diffusion Models with Transformers",
+      "venue": "ICCV 2023",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Peebles_Scalable_Diffusion_Models_with_Transformers_ICCV_2023_paper.pdf",
+      "web_refs": [
+        "turn437884545search7"
+      ],
+      "path": "archive/v13_work/font_research/dit.pdf",
+      "sha256": "29cc26d5497bb7d40ff2d02fdf6e6c9cdebd1167a8b7c3b1ecf012336768a6bf",
+      "bytes": 6422951,
+      "first_figure": {
+        "figure": 1,
+        "pdf_page": 1,
+        "role": "generated sample teaser"
+      },
+      "other_inspected": [
+        {
+          "figure": 3,
+          "pdf_page": 3,
+          "role": "overview with aligned block variants"
+        }
+      ]
+    }
+  ],
+  "actual_visual_evidence": [
+    {
+      "id": "mae",
+      "pdf_page": 1,
+      "render_dpi": 144,
+      "path": "page_renders/mae_p1_144dpi.png",
+      "sha256": "affb395043d38ed49652157438362b30348a53e354b133d079c5a4a49e39cd26",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 1,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/mae_p1_144dpi.png"
+    },
+    {
+      "id": "mae",
+      "pdf_page": 2,
+      "render_dpi": 144,
+      "path": "page_renders/mae_p2_144dpi.png",
+      "sha256": "878ee03f86aaddb628a1304a3edc936c3e21d6291a56e2cb3b8c5b3b3d4e7974",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 2,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/mae_p2_144dpi.png"
+    },
+    {
+      "id": "ijepa",
+      "pdf_page": 1,
+      "render_dpi": 144,
+      "path": "page_renders/ijepa_p1_144dpi.png",
+      "sha256": "251b44dd69242177efaa722193b7e6e0c693af42f386c03b4b5e57259ed78cde",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 3,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/ijepa_p1_144dpi.png"
+    },
+    {
+      "id": "ijepa",
+      "pdf_page": 2,
+      "render_dpi": 144,
+      "path": "page_renders/ijepa_p2_144dpi.png",
+      "sha256": "37f649ff6e1d74e1d485c0c459b73aaa4c776075651b77a6a544304a090c6220",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 4,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/ijepa_p2_144dpi.png"
+    },
+    {
+      "id": "ijepa",
+      "pdf_page": 3,
+      "render_dpi": 144,
+      "path": "page_renders/ijepa_p3_144dpi.png",
+      "sha256": "c83b7ac9aca3a951ee2a956db0790c43f579d474bc202a185dcddc82e4e3e93c",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 5,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/ijepa_p3_144dpi.png"
+    },
+    {
+      "id": "byol",
+      "pdf_page": 1,
+      "render_dpi": 144,
+      "path": "page_renders/byol_p1_144dpi.png",
+      "sha256": "3027538779c0fd1ac74b4b1e56c217d33901774bf0bf62d6cd4cfe58038bf4a3",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 6,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/byol_p1_144dpi.png"
+    },
+    {
+      "id": "byol",
+      "pdf_page": 4,
+      "render_dpi": 144,
+      "path": "page_renders/byol_p4_144dpi.png",
+      "sha256": "5518808648e95a375b16fab7c4e4411184bca1cb51cd173bad7f54b5c40edc01",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 7,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/byol_p4_144dpi.png"
+    },
+    {
+      "id": "ddpm",
+      "pdf_page": 1,
+      "render_dpi": 144,
+      "path": "page_renders/ddpm_p1_144dpi.png",
+      "sha256": "7c8b639f3a8bed30644416b50def3948af9515babbe049b1ddb6104218b543b7",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 8,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/ddpm_p1_144dpi.png"
+    },
+    {
+      "id": "ddpm",
+      "pdf_page": 2,
+      "render_dpi": 144,
+      "path": "page_renders/ddpm_p2_144dpi.png",
+      "sha256": "6da4ef8285e72bf71464d3bcc30d508e6eb43d4172b9f42c5430f0ce1104e88c",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 9,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/ddpm_p2_144dpi.png"
+    },
+    {
+      "id": "ddpm",
+      "pdf_page": 4,
+      "render_dpi": 144,
+      "path": "page_renders/ddpm_p4_144dpi.png",
+      "sha256": "9f1a922e887605b5e3e31af4c5c97db46cff9de75663c0c4c50499677f6e38b6",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 10,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/ddpm_p4_144dpi.png"
+    },
+    {
+      "id": "react",
+      "pdf_page": 2,
+      "render_dpi": 144,
+      "path": "page_renders/react_p2_144dpi.png",
+      "sha256": "09775330d772c648340036875260859e9c6f33409b10aab08fa6d58700f70d0a",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 11,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/react_p2_144dpi.png"
+    },
+    {
+      "id": "restormer",
+      "pdf_page": 1,
+      "render_dpi": 144,
+      "path": "page_renders/restormer_p1_144dpi.png",
+      "sha256": "734940c880e862d04e9262b3f55136d25410b87b81917369a6a3b131e5725be1",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 12,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/restormer_p1_144dpi.png"
+    },
+    {
+      "id": "dit",
+      "pdf_page": 1,
+      "render_dpi": 144,
+      "path": "page_renders/dit_p1_144dpi.png",
+      "sha256": "2278201cb10e8e69e88f3583c310a9d403e2b9bde6b329df0464f56c17fd6684",
+      "actual_viewed": true,
+      "inspection_order_in_this_research": 13,
+      "absolute_local_path": "archive/v13_work/fig1_patterns_research/page_renders/dit_p1_144dpi.png"
+    },
+    {
+      "id": "sam",
+      "pdf_page": 1,
+      "render_dpi": 144,
+      "actual_viewed": true,
+      "inspection_scope": "reused actual visual inspection from the preceding font-research task in this conversation",
+      "path": "archive/v13_work/font_research/sam_p1_144dpi.png",
+      "sha256": "86a8b747d0543a1d60cb686cdddd3cb4674f11ab660f999a818027edf8fdaa65",
+      "bytes": 428399
+    },
+    {
+      "id": "sam",
+      "pdf_page": 5,
+      "render_dpi": 144,
+      "actual_viewed": true,
+      "inspection_scope": "reused actual visual inspection from the preceding font-research task in this conversation",
+      "path": "archive/v13_work/font_research/sam_model_p5_144dpi.png",
+      "sha256": "b7a82f5073bbf94ef725e18082372a5442e26f17c4c55dbf2f8cd2fcbbf7cc73",
+      "bytes": 538949
+    },
+    {
+      "id": "restormer",
+      "pdf_page": 3,
+      "render_dpi": 144,
+      "actual_viewed": true,
+      "inspection_scope": "reused actual visual inspection from the preceding font-research task in this conversation",
+      "path": "archive/v13_work/font_research/restormer_p3_144dpi.png",
+      "sha256": "6bf3f2cdffc8babaa4f97c6eac4cfc272d267ae477773614fd1a4033d2b92a1b",
+      "bytes": 461244
+    },
+    {
+      "id": "dit",
+      "pdf_page": 3,
+      "render_dpi": 144,
+      "actual_viewed": true,
+      "inspection_scope": "reused actual visual inspection from the preceding font-research task in this conversation",
+      "path": "archive/v13_work/font_research/dit_p3_144dpi.png",
+      "sha256": "e269a07629bcfff18d98de4e5c553b868daac3f6e6543ad33ebc583c06316a54",
+      "bytes": 383261
+    }
+  ],
+  "framework_read_scopes": [
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "web_refs": [
+        "turn629011786view2",
+        "turn629011786view3",
+        "turn228037185view3"
+      ],
+      "paper": "https://arxiv.org/abs/2609.00065",
+      "paper_version": "v2, 2026-09-02",
+      "read_scope": [
+        "both SKILL.md files in full",
+        "scientific-schematics/scripts/generate_schematic_ai.py: iteration and review logic",
+        "scientific-visualization/scripts/image_metadata.py: imports, metadata scope and CLI output",
+        "scientific-visualization/scripts/palette_audit.py: palette/contrast logic and CLI output",
+        "LICENSE.md"
+      ],
+      "local_execution": "two network-free audit CLIs; no generation"
+    },
+    {
+      "repo": "google-research/papervizagent",
+      "web_refs": [
+        "turn879501901search2",
+        "turn879501901search3",
+        "turn228037185view0",
+        "turn574828538view0",
+        "turn296801902view0",
+        "turn296801902view1"
+      ],
+      "paper": "https://arxiv.org/html/2601.23265v2",
+      "paper_version": "v2, 2026-03-24",
+      "read_scope": [
+        "README.md",
+        "agents/visualizer_agent.py",
+        "agents/critic_agent.py: prompt and loop sections",
+        "paper methodology, evaluation, code-vs-image discussion and Appendix B/C",
+        "LICENSE"
+      ],
+      "local_execution": "source inspection; generation API not called"
+    },
+    {
+      "repo": "ResearAI/AutoFigure",
+      "web_refs": [
+        "turn240956903search5",
+        "turn240956903search6",
+        "turn228037185view1",
+        "turn574828538view1",
+        "turn296801902view2",
+        "turn296801902view3",
+        "turn296801902view4"
+      ],
+      "paper": "https://arxiv.org/html/2602.03828v2",
+      "paper_version": "v2, 2026-02-12; author arXiv record says accepted at ICLR 2026",
+      "read_scope": [
+        "README.md",
+        "autofigure/config.py: threshold and iteration settings",
+        "autofigure/agent.py: success/score and enhancement flow",
+        "paper methodology and human evaluation sections",
+        "LICENSE"
+      ],
+      "local_execution": "source inspection; generation API not called"
+    },
+    {
+      "repo": "ResearAI/AutoFigure-Edit",
+      "web_refs": [
+        "turn879501901search4",
+        "turn879501901search5",
+        "turn228037185view2"
+      ],
+      "paper": "https://aclanthology.org/2026.acl-demo.6/",
+      "paper_version": "ACL 2026 System Demonstrations, pp57–67",
+      "read_scope": [
+        "README.md",
+        "autofigure2.py: upscale, crop, SVG scaffold and replace_icons_in_svg",
+        "official ACL metadata and paper Sections1–3",
+        "LICENSE"
+      ],
+      "local_execution": "source inspection; generation API not called"
+    },
+    {
+      "repo": "SakanaAI/AutoIllustrate",
+      "web_refs": [
+        "turn427866742view2"
+      ],
+      "paper": "https://arxiv.org/abs/2610.18933",
+      "paper_verification_scope": "README citation only; not used to infer benchmark performance",
+      "read_scope": [
+        "README.md",
+        "docs/pipeline.md",
+        "src/modes.ts",
+        "references/style_guide.md",
+        "references/python_layout.md",
+        "references/panel_inspect_agent.md: probes and review sections",
+        "LICENSE"
+      ],
+      "local_execution": "source inspection; generation API not called"
+    }
+  ],
+  "public_guidance": [
+    {
+      "id": "G1",
+      "identity": "CVPR/ICCV/3DV official author kit",
+      "url": "https://github.com/cvpr-org/author-kit/blob/main/sec/2_formatting.tex",
+      "web_refs": [
+        "turn740101855search0",
+        "turn966603903view3"
+      ],
+      "kind": "conference template guidance",
+      "inspected": [
+        "sec/2_formatting.tex",
+        "preamble.tex",
+        "fig/teaser.tex"
+      ]
+    },
+    {
+      "id": "G2",
+      "identity": "Claus O. Wilke, book author",
+      "url": "https://clauswilke.com/dataviz/multi-panel-figures.html",
+      "web_refs": [
+        "turn152272098view1"
+      ],
+      "kind": "author design guidance"
+    },
+    {
+      "id": "G3",
+      "identity": "Claus O. Wilke, book author",
+      "url": "https://clauswilke.com/dataviz/figure-titles-captions.html",
+      "web_refs": [
+        "turn152272098view2"
+      ],
+      "kind": "author design guidance"
+    },
+    {
+      "id": "G4",
+      "identity": "Claus O. Wilke, book author",
+      "url": "https://clauswilke.com/dataviz/small-axis-labels.html",
+      "web_refs": [
+        "turn740101855search3"
+      ],
+      "kind": "author design guidance"
+    },
+    {
+      "id": "G5",
+      "identity": "MIT Biological Engineering Communication Lab",
+      "url": "https://mitcommlab.mit.edu/be/commkit/figure-design/",
+      "web_refs": [
+        "turn152272098view3"
+      ],
+      "kind": "institutional teaching and practice guidance"
+    },
+    {
+      "id": "G6",
+      "identity": "SciencePlots maintainers",
+      "url": "https://github.com/garrettj403/SciencePlots",
+      "web_refs": [
+        "turn629011786view0",
+        "turn296801902view5"
+      ],
+      "kind": "project maintainer guidance"
+    },
+    {
+      "id": "G7",
+      "identity": "Nature official research figure guide",
+      "url": "https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/",
+      "web_refs": [
+        "turn629011786view1"
+      ],
+      "kind": "publisher figure guidance, venue-specific"
+    }
+  ],
+  "repository_identity_file": "repository_identity.json",
+  "guidance_repository_identity_file": "guidance_repository_identity.json",
+  "notes": [
+    "Browser errors on some official PDF HTML URLs do not invalidate the independently downloaded official PDFs; actual pages were inspected locally.",
+    "ReAct used the publicly accessible author-linked arXiv camera-ready v3; no OpenReview access-control bypass was attempted.",
+    "Source snapshots are research intermediates. Main report and catalog are derived research; no external project was represented as locally reproduced generation.",
+    "Pattern P08 is a workflow synthesis from ReAct method/trace evidence, not a claim that the original Fig1 is a cycle diagram."
+  ]
+}

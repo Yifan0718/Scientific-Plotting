@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "figure_id": "qualitative_single_column",
+  "title": "Sharper local detail",
+  "methods": [
+    {
+      "id": "baseline",
+      "label": "Baseline"
+    },
+    {
+      "id": "ours",
+      "label": "Ours"
+    }
+  ],
+  "method_order": [
+    "baseline",
+    "ours"
+  ],
+  "focus_method": "ours",
+  "baseline_method": "baseline",
+  "alignment_confirmed": true,
+  "resampling_policy": "none",
+  "display_interpolation": "none",
+  "value_range": [
+    0,
+    255
+  ],
+  "residuals": {
+    "mode": "auto",
+    "reference_method": null
+  },
+  "layout": {
+    "width_mm": 90,
+    "margin_mm": 5,
+    "column_gap_mm": 4,
+    "case_columns": 1,
+    "case_gap_mm": 5,
+    "overview_height_mm": 28,
+    "detail_max_height_mm": 30,
+    "font_pt": 7.8,
+    "title_font_pt": 10.2,
+    "output_dpi": 300,
+    "proof_dpi": 96
+  },
+  "caption": {
+    "topic": "Aligned detail comparison on the public Camera photograph.",
+    "demo_note": "This demonstration applies Gaussian blur with radius 2.6 px (Baseline) or 0.45 px (Ours) to the original references.",
+    "selection": "The crop was selected to illustrate narrow camera boundaries.",
+    "body_example": "The shared crop isolates the narrow edges of the camera body. The Ours setting preserves the boundaries visible in the source photograph, and the short arrow points to the same location in each image.",
+    "takeaway": "Ours preserves the narrow boundaries visible in the aligned crop."
+  },
+  "cases": [
+    {
+      "id": "camera",
+      "label": "Camera: thin boundaries",
+      "roi": [
+        232,
+        128,
+        108,
+        92
+      ],
+      "detail_label": "Matched crop · camera edges",
+      "annotations": [
+        {
+          "id": "camera_edge",
+          "view": "roi",
+          "methods": [
+            "baseline",
+            "ours"
+          ],
+          "target": [
+            276,
+            145
+          ],
+          "tail": [
+            298,
+            169
+          ]
+        }
+      ],
+      "images": {
+        "baseline": {
+          "path": "assets/demo/camera_baseline.png",
+          "expected_sha256": "a9ef66b97e68660e0fa4e945fa55bd66e474cd379bc2e9e2a60b9bbcc8adee6e"
+        },
+        "ours": {
+          "path": "assets/demo/camera_ours.png",
+          "expected_sha256": "041a8d7b101e8d617ae2568b8d99cf89fcf6926980b425708580e2b6b6deb94c"
+        }
+      }
+    }
+  ],
+  "output_dir": "outputs/single_column"
+}

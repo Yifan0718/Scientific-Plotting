@@ -1,0 +1,21 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,104);
+\node[anchor=north west,inner sep=0pt] at (1,6) {\includegraphics[width=58mm,height=38.26mm]{assets/match_pair_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.4}{9.66}\selectfont ] at (30,1) {Viewpoint change};
+\node[anchor=north west,inner sep=0pt] at (61,6) {\includegraphics[width=58mm,height=38.26mm]{assets/match_pair_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.4}{9.66}\selectfont ] at (90,1) {Viewpoint change};
+\node[anchor=north west,inner sep=0pt] at (121,6) {\includegraphics[width=58mm,height=38.26mm]{assets/match_pair_2.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.4}{9.66}\selectfont ] at (150,1) {Failure case};
+\node[anchor=north west,inner sep=0pt] at (1,45.5) {\includegraphics[width=88mm,height=58.06mm]{assets/close_match_0.png}};
+\node[anchor=north west,inner sep=0pt] at (91,45.5) {\includegraphics[width=88mm,height=58.06mm]{assets/close_match_1.png}};
+\end{tikzpicture}
+\end{document}

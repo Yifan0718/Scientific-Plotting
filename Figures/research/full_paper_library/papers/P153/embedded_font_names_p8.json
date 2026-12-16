@@ -1,0 +1,23 @@
+[
+  {
+    "page_1based": 8,
+    "xref": 725,
+    "pdf_name": "CIDFont+F1",
+    "sha256": "fe3ab13d48767f6eef6ca4e6a2f030da4fdc852c5c1ff769298038a136bb232f",
+    "font_format": "ttf",
+    "embedded_name_table": [
+      [
+        1,
+        "Times New Roman"
+      ],
+      [
+        4,
+        "Times New Roman"
+      ],
+      [
+        6,
+        "TimesNewRomanPSMT"
+      ]
+    ]
+  }
+]

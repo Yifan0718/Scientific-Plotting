@@ -1,0 +1,26 @@
+[
+  {
+    "name": "memory_reader",
+    "args": {
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "archive/generated_images/exec-88d1666e-bc49-4fce-a2a5-e9bce73fddfe.png"
+      ],
+      "prompt": "Edit this transparent illustration. Preserve the robot, filing drawer, notebook, all colors, linework and the retrieval action. Remove the cropped table legs and the entire fuzzy background / peripheral glow. Turn the tabletop into a thin, complete, closed floating slab with visible side contours and no legs. Give the whole object group at least 6% genuinely transparent clearance on ALL sides, especially below the tabletop and above the head. Preserve sharp clean silhouette, restrained academic editorial style and blank paper. No additional objects, text or symbols."
+    }
+  },
+  {
+    "name": "draft_writer",
+    "args": {
+      "transparent_background": true,
+      "prompt": "Use case: illustration-story. ONE transparent cutout asset for an elegant CS/AI paper semantic comic. Refined scientific editorial cartoon with slightly hand-inked dark slate outlines, restrained flat cream, muted teal, and a small warm amber accent; very light paper texture inside painted surfaces. Frontal three-quarter view. Cohesive clear action readable at 25 mm width. Transparent background, no haze, no glow, no cast shadow, no scenery. All contours completely inside canvas with transparent clearance on every side. No words, letters, digits, logos, arrows, charts, speech balloons, checkmarks or equations. Blank paper surfaces. No photorealism or glossy 3D. Subject: a small cream scholarly robot with a compact rounded rectangular head, dark simple faceplate, a muted teal collar, seated behind a thin complete floating writing slab without legs. It holds one amber pencil to a BLANK open notepad with one hand and offers one loose BLANK cream paper card with the other. The entire thin slab, robot and extended card are fully visible. Action conveys proposing a short candidate. Keep visual mass simple; two tiny neutral eyes, no exaggerated expression. No eyeglasses. Nothing outside the one cohesive object group."
+    }
+  },
+  {
+    "name": "evidence_checker",
+    "args": {
+      "transparent_background": true,
+      "prompt": "Use case: illustration-story. ONE transparent cutout asset for an elegant CS/AI paper semantic comic. Refined scientific editorial cartoon with slightly hand-inked dark slate outlines, restrained flat cream, muted teal, and a small warm amber accent; very light paper texture inside painted surfaces. Frontal three-quarter view. Cohesive clear action readable at 25 mm width. Transparent background, no haze, no glow, no cast shadow, no scenery. All contours completely inside canvas with transparent clearance on every side. No words, letters, digits, logos, arrows, charts, speech balloons, checkmarks or equations. Blank paper surfaces. No photorealism or glossy 3D. Subject: a cream scholarly robot with a slightly taller rectangular head, a dark simple faceplate and a muted teal collar, leaning over a thin complete floating inspection slab without legs. It examines one BLANK cream paper card through a large hand-held circular magnifying glass; its free hand holds a second BLANK teal-backed card at the side, clearly comparing two records. The lens is simple and empty, with no symbols. Entire robot, hands, cards and slab visible. Action conveys checking against a reference. Restrained professional expression, no dramatic cartoon emotion. One cohesive object group, no additional decor."
+    }
+  }
+]

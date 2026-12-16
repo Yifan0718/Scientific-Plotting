@@ -1,0 +1,1 @@
+ControlNet augments a pretrained block with a trainable copy and two zero-initialized convolutions. The condition $c$ enters the copied branch through the first zero convolution. A second zero convolution returns its output as a residual update to the frozen block. The same $x$ reaches both branches, preserving the pretrained computation at initialization.

@@ -1,0 +1,33 @@
+{
+  "case_id": "M18",
+  "paper_title": "Graph Attention Networks",
+  "year": 2018,
+  "source_url": "https://openreview.net/forum?id=rJXMpikCZ",
+  "pdf_url": "https://arxiv.org/pdf/1710.10903v3",
+  "pdf_sha256": "a7d811a44e1c65bf27da3a01859f23a8edbe33b8f96114b4b5066aedb078f284",
+  "version": "arXiv:1710.10903v3, 4 February 2018; ICLR 2018",
+  "original_figure": 1,
+  "pdf_page_1based": 4,
+  "original_crop_pdf_bp": [
+    107,
+    80,
+    505,
+    271
+  ],
+  "source_kind": "original_figure",
+  "original_width_mm": 140.40555555555554,
+  "attribution": "Scientific reconstruction of Graph Attention Networks, original Fig. 1; no new experimental run is represented.",
+  "authors": [
+    "Petar Veličković",
+    "Guillem Cucurull",
+    "Arantxa Casanova",
+    "Adriana Romero",
+    "Pietro Liò",
+    "Yoshua Bengio"
+  ],
+  "style": "scientific graph and operator diagram",
+  "source_assets": [],
+  "method_reading": "Section 2.1, equations 1–6 and Figure 1, pages 3–4",
+  "original_reference_sha256": "718f1b61018b45c95a67eb1f128da94feca66cc46593ee31e497067cff8aea1d",
+  "license_status": "Primary paper attribution and exact source identity retained; no third-party full PDF redistributed."
+}

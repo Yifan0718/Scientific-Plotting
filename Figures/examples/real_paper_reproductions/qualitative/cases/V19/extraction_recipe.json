@@ -1,0 +1,122 @@
+{
+  "source": {
+    "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+    "authors": [
+      "Lvmin Zhang",
+      "Anyi Rao",
+      "Maneesh Agrawala"
+    ],
+    "year": 2023,
+    "venue": "ICCV 2023",
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.pdf",
+    "figure": "1",
+    "page_1based": 1,
+    "pdf_sha256": "5cdb3da7d7929477b1b13138e483a6e904788dd0f824f230ef0abf395bfee59b",
+    "figure_bbox_pdf_pt": [
+      49.5,
+      184,
+      546,
+      432
+    ],
+    "examined_version": "official publisher/author PDF, SHA256 pinned"
+  },
+  "assets": [
+    {
+      "id": "condition0_0",
+      "file": "condition0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      }
+    },
+    {
+      "id": "condition0_1",
+      "file": "condition0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      }
+    },
+    {
+      "id": "condition0_2",
+      "file": "condition0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      }
+    },
+    {
+      "id": "condition0_3",
+      "file": "condition0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      }
+    },
+    {
+      "id": "condition0_4",
+      "file": "condition0_4.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      }
+    },
+    {
+      "id": "condition0_5",
+      "file": "condition0_5.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    },
+    {
+      "id": "condition1_0",
+      "file": "condition1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      }
+    },
+    {
+      "id": "condition1_1",
+      "file": "condition1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      }
+    },
+    {
+      "id": "condition1_2",
+      "file": "condition1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      }
+    },
+    {
+      "id": "condition1_3",
+      "file": "condition1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "condition1_4",
+      "file": "condition1_4.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      }
+    },
+    {
+      "id": "condition1_5",
+      "file": "condition1_5.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

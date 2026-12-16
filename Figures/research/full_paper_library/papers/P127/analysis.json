@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "paper_id": "P127",
+  "title": "Deep Residual Learning for Image Recognition",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "root",
+  "source": {
+    "source_tag": "addition:resnet",
+    "source_url": "https://arxiv.org/abs/1512.03385v1",
+    "pdf_url": "https://arxiv.org/pdf/1512.03385v1",
+    "version": "1512.03385v1",
+    "pdf_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+    "pdf_bytes": 819383,
+    "pdf_pages": 12
+  },
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3.1 Residual Learning",
+    "3.2 Identity Mapping by Shortcuts",
+    "3.3 Network Architectures",
+    "3.4 Implementation",
+    "4.1 ImageNet Classification",
+    "4.2 CIFAR-10 and Analysis",
+    "4.3 Object Detection on PASCAL and MS COCO",
+    "References",
+    "Appendix A Object Detection Baselines",
+    "Appendix B Object Detection Improvements",
+    "Appendix C ImageNet Localization"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "numbered_tables": 14,
+    "unnumbered_tables": 1,
+    "total_items": 22,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "以训练/测试配对曲线建立问题",
+      "actual_view_event": "P127-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "analysis_heading": "最小残差机制",
+      "actual_view_event": "P127-V002"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "三条长网络的共同尺度对齐",
+      "actual_view_event": "P127-V004"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "训练动力学与最终精度相互补充",
+      "actual_view_event": "P127-V005"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "基本块与瓶颈块并列",
+      "actual_view_event": "P127-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "深度系列与超深实验分工",
+      "actual_view_event": "P127-V008"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "原顺序与排序后的响应分布",
+      "actual_view_event": "P127-V008"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "架构规格矩阵",
+      "actual_view_event": "P127-V005"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "最短的受控结论表",
+      "actual_view_event": "P127-V005"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "捷径选项与深度分组",
+      "actual_view_event": "P127-V006"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "单模型结果",
+      "actual_view_event": "P127-V006"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "集成的最终竞赛结果",
+      "actual_view_event": "P127-V006"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "深度、参数量与重复运行口径",
+      "actual_view_event": "P127-V007"
+    },
+    {
+      "item_id": "U1",
+      "kind": "table",
+      "numbered": false,
+      "pdf_page_1based": 7,
+      "analysis_heading": "未编号CIFAR架构表",
+      "actual_view_event": "P127-V007"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "VOC迁移的配对结果",
+      "actual_view_event": "P127-V008"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "两种检测指标共同给出增益",
+      "actual_view_event": "P127-V008"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "逐步系统改进",
+      "actual_view_event": "P127-V011"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "VOC2007全类别结果",
+      "actual_view_event": "P127-V011"
+    },
+    {
+      "item_id": "T11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "VOC2012同构矩阵",
+      "actual_view_event": "P127-V011"
+    },
+    {
+      "item_id": "T12",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "ImageNet检测的单模型与集成",
+      "actual_view_event": "P127-V011"
+    },
+    {
+      "item_id": "T13",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "定位任务的条件分解",
+      "actual_view_event": "P127-V012"
+    },
+    {
+      "item_id": "T14",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "最终定位比较",
+      "actual_view_event": "P127-V012"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P127-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "render_dpi": 135,
+      "render_sha256": "8632d5e3dd50da54eea74c069f8d59e742ac52c67a83b863f9e97ef99ffc1462",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; relevant figures and tables individually assessed"
+    },
+    {
+      "event_id": "P127-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "render_dpi": 135,
+      "render_sha256": "beb57147c9aeeb2e3e14a869e2a8cd88b0f6b168a0bacbb208cc503aa5ec88e3",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; relevant figures and tables individually assessed"
+    },
+    {
+      "event_id": "P127-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "render_dpi": 135,
+      "render_sha256": "f506a0ce6f6a73e6c2b49048656d26af27807d7fbe6f3ff9ff7e79808acf75ac",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; relevant figures and tables individually assessed"
+    },
+    {
+      "event_id": "P127-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "render_dpi": 135,
+      "render_sha256": "70c631916e30f50879148d72272ad84b0a7b32770e48c2ee5cc6d246619f1d0c",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; relevant figures and tables individually assessed"
+    },
+    {
+      "event_id": "P127-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "render_dpi": 135,
+      "render_sha256": "8e3f3216669f34abbf09d1478cd22b79464d33e99cf68a5795858d39589b2bc1",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; relevant figures and tables individually assessed"
+    },
+    {
+      "event_id": "P127-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "render_dpi": 135,
+      "render_sha256": "6d76b2ac05397aedabacdc7722c190ba76c4e3506f75e9432882061c84410dbd",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; relevant figures and tables individually assessed"
+    },
+    {
+      "event_id": "P127-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "render_dpi": 135,
+      "render_sha256": "669ea2bdab327904e11874824e16b5db0466e722d8ab43c5d27efc28e10e51c1",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; relevant figures and tables individually assessed"
+    },
+    {
+      "event_id": "P127-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "render_dpi": 135,
+      "render_sha256": "d3c1056cb9577eda680cf2886be25d0bf2cb32cd5e280d22cb907d743bc90ed9",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; relevant figures and tables individually assessed"
+    },
+    {
+      "event_id": "P127-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "render_dpi": 135,
+      "render_sha256": "4a372616eefa158e77cf6634fa53a0a1dc479905b2820f0a1b465ec792a59f1c",
+      "actual_display_confirmed_by": "root",
+      "display_scope": "whole page; relevant figures and tables individually assessed"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "c3332eb0cc3d02ed484fe906a8771ca31bc59b2dbc64cbcb93798863db41be69",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Kaiming He",
+      "Xiangyu Zhang",
+      "Shaoqing Ren",
+      "Jian Sun"
+    ],
+    "venue": "CVPR 2016",
+    "year": 2016,
+    "doi": "10.1109/CVPR.2016.90"
+  },
+  "bibliographic_crosscheck": {
+    "official_proceedings_url": "https://www.cv-foundation.org/openaccess/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html",
+    "author_institution_url": "https://www.microsoft.com/en-us/research/publication/deep-residual-learning-for-image-recognition/",
+    "verified": "Title, authors and 2016 CVPR publication agree; actual reading remains arXiv v1 including appendices."
+  }
+}

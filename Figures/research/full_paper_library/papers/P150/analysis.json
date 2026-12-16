@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V34",
+    "source_url": "https://arxiv.org/abs/2307.07635v1",
+    "pdf_url": "https://arxiv.org/pdf/2307.07635v1",
+    "version": "2307.07635v1",
+    "pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+    "pdf_bytes": 5897571,
+    "pdf_pages": 15
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 8,
+    "numbered_tables": 9,
+    "total_items": 17,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P150",
+  "title": "CoTracker: It is Better to Track Together",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related work",
+    "3 CoTracker formulation",
+    "3.1 Iterative transformer and correlation features",
+    "3.2 Windowed inference",
+    "3.3 Unrolled learning",
+    "3.4 Transformer",
+    "3.5 Point selection",
+    "4.1 Datasets and protocols",
+    "4.2 Implementation details",
+    "4.3 Results",
+    "5 Conclusion and limitations",
+    "References",
+    "Appendix A CNN, windows, updates, training and augmentation",
+    "Appendix B Encoder, stride, training and inference windows",
+    "Appendix C Efficiency",
+    "Appendix D Impact"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "analysis_heading": "F1具体观察、迁移与核验",
+      "actual_view_event": "P150-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "F2具体观察、迁移与核验",
+      "actual_view_event": "P150-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "analysis_heading": "F3具体观察、迁移与核验",
+      "actual_view_event": "P150-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "F4具体观察、迁移与核验",
+      "actual_view_event": "P150-V006"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "F5具体观察、迁移与核验",
+      "actual_view_event": "P150-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "F6具体观察、迁移与核验",
+      "actual_view_event": "P150-V009"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "F7具体观察、迁移与核验",
+      "actual_view_event": "P150-V013"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "F8具体观察、迁移与核验",
+      "actual_view_event": "P150-V014"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T1具体观察、迁移与核验",
+      "actual_view_event": "P150-V007"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "analysis_heading": "T2具体观察、迁移与核验",
+      "actual_view_event": "P150-V007"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T3具体观察、迁移与核验",
+      "actual_view_event": "P150-V008"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "T4具体观察、迁移与核验",
+      "actual_view_event": "P150-V008"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "T5具体观察、迁移与核验",
+      "actual_view_event": "P150-V009"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "T6具体观察、迁移与核验",
+      "actual_view_event": "P150-V014"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "T7具体观察、迁移与核验",
+      "actual_view_event": "P150-V014"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "T8具体观察、迁移与核验",
+      "actual_view_event": "P150-V015"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "T9具体观察、迁移与核验",
+      "actual_view_event": "P150-V015"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Nikita Karaev",
+      "Ignacio Rocco",
+      "Benjamin Graham",
+      "Natalia Neverova",
+      "Andrea Vedaldi",
+      "Christian Rupprecht"
+    ],
+    "venue": "ECCV 2024",
+    "year": 2024,
+    "arxiv_version": "2307.07635v1"
+  },
+  "bibliographic_crosscheck": {
+    "project": "https://co-tracker.github.io/",
+    "official_code": "https://github.com/facebookresearch/co-tracker",
+    "tool_references": [
+      "turn503953701view0",
+      "turn503953701view1"
+    ]
+  },
+  "reading_completed_utc": "2026-12-08T20:33:49.133387+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "71b62641fee629245413a3a33a8c7a0c9fdf5d73e3bd9dd80575c65aead8505d",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P150-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+      "render_dpi": 135,
+      "render_sha256": "a8182f33927004c3456e7f6db14cb3539a140d3ce2f794057e9f2ea7343183a5",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P150-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+      "render_dpi": 135,
+      "render_sha256": "384778126037c0f0223f98d8dad535281b722e9a7d5b1c3bf3c87e27f5d6635b",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P150-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+      "render_dpi": 135,
+      "render_sha256": "5e6abc1b0c85263b3f25c354f44641d92ac521f4cde77983b7c81742b3ba0566",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P150-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+      "render_dpi": 135,
+      "render_sha256": "9a01b019127722ff654aecffcd229e59e19d6d2dc7daadc35031bf1836b9e010",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P150-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+      "render_dpi": 135,
+      "render_sha256": "e815f774c92e89751810f8c907a70e314ec0ecefefc12a4a891727fb7becd9a8",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P150-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+      "render_dpi": 135,
+      "render_sha256": "1ac71d882f7c4684b47644042df95674f0de98c135a099411531cd9c6c8415c4",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P150-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+      "render_dpi": 135,
+      "render_sha256": "b8966201c68cbc9ab1bd2b17a43f9618aa72607b1d7011088e3a1e834419506f",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P150-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+      "render_dpi": 135,
+      "render_sha256": "edd337ac8715d2f0e1bcc6d363a28b2ad569512d3e7f693e6237dfb194c9a4c4",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P150-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+      "render_dpi": 135,
+      "render_sha256": "e3161ca97f041ba85845c4b85d444d4d4645bfbd773093f42c4a68a5f814d3ba",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P150-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "443309d317a75b479ee478eee0dc42976711d9745f85ec02413f4fd7035c7b10",
+      "render_dpi": 135,
+      "render_sha256": "40d53c8fe9588169ccce3d53f994fcf8f803b2844900ed22a7a20ea9c25131ed",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

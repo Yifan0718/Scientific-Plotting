@@ -1,0 +1,590 @@
+{
+  "case_id": "M07",
+  "style": "lineart",
+  "canvas_mm": [
+    83,
+    91
+  ],
+  "nodes": [
+    {
+      "id": "image",
+      "center_mm": [
+        41.5,
+        82
+      ],
+      "size_mm": [
+        10,
+        10
+      ],
+      "label_tex": "$x$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "viewi",
+      "center_mm": [
+        18,
+        65
+      ],
+      "size_mm": [
+        12,
+        12
+      ],
+      "label_tex": "$\\widetilde x_i$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "enci",
+      "center_mm": [
+        18,
+        49
+      ],
+      "size_mm": [
+        22,
+        10
+      ],
+      "label_tex": "$f(\\cdot)$",
+      "kind": "model",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "repi",
+      "center_mm": [
+        18,
+        35
+      ],
+      "size_mm": [
+        10,
+        10
+      ],
+      "label_tex": "$h_i$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "proji",
+      "center_mm": [
+        18,
+        22
+      ],
+      "size_mm": [
+        22,
+        10
+      ],
+      "label_tex": "$g(\\cdot)$",
+      "kind": "model",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "zi",
+      "center_mm": [
+        18,
+        9
+      ],
+      "size_mm": [
+        9,
+        9
+      ],
+      "label_tex": "$z_i$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "viewj",
+      "center_mm": [
+        65,
+        65
+      ],
+      "size_mm": [
+        12,
+        12
+      ],
+      "label_tex": "$\\widetilde x_j$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "encj",
+      "center_mm": [
+        65,
+        49
+      ],
+      "size_mm": [
+        22,
+        10
+      ],
+      "label_tex": "$f(\\cdot)$",
+      "kind": "model",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "repj",
+      "center_mm": [
+        65,
+        35
+      ],
+      "size_mm": [
+        10,
+        10
+      ],
+      "label_tex": "$h_j$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "projj",
+      "center_mm": [
+        65,
+        22
+      ],
+      "size_mm": [
+        22,
+        10
+      ],
+      "label_tex": "$g(\\cdot)$",
+      "kind": "model",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "zj",
+      "center_mm": [
+        65,
+        9
+      ],
+      "size_mm": [
+        9,
+        9
+      ],
+      "label_tex": "$z_j$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    },
+    {
+      "id": "loss",
+      "center_mm": [
+        41.5,
+        9
+      ],
+      "size_mm": [
+        13,
+        10
+      ],
+      "label_tex": "$\\mathcal L$",
+      "kind": "circle",
+      "color": "ink",
+      "fill": "white"
+    }
+  ],
+  "edges": [
+    {
+      "source": "image",
+      "target": "viewi",
+      "points_mm": [
+        [
+          41.5,
+          77.0
+        ],
+        [
+          18,
+          71.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "viewi",
+      "target": "enci",
+      "points_mm": [
+        [
+          18,
+          59.0
+        ],
+        [
+          18,
+          54.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "enci",
+      "target": "repi",
+      "points_mm": [
+        [
+          18,
+          44.0
+        ],
+        [
+          18,
+          40.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "repi",
+      "target": "proji",
+      "points_mm": [
+        [
+          18,
+          30.0
+        ],
+        [
+          18,
+          27.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "proji",
+      "target": "zi",
+      "points_mm": [
+        [
+          18,
+          17.0
+        ],
+        [
+          18,
+          13.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "image",
+      "target": "viewj",
+      "points_mm": [
+        [
+          41.5,
+          77.0
+        ],
+        [
+          65,
+          71.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "viewj",
+      "target": "encj",
+      "points_mm": [
+        [
+          65,
+          59.0
+        ],
+        [
+          65,
+          54.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "encj",
+      "target": "repj",
+      "points_mm": [
+        [
+          65,
+          44.0
+        ],
+        [
+          65,
+          40.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "repj",
+      "target": "projj",
+      "points_mm": [
+        [
+          65,
+          30.0
+        ],
+        [
+          65,
+          27.0
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "projj",
+      "target": "zj",
+      "points_mm": [
+        [
+          65,
+          17.0
+        ],
+        [
+          65,
+          13.5
+        ]
+      ],
+      "kind": "data",
+      "source_port": "n",
+      "target_port": "s",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "zi",
+      "target": "loss",
+      "points_mm": [
+        [
+          22.5,
+          9
+        ],
+        [
+          35.0,
+          9
+        ]
+      ],
+      "kind": "data",
+      "source_port": "e",
+      "target_port": "w",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    },
+    {
+      "source": "zj",
+      "target": "loss",
+      "points_mm": [
+        [
+          60.5,
+          9
+        ],
+        [
+          48.0,
+          9
+        ]
+      ],
+      "kind": "data",
+      "source_port": "w",
+      "target_port": "e",
+      "color": "ink",
+      "arrow": true,
+      "line_style": ""
+    }
+  ],
+  "texts": [
+    {
+      "position_mm": [
+        41.5,
+        82
+      ],
+      "text_tex": "$x$",
+      "role": "label",
+      "width_mm": 8.8
+    },
+    {
+      "position_mm": [
+        18,
+        65
+      ],
+      "text_tex": "$\\widetilde x_i$",
+      "role": "label",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        18,
+        49
+      ],
+      "text_tex": "$f(\\cdot)$",
+      "role": "label",
+      "width_mm": 18.8
+    },
+    {
+      "position_mm": [
+        18,
+        35
+      ],
+      "text_tex": "$h_i$",
+      "role": "label",
+      "width_mm": 8.8
+    },
+    {
+      "position_mm": [
+        18,
+        22
+      ],
+      "text_tex": "$g(\\cdot)$",
+      "role": "label",
+      "width_mm": 18.8
+    },
+    {
+      "position_mm": [
+        18,
+        9
+      ],
+      "text_tex": "$z_i$",
+      "role": "label",
+      "width_mm": 7.8
+    },
+    {
+      "position_mm": [
+        65,
+        65
+      ],
+      "text_tex": "$\\widetilde x_j$",
+      "role": "label",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        65,
+        49
+      ],
+      "text_tex": "$f(\\cdot)$",
+      "role": "label",
+      "width_mm": 18.8
+    },
+    {
+      "position_mm": [
+        65,
+        35
+      ],
+      "text_tex": "$h_j$",
+      "role": "label",
+      "width_mm": 8.8
+    },
+    {
+      "position_mm": [
+        65,
+        22
+      ],
+      "text_tex": "$g(\\cdot)$",
+      "role": "label",
+      "width_mm": 18.8
+    },
+    {
+      "position_mm": [
+        65,
+        9
+      ],
+      "text_tex": "$z_j$",
+      "role": "label",
+      "width_mm": 7.8
+    },
+    {
+      "position_mm": [
+        41.5,
+        9
+      ],
+      "text_tex": "$\\mathcal L$",
+      "role": "label",
+      "width_mm": 11.8
+    },
+    {
+      "position_mm": [
+        41.5,
+        20
+      ],
+      "text_tex": "Contrastive loss",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        41.5,
+        35
+      ],
+      "text_tex": "Representation",
+      "role": "small",
+      "width_mm": 28
+    },
+    {
+      "position_mm": [
+        41.5,
+        49
+      ],
+      "text_tex": "Shared weights",
+      "role": "small",
+      "width_mm": 23
+    },
+    {
+      "position_mm": [
+        23,
+        76
+      ],
+      "text_tex": "$t\\sim\\mathcal T$",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        61,
+        76
+      ],
+      "text_tex": "$t^\\prime\\sim\\mathcal T$",
+      "role": "small",
+      "width_mm": null
+    }
+  ],
+  "groups": [],
+  "assets": [],
+  "model_port_marks": []
+}

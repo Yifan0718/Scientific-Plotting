@@ -1,0 +1,188 @@
+{
+  "source": {
+    "title": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+    "authors": [
+      "Sagi Polaczek",
+      "Yuval Alaluf",
+      "Elad Richardson",
+      "Yael Vinker",
+      "Daniel Cohen-Or"
+    ],
+    "year": 2025,
+    "venue": "ICCV 2025",
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Polaczek_NeuralSVG_An_Implicit_Representation_for_Text-to-Vector_Generation_ICCV_2025_paper.pdf",
+    "figure": "11",
+    "page_1based": 8,
+    "pdf_sha256": "ef100728dba43a834b055047f0e50f15a7e232290f0d8b89cdd632c24b2ed435",
+    "figure_bbox_pdf_pt": [
+      60,
+      72,
+      292,
+      291
+    ],
+    "examined_version": "Official ICCV 2025 open-access proceedings PDF; conference metadata verified separately from the arXiv record."
+  },
+  "assets": [
+    {
+      "id": "palette_0_0",
+      "file": "palette_0_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    },
+    {
+      "id": "palette_0_1",
+      "file": "palette_0_1.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "palette_0_2",
+      "file": "palette_0_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "palette_0_3",
+      "file": "palette_0_3.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      }
+    },
+    {
+      "id": "palette_0_4",
+      "file": "palette_0_4.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      }
+    },
+    {
+      "id": "palette_1_0",
+      "file": "palette_1_0.png",
+      "selector": {
+        "type": "native",
+        "index": 5
+      }
+    },
+    {
+      "id": "palette_1_1",
+      "file": "palette_1_1.png",
+      "selector": {
+        "type": "native",
+        "index": 6
+      }
+    },
+    {
+      "id": "palette_1_2",
+      "file": "palette_1_2.png",
+      "selector": {
+        "type": "native",
+        "index": 7
+      }
+    },
+    {
+      "id": "palette_1_3",
+      "file": "palette_1_3.png",
+      "selector": {
+        "type": "native",
+        "index": 8
+      }
+    },
+    {
+      "id": "palette_1_4",
+      "file": "palette_1_4.png",
+      "selector": {
+        "type": "native",
+        "index": 9
+      }
+    },
+    {
+      "id": "palette_2_0",
+      "file": "palette_2_0.png",
+      "selector": {
+        "type": "native",
+        "index": 10
+      }
+    },
+    {
+      "id": "palette_2_1",
+      "file": "palette_2_1.png",
+      "selector": {
+        "type": "native",
+        "index": 11
+      }
+    },
+    {
+      "id": "palette_2_2",
+      "file": "palette_2_2.png",
+      "selector": {
+        "type": "native",
+        "index": 12
+      }
+    },
+    {
+      "id": "palette_2_3",
+      "file": "palette_2_3.png",
+      "selector": {
+        "type": "native",
+        "index": 13
+      }
+    },
+    {
+      "id": "palette_2_4",
+      "file": "palette_2_4.png",
+      "selector": {
+        "type": "native",
+        "index": 14
+      }
+    },
+    {
+      "id": "palette_3_0",
+      "file": "palette_3_0.png",
+      "selector": {
+        "type": "native",
+        "index": 15
+      }
+    },
+    {
+      "id": "palette_3_1",
+      "file": "palette_3_1.png",
+      "selector": {
+        "type": "native",
+        "index": 16
+      }
+    },
+    {
+      "id": "palette_3_2",
+      "file": "palette_3_2.png",
+      "selector": {
+        "type": "native",
+        "index": 17
+      }
+    },
+    {
+      "id": "palette_3_3",
+      "file": "palette_3_3.png",
+      "selector": {
+        "type": "native",
+        "index": 18
+      }
+    },
+    {
+      "id": "palette_3_4",
+      "file": "palette_3_4.png",
+      "selector": {
+        "type": "native",
+        "index": 19
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

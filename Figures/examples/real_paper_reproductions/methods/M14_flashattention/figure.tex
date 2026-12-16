@@ -1,0 +1,110 @@
+\begingroup%
+\definecolor{SFWMink}{HTML}{233841}%
+\definecolor{SFWMmuted}{HTML}{63747C}%
+\definecolor{SFWMrule}{HTML}{CBD4D7}%
+\definecolor{SFWMpaper}{HTML}{FBF8F0}%
+\definecolor{SFWMteal}{HTML}{176C74}%
+\definecolor{SFWMtealsoft}{HTML}{E4F0EF}%
+\definecolor{SFWMblue}{HTML}{3E6996}%
+\definecolor{SFWMbluesoft}{HTML}{E9F0F8}%
+\definecolor{SFWMamber}{HTML}{AB6A13}%
+\definecolor{SFWMambersoft}{HTML}{FAE9C8}%
+\definecolor{SFWMrose}{HTML}{A34F64}%
+\definecolor{SFWMrosesoft}{HTML}{F5E7EC}%
+\definecolor{SFWMviolet}{HTML}{765590}%
+\definecolor{SFWMvioletsoft}{HTML}{EFE8F4}%
+\definecolor{SFWMwhite}{HTML}{FFFFFF}%
+\definecolor{SFWMgraysoft}{HTML}{F2F4F5}%
+\begin{tikzpicture}[x=1mm,y=-1mm,font=\FigLabelFont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (174,80.0);
+\begin{scope}[yscale=0.8]
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (22,3) {Memory hierarchy};
+\draw[draw=SFWMamber,line width=0.65pt,line join=round,line cap=round,fill=SFWMambersoft] (22,8.5) -- (8,42) -- (36,42) -- cycle;
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=24mm] at (22,33.75) {GPU SRAM\\19 TB/s\\20 MB};
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,fill=SFWMtealsoft] (8,43) -- (36,43) -- (42,64) -- (2,64) -- cycle;
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=32mm] at (22,53.5) {GPU HBM\\1.5 TB/s\\40 GB};
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,fill=SFWMbluesoft] (2,65) -- (42,65) -- (45,89) -- (0.8,89) -- cycle;
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=35mm] at (22,77) {CPU DRAM\\12.8 GB/s\\$>1$ TB};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMmuted,font={\FigSmallFont}] at (22,95) {Bandwidth / capacity};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (83,3) {Tiled exact attention};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (84,14) {$K^{\mathsf T}:d\times N$};
+\draw[draw=SFWMrose,line width=0.4pt,line join=round,line cap=round,fill=SFWMrosesoft] (67,19) rectangle (102,27);
+\draw[draw=SFWMrose,line width=0.25pt,line join=round,line cap=round] (74,19) -- (74,27);
+\draw[draw=SFWMrose,line width=0.25pt,line join=round,line cap=round] (81,19) -- (81,27);
+\draw[draw=SFWMrose,line width=0.25pt,line join=round,line cap=round] (88,19) -- (88,27);
+\draw[draw=SFWMrose,line width=0.25pt,line join=round,line cap=round] (95,19) -- (95,27);
+\draw[draw=SFWMrose,line width=0.25pt,line join=round,line cap=round] (67,23) -- (102,23);
+\draw[draw=SFWMrose,line width=0.55pt,line join=round,line cap=round,fill=SFWMrose] (67,19) rectangle (74,27);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (54,28) {$Q$};
+\draw[draw=SFWMblue,line width=0.4pt,line join=round,line cap=round,fill=SFWMbluesoft] (50,34) rectangle (59,70);
+\draw[draw=SFWMblue,line width=0.25pt,line join=round,line cap=round] (54.5,34) -- (54.5,70);
+\draw[draw=SFWMblue,line width=0.25pt,line join=round,line cap=round] (50,41.2) -- (59,41.2);
+\draw[draw=SFWMblue,line width=0.25pt,line join=round,line cap=round] (50,48.4) -- (59,48.4);
+\draw[draw=SFWMblue,line width=0.25pt,line join=round,line cap=round] (50,55.6) -- (59,55.6);
+\draw[draw=SFWMblue,line width=0.25pt,line join=round,line cap=round] (50,62.8) -- (59,62.8);
+\draw[draw=SFWMblue,line width=0.55pt,line join=round,line cap=round,fill=SFWMblue] (50,34) rectangle (59,41.2);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (54.5,74) {$N\times d$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigMathFont}] at (112,28) {$V$};
+\draw[draw=SFWMrose,line width=0.4pt,line join=round,line cap=round,fill=SFWMrosesoft] (108,34) rectangle (117,70);
+\draw[draw=SFWMrose,line width=0.25pt,line join=round,line cap=round] (112.5,34) -- (112.5,70);
+\draw[draw=SFWMrose,line width=0.25pt,line join=round,line cap=round] (108,41.2) -- (117,41.2);
+\draw[draw=SFWMrose,line width=0.25pt,line join=round,line cap=round] (108,48.4) -- (117,48.4);
+\draw[draw=SFWMrose,line width=0.25pt,line join=round,line cap=round] (108,55.6) -- (117,55.6);
+\draw[draw=SFWMrose,line width=0.25pt,line join=round,line cap=round] (108,62.8) -- (117,62.8);
+\draw[draw=SFWMrose,line width=0.55pt,line join=round,line cap=round,fill=SFWMrose] (108,34) rectangle (117,41.2);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (112.5,74) {$N\times d$};
+\draw[draw=SFWMmuted,line width=0.55pt,line join=round,line cap=round,fill=SFWMwhite,dashed] (65,32) rectangle (104,71);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMmuted,font={\FigSmallFont}] at (84.5,67.5) {$QK^{\mathsf T}:N\times N$};
+\begin{scope}[shift={(84.5,49)}]
+\draw[draw=SFWMamber,line width=0.85pt,line join=round,line cap=round,fill=SFWMambersoft,rounded corners=.65mm] (-14.0,-9.5) rectangle (14.0,9.5);
+\end{scope}
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont\bfseries},text width=24.8mm] at (84.5,49) {SRAM tile\\softmax +\\matmul};
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (59,37.6) -- (63,37.6) -- (63,49) -- (70.5,49);
+\draw[draw=SFWMrose,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (70.5,27) -- (70.5,30) -- (84.5,30) -- (84.5,39.5);
+\draw[draw=SFWMrose,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (108,37.6) -- (105.8,37.6) -- (105.8,49) -- (98.5,49);
+\draw[draw=SFWMteal,line width=0.4pt,line join=round,line cap=round,fill=SFWMtealsoft] (67,82) rectangle (102,90);
+\draw[draw=SFWMteal,line width=0.25pt,line join=round,line cap=round] (74,82) -- (74,90);
+\draw[draw=SFWMteal,line width=0.25pt,line join=round,line cap=round] (81,82) -- (81,90);
+\draw[draw=SFWMteal,line width=0.25pt,line join=round,line cap=round] (88,82) -- (88,90);
+\draw[draw=SFWMteal,line width=0.25pt,line join=round,line cap=round] (95,82) -- (95,90);
+\draw[draw=SFWMteal,line width=0.25pt,line join=round,line cap=round] (67,86) -- (102,86);
+\draw[draw=SFWMteal,line width=0.55pt,line join=round,line cap=round,fill=SFWMteal] (67,82) rectangle (74,90);
+\draw[draw=SFWMteal,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (76,58.5) -- (76,62) -- (70.5,62) -- (70.5,82);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMteal,font={\FigSmallFont}] at (84.5,77) {write to HBM};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (84.5,95) {$O:N\times d$};
+\draw[draw=SFWMrose,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (67,10) -- (100,10);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMrose,font={\FigSmallFont}] at (84,7) {outer: $K,V$ blocks};
+\draw[draw=SFWMblue,line width=0.65pt,line join=round,line cap=round,-{Latex[length=1.6mm,width=1.05mm]}] (47,35) -- (47,68);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMblue,font={\FigSmallFont},text width=14mm] at (52,86) {inner\\$Q$ blocks};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigPanelFont}] at (149.5,3) {GPT-2 attention};
+\draw[draw=SFWMmuted,line width=0.45pt,line join=round,line cap=round] (128,26) -- (128,85) -- (173,85);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (128,21) {ms};
+\draw[draw=SFWMmuted,line width=0.4pt,line join=round,line cap=round] (127,85) -- (128,85);
+\node[anchor=east,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (125.8,85) {0};
+\draw[draw=SFWMmuted,line width=0.4pt,line join=round,line cap=round] (127,68.75) -- (128,68.75);
+\node[anchor=east,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (125.8,68.75) {5};
+\draw[draw=SFWMmuted,line width=0.4pt,line join=round,line cap=round] (127,52.5) -- (128,52.5);
+\node[anchor=east,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (125.8,52.5) {10};
+\draw[draw=SFWMmuted,line width=0.4pt,line join=round,line cap=round] (127,36.25) -- (128,36.25);
+\node[anchor=east,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (125.8,36.25) {15};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (132,77.84998130260888) rectangle (151,85.0);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (141.5,81.425) {Matmul};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMgraysoft] (132,63.22509621365844) rectangle (151,77.84998130260888);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (141.5,70.5375) {Mask};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (132,51.20032681481552) rectangle (151,63.22509621365844);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (141.5,57.2127) {Softmax};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMgraysoft] (132,36.250579424360055) rectangle (151,51.20032681481551);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (141.5,43.7255) {Dropout};
+\draw[draw=SFWMblue,line width=0.45pt,line join=round,line cap=round,fill=SFWMbluesoft] (132,30.40062344113497) rectangle (151,36.250579424360055);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (141.5,33.3256) {Matmul};
+\draw[draw=SFWMteal,line width=0.9pt,line join=round,line cap=round,fill=SFWMtealsoft] (160,77.84998130260888) rectangle (172,85.0);
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMteal,font={\FigSmallFont\bfseries}] at (166,72.85) {2.2};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (141.5,26.4006) {16.8};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMteal,font={\FigSymbolFont\bfseries}] at (163,33) {$7.6\times$};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMteal,font={\FigSmallFont}] at (163,38) {faster};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont}] at (141.5,91) {PyTorch};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMink,font={\FigSmallFont},text width=20mm] at (164,93) {Flash\\Attention};
+\node[anchor=center,align=center,inner sep=0pt,text=SFWMteal,font={\FigSmallFont},text width=18mm] at (164,67) {fused\\kernel};
+\end{scope}
+\end{tikzpicture}%
+\endgroup%

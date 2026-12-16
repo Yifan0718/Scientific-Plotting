@@ -1,0 +1,89 @@
+{
+  "source_pdf_sha256": "be21f20c749ba8443988b479bece93617dd37b214ea9099413f951f756d4104f",
+  "page_1based": 2,
+  "figure": 1,
+  "method": "PDF vector bar-height extraction calibrated with tick 0 and tick 15. Display precision 0.1 ms; seven-point-six speedup transcribed from original figure caption.",
+  "y0_pdf_bp": 189.6090545654297,
+  "y15_pdf_bp": 113.22285461425781,
+  "bp_per_ms": 5.092413330078125,
+  "records": [
+    {
+      "drawing_index": 1,
+      "method": "PyTorch",
+      "operation": "Matmul 1",
+      "rect_pdf_bp": [
+        419.9603576660156,
+        178.405517578125,
+        436.0808410644531,
+        189.60885620117188
+      ],
+      "runtime_ms_digitized": 2.2000057530434196,
+      "runtime_ms_display": 2.2
+    },
+    {
+      "drawing_index": 5,
+      "method": "PyTorch",
+      "operation": "Mask",
+      "rect_pdf_bp": [
+        419.9593811035156,
+        155.48983764648438,
+        436.0798645019531,
+        178.405517578125
+      ],
+      "runtime_ms_digitized": 4.499964642753982,
+      "runtime_ms_display": 4.5
+    },
+    {
+      "drawing_index": 9,
+      "method": "PyTorch",
+      "operation": "Softmax",
+      "rect_pdf_bp": [
+        419.9593811035156,
+        136.6482696533203,
+        436.0798645019531,
+        155.48983764648438
+      ],
+      "runtime_ms_digitized": 3.699929045797821,
+      "runtime_ms_display": 3.7
+    },
+    {
+      "drawing_index": 13,
+      "method": "PyTorch",
+      "operation": "Dropout",
+      "rect_pdf_bp": [
+        419.9593811035156,
+        113.22354888916016,
+        436.0798645019531,
+        136.64825439453125
+      ],
+      "runtime_ms_digitized": 4.599922273986295,
+      "runtime_ms_display": 4.6
+    },
+    {
+      "drawing_index": 17,
+      "method": "PyTorch",
+      "operation": "Matmul 2",
+      "rect_pdf_bp": [
+        419.9593811035156,
+        104.05728149414062,
+        436.0798645019531,
+        113.22355651855469
+      ],
+      "runtime_ms_digitized": 1.7999864563769488,
+      "runtime_ms_display": 1.8
+    },
+    {
+      "drawing_index": 3,
+      "method": "FlashAttention",
+      "operation": "Fused kernel",
+      "rect_pdf_bp": [
+        473.6949768066406,
+        178.405517578125,
+        489.8154602050781,
+        189.60885620117188
+      ],
+      "runtime_ms_digitized": 2.2000057530434196,
+      "runtime_ms_display": 2.2
+    }
+  ]
+}

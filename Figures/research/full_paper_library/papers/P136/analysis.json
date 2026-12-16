@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.5-full-paper-analysis-multisource-1",
+  "paper_id": "P136",
+  "title": "Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "reader-47653c",
+  "source": {
+    "source_id": "main",
+    "source_url": "https://arxiv.org/abs/1706.02677",
+    "pdf_url": "https://arxiv.org/pdf/1706.02677v2",
+    "version": "arXiv:1706.02677v2 (2018-04-30)",
+    "pdf_sha256": "761b87763b59e48c090d0ace419613ae18040acbcbccf1973a25ec5b744b6f33",
+    "pdf_pages": 12
+  },
+  "sources": [
+    {
+      "source_id": "main",
+      "source_url": "https://arxiv.org/abs/1706.02677",
+      "pdf_url": "https://arxiv.org/pdf/1706.02677v2",
+      "version": "arXiv:1706.02677v2 (2018-04-30)",
+      "pdf_sha256": "761b87763b59e48c090d0ace419613ae18040acbcbccf1973a25ec5b744b6f33",
+      "pdf_pages": 12
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "text_read_coverage": [
+    {
+      "source_id": "main",
+      "pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "method": "Complete fixed-version local PDF text actually displayed and read; truncated segments reopened separately."
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2.1 Linear scaling rule",
+    "2.2 Warmup",
+    "2.3 Batch normalization",
+    "3 Distributed-SGD pitfalls",
+    "4.1 Aggregation algorithms",
+    "4.2 Software and collective ordering",
+    "4.3 Hardware",
+    "5.1 Experimental settings",
+    "5.2 Optimization/generalization",
+    "5.3 Ablations",
+    "5.4 Transfer and detection scaling",
+    "5.5 Timing",
+    "Acknowledgements",
+    "References"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 8,
+    "numbered_tables": 3,
+    "numbered_algorithms": 0,
+    "unnumbered_figures": 0,
+    "unnumbered_tables": 0,
+    "total_items": 11,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure 1",
+      "actual_view_event": "P136-large_sgd2017_p1"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Table 1",
+      "actual_view_event": "P136-large_sgd2017_p7"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 2",
+      "actual_view_event": "P136-large_sgd2017_p8"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Figure 3",
+      "actual_view_event": "P136-large_sgd2017_p8"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 9,
+      "analysis_heading": "Figure 4",
+      "actual_view_event": "P136-large_sgd2017_p9"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 9,
+      "analysis_heading": "Figure 5",
+      "actual_view_event": "P136-large_sgd2017_p9"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 10,
+      "analysis_heading": "Table 2",
+      "actual_view_event": "P136-large_sgd2017_p10"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 10,
+      "analysis_heading": "Figure 6",
+      "actual_view_event": "P136-large_sgd2017_p10"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 10,
+      "analysis_heading": "Table 3",
+      "actual_view_event": "P136-large_sgd2017_p10"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 11,
+      "analysis_heading": "Figure 7",
+      "actual_view_event": "P136-large_sgd2017_p11"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 11,
+      "analysis_heading": "Figure 8",
+      "actual_view_event": "P136-large_sgd2017_p11"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P136-large_sgd2017_p1",
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "761b87763b59e48c090d0ace419613ae18040acbcbccf1973a25ec5b744b6f33",
+      "render_dpi": 126,
+      "render_sha256": "2397d6a0b36b6c5eba5b11019386e4ca311ef51d524d3e4f966ed30d9de62224",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; every complete figure and table",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P136-large_sgd2017_p7",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "761b87763b59e48c090d0ace419613ae18040acbcbccf1973a25ec5b744b6f33",
+      "render_dpi": 126,
+      "render_sha256": "7c125f854fad85d3ab58d11949e0a74d36638c0346355b85a7c735363e1c85f5",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; every complete figure and table",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P136-large_sgd2017_p8",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "761b87763b59e48c090d0ace419613ae18040acbcbccf1973a25ec5b744b6f33",
+      "render_dpi": 126,
+      "render_sha256": "f47f6b09007b135fec3ba8448c80611e1c31491201e16bdcaf7cdbde1cc6db90",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; every complete figure and table",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P136-large_sgd2017_p9",
+      "source_id": "main",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "761b87763b59e48c090d0ace419613ae18040acbcbccf1973a25ec5b744b6f33",
+      "render_dpi": 126,
+      "render_sha256": "b7ebdea37001a5129071d035b3345d152dd2bbfc431a9ac3d5a4bf43ecbfe208",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; every complete figure and table",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P136-large_sgd2017_p10",
+      "source_id": "main",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "761b87763b59e48c090d0ace419613ae18040acbcbccf1973a25ec5b744b6f33",
+      "render_dpi": 126,
+      "render_sha256": "2221c58939eac1cb063164276ae244ee47b25fe97b93ae0294a56657dd236fed",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; every complete figure and table",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P136-large_sgd2017_p11",
+      "source_id": "main",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "761b87763b59e48c090d0ace419613ae18040acbcbccf1973a25ec5b744b6f33",
+      "render_dpi": 126,
+      "render_sha256": "fb35bbaa60da73e45b2ce591b4a5e37b27baabbcefc69ac7fcabd01bc085f055",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "whole page; every complete figure and table",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P136-large_sgd2017_F1",
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "761b87763b59e48c090d0ace419613ae18040acbcbccf1973a25ec5b744b6f33",
+      "render_dpi": 288,
+      "render_sha256": "c1b81b2c4e6e5c690141cdf1f3174c93f1656cf24ad10828e32ca602ff5a5cbb",
+      "actual_display_confirmed_by": "reader-47653c",
+      "display_scope": "complete Figure1 crop; re-rendered to include full64klabel",
+      "complete_display_success": true
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "fda384f66887c95a2fc187c4ea7315d75ff04638480ca4504e766a8c2de0edcb",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Priya Goyal",
+      "Piotr Dollár",
+      "Ross Girshick",
+      "Pieter Noordhuis",
+      "Lukasz Wesolowski",
+      "Aapo Kyrola",
+      "Andrew Tulloch",
+      "Yangqing Jia",
+      "Kaiming He"
+    ],
+    "year": 2017,
+    "venue": "arXiv:1706.02677v2 (2018-04-30)",
+    "arxiv": "1706.02677v2",
+    "doi": "10.48550/arXiv.1706.02677",
+    "primary_metadata_url": "https://arxiv.org/abs/1706.02677"
+  },
+  "source_specific_notes": [
+    "All12pages read and all8figures/3tables displayed.",
+    "Only corrected full-width Figure1crop counted; earlier64klabel clipping excluded.",
+    "Table2a prose/row discrepancy and Figure1zero-width64band documented."
+  ]
+}

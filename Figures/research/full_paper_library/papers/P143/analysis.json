@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V27",
+    "source_url": "https://arxiv.org/abs/2003.12039v3",
+    "pdf_url": "https://arxiv.org/pdf/2003.12039v3",
+    "version": "2003.12039v3",
+    "pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+    "pdf_bytes": 7373749,
+    "pdf_pages": 21
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 10,
+    "numbered_tables": 4,
+    "total_items": 14,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P143",
+  "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
+  "reviewer": "v15_research_handdrawn_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work: energy minimization, direct prediction, iterative refinement, learning to optimize",
+    "3 Approach",
+    "3.1 Feature extraction",
+    "3.2 Visual similarity: all-pairs, pyramid, lookup, on-demand implementation",
+    "3.3 Iterative updates: initialization, inputs, ConvGRU, prediction, convex upsampling",
+    "3.4 Sequence supervision",
+    "4 Experiments: implementation and training schedule",
+    "4.1 Sintel",
+    "4.2 KITTI",
+    "4.3 All nine ablation groups",
+    "4.4 Timing and parameter counts",
+    "4.5 Very high resolution video",
+    "5 Conclusions and acknowledgments",
+    "References 1–53",
+    "Appendix A Network architecture",
+    "Appendix B Upsampling module",
+    "Appendix C Training: schedule, photometric, spatial, occlusion augmentation",
+    "Appendix D Timing, parameters, training iterations and convergence"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "analysis_heading": "真实帧、相关体与循环状态共同承载计算",
+      "actual_view_event": "P143-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "四维相关关系用二维切片解释",
+      "actual_view_event": "P143-V006"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "两个场景共享真值与方法列",
+      "actual_view_event": "P143-V009"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "KITTI 的图像—流场局部配对",
+      "actual_view_event": "P143-V010"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "参数、时延与训练量分成三张成本图",
+      "actual_view_event": "P143-V014"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "analysis_heading": "高分辨率场景保留输入与结果的物件联系",
+      "actual_view_event": "P143-V014"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "analysis_heading": "大小模型以同构排版显示结构差异",
+      "actual_view_event": "P143-V019"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "analysis_heading": "凸组合的空间邻域直接落到像素网格",
+      "actual_view_event": "P143-V020"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "analysis_heading": "同一输出上的局部机制优势",
+      "actual_view_event": "P143-V020"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 21,
+      "analysis_heading": "误差下降与更新量收敛分别说明",
+      "actual_view_event": "P143-V021"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "训练数据组决定数值比较的范围",
+      "actual_view_event": "P143-V011"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "分模块消融与推理迭代明确分块",
+      "actual_view_event": "P143-V012"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "analysis_heading": "训练日程的继承关系与数据混合",
+      "actual_view_event": "P143-V020"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 21,
+      "analysis_heading": "报告时延、重测时延和 GPU 数分开",
+      "actual_view_event": "P143-V021"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Zachary Teed",
+      "Jia Deng"
+    ],
+    "venue": "ECCV 2020",
+    "year": 2020,
+    "arxiv_version": "2003.12039v3"
+  },
+  "bibliographic_crosscheck": {
+    "official_paper_page": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123470392.pdf",
+    "tool_reference": "turn711778756search0",
+    "verified": "ECCV official PDF metadata and fixed arXiv title page agree on title and authors; all analyzed pages are from the fixed arXiv version."
+  },
+  "actual_display_record_note": "All listed pages returned image content successfully through tools.view_image; timestamp is the completion-record time, not a synthetic per-image time.",
+  "reading_completed_utc": "2026-12-08T19:45:05.591289+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "211c4e444308aaf928994abb6b7a3e61e234452d599d131d52c5d35a34007fe5",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P143-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+      "render_dpi": 135,
+      "render_sha256": "09dd3ed21270d1c21f87746c9f5deb9bea5ec8e97162bce3749a3b996b9eb4b8",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P143-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+      "render_dpi": 135,
+      "render_sha256": "f371eaf90fa32be506a60e47213d5f087206763b45c93edb2039f34c10b3e14a",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P143-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+      "render_dpi": 135,
+      "render_sha256": "43f954b141cfd7a8e7ac26c5d74424183094069158e284e95720279ec4d57f5e",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P143-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+      "render_dpi": 135,
+      "render_sha256": "70bb5f6675c9a07547244a2c314426688a26b444118c9ef7c964dbe07d86cd84",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P143-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+      "render_dpi": 135,
+      "render_sha256": "8f3a10fdad7ffae16740d155c2f011da7e20933fd870bb69754207d8632c729a",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P143-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+      "render_dpi": 135,
+      "render_sha256": "1be2f267f035b2ffcbcac7bfb7d89d5dea7e41b9466dbfee92038db61e671cba",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P143-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+      "render_dpi": 135,
+      "render_sha256": "3328b03b31182694f4682dad3afe760239e88e91196abb91e06c2d592c65be8b",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P143-V019",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+      "render_dpi": 135,
+      "render_sha256": "15ce1fc04c9b72eda0097b40586cbf8aaf89474f138779893daabb506e522fcb",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P143-V020",
+      "pdf_page_1based": 20,
+      "source_pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+      "render_dpi": 135,
+      "render_sha256": "d1c875c16bef0cc362f86d8e088299a53fe35a3504b3a7b1fbe2b01e34a0fe03",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P143-V021",
+      "pdf_page_1based": 21,
+      "source_pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+      "render_dpi": 135,
+      "render_sha256": "cacb4df14e6dd28c567e2cd7a688780eb537839186d769757db255c6362da5e3",
+      "actual_display_confirmed_by": "v15_research_handdrawn_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

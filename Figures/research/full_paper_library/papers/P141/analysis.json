@@ -1,0 +1,278 @@
+{
+  "schema_version": "1.5-full-paper-analysis-multisource-1",
+  "paper_id": "P141",
+  "title": "Focal Loss for Dense Object Detection",
+  "status": "FULL_PAPER_ANALYZED",
+  "reviewer": "reader-50f78e",
+  "source": {
+    "source_id": "main",
+    "source_url": "https://openaccess.thecvf.com/content_iccv_2017/html/Lin_Focal_Loss_for_ICCV_2017_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content_ICCV_2017/papers/Lin_Focal_Loss_for_ICCV_2017_paper.pdf",
+    "version": "ICCV 2017 proceedings, pages2980–2988",
+    "pdf_sha256": "957060a5139b26ff4a41af8af84ad6be57495f11e349b805f48a1ecbdfc8cc6f",
+    "pdf_pages": 9
+  },
+  "sources": [
+    {
+      "source_id": "main",
+      "source_url": "https://openaccess.thecvf.com/content_iccv_2017/html/Lin_Focal_Loss_for_ICCV_2017_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content_ICCV_2017/papers/Lin_Focal_Loss_for_ICCV_2017_paper.pdf",
+      "version": "ICCV 2017 proceedings, pages2980–2988",
+      "pdf_sha256": "957060a5139b26ff4a41af8af84ad6be57495f11e349b805f48a1ecbdfc8cc6f",
+      "pdf_pages": 9
+    },
+    {
+      "source_id": "appendix",
+      "source_url": "https://arxiv.org/abs/1708.02002v2",
+      "pdf_url": "https://arxiv.org/pdf/1708.02002v2",
+      "version": "Official author arXiv1708.02002v2 pages9–10; appendix+references extracted losslessly",
+      "pdf_sha256": "63521d4b6a1c2e6c7ff751b63fdd3e895921a21afa174d6bc66447ab77ac2862",
+      "pdf_pages": 2,
+      "extraction_provenance": {
+        "derived_from_pdf": "focalloss2017_arxivv2.pdf",
+        "derived_from_sha256": "2e6f45b97007009f32b82a3c19f35638d8da7022d8d4e4416b9078de91339f71",
+        "original_pages_1based": [
+          9,
+          10
+        ],
+        "extraction": "PyMuPDF insert_pdf pages9-10; no page content changes"
+      }
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "text_read_coverage": [
+    {
+      "source_id": "main",
+      "pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "method": "Complete fixed-version local PDF text actually displayed and read; truncated segments reopened separately."
+    },
+    {
+      "source_id": "appendix",
+      "pages_1based": [
+        1,
+        2
+      ],
+      "method": "Complete fixed-version local PDF text actually displayed and read; truncated segments reopened separately."
+    }
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3 Focal Loss and initialization",
+    "4 RetinaNet Detector, inference and training",
+    "5 Experiments and all ablations",
+    "6 Conclusion",
+    "Proceedings references",
+    "Official arXiv v2 AppendixAandB",
+    "Updated arXiv references"
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 7,
+    "numbered_tables": 3,
+    "numbered_algorithms": 0,
+    "unnumbered_figures": 0,
+    "unnumbered_tables": 0,
+    "total_items": 10,
+    "checked_against_full_text_and_pages": true
+  },
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure 1",
+      "actual_view_event": "P141-focalloss2017_full_p01"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure 2",
+      "actual_view_event": "P141-focalloss2017_full_p01"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "analysis_heading": "Figure 3",
+      "actual_view_event": "P141-focalloss2017_full_p05"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "analysis_heading": "Figure 4",
+      "actual_view_event": "P141-focalloss2017_full_p07"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "analysis_heading": "Table 1",
+      "actual_view_event": "P141-focalloss2017_full_p06"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "analysis_heading": "Table 2",
+      "actual_view_event": "P141-focalloss2017_full_p08"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "appendix",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure 5",
+      "actual_view_event": "P141-focalloss2017_appendix_p01"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "appendix",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure 6",
+      "actual_view_event": "P141-focalloss2017_appendix_p01"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "source_id": "appendix",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Figure 7",
+      "actual_view_event": "P141-focalloss2017_appendix_p01"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "source_id": "appendix",
+      "pdf_page_1based": 1,
+      "analysis_heading": "Table 3",
+      "actual_view_event": "P141-focalloss2017_appendix_p01"
+    }
+  ],
+  "visual_events": [
+    {
+      "event_id": "P141-focalloss2017_full_p01",
+      "source_id": "main",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "957060a5139b26ff4a41af8af84ad6be57495f11e349b805f48a1ecbdfc8cc6f",
+      "render_dpi": 160,
+      "render_sha256": "8c9fdca0b209c0fcafa8f6d0327ee25a17404856fa4a08b3b2d072c17abfeb87",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; every figure/table visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P141-focalloss2017_full_p05",
+      "source_id": "main",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "957060a5139b26ff4a41af8af84ad6be57495f11e349b805f48a1ecbdfc8cc6f",
+      "render_dpi": 160,
+      "render_sha256": "6dadc158b56030c173405c5df5ee3d1a68e3cdc60027b7f93d57d2abf4e06c58",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; every figure/table visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P141-focalloss2017_full_p06",
+      "source_id": "main",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "957060a5139b26ff4a41af8af84ad6be57495f11e349b805f48a1ecbdfc8cc6f",
+      "render_dpi": 160,
+      "render_sha256": "6e35bb5f7500cf62a908ebdd2fb2f434296eed4ceca95a7c12267bbc696723b4",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; every figure/table visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P141-focalloss2017_full_p07",
+      "source_id": "main",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "957060a5139b26ff4a41af8af84ad6be57495f11e349b805f48a1ecbdfc8cc6f",
+      "render_dpi": 160,
+      "render_sha256": "1e837db3746e2278e6b6d9f5f1f1aeb7de4bc88b3275ef6ba1ad980d9e3bd235",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; every figure/table visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P141-focalloss2017_full_p08",
+      "source_id": "main",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "957060a5139b26ff4a41af8af84ad6be57495f11e349b805f48a1ecbdfc8cc6f",
+      "render_dpi": 160,
+      "render_sha256": "32ba8fbb513f90af7c8462807274d22899667dfabd99dfca55ba59e7b08cd8c0",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Complete page; every figure/table visible",
+      "complete_display_success": true
+    },
+    {
+      "event_id": "P141-focalloss2017_appendix_p01",
+      "source_id": "appendix",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "63521d4b6a1c2e6c7ff751b63fdd3e895921a21afa174d6bc66447ab77ac2862",
+      "render_dpi": 175,
+      "render_sha256": "edff83fa92173adff02b447cea0ebe0769b489c4b73279e3749282e48ceffcde",
+      "actual_display_confirmed_by": "reader-50f78e",
+      "display_scope": "Full appendix page; Figures5–7andTable3allvisible",
+      "complete_display_success": true
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "910a4464df329d97805d22ab3608ba1152d0b45966b3e0604fcccfec9fa59a58",
+  "reproduction_count_contribution": 0,
+  "bibliography": {
+    "authors": [
+      "Tsung-Yi Lin",
+      "Priya Goyal",
+      "Ross Girshick",
+      "Kaiming He",
+      "Piotr Dollár"
+    ],
+    "year": 2017,
+    "venue": "ICCV 2017 proceedings, pages2980–2988",
+    "primary_metadata_url": "https://openaccess.thecvf.com/content_iccv_2017/html/Lin_Focal_Loss_for_ICCV_2017_paper.html"
+  },
+  "source_specific_notes": [
+    "Main9pages+officialappendix/references2pagesactualread; arXivmainrevisionnotclaimedfullyread.",
+    "Figure2/ Table1e73versus72msdiscrepancy documented."
+  ]
+}

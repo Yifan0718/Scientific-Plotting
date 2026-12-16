@@ -1,0 +1,65 @@
+[
+  {
+    "page_1based": 5,
+    "xref": 534,
+    "pdf_name": "CIDFont+F1",
+    "sha256": "404e989c2f596428d2c6b19de18614651624397161a17d414564ee9c19ec33ac",
+    "font_format": "ttf",
+    "embedded_name_table": [
+      [
+        1,
+        "Cambria Math"
+      ],
+      [
+        4,
+        "Cambria Math"
+      ],
+      [
+        6,
+        "CambriaMath"
+      ]
+    ]
+  },
+  {
+    "page_1based": 5,
+    "xref": 535,
+    "pdf_name": "CIDFont+F2",
+    "sha256": "0a01b4dc0767604ccb534f7bcb4f9ceac491688c3fce1f3a03b3f174af3fb907",
+    "font_format": "ttf",
+    "embedded_name_table": [
+      [
+        1,
+        "Times New Roman"
+      ],
+      [
+        4,
+        "Times New Roman"
+      ],
+      [
+        6,
+        "TimesNewRomanPSMT"
+      ]
+    ]
+  },
+  {
+    "page_1based": 5,
+    "xref": 556,
+    "pdf_name": "CIDFont+F1",
+    "sha256": "f202889e3510ac254bb22f5de2c8d9ed4533a3b9c31db2fa567ff8f13a7a03b2",
+    "font_format": "ttf",
+    "embedded_name_table": [
+      [
+        1,
+        "Cambria Math"
+      ],
+      [
+        4,
+        "Cambria Math"
+      ],
+      [
+        6,
+        "CambriaMath"
+      ]
+    ]
+  }
+]

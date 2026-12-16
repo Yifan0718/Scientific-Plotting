@@ -1,0 +1,625 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:B19",
+    "source_url": "https://hkchengrex.com/XMem/",
+    "pdf_url": "https://arxiv.org/pdf/2207.07115v2",
+    "version": "arXiv:2207.07115v2, 2022-07-18; accepted ECCV 2022 per author/arXiv record",
+    "pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+    "pdf_bytes": 10546868,
+    "pdf_pages": 28
+  },
+  "paper_id": "P039",
+  "title": "XMem: Long-Term Video Object Segmentation with an Atkinson-Shiffrin Memory Model",
+  "reviewer": "reader-c36075",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "section_coverage": [
+    "Abstract",
+    "Sections 1-5",
+    "References",
+    "Appendices A-I",
+    "all numbered figures and tables",
+    "unnumbered teaser"
+  ],
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "supplement_check": {
+    "status": "IN_MAIN_DOCUMENT",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2207.07115v2",
+      "https://hkchengrex.com/XMem/"
+    ],
+    "finding": "Full28-page v2 includes formal appendices A-I. Author project-page text checked via web retrieval; raw HTTP403 respected. Embedded project demonstrations not claimed watched; no separate formal supplement linked."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "s/e ownership reversed in implementation prose versus Eq2 and AppI",
+    "AppE says DAVIS+1.2 but tableS2 shows85.4 to84.2",
+    "Five memory insertion offsets are not random training seeds",
+    "S7 STCN dashed segment is extrapolated",
+    "YT2019 tableFPS is YT2018 proxy",
+    "Multiscale settings change P resolution and temporal sampling",
+    "compression ratio6328percent is not percentage memory saved"
+  ],
+  "items": [
+    {
+      "item_id": "U1",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P039-R001",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P039-R002",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P039-R004",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P039-R005",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P039-R006",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P039-R007",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P039-R009",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "actual_view_event": "P039-R013",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "actual_view_event": "P039-R012",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "actual_view_event": "P039-R012",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "actual_view_event": "P039-R013",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "actual_view_event": "P039-R013",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "actual_view_event": "P039-R013",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P039-R014",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P039-R014",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P039-R014",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "S1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "actual_view_event": "P039-R019",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "S2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 20,
+      "actual_view_event": "P039-R020",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "S3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 21,
+      "actual_view_event": "P039-R021",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "S4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 22,
+      "actual_view_event": "P039-R022",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "S5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 22,
+      "actual_view_event": "P039-R022",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "S6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 23,
+      "actual_view_event": "P039-R023",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "S7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 24,
+      "actual_view_event": "P039-R024",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "ST1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 24,
+      "actual_view_event": "P039-R024",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "ST2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 25,
+      "actual_view_event": "P039-R025",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "ST3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 25,
+      "actual_view_event": "P039-R025",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "ST4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 26,
+      "actual_view_event": "P039-R026",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "ST5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 26,
+      "actual_view_event": "P039-R026",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "ST6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 26,
+      "actual_view_event": "P039-R026",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "ST7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 26,
+      "actual_view_event": "P039-R026",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "ST8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 26,
+      "actual_view_event": "P039-R026",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "ST9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 27,
+      "actual_view_event": "P039-R027",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "ST10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 27,
+      "actual_view_event": "P039-R027",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    },
+    {
+      "item_id": "ST11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 28,
+      "actual_view_event": "P039-R028",
+      "source_document": "main_paper",
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518"
+    }
+  ],
+  "confirmed_inventory": {
+    "total_items": 34,
+    "numbered_figures": 14,
+    "numbered_tables": 19,
+    "checked_against_full_text_and_pages": true
+  },
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "e8d804d432ac5718df35bdb13647de2745ff9b40983a34150fb469746cd9bc39",
+  "visual_events": [
+    {
+      "event_id": "P039-R001",
+      "source_id": "main_paper",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "bc1a50ca20aa2787ffb936d08f0fa96d8f4853029f9347abd28fef5ad3a2e04b",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R002",
+      "source_id": "main_paper",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "417b319b14016794a2dc345df228604641a26f12238c4796b82e8dc33a6674a6",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R004",
+      "source_id": "main_paper",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "d78a30e42d6b9bb426241413f116c93ceda862778226e46dbc7d5babafa195c1",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R005",
+      "source_id": "main_paper",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "80a39e6c43e41735d7e2311677a83edf026fda9303de9b21696df0ece5034ab6",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R006",
+      "source_id": "main_paper",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "d9b6c8e854c37559c933ed8c02c9620d4c136b23dd70481e3427eb58cacdf3e7",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R007",
+      "source_id": "main_paper",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "d0268d737203ccea4d5d849aa9fe8a08143cda549b57c282f897cd4266eaee67",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R009",
+      "source_id": "main_paper",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "b12275459830277cbbf84b526124f01bd80d72951ab00ef419f3dd65b727329d",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R012",
+      "source_id": "main_paper",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "6515947824e99d62bba3b27f12301a0817548cd11f496737144fdfde5ec53f8e",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R013",
+      "source_id": "main_paper",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "0adc2ce835c5bbed625cfb945d36a60cce1048ce5cbc11be4d9cd494f26dc295",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R014",
+      "source_id": "main_paper",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "394a8a11b4d34da55daba23a38d9cd46f3dc17470c812fd20724fe83071b812c",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R019",
+      "source_id": "main_paper",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "3bea8a191ee8e166aacb9b19ba254f7e5bb5546cf592d37d557a70564a273109",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R020",
+      "source_id": "main_paper",
+      "pdf_page_1based": 20,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "e22d22b4a89188f7c16db4d39dd043f3ca48944b5dc47a78f5c82c3c30ff704c",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R021",
+      "source_id": "main_paper",
+      "pdf_page_1based": 21,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "2ac9238e7227912bf1703cbb0825c35bd12df90f492a2b60b13e56c7172686b3",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R022",
+      "source_id": "main_paper",
+      "pdf_page_1based": 22,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "3b74ff66a2857338d2e5b0a69c078fe485419eb2289f78c97052cb22d76120ae",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R023",
+      "source_id": "main_paper",
+      "pdf_page_1based": 23,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "9b7d92df0f0f1b42b104c9ebb8d6d01614e351a1497fd282490dbaea2781e55e",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R024",
+      "source_id": "main_paper",
+      "pdf_page_1based": 24,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "dc245971397176b9adfc08c32f4ab60b0526f329086d76c6c32b36bcfc4e43e8",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R025",
+      "source_id": "main_paper",
+      "pdf_page_1based": 25,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "20ba996aed3462d60f7f5d50931a087561046dcc7855162d986f3eca127a05aa",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R026",
+      "source_id": "main_paper",
+      "pdf_page_1based": 26,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "eeedb7f9135dc41171cbe4e3bc788aff9c5360d6e8a4933ab2359a2f684df132",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R027",
+      "source_id": "main_paper",
+      "pdf_page_1based": 27,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "180de26480afd3f286424ae7407b7ecefd6f8f140736a78213e83975870dddc6",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P039-R028",
+      "source_id": "main_paper",
+      "pdf_page_1based": 28,
+      "source_pdf_sha256": "1670464d6cf320ea3069fc9542cbd7baf00826694fd5f7fb0608eea6858b1518",
+      "render_dpi": 130,
+      "render_sha256": "79306de8c458c1c165c2271c65fb5655d59bc9ea2fa5b68ee08896651ae40ec6",
+      "actual_display_confirmed_by": "reader-c36075",
+      "display_scope": "whole page; numbered and scientifically meaningful unnumbered objects inspected",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "reproduction_count_contribution": 0,
+  "path_base": "recovered_project_root",
+  "extra_actual_visual_events": [
+    {
+      "event_id": "P039-F6-detail",
+      "source_id": "main_paper",
+      "pdf_page_1based": 9,
+      "actual_display_confirmed_by": "reader-c36075",
+      "render_dpi": 288,
+      "path_base": "recovered_project_root",
+      "render_sha256": "b1df338a4f6beda9646ed99962b6140f15d91c4e5d00373a7633df486cf0994e",
+      "scope": "F6 entire mechanism enlarged"
+    }
+  ]
+}

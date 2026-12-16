@@ -1,0 +1,279 @@
+{
+  "id": "V23",
+  "title": "Compounding image edits",
+  "style": "sequential_instruction_edit_strip",
+  "category": "qualitative_scientific_figure_reconstruction",
+  "complete_original_figure": true,
+  "source": {
+    "title": "InstructPix2Pix: Learning to Follow Image Editing Instructions",
+    "authors": [
+      "Tim Brooks",
+      "Aleksander Holynski",
+      "Alexei A. Efros"
+    ],
+    "year": 2023,
+    "venue": "CVPR 2023",
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Brooks_InstructPix2Pix_Learning_To_Follow_Image_Editing_Instructions_CVPR_2023_paper.pdf",
+    "figure": "11",
+    "page_1based": 8,
+    "pdf_sha256": "b551e77340b43c8974d1f5ee5b56a7645579077571e12865b5b0a0e9df2e9114",
+    "figure_bbox_pdf_pt": [
+      50,
+      72,
+      546,
+      156.5
+    ],
+    "examined_version": "official publisher/author PDF, SHA256 pinned"
+  },
+  "scientific_brief": {
+    "question": "Can different editing instructions be applied recurrently to one evolving image?",
+    "method_mechanism": "InstructPix2Pix conditions a diffusion model on the input image and an edit instruction.",
+    "source_result_interpretation": "The complete sequence starts from a landscape and applies four edits, retaining prior changes as subsequent edits are added.",
+    "redrawing_scope": "Preserve every selected original figure panel; reconstruct labels, panel hierarchy and layout from code. Scientific output pixels are selected but not retouched or restyled.",
+    "uncomputed_metrics": "No new performance scores or error maps are inferred from figure pixels."
+  },
+  "rights": {
+    "status": "Source identified; no blanket open-reuse license asserted for paper-extracted panels",
+    "attribution": "Tim Brooks; Aleksander Holynski; Alexei A. Efros. InstructPix2Pix: Learning to Follow Image Editing Instructions. CVPR 2023, 2023. Figure 11.",
+    "license_scope": "Publisher/author PDF and possible third-party inputs have separate rights. Code licenses are not applied to image assets.",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Brooks_InstructPix2Pix_Learning_To_Follow_Image_Editing_Instructions_CVPR_2023_paper.pdf"
+  },
+  "size_mm": [
+    180,
+    35
+  ],
+  "assets": [
+    {
+      "id": "edit_0",
+      "file": "edit_0.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "meaning": "Input",
+      "size_hint": [
+        512,
+        384
+      ],
+      "pixel_dimensions": [
+        512,
+        384
+      ],
+      "pixel_sha256": "5d0f5ec0821b8725bab462d04e99fbb70823b8f22eeff402931323a4436d350a",
+      "png_sha256": "1e9c0262387f8770a11434667f45e19f16866b5e4da3682e8857fba0e2c6bdad"
+    },
+    {
+      "id": "edit_1",
+      "file": "edit_1.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "meaning": "Insert train",
+      "size_hint": [
+        512,
+        384
+      ],
+      "pixel_dimensions": [
+        512,
+        384
+      ],
+      "pixel_sha256": "2a0ca2c6d282f6cd5d1e1229c93d023d7aec6c1887db77116d4ce70bfea901c8",
+      "png_sha256": "ec69b7a5ac7b6403973fb69d780bf35a4f123be9b3eceb9ba476ad647dc1518c"
+    },
+    {
+      "id": "edit_2",
+      "file": "edit_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "meaning": "Add storm",
+      "size_hint": [
+        512,
+        384
+      ],
+      "pixel_dimensions": [
+        512,
+        384
+      ],
+      "pixel_sha256": "f327a3a5250c70ec4417b557c6dee85e374012c53e90b0a4ac002c8205389a80",
+      "png_sha256": "42b56b9f24b1a39505698aa91c9544a3ac96e80bd74afdacb66cbd79b6b6e302"
+    },
+    {
+      "id": "edit_3",
+      "file": "edit_3.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "meaning": "Oil pastel",
+      "size_hint": [
+        512,
+        384
+      ],
+      "pixel_dimensions": [
+        512,
+        384
+      ],
+      "pixel_sha256": "89b0be95a66651f55dd7f2b1125bda9f6688774cd80849a44e30b325f9297519",
+      "png_sha256": "e99c8dcf2fdd52eda5b4ca8b8be905df63b9a1a3e9217464013bb08ed0896a8e"
+    },
+    {
+      "id": "edit_4",
+      "file": "edit_4.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "meaning": "Dark mood",
+      "size_hint": [
+        512,
+        384
+      ],
+      "pixel_dimensions": [
+        512,
+        384
+      ],
+      "pixel_sha256": "b48417ffa005397dee7a8e2e345591e4298c270b69fa29f0ca90ada46a322694",
+      "png_sha256": "13c9ba6ba8a1ffc19b66f578d10564699f4622562514e3c2fc4cd9af93e2edb6"
+    }
+  ],
+  "drawing": [
+    {
+      "type": "text",
+      "x": 18.0,
+      "y": 1,
+      "s": "Input",
+      "size": 8.5,
+      "anchor": "middle",
+      "bold": true,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "edit_0",
+      "x": 2.0,
+      "y": 7,
+      "w": 32.5,
+      "h": 24.375
+    },
+    {
+      "type": "line",
+      "x1": 34.7,
+      "y1": 19,
+      "x2": 36.7,
+      "y2": 19,
+      "arrow": true,
+      "color": "#AEB5BD",
+      "width": 0.2
+    },
+    {
+      "type": "text",
+      "x": 53.2,
+      "y": 1,
+      "s": "Insert a train",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "edit_1",
+      "x": 37.2,
+      "y": 7,
+      "w": 32.5,
+      "h": 24.375
+    },
+    {
+      "type": "line",
+      "x1": 69.9,
+      "y1": 19,
+      "x2": 71.9,
+      "y2": 19,
+      "arrow": true,
+      "color": "#AEB5BD",
+      "width": 0.2
+    },
+    {
+      "type": "text",
+      "x": 88.4,
+      "y": 1,
+      "s": "Add an eerie\nthunderstorm",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "edit_2",
+      "x": 72.4,
+      "y": 7,
+      "w": 32.5,
+      "h": 24.375
+    },
+    {
+      "type": "line",
+      "x1": 105.10000000000001,
+      "y1": 19,
+      "x2": 107.10000000000001,
+      "y2": 19,
+      "arrow": true,
+      "color": "#AEB5BD",
+      "width": 0.2
+    },
+    {
+      "type": "text",
+      "x": 123.60000000000001,
+      "y": 1,
+      "s": "Turn into an oil\npastel drawing",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "edit_3",
+      "x": 107.60000000000001,
+      "y": 7,
+      "w": 32.5,
+      "h": 24.375
+    },
+    {
+      "type": "line",
+      "x1": 140.3,
+      "y1": 19,
+      "x2": 142.3,
+      "y2": 19,
+      "arrow": true,
+      "color": "#AEB5BD",
+      "width": 0.2
+    },
+    {
+      "type": "text",
+      "x": 158.8,
+      "y": 1,
+      "s": "Give it a dark\ncreepy vibe",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "edit_4",
+      "x": 142.8,
+      "y": 7,
+      "w": 32.5,
+      "h": 24.375
+    }
+  ],
+  "source_key": "oldip2p",
+  "reconstruction_notes": [
+    "Give each step a distinct action heading and an explicit sequence arrow.",
+    "Preserve all five published images and avoid replacing them with newly generated interpretations."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "method": "PDF extractable text spans wholly inside the complete original crop; character-weighted median after same-width scaling. Rasterized text is not measured.",
+  "source_scale_to_common_width": 1.2455202353121055,
+  "extractable_character_count": 86,
+  "median_text_size_pdf_bp": 13.544285419824648,
+  "examples": [
+    [
+      "R",
+      18.06
+    ],
+    [
+      "s",
+      20.32
+    ],
+    [
+      "a",
+      20.32
+    ],
+    [
+      "a",
+      20.32
+    ],
+    [
+      "s",
+      20.32
+    ],
+    [
+      "a",
+      20.32
+    ],
+    [
+      "a",
+      20.32
+    ],
+    [
+      "causal ",
+      16.93
+    ],
+    [
+      "transformer",
+      15.8
+    ],
+    [
+      "emb. + pos. enc.",
+      13.54
+    ],
+    [
+      "linear decoder",
+      13.54
+    ],
+    [
+      ". . .",
+      30.47
+    ]
+  ]
+}

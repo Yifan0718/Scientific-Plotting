@@ -1,0 +1,644 @@
+{
+  "main": {
+    "1": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 33
+      },
+      {
+        "font": "NimbusMonL-Regu",
+        "size_bp": 9.963,
+        "spans": 6
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 17.215,
+        "spans": 3
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 13.772,
+        "spans": 3
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 9.963,
+        "spans": 3
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 11.955,
+        "spans": 3
+      },
+      {
+        "font": "CMSY10",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.564,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "CMSY7",
+        "size_bp": 6.974,
+        "spans": 1
+      },
+      {
+        "font": "CMSY6",
+        "size_bp": 5.978,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 1
+      },
+      {
+        "font": "Times-Roman",
+        "size_bp": 20.0,
+        "spans": 1
+      }
+    ],
+    "2": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 44
+      },
+      {
+        "font": "Roboto-Regular",
+        "size_bp": 6.485,
+        "spans": 6
+      },
+      {
+        "font": "Calibri",
+        "size_bp": 5.674,
+        "spans": 3
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 11.955,
+        "spans": 3
+      },
+      {
+        "font": "Roboto-Regular",
+        "size_bp": 4.864,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.564,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 6.974,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 9.963,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 5.978,
+        "spans": 1
+      },
+      {
+        "font": "NimbusMonL-Regu",
+        "size_bp": 8.966,
+        "spans": 1
+      }
+    ],
+    "4": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 41
+      },
+      {
+        "font": "ArialMT",
+        "size_bp": 6.16,
+        "spans": 15
+      },
+      {
+        "font": "Calibri",
+        "size_bp": 5.339,
+        "spans": 15
+      },
+      {
+        "font": "ArialMT",
+        "size_bp": 5.339,
+        "spans": 9
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 11.955,
+        "spans": 7
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.564,
+        "spans": 6
+      },
+      {
+        "font": "Arial-ItalicMT",
+        "size_bp": 5.339,
+        "spans": 4
+      },
+      {
+        "font": "CambriaMath",
+        "size_bp": 5.339,
+        "spans": 3
+      },
+      {
+        "font": "ArialMT",
+        "size_bp": 7.186,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 2
+      },
+      {
+        "font": "CMMI10",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "CMR10",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 7.97,
+        "spans": 1
+      }
+    ],
+    "6": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 41
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 9.963,
+        "spans": 6
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 2
+      },
+      {
+        "font": "CMR10",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "CMMI10",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 11.955,
+        "spans": 2
+      },
+      {
+        "font": "CMSY10",
+        "size_bp": 9.963,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.564,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-ReguItal",
+        "size_bp": 9.963,
+        "spans": 1
+      }
+    ],
+    "7": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 108
+      },
+      {
+        "font": "CMR10",
+        "size_bp": 9.963,
+        "spans": 18
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 9.963,
+        "spans": 8
+      },
+      {
+        "font": "CMSY10",
+        "size_bp": 9.963,
+        "spans": 7
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 7.97,
+        "spans": 4
+      },
+      {
+        "font": "CMMI10",
+        "size_bp": 9.963,
+        "spans": 3
+      }
+    ],
+    "8": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 31
+      },
+      {
+        "font": "DejaVuSans",
+        "size_bp": 6.537,
+        "spans": 27
+      },
+      {
+        "font": "Calibri",
+        "size_bp": 8.25,
+        "spans": 24
+      },
+      {
+        "font": "DejaVuSans",
+        "size_bp": 6.275,
+        "spans": 13
+      },
+      {
+        "font": "CMSY10",
+        "size_bp": 9.963,
+        "spans": 1
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 7.97,
+        "spans": 1
+      },
+      {
+        "font": "CMMI10",
+        "size_bp": 9.963,
+        "spans": 1
+      }
+    ],
+    "12": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 47
+      },
+      {
+        "font": "CMR10",
+        "size_bp": 9.963,
+        "spans": 40
+      },
+      {
+        "font": "CMMI10",
+        "size_bp": 9.963,
+        "spans": 20
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 11.955,
+        "spans": 14
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.564,
+        "spans": 10
+      },
+      {
+        "font": "CMSY10",
+        "size_bp": 9.963,
+        "spans": 10
+      },
+      {
+        "font": "NimbusMonL-Regu",
+        "size_bp": 9.963,
+        "spans": 1
+      }
+    ],
+    "13": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 93
+      },
+      {
+        "font": "CMR10",
+        "size_bp": 9.963,
+        "spans": 20
+      },
+      {
+        "font": "CMMI10",
+        "size_bp": 9.963,
+        "spans": 10
+      },
+      {
+        "font": "CMR7",
+        "size_bp": 6.974,
+        "spans": 9
+      },
+      {
+        "font": "CMSY7",
+        "size_bp": 6.974,
+        "spans": 7
+      },
+      {
+        "font": "CMSY10",
+        "size_bp": 9.963,
+        "spans": 4
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 11.955,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.564,
+        "spans": 1
+      }
+    ],
+    "14": [
+      {
+        "font": "DejaVuSans",
+        "size_bp": 4.95,
+        "spans": 48
+      },
+      {
+        "font": "CMR10",
+        "size_bp": 9.963,
+        "spans": 31
+      },
+      {
+        "font": "CMMI10",
+        "size_bp": 9.963,
+        "spans": 25
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 21
+      },
+      {
+        "font": "DejaVuSans",
+        "size_bp": 5.229,
+        "spans": 21
+      },
+      {
+        "font": "CMSY10",
+        "size_bp": 9.963,
+        "spans": 12
+      },
+      {
+        "font": "CMSY7",
+        "size_bp": 6.974,
+        "spans": 4
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 2
+      }
+    ],
+    "15": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 5
+      }
+    ],
+    "16": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 6
+      }
+    ],
+    "17": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 4
+      }
+    ],
+    "18": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 4
+      }
+    ],
+    "19": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 6
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 4
+      }
+    ],
+    "20": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 3
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 2
+      }
+    ],
+    "21": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 19
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 4
+      },
+      {
+        "font": "CMR10",
+        "size_bp": 9.963,
+        "spans": 4
+      },
+      {
+        "font": "CMMI10",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 9.963,
+        "spans": 1
+      }
+    ],
+    "23": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 31
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 6
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 11.955,
+        "spans": 4
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.564,
+        "spans": 3
+      },
+      {
+        "font": "Calibri",
+        "size_bp": 8.792,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "CMMI10",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "CMR10",
+        "size_bp": 9.963,
+        "spans": 1
+      }
+    ],
+    "24": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 40
+      },
+      {
+        "font": "CMR10",
+        "size_bp": 9.963,
+        "spans": 5
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 11.955,
+        "spans": 3
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 3
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.564,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 9.963,
+        "spans": 2
+      },
+      {
+        "font": "CMMI10",
+        "size_bp": 9.963,
+        "spans": 2
+      }
+    ],
+    "25": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 21
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.983,
+        "spans": 12
+      },
+      {
+        "font": "NimbusMonL-Regu",
+        "size_bp": 9.963,
+        "spans": 4
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 11.955,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Medi",
+        "size_bp": 8.983,
+        "spans": 2
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.564,
+        "spans": 1
+      }
+    ],
+    "26": [
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 8.966,
+        "spans": 4
+      },
+      {
+        "font": "NimbusRomNo9L-Regu",
+        "size_bp": 9.963,
+        "spans": 3
+      }
+    ]
+  }
+}

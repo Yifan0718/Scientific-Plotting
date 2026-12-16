@@ -1,0 +1,348 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A10",
+    "source_url": "https://doi.org/10.1145/2858036.2858387",
+    "pdf_url": "https://www.aviz.fr/~bbach/graphcomics/Bach2016graphcomics.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "ccc9c6dd581f143ab73027e69dea516acbb3f3b698f1d97c6230c6a96d842767",
+    "pdf_bytes": 14109589,
+    "pdf_pages": 13
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 13,
+    "numbered_tables": 1,
+    "unnumbered_figures": 4,
+    "total_items": 18,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P071",
+  "title": "Telling Stories about Dynamic Networks with Graph Comics",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "section_coverage": [
+    "Full abstract/introduction/related work and graph-comic example",
+    "Six-step iterative design process",
+    "All eight design factors and alternatives",
+    "Reading study setup, all findings, limitations",
+    "Discussion/authoring implications and all 49 references",
+    "Official companion HTML text and selected final comics/symbol tables/study tables"
+  ],
+  "text_read_method": "All 13 page texts fully displayed and read; every main figure/table and four inline drawings actually displayed; T1 at 300 dpi; official companion text plus nine complete images actually displayed.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P071-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P071-V002"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "actual_view_event": "P071-V003"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P071-V004"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P071-V005"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P071-V006"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P071-V006"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P071-V007"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P071-V007"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P071-V007"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P071-V008"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P071-V008"
+    },
+    {
+      "item_id": "F13",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P071-V009"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P071-V009"
+    },
+    {
+      "item_id": "U1",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P071-V004"
+    },
+    {
+      "item_id": "U2",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P071-V004"
+    },
+    {
+      "item_id": "U3",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P071-V004"
+    },
+    {
+      "item_id": "U4",
+      "kind": "figure",
+      "numbered": false,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P071-V004"
+    }
+  ],
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P071/pages/T1_300dpi.png",
+      "sha256": "ece5b26e049e31023d70793469745b1b145fa4e9dba9302958f6aca04e634bc3",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P071/companion/participants.png",
+      "sha256": "02a6c56b5e3a71a5bba68cbccd260525869f7ae7cbead1f133132df40e0b962a",
+      "actual_display": "tools.view_image",
+      "dpi": "original raster"
+    },
+    {
+      "image": "research/full_paper_library/P071/companion/FindingsTable-2.png",
+      "sha256": "c3a397acc1ceffbbd8ae17bd100c9e89b7d847d9718e71cd4ec052cd6ba1dca7",
+      "actual_display": "tools.view_image",
+      "dpi": "original raster"
+    },
+    {
+      "image": "research/full_paper_library/P071/companion/symboltable-nodes.png",
+      "sha256": "e648baef4b8d946529804f39769a15f0bf6797dabae64dc81c4039d60c6fba62",
+      "actual_display": "tools.view_image",
+      "dpi": "original raster"
+    },
+    {
+      "image": "research/full_paper_library/P071/companion/symboltable-clusters.png",
+      "sha256": "b72d80b564af843a6be6e0970e35656452a5740c28ead65487258d696c632506",
+      "actual_display": "tools.view_image",
+      "dpi": "original raster"
+    },
+    {
+      "image": "research/full_paper_library/P071/companion/CircleOfFriends-parallel-2.png",
+      "sha256": "ab166120bd17c01dbbf90f6138867f367743ebdee6e209ab40c1c2e40749352c",
+      "actual_display": "tools.view_image",
+      "dpi": "original raster"
+    },
+    {
+      "image": "research/full_paper_library/P071/companion/criminals.png",
+      "sha256": "14fcdfc6def84e241e00addf111bf50df5c7d70cb7eb5d7703e7ca41a1c8ca7d",
+      "actual_display": "tools.view_image",
+      "dpi": "original raster"
+    },
+    {
+      "image": "research/full_paper_library/P071/companion/neuroscience-9.png",
+      "sha256": "bf0b6057c9668700a72b947a6c526cd4578b771416c53667a6cf7e72a51467bb",
+      "actual_display": "tools.view_image",
+      "dpi": "original raster"
+    },
+    {
+      "image": "research/full_paper_library/P071/companion/neuroscience-benedetti.png",
+      "sha256": "c32d92d3588f7e940e2ebf5de183a8fcef1a16493065101c7b8d0afba6ef569d",
+      "actual_display": "tools.view_image",
+      "dpi": "original raster"
+    },
+    {
+      "image": "research/full_paper_library/P071/companion/start-up.png",
+      "sha256": "27734cde9bf25fca92bd1df238d5728c22151517e422a282d0bd6f70d7f72752",
+      "actual_display": "tools.view_image",
+      "dpi": "original raster"
+    }
+  ],
+  "supplement_check": {
+    "main_pdf_has_appendix": false,
+    "official_project_url": "https://www.aviz.fr/~bbach/graphcomics/",
+    "html_sha256": "7ff841530209e51cb1e7ecc52d3a4338f6520512feac2cc9ffd9851ec2c75533",
+    "formal_acm_supplement": "pn1736.mp4 video only; not claimed viewed",
+    "formal_separate_supplement_pdf_listed": false,
+    "companion_text_fully_read": true,
+    "selected_final_assets_displayed": 9,
+    "raw_gallery_scope": "Many raw sketches/inspiration images and separate talk slides are not claimed fully reviewed; all main-paper figures/tables and selected final companion items are reviewed."
+  },
+  "verification_notes": [
+    "Main Table1 units sec vs prose minutes, averages inconsistent with listed values.",
+    "Companion findings totals and timings differ from main table; preserved rather than silently corrected.",
+    "Companion participant ages average33.1 vs prose34.1.",
+    "Semantic graph comics can use precise geometric objects; meaning resides in repeated identity and action rather than decorative characters."
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "39404b81ff24e05225b2e59ec45e30b36758beb85bec11211e981bf49d55f609",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P071-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "ccc9c6dd581f143ab73027e69dea516acbb3f3b698f1d97c6230c6a96d842767",
+      "render_dpi": 135,
+      "render_sha256": "693919ef241d467813ca6b33dcf2395becf10cfc6d4320cd8712d0e64e35c628",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P071-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "ccc9c6dd581f143ab73027e69dea516acbb3f3b698f1d97c6230c6a96d842767",
+      "render_dpi": 135,
+      "render_sha256": "f7a62bd85a74d9e035eed5fb99178c3c2423a8aa47e2039e2dc782b3b537d7b5",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P071-V003",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "ccc9c6dd581f143ab73027e69dea516acbb3f3b698f1d97c6230c6a96d842767",
+      "render_dpi": 135,
+      "render_sha256": "b46c3cbc15f5212e1406ceeee1600ec1cb4ca3ca95bbcfdd19fa1a787ef6e915",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P071-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "ccc9c6dd581f143ab73027e69dea516acbb3f3b698f1d97c6230c6a96d842767",
+      "render_dpi": 135,
+      "render_sha256": "59fafbd5bf2763a4b198f53b9701f6a4063c193f122ac51c2f79f534be73e962",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P071-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "ccc9c6dd581f143ab73027e69dea516acbb3f3b698f1d97c6230c6a96d842767",
+      "render_dpi": 135,
+      "render_sha256": "261abe5a31f5239f53698c853b3975bdcdfaa96d3f8503be859abb4a1feee3bc",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P071-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "ccc9c6dd581f143ab73027e69dea516acbb3f3b698f1d97c6230c6a96d842767",
+      "render_dpi": 135,
+      "render_sha256": "9b49cfefd8a00f10858301bda32bd20a8d9885bfdb11cf2eaa94ece56b5b20ac",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P071-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "ccc9c6dd581f143ab73027e69dea516acbb3f3b698f1d97c6230c6a96d842767",
+      "render_dpi": 135,
+      "render_sha256": "3b8414e235000f74666c22f8cc26169c178d5300b7df54ee0a93f0ec01aaca46",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P071-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "ccc9c6dd581f143ab73027e69dea516acbb3f3b698f1d97c6230c6a96d842767",
+      "render_dpi": 135,
+      "render_sha256": "1a5bfdbc1c90c3126122e4dfc057195d92eb5d454c766002e845e11e9adcc14a",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P071-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "ccc9c6dd581f143ab73027e69dea516acbb3f3b698f1d97c6230c6a96d842767",
+      "render_dpi": 135,
+      "render_sha256": "0a8431808bdad6c22cbece24584bee53affc89daff87f149e428b86fbfa5afe6",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P071-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "ccc9c6dd581f143ab73027e69dea516acbb3f3b698f1d97c6230c6a96d842767",
+      "render_dpi": 135,
+      "render_sha256": "1fa5d5581a531e5ff153c791c7d1e8e6aa273194e09c22811d93bf33a352a734",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

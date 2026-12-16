@@ -1,0 +1,332 @@
+{
+  "case_id": "M21",
+  "style": "standard",
+  "canvas_mm": [
+    174,
+    86
+  ],
+  "nodes": [
+    {
+      "id": "in0",
+      "center_mm": [
+        17,
+        50
+      ],
+      "size_mm": [
+        12,
+        10
+      ],
+      "label_tex": "$\\widehat R_{t-1}$",
+      "kind": "circle",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "in1",
+      "center_mm": [
+        42,
+        50
+      ],
+      "size_mm": [
+        12,
+        10
+      ],
+      "label_tex": "$s_{t-1}$",
+      "kind": "circle",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "in2",
+      "center_mm": [
+        67,
+        50
+      ],
+      "size_mm": [
+        12,
+        10
+      ],
+      "label_tex": "$a_{t-1}$",
+      "kind": "circle",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "in3",
+      "center_mm": [
+        103,
+        50
+      ],
+      "size_mm": [
+        12,
+        10
+      ],
+      "label_tex": "$\\widehat R_t$",
+      "kind": "circle",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "in4",
+      "center_mm": [
+        128,
+        50
+      ],
+      "size_mm": [
+        12,
+        10
+      ],
+      "label_tex": "$s_t$",
+      "kind": "circle",
+      "color": "teal",
+      "fill": "tealsoft"
+    },
+    {
+      "id": "in5",
+      "center_mm": [
+        153,
+        50
+      ],
+      "size_mm": [
+        12,
+        10
+      ],
+      "label_tex": "$a_t$",
+      "kind": "circle",
+      "color": "amber",
+      "fill": "ambersoft"
+    },
+    {
+      "id": "transformer",
+      "center_mm": [
+        85,
+        25
+      ],
+      "size_mm": [
+        163,
+        12
+      ],
+      "label_tex": "Causal transformer",
+      "kind": "box",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "return",
+      "center_mm": [
+        103,
+        69
+      ],
+      "size_mm": [
+        18,
+        17
+      ],
+      "label_tex": "21",
+      "kind": "box",
+      "color": "blue",
+      "fill": "bluesoft"
+    },
+    {
+      "id": "atari",
+      "center_mm": [
+        128,
+        69
+      ],
+      "size_mm": [
+        24,
+        18
+      ],
+      "kind": "source_image",
+      "label_tex": ""
+    }
+  ],
+  "edges": [],
+  "texts": [
+    {
+      "position_mm": [
+        0,
+        3
+      ],
+      "text_tex": "Return-conditioned causal sequence modeling",
+      "role": "panel",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        17,
+        50
+      ],
+      "text_tex": "$\\widehat R_{t-1}$",
+      "role": "math",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        42,
+        50
+      ],
+      "text_tex": "$s_{t-1}$",
+      "role": "math",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        67,
+        50
+      ],
+      "text_tex": "$a_{t-1}$",
+      "role": "math",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        103,
+        50
+      ],
+      "text_tex": "$\\widehat R_t$",
+      "role": "math",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        128,
+        50
+      ],
+      "text_tex": "$s_t$",
+      "role": "math",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        153,
+        50
+      ],
+      "text_tex": "$a_t$",
+      "role": "math",
+      "width_mm": 10.8
+    },
+    {
+      "position_mm": [
+        85,
+        25
+      ],
+      "text_tex": "Causal transformer",
+      "role": "label",
+      "width_mm": 159.8
+    },
+    {
+      "position_mm": [
+        42,
+        7
+      ],
+      "text_tex": "$a_{t-1}$",
+      "role": "symbol",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        128,
+        7
+      ],
+      "text_tex": "$a_t$",
+      "role": "symbol",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        170,
+        14
+      ],
+      "text_tex": "linear decoder",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        85,
+        44.5
+      ],
+      "text_tex": "Modality embeddings\\\\+ timestep",
+      "role": "small",
+      "width_mm": 30
+    },
+    {
+      "position_mm": [
+        3.5,
+        50
+      ],
+      "text_tex": "$\\cdots$",
+      "role": "symbol",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        170,
+        50
+      ],
+      "text_tex": "$\\cdots$",
+      "role": "symbol",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        103,
+        69
+      ],
+      "text_tex": "21",
+      "role": "symbol",
+      "width_mm": 14.8
+    },
+    {
+      "position_mm": [
+        103,
+        83
+      ],
+      "text_tex": "return",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        128,
+        83
+      ],
+      "text_tex": "state",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        153,
+        83
+      ],
+      "text_tex": "action",
+      "role": "small",
+      "width_mm": null
+    },
+    {
+      "position_mm": [
+        33,
+        68
+      ],
+      "text_tex": "Past returns, states,\\\\and actions",
+      "role": "small",
+      "width_mm": 58
+    }
+  ],
+  "groups": [],
+  "assets": [
+    {
+      "path": "assets/atari_frame.jpeg",
+      "center_mm": [
+        128,
+        69
+      ],
+      "max_size_mm": [
+        24,
+        18
+      ]
+    }
+  ],
+  "model_port_marks": []
+}

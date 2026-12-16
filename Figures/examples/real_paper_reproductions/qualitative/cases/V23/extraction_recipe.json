@@ -1,0 +1,66 @@
+{
+  "source": {
+    "title": "InstructPix2Pix: Learning to Follow Image Editing Instructions",
+    "authors": [
+      "Tim Brooks",
+      "Aleksander Holynski",
+      "Alexei A. Efros"
+    ],
+    "year": 2023,
+    "venue": "CVPR 2023",
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Brooks_InstructPix2Pix_Learning_To_Follow_Image_Editing_Instructions_CVPR_2023_paper.pdf",
+    "figure": "11",
+    "page_1based": 8,
+    "pdf_sha256": "b551e77340b43c8974d1f5ee5b56a7645579077571e12865b5b0a0e9df2e9114",
+    "figure_bbox_pdf_pt": [
+      50,
+      72,
+      546,
+      156.5
+    ],
+    "examined_version": "official publisher/author PDF, SHA256 pinned"
+  },
+  "assets": [
+    {
+      "id": "edit_0",
+      "file": "edit_0.png",
+      "selector": {
+        "type": "native",
+        "index": 4
+      }
+    },
+    {
+      "id": "edit_1",
+      "file": "edit_1.png",
+      "selector": {
+        "type": "native",
+        "index": 3
+      }
+    },
+    {
+      "id": "edit_2",
+      "file": "edit_2.png",
+      "selector": {
+        "type": "native",
+        "index": 2
+      }
+    },
+    {
+      "id": "edit_3",
+      "file": "edit_3.png",
+      "selector": {
+        "type": "native",
+        "index": 1
+      }
+    },
+    {
+      "id": "edit_4",
+      "file": "edit_4.png",
+      "selector": {
+        "type": "native",
+        "index": 0
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

@@ -1,0 +1,41 @@
+{
+  "categories": [
+    "All",
+    "Tool planning",
+    "Image",
+    "Knowledge",
+    "Solution"
+  ],
+  "series": [
+    {
+      "name": "ChatGPT",
+      "y": [
+        50,
+        0,
+        32,
+        37,
+        27
+      ]
+    },
+    {
+      "name": "Chameleon (ChatGPT)",
+      "y": [
+        35,
+        13,
+        10,
+        6,
+        17
+      ]
+    },
+    {
+      "name": "Chameleon (GPT-4)",
+      "y": [
+        28,
+        1,
+        19,
+        3,
+        8
+      ]
+    }
+  ]
+}

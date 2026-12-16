@@ -1,0 +1,53 @@
+{
+  "source": {
+    "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
+    "authors": [
+      "Zachary Teed",
+      "Jia Deng"
+    ],
+    "year": 2020,
+    "venue": "arXiv preprint arXiv:2003.12039v3",
+    "url": "https://arxiv.org/pdf/2003.12039v3",
+    "figure": "9",
+    "page_1based": 20,
+    "pdf_sha256": "32526df4111c7521f1b523964594c65e0ccb6885bcb3f5680fb43fe197c4edeb",
+    "figure_bbox_pdf_pt": [
+      34.02,
+      232.53,
+      379.85,
+      317.57
+    ],
+    "examined_version": "2003.12039v3; fixed PDF bytes, SHA-256 pinned"
+  },
+  "assets": [
+    {
+      "id": "flow_0",
+      "file": "flow_0.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          0,
+          34,
+          520,
+          256
+        ]
+      }
+    },
+    {
+      "id": "flow_1",
+      "file": "flow_1.png",
+      "selector": {
+        "type": "native",
+        "index": 0,
+        "crop_px": [
+          520,
+          34,
+          1041,
+          256
+        ]
+      }
+    }
+  ],
+  "original_figure_is_not_an_output_panel": true
+}

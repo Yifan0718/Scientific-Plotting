@@ -1,0 +1,19 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[tikz,border=0pt]{standalone}
+\input{../../paper_fonts.tex}
+\input{../../figure_typography.tex}
+\usepackage{graphicx,xcolor}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\useasboundingbox (0,0) rectangle (180,109);
+\node[anchor=north west,inner sep=0pt] at (1.0,5.8) {\includegraphics[width=58.5mm,height=102.24mm]{assets/orientation_0.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont ] at (30.25,0.7) {Initial frame};
+\node[anchor=north west,inner sep=0pt] at (60.7,5.8) {\includegraphics[width=58.5mm,height=102.24mm]{assets/orientation_1.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont ] at (89.95,0.7) {Later frame 1};
+\node[anchor=north west,inner sep=0pt] at (120.4,5.8) {\includegraphics[width=58.5mm,height=102.24mm]{assets/orientation_2.png}};
+\node[anchor=north,inner sep=0pt,align=center,text={rgb,255:red,32;green,35;blue,38},font=\FigureFontFamily\fontsize{8.5}{9.774999999999999}\selectfont ] at (149.65,0.7) {Later frame 2};
+\end{tikzpicture}
+\end{document}

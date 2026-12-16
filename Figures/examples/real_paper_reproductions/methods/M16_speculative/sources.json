@@ -1,0 +1,38 @@
+{
+  "case_id": "M16",
+  "paper_title": "Fast Inference from Transformers via Speculative Decoding",
+  "year": 2022,
+  "source_url": "https://arxiv.org/abs/2211.17192v1",
+  "pdf_url": "https://arxiv.org/pdf/2211.17192v1",
+  "pdf_sha256": "c4254776b84513ed9ed00aa62e4b85c0e850ff2782b4b39dd39a8be13b81a696",
+  "version": "v1",
+  "original_figure": 5,
+  "pdf_page_1based": 6,
+  "original_crop_pdf_bp": [
+    54,
+    66,
+    544,
+    174
+  ],
+  "source_kind": "original_figure",
+  "original_width_mm": 172.86111111111111,
+  "attribution": "Scientific reconstruction of Fast Inference from Transformers via Speculative Decoding, original Fig. 5; no new experimental run is represented.",
+  "source_assets": [
+    {
+      "path": "assets/source_schedule.png",
+      "pdf_xref": 351,
+      "pdf_page_1based": 6,
+      "sha256": "c3850037161dc50ac5705de99832f74063972b860b6dd9503da9c88f8f818ed0",
+      "extraction": "Embedded original schedule pixels, unmodified"
+    }
+  ],
+  "authors": [
+    "Yaniv Leviathan",
+    "Matan Kalman",
+    "Yossi Matias"
+  ],
+  "style": "minimal execution-trace diagram",
+  "method_reading": "Figure 5 and its caption, page 6; speculative sampling algorithm, Section 2; runtime analysis, Section 3",
+  "original_reference_sha256": "531cd1cc4c78f1b49e11064de07ffddf1a4d52e9f76918e7f7c52575ae99ac77",
+  "license_status": "Primary paper attribution and exact source identity retained; no third-party full PDF redistributed."
+}

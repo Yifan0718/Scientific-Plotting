@@ -1,0 +1,27 @@
+{
+  "case_id": "M08",
+  "slug": "dino",
+  "version": "2104.14294v2",
+  "paper_title": "Emerging Properties in Self-Supervised Vision Transformers",
+  "source_url": "https://arxiv.org/abs/2104.14294v2",
+  "pdf_url": "https://arxiv.org/pdf/2104.14294v2",
+  "original_figure": 2,
+  "pdf_sha256": "aa464cfd59a428890190bea1065823a491a853478b4fb2a25f5eb44d442ce296",
+  "bytes": 30930829,
+  "pages": 21,
+  "acquired_utc": "2026-12-08T17:04:13.723255+00:00",
+  "authors": "Caron et al.",
+  "year": 2021,
+  "pdf_page_1based": 2,
+  "original_crop_pdf_bp": [
+    350,
+    78,
+    516,
+    222
+  ],
+  "source_kind": "original_figure",
+  "style": "standard",
+  "original_reference_sha256": "d9a9e62b66613de0173416971124edd0405a88a8c14849f977f76ac417e95d60",
+  "attribution": "Reconstruction study of Caron et al. (2021), Figure 2; source figure excerpt retained for comparison.",
+  "source_assets": []
+}

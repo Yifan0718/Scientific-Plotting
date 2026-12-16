@@ -1,0 +1,56 @@
+{
+  "method": "PDF extractable text spans wholly inside the complete original crop; character-weighted median after same-width scaling. Rasterized text is not measured.",
+  "source_scale_to_common_width": 1.0494170493267954,
+  "extractable_character_count": 411,
+  "median_text_size_pdf_bp": 7.346140022147782,
+  "examples": [
+    [
+      "FlashAttention",
+      8.4
+    ],
+    [
+      "Memory Hierarchy with",
+      8.4
+    ],
+    [
+      "Bandwidth & Memory Size",
+      8.4
+    ],
+    [
+      "Attention on GPT-2",
+      8.4
+    ],
+    [
+      "FlashAttention",
+      7.35
+    ],
+    [
+      "PyTorch",
+      7.35
+    ],
+    [
+      "Time (ms)",
+      7.35
+    ],
+    [
+      "Matmul",
+      7.35
+    ],
+    [
+      "Mask",
+      7.35
+    ],
+    [
+      "Softmax",
+      7.35
+    ],
+    [
+      "Dropout",
+      7.35
+    ],
+    [
+      "Matmul",
+      7.35
+    ]
+  ]
+}

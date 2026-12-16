@@ -1,0 +1,866 @@
+{
+  "paper": {
+    "key": "real_v37",
+    "title": "4D Gaussian Splatting for Real-Time Dynamic Scene Rendering",
+    "authors": [
+      "Guanjun Wu",
+      "Taoran Yi",
+      "Jiemin Fang",
+      "Lingxi Xie",
+      "Xiaopeng Zhang",
+      "Wei Wei",
+      "Wenyu Liu",
+      "Qi Tian",
+      "Xinggang Wang"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint arXiv:2310.08528v1",
+    "url": "https://arxiv.org/pdf/2310.08528v1"
+  },
+  "examined_version": "2310.08528v1; fixed PDF bytes, SHA-256 pinned",
+  "figure_number": "7",
+  "pdf_page_1based": 7,
+  "source_pdf_url": "https://arxiv.org/pdf/2310.08528v1",
+  "source_pdf_sha256": "f577f71689ddafb363e3c54850578ee35163ccbd3aac894a3c97bd5177c37e64",
+  "original_figure_bbox_pdf_pt": [
+    51.5,
+    71.5,
+    544.1,
+    257
+  ],
+  "original_figure_complete": true,
+  "style": "dynamic_rendering_native_closeup_matrix",
+  "license": {
+    "status": "Exact paper and figure identified; no blanket image reuse license inferred",
+    "attribution": "Guanjun Wu; Taoran Yi; Jiemin Fang; Lingxi Xie; Xiaopeng Zhang; Wei Wei; Wenyu Liu; Qi Tian; Xinggang Wang. 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering. 2310.08528v1. Figure 7.",
+    "license_scope": "The pinned arXiv paper is the provenance source. Neither model/code licenses nor dataset availability establish a blanket license for these publication images; third-party photographs retain their own scope.",
+    "source_url": "https://arxiv.org/pdf/2310.08528v1"
+  },
+  "pixel_assets": [
+    {
+      "asset_id": "cookie_0",
+      "file": "assets/cookie_0.png",
+      "meaning": "Ground truth, cookie full source output",
+      "selector": {
+        "type": "native",
+        "index": 4
+      },
+      "extraction": {
+        "pdf_image_index": 4,
+        "xref": 676,
+        "source_bbox_pdf_pt": [
+          60.469825744628906,
+          91.40898895263672,
+          115.32115173339844,
+          189.7289581298828
+        ],
+        "native_dimensions": [
+          536,
+          960
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "6e56c140ea8948714420864ce66e174b48ca7d7b531a94e016ffec87e6f54b10",
+      "asset_pixel_sha256": "6e56c140ea8948714420864ce66e174b48ca7d7b531a94e016ffec87e6f54b10",
+      "asset_file_sha256": "53df1e9fb5eb680f518c8449bf1e66965246193abb1f1a8bbfed7c779e3e7a26",
+      "dimensions": [
+        536,
+        960
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "cookie_detail_0",
+      "file": "assets/cookie_detail_0.png",
+      "meaning": "Ground truth, cookie original author-provided close-up",
+      "selector": {
+        "type": "native",
+        "index": 5
+      },
+      "extraction": {
+        "pdf_image_index": 5,
+        "xref": 677,
+        "source_bbox_pdf_pt": [
+          60.79975891113281,
+          150.05453491210938,
+          99.81431579589844,
+          189.069091796875
+        ],
+        "native_dimensions": [
+          108,
+          108
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "4c96315b6772a0e08d482315de68f3f5443f188388372a1868f2a45850a51ba4",
+      "asset_pixel_sha256": "4c96315b6772a0e08d482315de68f3f5443f188388372a1868f2a45850a51ba4",
+      "asset_file_sha256": "a5452c1da2df195a3fab99d6720054216be0ada5926eeeb1a87288d7a30de640",
+      "dimensions": [
+        108,
+        108
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "chicken_0",
+      "file": "assets/chicken_0.png",
+      "meaning": "Ground truth, chicken full source output",
+      "selector": {
+        "type": "native",
+        "index": 13
+      },
+      "extraction": {
+        "pdf_image_index": 13,
+        "xref": 663,
+        "source_bbox_pdf_pt": [
+          119.36283111572266,
+          91.07906341552734,
+          174.2141571044922,
+          189.39903259277344
+        ],
+        "native_dimensions": [
+          536,
+          960
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "168d5e3a7dbfac513a9537eaa73cc7e795436c8e7eb542d9d0255fa3b7b8dc94",
+      "asset_pixel_sha256": "168d5e3a7dbfac513a9537eaa73cc7e795436c8e7eb542d9d0255fa3b7b8dc94",
+      "asset_file_sha256": "e9ce991e937e8704785a786d2435aa8c0ffa6ac0e916cd2f13c91a4c89286102",
+      "dimensions": [
+        536,
+        960
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "chicken_detail_0",
+      "file": "assets/chicken_detail_0.png",
+      "meaning": "Ground truth, chicken original author-provided close-up",
+      "selector": {
+        "type": "native",
+        "index": 14
+      },
+      "extraction": {
+        "pdf_image_index": 14,
+        "xref": 664,
+        "source_bbox_pdf_pt": [
+          119.94021606445312,
+          149.6421356201172,
+          159.11973571777344,
+          188.73916625976562
+        ],
+        "native_dimensions": [
+          174,
+          174
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "949db2bb71555bdc269f03ec7eb4122ffb4de15469713599932745623035d7f6",
+      "asset_pixel_sha256": "949db2bb71555bdc269f03ec7eb4122ffb4de15469713599932745623035d7f6",
+      "asset_file_sha256": "f9816b3d1e1ca36588834773930fdf742ad759d2587cfb80d8611d373d69b29f",
+      "dimensions": [
+        174,
+        174
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "lemon_0",
+      "file": "assets/lemon_0.png",
+      "meaning": "Ground truth, Lemon source output",
+      "selector": {
+        "type": "native",
+        "index": 6
+      },
+      "extraction": {
+        "pdf_image_index": 6,
+        "xref": 678,
+        "source_bbox_pdf_pt": [
+          61.12969207763672,
+          199.87440490722656,
+          174.2141571044922,
+          256.705322265625
+        ],
+        "native_dimensions": [
+          960,
+          536
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "3b1e266d9b70b0282c331823b952d3a8c748e85bcc5a268b14ea979ae9c0ad18",
+      "asset_pixel_sha256": "3b1e266d9b70b0282c331823b952d3a8c748e85bcc5a268b14ea979ae9c0ad18",
+      "asset_file_sha256": "b4a369681bbc12f34d93ae67caef14bb6d445321a333f52e42b6202e9077c119",
+      "dimensions": [
+        960,
+        536
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "lemon_detail_0",
+      "file": "assets/lemon_detail_0.png",
+      "meaning": "Ground truth, Lemon original author-provided close-up",
+      "selector": {
+        "type": "native",
+        "index": 7
+      },
+      "extraction": {
+        "pdf_image_index": 7,
+        "xref": 679,
+        "source_bbox_pdf_pt": [
+          61.78955841064453,
+          219.2579345703125,
+          102.94866943359375,
+          256.3753662109375
+        ],
+        "native_dimensions": [
+          139,
+          139
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "c0b6d633b579a6de4d0c65cc11c69b865a54a638e54428f91f21963de5315cbc",
+      "asset_pixel_sha256": "c0b6d633b579a6de4d0c65cc11c69b865a54a638e54428f91f21963de5315cbc",
+      "asset_file_sha256": "ee404c009bc0d3666768ad8095c9df777c6592797d212ea36ef29212b4794028",
+      "dimensions": [
+        139,
+        139
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "cookie_1",
+      "file": "assets/cookie_1.png",
+      "meaning": "TiNeuVox, cookie full source output",
+      "selector": {
+        "type": "native",
+        "index": 0
+      },
+      "extraction": {
+        "pdf_image_index": 0,
+        "xref": 658,
+        "source_bbox_pdf_pt": [
+          185.26690673828125,
+          91.49147033691406,
+          240.03575134277344,
+          189.64646911621094
+        ],
+        "native_dimensions": [
+          536,
+          960
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "6beff76346a61d8d04a0f9c60da5592231999a4b72632838705d80ed8e3a8fc3",
+      "asset_pixel_sha256": "6beff76346a61d8d04a0f9c60da5592231999a4b72632838705d80ed8e3a8fc3",
+      "asset_file_sha256": "922afe2ef5f4dc62fc21629e91955c6ae36bfd14e9398af082eae8877b0c83f9",
+      "dimensions": [
+        536,
+        960
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "cookie_detail_1",
+      "file": "assets/cookie_detail_1.png",
+      "meaning": "TiNeuVox, cookie original author-provided close-up",
+      "selector": {
+        "type": "native",
+        "index": 2
+      },
+      "extraction": {
+        "pdf_image_index": 2,
+        "xref": 674,
+        "source_bbox_pdf_pt": [
+          185.76181030273438,
+          149.55963134765625,
+          224.7763671875,
+          188.57418823242188
+        ],
+        "native_dimensions": [
+          139,
+          139
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "c5d2bbc0523ec29bbd3aeada302671220a9f1c7a91e5a39a5c249a05dedb0ef9",
+      "asset_pixel_sha256": "c5d2bbc0523ec29bbd3aeada302671220a9f1c7a91e5a39a5c249a05dedb0ef9",
+      "asset_file_sha256": "89bbffd4353bf469cfa3786383aef5b908807694e9d181aa4db8cb80fb0219ff",
+      "dimensions": [
+        139,
+        139
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "chicken_1",
+      "file": "assets/chicken_1.png",
+      "meaning": "TiNeuVox, chicken full source output",
+      "selector": {
+        "type": "native",
+        "index": 15
+      },
+      "extraction": {
+        "pdf_image_index": 15,
+        "xref": 665,
+        "source_bbox_pdf_pt": [
+          242.84017944335938,
+          91.40898895263672,
+          297.6914978027344,
+          189.7289581298828
+        ],
+        "native_dimensions": [
+          536,
+          960
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "dcec1ed03a7c71560da685a7d72141c976f726a81107158ab618d90263bdb6ce",
+      "asset_pixel_sha256": "dcec1ed03a7c71560da685a7d72141c976f726a81107158ab618d90263bdb6ce",
+      "asset_file_sha256": "e1890f06c65bf80dd50d8698d3be13c908181ec8929b942fd11743c3a4de2088",
+      "dimensions": [
+        536,
+        960
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "chicken_detail_1",
+      "file": "assets/chicken_detail_1.png",
+      "meaning": "TiNeuVox, chicken original author-provided close-up",
+      "selector": {
+        "type": "native",
+        "index": 16
+      },
+      "extraction": {
+        "pdf_image_index": 16,
+        "xref": 666,
+        "source_bbox_pdf_pt": [
+          243.82998657226562,
+          150.302001953125,
+          282.43212890625,
+          188.9866180419922
+        ],
+        "native_dimensions": [
+          109,
+          109
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "a7082bd275b02e5bdb8e6dc4f8516c431598db497dd4a280a464ea7ec2d7eb77",
+      "asset_pixel_sha256": "a7082bd275b02e5bdb8e6dc4f8516c431598db497dd4a280a464ea7ec2d7eb77",
+      "asset_file_sha256": "b58e1e74791402f41c5e9ee4b70daf5149dd1f63a3b580a3b8aad8201087695a",
+      "dimensions": [
+        109,
+        109
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "lemon_1",
+      "file": "assets/lemon_1.png",
+      "meaning": "TiNeuVox, Lemon source output",
+      "selector": {
+        "type": "native",
+        "index": 8
+      },
+      "extraction": {
+        "pdf_image_index": 8,
+        "xref": 680,
+        "source_bbox_pdf_pt": [
+          185.26690673828125,
+          199.87440490722656,
+          298.35137939453125,
+          256.705322265625
+        ],
+        "native_dimensions": [
+          960,
+          536
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "5f474929f1bee6541263d199ab7bdafe2748e531177c166568072a790411a096",
+      "asset_pixel_sha256": "5f474929f1bee6541263d199ab7bdafe2748e531177c166568072a790411a096",
+      "asset_file_sha256": "89e3f015cb7502ca6362de5d582af8b61a1760c12b4a99b03f2211a36a481a75",
+      "dimensions": [
+        960,
+        536
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "lemon_detail_1",
+      "file": "assets/lemon_detail_1.png",
+      "meaning": "TiNeuVox, Lemon original author-provided close-up",
+      "selector": {
+        "type": "native",
+        "index": 9
+      },
+      "extraction": {
+        "pdf_image_index": 9,
+        "xref": 659,
+        "source_bbox_pdf_pt": [
+          185.76181030273438,
+          218.92800903320312,
+          227.00341796875,
+          256.0454406738281
+        ],
+        "native_dimensions": [
+          114,
+          114
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "e41ecbc1fb7477c2a9a6e05ccaa1c5146445ea5115437a4392751506ed9a5ce7",
+      "asset_pixel_sha256": "e41ecbc1fb7477c2a9a6e05ccaa1c5146445ea5115437a4392751506ed9a5ce7",
+      "asset_file_sha256": "0eb652689860bf04543a26defc25368328347066760a750a29b098c759be366c",
+      "dimensions": [
+        114,
+        114
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "cookie_2",
+      "file": "assets/cookie_2.png",
+      "meaning": "3D-GS, cookie full source output",
+      "selector": {
+        "type": "native",
+        "index": 21
+      },
+      "extraction": {
+        "pdf_image_index": 21,
+        "xref": 672,
+        "source_bbox_pdf_pt": [
+          307.3420104980469,
+          91.16152954101562,
+          362.688232421875,
+          189.8939208984375
+        ],
+        "native_dimensions": [
+          246,
+          439
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "a0fc29201a98db0ad8fe152bf1ddc209057f495d1f846f8212cbaf817b751e10",
+      "asset_pixel_sha256": "a0fc29201a98db0ad8fe152bf1ddc209057f495d1f846f8212cbaf817b751e10",
+      "asset_file_sha256": "7b527c89906104b4d7a4d31f001ac1bd93933727a308160d22827d510231d647",
+      "dimensions": [
+        246,
+        439
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "cookie_detail_2",
+      "file": "assets/cookie_detail_2.png",
+      "meaning": "3D-GS, cookie original author-provided close-up",
+      "selector": {
+        "type": "native",
+        "index": 22
+      },
+      "extraction": {
+        "pdf_image_index": 22,
+        "xref": 673,
+        "source_bbox_pdf_pt": [
+          308.414306640625,
+          149.47715759277344,
+          347.7587890625,
+          188.73916625976562
+        ],
+        "native_dimensions": [
+          100,
+          100
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "76d91f4684d7595e15af0f451f0c5dc12e251d09bac52061835e765fb764e1be",
+      "asset_pixel_sha256": "76d91f4684d7595e15af0f451f0c5dc12e251d09bac52061835e765fb764e1be",
+      "asset_file_sha256": "29817620231cb9a1113f163cdafa45bf0beac70c59fa849d504bf7df54cd646a",
+      "dimensions": [
+        100,
+        100
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "chicken_2",
+      "file": "assets/chicken_2.png",
+      "meaning": "3D-GS, chicken full source output",
+      "selector": {
+        "type": "native",
+        "index": 19
+      },
+      "extraction": {
+        "pdf_image_index": 19,
+        "xref": 670,
+        "source_bbox_pdf_pt": [
+          365.1627502441406,
+          90.91407775878906,
+          420.50897216796875,
+          189.64646911621094
+        ],
+        "native_dimensions": [
+          246,
+          439
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "185bbb5212eb8c1467dca7f176593d3f80f9490bf8057dff1305ea39f8305bf5",
+      "asset_pixel_sha256": "185bbb5212eb8c1467dca7f176593d3f80f9490bf8057dff1305ea39f8305bf5",
+      "asset_file_sha256": "f03336407c0c8c4e39b97ef14b4c89b9fcca15aec2e4b382e59e3161705b6cca",
+      "dimensions": [
+        246,
+        439
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "chicken_detail_2",
+      "file": "assets/chicken_detail_2.png",
+      "meaning": "3D-GS, chicken original author-provided close-up",
+      "selector": {
+        "type": "native",
+        "index": 20
+      },
+      "extraction": {
+        "pdf_image_index": 20,
+        "xref": 671,
+        "source_bbox_pdf_pt": [
+          366.48248291015625,
+          150.30198669433594,
+          404.75469970703125,
+          188.57418823242188
+        ],
+        "native_dimensions": [
+          132,
+          132
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "5d1b3da722eb4598adfa30074545f63f58dee4696115966e7fa060ca50c390c4",
+      "asset_pixel_sha256": "5d1b3da722eb4598adfa30074545f63f58dee4696115966e7fa060ca50c390c4",
+      "asset_file_sha256": "add23238676d0ee81d2e16d91ba40312bef3e8a82ddd8e6dbbaf234bdb558847",
+      "dimensions": [
+        132,
+        132
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "lemon_2",
+      "file": "assets/lemon_2.png",
+      "meaning": "3D-GS, Lemon source output; source-native integrated close-up",
+      "selector": {
+        "type": "native",
+        "index": 18
+      },
+      "extraction": {
+        "pdf_image_index": 18,
+        "xref": 668,
+        "source_bbox_pdf_pt": [
+          307.3420104980469,
+          199.54444885253906,
+          422.3235778808594,
+          256.9527587890625
+        ],
+        "native_dimensions": [
+          511,
+          255
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "27a30635d051b8fc82880ef4edee32ade2264fb3bb8c5f2f570020d95430d191",
+      "asset_pixel_sha256": "27a30635d051b8fc82880ef4edee32ade2264fb3bb8c5f2f570020d95430d191",
+      "asset_file_sha256": "e082584d9a5b52d5ff3fed3d0a892b2366532e8a4496634f0725355ee8ff5bd7",
+      "dimensions": [
+        511,
+        255
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "cookie_3",
+      "file": "assets/cookie_3.png",
+      "meaning": "4D-GS, cookie full source output",
+      "selector": {
+        "type": "native",
+        "index": 1
+      },
+      "extraction": {
+        "pdf_image_index": 1,
+        "xref": 669,
+        "source_bbox_pdf_pt": [
+          430.15948486328125,
+          91.73892211914062,
+          485.01080322265625,
+          189.97640991210938
+        ],
+        "native_dimensions": [
+          536,
+          960
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "6c8e02d963a789441085c3d0b2c1660ac121bba050651e07fd8512d2975dcbd0",
+      "asset_pixel_sha256": "6c8e02d963a789441085c3d0b2c1660ac121bba050651e07fd8512d2975dcbd0",
+      "asset_file_sha256": "4d5c15f81615efb66d83c53472fdcf25adffea688c6ae810d4de66ab50da3344",
+      "dimensions": [
+        536,
+        960
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "cookie_detail_3",
+      "file": "assets/cookie_detail_3.png",
+      "meaning": "4D-GS, cookie original author-provided close-up",
+      "selector": {
+        "type": "native",
+        "index": 3
+      },
+      "extraction": {
+        "pdf_image_index": 3,
+        "xref": 675,
+        "source_bbox_pdf_pt": [
+          430.8193664550781,
+          149.147216796875,
+          470.82373046875,
+          189.2340545654297
+        ],
+        "native_dimensions": [
+          108,
+          108
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "11d2395044a9b0b2feba4c90a87e1b0accae546fd8177b8509c7503d8be55815",
+      "asset_pixel_sha256": "11d2395044a9b0b2feba4c90a87e1b0accae546fd8177b8509c7503d8be55815",
+      "asset_file_sha256": "a636b896936cd28246165a47bca4292f1b0e1d5391e96cc7b725cca0424538f9",
+      "dimensions": [
+        108,
+        108
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "chicken_3",
+      "file": "assets/chicken_3.png",
+      "meaning": "4D-GS, chicken full source output",
+      "selector": {
+        "type": "native",
+        "index": 12
+      },
+      "extraction": {
+        "pdf_image_index": 12,
+        "xref": 662,
+        "source_bbox_pdf_pt": [
+          489.052490234375,
+          91.73892211914062,
+          543.986328125,
+          189.97640991210938
+        ],
+        "native_dimensions": [
+          536,
+          960
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "be4c20c09fe668c30e30314909d53722abd553707dadee8918d618a61a3fc52b",
+      "asset_pixel_sha256": "be4c20c09fe668c30e30314909d53722abd553707dadee8918d618a61a3fc52b",
+      "asset_file_sha256": "ca5a5f08237236de996980201a0f226bffbcce9ba1f06ee93d1f522f9c7c62c9",
+      "dimensions": [
+        536,
+        960
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "chicken_detail_3",
+      "file": "assets/chicken_detail_3.png",
+      "meaning": "4D-GS, chicken original author-provided close-up",
+      "selector": {
+        "type": "native",
+        "index": 17
+      },
+      "extraction": {
+        "pdf_image_index": 17,
+        "xref": 667,
+        "source_bbox_pdf_pt": [
+          489.5473937988281,
+          149.9720458984375,
+          529.2218017578125,
+          189.64645385742188
+        ],
+        "native_dimensions": [
+          109,
+          109
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "8b468b74280ea0436654ed29f6f4d3c92d29332a0b8e027e8ada21a5fe859cbc",
+      "asset_pixel_sha256": "8b468b74280ea0436654ed29f6f4d3c92d29332a0b8e027e8ada21a5fe859cbc",
+      "asset_file_sha256": "bde090c7f04ff15da5e97e5cc82ae97c6363d8801463553040cf593aee866687",
+      "dimensions": [
+        109,
+        109
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "lemon_3",
+      "file": "assets/lemon_3.png",
+      "meaning": "4D-GS, Lemon source output",
+      "selector": {
+        "type": "native",
+        "index": 10
+      },
+      "extraction": {
+        "pdf_image_index": 10,
+        "xref": 660,
+        "source_bbox_pdf_pt": [
+          429.4996337890625,
+          199.87440490722656,
+          543.986328125,
+          256.705322265625
+        ],
+        "native_dimensions": [
+          960,
+          536
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "9bc108313565f6450f3a7786210981edea49536f1d4d9cbb3ddb1f20cd23fad2",
+      "asset_pixel_sha256": "9bc108313565f6450f3a7786210981edea49536f1d4d9cbb3ddb1f20cd23fad2",
+      "asset_file_sha256": "e75ad4fe0b1553a07d08563d626d4a8007c50d2f3afabdb6f6d77275b28ec610",
+      "dimensions": [
+        960,
+        536
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    },
+    {
+      "asset_id": "lemon_detail_3",
+      "file": "assets/lemon_detail_3.png",
+      "meaning": "4D-GS, Lemon original author-provided close-up",
+      "selector": {
+        "type": "native",
+        "index": 11
+      },
+      "extraction": {
+        "pdf_image_index": 11,
+        "xref": 661,
+        "source_bbox_pdf_pt": [
+          430.15948486328125,
+          216.70095825195312,
+          473.95806884765625,
+          255.63302612304688
+        ],
+        "native_dimensions": [
+          106,
+          106
+        ],
+        "soft_mask_xref": 0,
+        "explicit_xref_override": null,
+        "resource_name": null
+      },
+      "decoded_source_pixel_sha256": "4fc3ca49a2e7191a621d2a60ca761481e5719d72805740663d50eaf3b8fdbdc6",
+      "asset_pixel_sha256": "4fc3ca49a2e7191a621d2a60ca761481e5719d72805740663d50eaf3b8fdbdc6",
+      "asset_file_sha256": "fbec156b38735174013ef2fcc3d9b33fd718864a16b90f49d091f36f9f9b7452",
+      "dimensions": [
+        106,
+        106
+      ],
+      "pixel_identity_verified": true,
+      "pixel_edits": "None: exact native selection/crop or declared source-PDF rasterization; native alpha composited on white when present."
+    }
+  ],
+  "original_reference": {
+    "file": "original_reference.png",
+    "sha256": "5b6eea423c3f641d288f5fcb260461fd7b7ca73956e9382c2d9b1b597e8af0f8",
+    "bbox_pdf_pt": [
+      51.5,
+      71.5,
+      544.1,
+      257
+    ],
+    "render_pixels_per_pdf_point": 3,
+    "usage": "Comparison only; never used as a reconstructed figure panel"
+  },
+  "science_outputs_generated": false,
+  "scientific_pixels_restyled": false,
+  "native_author_prompt_text_assets": [],
+  "reconstruction_notes": [
+    "Keep the source four-method columns and two upper portrait scenes over the wide Lemon row.",
+    "Replace all scene/method labels and inset borders with independent TeX/TikZ.",
+    "Preserve each original detail asset and its parent method/scene identity; retain the source 3D-GS Lemon composite because no unobscured underlying panel is supplied."
+  ]
+}

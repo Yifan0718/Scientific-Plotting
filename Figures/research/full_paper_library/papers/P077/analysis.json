@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_5_handdrawn_a:A16",
+    "source_url": "https://doi.org/10.1145/1753326.1753716",
+    "pdf_url": "https://vis.csail.mit.edu/classes/6.859/readings/pdfs/Bateman-UsefulJunk.pdf",
+    "version": "作者提供的论文 PDF；具体字节由 SHA-256 固定",
+    "pdf_sha256": "93997731cedb7efa54ac1ec3c2df2844427f5e4e1303b2b5060f9c9564167664",
+    "pdf_bytes": 1391379,
+    "pdf_pages": 10
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 10,
+    "total_items": 10,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P077",
+  "title": "Useful Junk? The Effects of Visual Embellishment on Comprehension and Memorability of Charts",
+  "reviewer": "reader-b69193",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "section_coverage": [
+    "Abstract, full introduction and all previous-work subsections",
+    "Complete experiment stimuli, procedures, coding, preferences and gaze methods",
+    "All results and all discussion subsections",
+    "Conclusion, acknowledgements and all 24 references"
+  ],
+  "text_read_method": "All ten page texts read fully; all ten numbered figures actually displayed; four selected figures inspected enlarged.",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P077-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P077-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P077-V006"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P077-V006"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P077-V006"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P077-V006"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P077-V007"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P077-V007"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P077-V007"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P077-V009"
+    }
+  ],
+  "extra_visual_events": [
+    {
+      "image": "research/full_paper_library/P077/details/F10_300dpi.png",
+      "sha256": "df54868a2584a36d225862dca4f551e544db00d1510df09424051d72522c8b8c",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P077/details/F2_300dpi.png",
+      "sha256": "1d34e287e8280f72608307360663209e36fe5fc7fe2c564097241b0dbe6d9a23",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P077/details/F7_300dpi.png",
+      "sha256": "678c4d312b2ef804963a9b48b493c2cdba1d3271a608af34d5ff711e45e4a33b",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    },
+    {
+      "image": "research/full_paper_library/P077/details/F8_300dpi.png",
+      "sha256": "b217f919dc4d69873b4464a70939d894ec60b31221b6906790472dbd7aefdc47",
+      "actual_display": "tools.view_image",
+      "dpi": 300
+    }
+  ],
+  "supplement_check": {
+    "main_pdf_has_appendix": false,
+    "formal_separate_text_appendix_identified": false,
+    "official_pages_checked": [
+      "https://scottbateman.ca/publication/2010-01-01-Useful-junk-The-effects-of-visual-embellishment-on-comprehension-and-memorability-of-charts",
+      "https://hcilab.github.io/publications.html",
+      "https://doi.org/10.1145/1753326.1753716"
+    ],
+    "scope": "No separate formal text appendix found or cited. DOI portal inaccessible. All published figure samples read; complete 14-item raw experimental stimulus set not claimed viewed."
+  },
+  "verification_notes": [
+    "F7 actual legend and bar direction disagree with written long-term prompting conclusion.",
+    "F8 ten bar-pair sums infer 19 responses while recruitment n=20; exact vector calibration recorded separately and not claimed raw dataset.",
+    "Score scale maximum 3 conflicts with four-point example.",
+    "F9 Standard/Plain name drift; description/recall gaze-phase textual inconsistency.",
+    "F10 enlarged inspection confirms zero baseline; icon repetition is not a shared unit count."
+  ],
+  "auxiliary_measurement_evidence": "research/full_paper_library/P077/details/F8_vector_calibration.json",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "8b4b7244cec2b1218fa0d915d84f99dfaff57e7fa86f3e3b4ddf9d47817a8085",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P077-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "93997731cedb7efa54ac1ec3c2df2844427f5e4e1303b2b5060f9c9564167664",
+      "render_dpi": 135,
+      "render_sha256": "1a9e982a71f6ce4ede593f0771bfdd17d04d33fdfcf3f64fde3c38f0abc0ce3e",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P077-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "93997731cedb7efa54ac1ec3c2df2844427f5e4e1303b2b5060f9c9564167664",
+      "render_dpi": 135,
+      "render_sha256": "f9f4d03c61a890e58a22fbc92b33e0cfdf467752365ec1cc3a49a9b188dc294a",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P077-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "93997731cedb7efa54ac1ec3c2df2844427f5e4e1303b2b5060f9c9564167664",
+      "render_dpi": 135,
+      "render_sha256": "fec2167954d86e34a91b4c88d9d9967af6bb7fb001e307905f0d9e4751c03412",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P077-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "93997731cedb7efa54ac1ec3c2df2844427f5e4e1303b2b5060f9c9564167664",
+      "render_dpi": 135,
+      "render_sha256": "08f691aea388790221cbf062816351f2e12ff1a21b9d56156c730924d29475ff",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P077-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "93997731cedb7efa54ac1ec3c2df2844427f5e4e1303b2b5060f9c9564167664",
+      "render_dpi": 135,
+      "render_sha256": "d386a16f8fd69bbe17800d3e139572373b6e550f3915172967361b300b8e3c2c",
+      "actual_display_confirmed_by": "reader-b69193",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

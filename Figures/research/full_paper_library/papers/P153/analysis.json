@@ -1,0 +1,461 @@
+{
+  "paper_id": "P153",
+  "title": "4D Gaussian Splatting for Real-Time Dynamic Scene Rendering",
+  "reviewer": "audit_paper_library",
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "source_id": "cvpr",
+      "analysis_heading": "F1",
+      "actual_view_event": "P153-cvpr-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "source_id": "cvpr",
+      "analysis_heading": "F2",
+      "actual_view_event": "P153-cvpr-V002"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "source_id": "cvpr",
+      "analysis_heading": "F3",
+      "actual_view_event": "P153-cvpr-V003"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_id": "cvpr",
+      "analysis_heading": "F4",
+      "actual_view_event": "P153-cvpr-V004"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "source_id": "cvpr",
+      "analysis_heading": "F5",
+      "actual_view_event": "P153-cvpr-V005"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "source_id": "cvpr",
+      "analysis_heading": "F6",
+      "actual_view_event": "P153-cvpr-V006"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "source_id": "cvpr",
+      "analysis_heading": "F7",
+      "actual_view_event": "P153-cvpr-V007"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "source_id": "cvpr",
+      "analysis_heading": "F8",
+      "actual_view_event": "P153-cvpr-V008"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "source_id": "cvpr",
+      "analysis_heading": "F9",
+      "actual_view_event": "P153-cvpr-V008"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "source_id": "cvpr",
+      "analysis_heading": "T1",
+      "actual_view_event": "P153-cvpr-V006"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "source_id": "cvpr",
+      "analysis_heading": "T2",
+      "actual_view_event": "P153-cvpr-V007"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "source_id": "cvpr",
+      "analysis_heading": "T3",
+      "actual_view_event": "P153-cvpr-V007"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "source_id": "cvpr",
+      "analysis_heading": "T4",
+      "actual_view_event": "P153-cvpr-V008"
+    },
+    {
+      "item_id": "SF1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "source_id": "supp",
+      "analysis_heading": "SF1",
+      "actual_view_event": "P153-supp-V001"
+    },
+    {
+      "item_id": "SF2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "source_id": "supp",
+      "analysis_heading": "SF2",
+      "actual_view_event": "P153-supp-V002"
+    },
+    {
+      "item_id": "SF3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "source_id": "supp",
+      "analysis_heading": "SF3",
+      "actual_view_event": "P153-supp-V002"
+    },
+    {
+      "item_id": "SF4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "source_id": "supp",
+      "analysis_heading": "SF4",
+      "actual_view_event": "P153-supp-V003"
+    },
+    {
+      "item_id": "SF5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_id": "supp",
+      "analysis_heading": "SF5",
+      "actual_view_event": "P153-supp-V004"
+    },
+    {
+      "item_id": "SF6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_id": "supp",
+      "analysis_heading": "SF6",
+      "actual_view_event": "P153-supp-V004"
+    },
+    {
+      "item_id": "SF7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_id": "supp",
+      "analysis_heading": "SF7",
+      "actual_view_event": "P153-supp-V004"
+    },
+    {
+      "item_id": "ST1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "source_id": "supp",
+      "analysis_heading": "ST1",
+      "actual_view_event": "P153-supp-V002"
+    },
+    {
+      "item_id": "ST2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 3,
+      "source_id": "supp",
+      "analysis_heading": "ST2",
+      "actual_view_event": "P153-supp-V003"
+    },
+    {
+      "item_id": "ST3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_id": "supp",
+      "analysis_heading": "ST3",
+      "actual_view_event": "P153-supp-V004"
+    },
+    {
+      "item_id": "ST4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "source_id": "supp",
+      "analysis_heading": "ST4",
+      "actual_view_event": "P153-supp-V004"
+    }
+  ],
+  "section_coverage": [
+    "Formal main Sections 1–6, all equations, acknowledgments and 62 references",
+    "Formal supplement A.1–A.4 and all 18 references"
+  ],
+  "formal_materials_status": "FORMAL_SUPPLEMENT_READ",
+  "core_150_eligible": true,
+  "bibliography": {
+    "authors": "Guanjun Wu, Taoran Yi, Jiemin Fang, Lingxi Xie, Xiaopeng Zhang, Wei Wei, Wenyu Liu, Qi Tian, Xinggang Wang",
+    "venue": "CVPR 2024",
+    "pages": "20310–20320",
+    "year": 2024
+  },
+  "additional_evidence": [
+    {
+      "file": "formal_material_review.json",
+      "sha256": "dc21d70e0f81d30342cb205c7c00276771e00ebad9c323fb34234949e08b90e0"
+    }
+  ],
+  "historical_reading_records": [
+    {
+      "file": "analysis_arxiv_v1.md",
+      "sha256": "b5adfe98980c73b618cf1c62a3257d510dda8c9dd95468a3e9df93db92ca2f7a",
+      "scope": "Previously read arXiv v1; retained history, not counted as another paper"
+    },
+    {
+      "file": "analysis_arxiv_v1.json",
+      "sha256": "9b2cbf39428061d582c9c1d7c2fb851bed5268d970b544da05c59f71de6f5c64",
+      "scope": "Previously read arXiv v1; retained history, not counted as another paper"
+    }
+  ],
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_id": "cvpr",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wu_4D_Gaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering_CVPR_2024_paper.pdf",
+    "version": "CVPR 2024 official cvpr",
+    "pdf_sha256": "c073ce57623580a214b908562af6af8ef5363f640fe68ab1d845124a259b4375",
+    "pdf_bytes": 2697388,
+    "pdf_pages": 11,
+    "path_base": "recovered_project_root"
+  },
+  "supplementary_sources": [
+    {
+      "source_id": "supp",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Wu_4D_Gaussian_Splatting_CVPR_2024_supplemental.zip#3203_supp/3203_supp.pdf",
+      "version": "CVPR 2024 official supp",
+      "pdf_sha256": "fd49ff71ea12bf5fa8c4b38bdfe4b15660a4c367196affd23078adb79df370b7",
+      "pdf_bytes": 1689409,
+      "pdf_pages": 5,
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "source_reading_coverage": [
+    {
+      "source_id": "cvpr",
+      "pdf_sha256": "c073ce57623580a214b908562af6af8ef5363f640fe68ab1d845124a259b4375",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "source_id": "supp",
+      "pdf_sha256": "fd49ff71ea12bf5fa8c4b38bdfe4b15660a4c367196affd23078adb79df370b7",
+      "text_read_pages_1based": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "confirmed_inventory": {
+    "numbered_figures": 16,
+    "numbered_tables": 8,
+    "total_items": 24,
+    "checked_against_full_text_and_pages": true
+  },
+  "visual_events": [
+    {
+      "event_id": "P153-cvpr-V001",
+      "source_id": "cvpr",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "c073ce57623580a214b908562af6af8ef5363f640fe68ab1d845124a259b4375",
+      "render_dpi": 135,
+      "render_sha256": "66efe3f38dba859b4cd75ff25e744a7bd1d4e1cb7251d40901d63437addfd737",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P153-cvpr-V002",
+      "source_id": "cvpr",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "c073ce57623580a214b908562af6af8ef5363f640fe68ab1d845124a259b4375",
+      "render_dpi": 135,
+      "render_sha256": "a69d5d8794a580768899e8a410bb81c48b70470301cbb9e656f7f277bb12a32c",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P153-cvpr-V003",
+      "source_id": "cvpr",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "c073ce57623580a214b908562af6af8ef5363f640fe68ab1d845124a259b4375",
+      "render_dpi": 135,
+      "render_sha256": "2c9c8dd6cb8be9aa91099d07a8a0dfed493f10bfebb2e951ad916b07bf472390",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P153-cvpr-V004",
+      "source_id": "cvpr",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "c073ce57623580a214b908562af6af8ef5363f640fe68ab1d845124a259b4375",
+      "render_dpi": 135,
+      "render_sha256": "fb652868336afa34c3e20fda48a355709a29fcd1e16deff28beb5a48ca5a95ca",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P153-cvpr-V005",
+      "source_id": "cvpr",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "c073ce57623580a214b908562af6af8ef5363f640fe68ab1d845124a259b4375",
+      "render_dpi": 135,
+      "render_sha256": "e0221c46f066f5a8fda8a11a43072c843ff3e5252f31771ea38d21615b26e9e2",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P153-cvpr-V006",
+      "source_id": "cvpr",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "c073ce57623580a214b908562af6af8ef5363f640fe68ab1d845124a259b4375",
+      "render_dpi": 135,
+      "render_sha256": "b252e4c6e4dd80ed8a87e5596fa6c206996b5f9495e127103655bfdaf2997657",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P153-cvpr-V007",
+      "source_id": "cvpr",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "c073ce57623580a214b908562af6af8ef5363f640fe68ab1d845124a259b4375",
+      "render_dpi": 135,
+      "render_sha256": "dcbe0e8dc2842e00102a8070c274bb4231d4164b1ba2d4895cf2e114138780b3",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P153-cvpr-V008",
+      "source_id": "cvpr",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "c073ce57623580a214b908562af6af8ef5363f640fe68ab1d845124a259b4375",
+      "render_dpi": 135,
+      "render_sha256": "b3a8be1417e0e21b964e5f8636a51bafb6ac9ff229c8359e7f34f335406ba336",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P153-supp-V001",
+      "source_id": "supp",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "fd49ff71ea12bf5fa8c4b38bdfe4b15660a4c367196affd23078adb79df370b7",
+      "render_dpi": 135,
+      "render_sha256": "4ff8a5115735fcfe166183aff382e5ed9cd3da1042724f79e579567736293029",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P153-supp-V002",
+      "source_id": "supp",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "fd49ff71ea12bf5fa8c4b38bdfe4b15660a4c367196affd23078adb79df370b7",
+      "render_dpi": 135,
+      "render_sha256": "e4c243342868668128cfbb4e766610a891f5d292d23a7dd92046b08ff60c7ede",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P153-supp-V003",
+      "source_id": "supp",
+      "pdf_page_1based": 3,
+      "source_pdf_sha256": "fd49ff71ea12bf5fa8c4b38bdfe4b15660a4c367196affd23078adb79df370b7",
+      "render_dpi": 135,
+      "render_sha256": "bfd66581cf7220d2fd7a725fdfb255ed13b4a6872cf5fb3926e7f7cd33cb10d5",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    },
+    {
+      "event_id": "P153-supp-V004",
+      "source_id": "supp",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "fd49ff71ea12bf5fa8c4b38bdfe4b15660a4c367196affd23078adb79df370b7",
+      "render_dpi": 135,
+      "render_sha256": "3aaf54bf621a0c0ff1f40d8700d0cc56782ca81f18b5594deb3db8b94c5221bb",
+      "actual_display_confirmed_by": "audit_paper_library",
+      "display_scope": "whole page actually displayed; every figure/table/algorithm assessed",
+      "path_base": "recovered_project_root"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "eb9d2dcfea08044b658bc4e8f2ead53f508e26f66e802595c70434025348769b",
+  "reproduction_count_contribution": 0
+}

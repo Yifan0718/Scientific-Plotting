@@ -1,0 +1,396 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:A08",
+    "source_url": "https://arxiv.org/abs/2310.11511",
+    "pdf_url": "https://arxiv.org/pdf/2310.11511v1",
+    "version": "arXiv:2310.11511v1",
+    "pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+    "pdf_bytes": 1405127,
+    "pdf_pages": 30
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 5,
+    "numbered_tables": 12,
+    "numbered_algorithms": 3,
+    "total_items": 20,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P008",
+  "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+  "reviewer": "reader-98073c",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 2,
+      "actual_view_event": "P008-V002"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P008-V005"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P008-V009"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P008-V010"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "actual_view_event": "P008-V018"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P008-V004"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P008-V008"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "actual_view_event": "P008-V018"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 22,
+      "actual_view_event": "P008-V022"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 23,
+      "actual_view_event": "P008-V023"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 24,
+      "actual_view_event": "P008-V024"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 25,
+      "actual_view_event": "P008-V025"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 26,
+      "actual_view_event": "P008-V026"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 27,
+      "actual_view_event": "P008-V027"
+    },
+    {
+      "item_id": "T10",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 28,
+      "actual_view_event": "P008-V028"
+    },
+    {
+      "item_id": "T11",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 29,
+      "actual_view_event": "P008-V029"
+    },
+    {
+      "item_id": "T12",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 30,
+      "actual_view_event": "P008-V030"
+    },
+    {
+      "item_id": "A1",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "actual_view_event": "P008-V004"
+    },
+    {
+      "item_id": "A2",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 18,
+      "actual_view_event": "P008-V018"
+    },
+    {
+      "item_id": "A3",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 19,
+      "actual_view_event": "P008-V019"
+    }
+  ],
+  "section_coverage": [
+    "All main sections 1–6: motivation, related work, reflection-token method, critic and generator training, inference and task evaluation, ablations, scaling and human study",
+    "Ethical concerns, acknowledgments, every reference on pages 11–15 and appendix contents",
+    "Appendix A.1–A.3 complete token definitions, critic data, generator corpus, data creation algorithms, scoring and adaptive retrieval",
+    "Appendix B training and evaluation details including task-specific retrieval corpora and prompts",
+    "Appendix C memory reliance, human annotation examples, all three qualitative generation records",
+    "Appendix D all five GPT-4 annotation prompt tables including every demonstration"
+  ],
+  "supplement_check": {
+    "formal_separate_text_appendix_identified": false,
+    "formal_text_complete": true,
+    "official_pages_checked": [
+      "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+      "https://selfrag.github.io/"
+    ],
+    "scope": "Full 30-page arXiv v1 including A–D appendices. Publisher landing page lists Paper only, no independent written supplement. Analysis version is fixed to v1, not silently replaced by conference version."
+  },
+  "core_150_eligible": true,
+  "source_specific_notes": [
+    "Figure 3a and Figure 4d table-shaped panels are counted once within their parent figures; Figure 5 has a table shape but a Figure number.",
+    "Figure 2 original output 1 of 50 differs from augmented 11 of 50; treat as source typo, not invented answer-rewriting functionality during data augmentation.",
+    "IsUse is output-level; Retrieve includes Continue to use evidence; overview pseudocode is not a complete replacement for appendix definitions.",
+    "Figure 3c accuracy is normalized, not raw; Med in 3a is PubHealth based on experiment text.",
+    "A.3 support score left-hand label and retrieval denominator have typographic errors; intended probability semantics confirmed against official long-form initial branch.",
+    "Official short-form threshold branch uses raw logprob ratios and differs from long-form initial probability branch. Do not use it as a validated numerical reproduction source for Figure 3c.",
+    "All table traces retain model-predicted support labels, not independently asserted factual correctness.",
+    "Training data table sums to 145619; 150k is a rounded description.",
+    "F1 is an information-dense standard comparison diagram, not a hand-drawn semantic comic."
+  ],
+  "auxiliary_code_evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/AkariAsai/self-rag/main/retrieval_lm/run_short_form.py",
+      "sha256": "39bc137ec99c736b513e8da7eb16653a815088a6c89feb463ebd32adcefb51da",
+      "read_scope": "Lines 1–235, including complete call_model_rerank_w_scores_batch function; no model execution claimed"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/AkariAsai/self-rag/main/retrieval_lm/run_long_form_static.py",
+      "sha256": "3bdaecd4dfc92b40b8541ade08ed1c053e22e965738e14ac5069ced851cc3acc",
+      "read_scope": "Scoring and retrieval branches shown by rg contexts, including initial probability normalization and subsequent Continue remapping; no full-file or execution claim"
+    }
+  ],
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "3a2033b701698e1ae6a5d72cb5ee05595b300d7b42e6aeffb94384775deca272",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P008-V002",
+      "pdf_page_1based": 2,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "fb3f334145d440c9d99b6a7600d175fa2f963d63d1b4af1febd6bc807da6e68a",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "910404c6da30a7a6c1016ff8d7b90ac042ba262caf9500522b72aa3c6ab67161",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "2e69eb2a9758745b02986292b43a71127d6c576b04b96ed6072cb321601190de",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "c21c19118a97577bba04efadd358c3055cccd291a9a654d3259daf00ea4f77a8",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "f2ac3e6ead327902e870856b6eccd9c9d047c0e5d56da245f337ab05d69f85e8",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "b9706435a37f0bc67f22b1cbb94a9724ca80967529a19cebfc999f0f46d2d52a",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V018",
+      "pdf_page_1based": 18,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "0d1d53af71e3e4ae7957bd4eed9702aad2122f7ebcb3d0dbb0c6ba96e64fd608",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V019",
+      "pdf_page_1based": 19,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "1f94f22524c557f754a235fe8cd3876f5f57ecda78dd4cca6720465da115d94e",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V022",
+      "pdf_page_1based": 22,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "42e9ab3d26548fd199b75a50b9b7b95e7e4cd06290d19cd4438149a0ae569960",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V023",
+      "pdf_page_1based": 23,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "7af34b9e6610cb4dca81763aa8d74a5146f0ef337062e3e3cde503fa7e4d70c1",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V024",
+      "pdf_page_1based": 24,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "faa8e560765d3756bee9d422cbf702804821bd546fce3a180c8779f54f6c7180",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V025",
+      "pdf_page_1based": 25,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "30e615673a6be2bbe18cd4a488e65022018c98fa08c796fc9991cbb87b73f02d",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V026",
+      "pdf_page_1based": 26,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "b701c7d9460c106ff9a5325018a6d8d32fbac49f6129814cb03b7829f7d76fe1",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V027",
+      "pdf_page_1based": 27,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "a6face70117374151d0d712725a0646e3c70e336f15e56ea95beb11490fd5430",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V028",
+      "pdf_page_1based": 28,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "21473914a055ba6d1cacd6f70846a609f1ef7182686be3be353b86ccdcaf2afc",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V029",
+      "pdf_page_1based": 29,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "73a4c8f2647174e8a4be8f351a73b908086fd0dad5d7c327d52700be94389ce1",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P008-V030",
+      "pdf_page_1based": 30,
+      "source_pdf_sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "render_dpi": 135,
+      "render_sha256": "a02319415b7480ae8c88a348f0171c0c88931bcb5eef425858b23d31e9259dbe",
+      "actual_display_confirmed_by": "reader-98073c",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

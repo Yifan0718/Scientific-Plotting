@@ -1,0 +1,124 @@
+{
+  "size_mm": [
+    180,
+    35
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "image",
+      "asset": "tower_0",
+      "file": "assets/tower_0.png",
+      "x": 2.0,
+      "y": 1,
+      "w": 27,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 15.5,
+      "y": 29,
+      "text": "16 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "tower_1",
+      "file": "assets/tower_1.png",
+      "x": 31.7,
+      "y": 1,
+      "w": 27,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 45.2,
+      "y": 29,
+      "text": "32 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "tower_2",
+      "file": "assets/tower_2.png",
+      "x": 61.4,
+      "y": 1,
+      "w": 27,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 74.9,
+      "y": 29,
+      "text": "64 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "tower_3",
+      "file": "assets/tower_3.png",
+      "x": 91.1,
+      "y": 1,
+      "w": 27,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 104.6,
+      "y": 29,
+      "text": "128 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "tower_4",
+      "file": "assets/tower_4.png",
+      "x": 120.83824362606232,
+      "y": 1,
+      "w": 26.923512747875353,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 134.3,
+      "y": 29,
+      "text": "256 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "tower_5",
+      "file": "assets/tower_5.png",
+      "x": 150.5,
+      "y": 1,
+      "w": 27,
+      "h": 27
+    },
+    {
+      "type": "text",
+      "x": 164.0,
+      "y": 29,
+      "text": "512 strokes",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "review_id": null,
+  "reviewer_id": null,
+  "context_id": null,
+  "round": 1,
+  "role": null,
+  "fresh_context": false,
+  "uninvolved_in_creation": false,
+  "figure_ids": [],
+  "viewed_artifacts": [],
+  "figure_checks": [],
+  "started_at": null,
+  "completed_at": null,
+  "actual_viewing": {"images_seen": false},
+  "evidence_note": null,
+  "findings": [],
+  "result": "PENDING",
+  "note": "UNREVIEWED template. See tools/README.md for schema 2. Each figure_checks entry records a figure/version, assigned checks, actual viewing scales and evidence. Never prefill PASS."
+}

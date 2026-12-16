@@ -1,0 +1,48 @@
+{
+  "case_id": "Q32",
+  "paper_title": "Adam: A Method for Stochastic Optimization",
+  "authors": [
+    "Diederik P. Kingma",
+    "Jimmy Lei Ba"
+  ],
+  "year": 2015,
+  "venue": "ICLR2015; fixed arXiv1412.6980v9 (2017-01-30)",
+  "source_url": "https://arxiv.org/abs/1412.6980v9",
+  "pdf_url": "https://arxiv.org/pdf/1412.6980v9",
+  "pdf_sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+  "version": "ICLR2015; fixed arXiv1412.6980v9 (2017-01-30); exact fixed bytes identified by SHA256",
+  "original_figure": "Figure 3",
+  "pdf_page_1based": 7,
+  "original_crop_pdf_bp": [
+    118,
+    365,
+    468,
+    537
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "Adam: early and later CNN optimization",
+  "chart_type": "complete two-panel linear/log training curves with six conditions",
+  "original_full_figure_included": true,
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "All recovered scientific values and original graphical elements"
+    },
+    {
+      "path": "extraction.json",
+      "role": "Exact source vector commands, axis calibration and printed text evidence"
+    }
+  ],
+  "attribution": "Reconstruction of complete Figure 3 in Adam: A Method for Stochastic Optimization. Scientific data and comparison belong to the original study; plotting source and TeX layout are newly authored.",
+  "full_read_library_record": "P134; see full paper and all figure/table analysis",
+  "method_context": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+  ]
+}

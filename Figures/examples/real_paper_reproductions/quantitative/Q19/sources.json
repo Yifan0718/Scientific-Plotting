@@ -1,0 +1,48 @@
+{
+  "case_id": "Q19",
+  "paper_title": "Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models",
+  "authors": [
+    "Pan Lu",
+    "Baolin Peng",
+    "Hao Cheng",
+    "Michel Galley",
+    "Kai-Wei Chang",
+    "Ying Nian Wu",
+    "Song-Chun Zhu",
+    "Jianfeng Gao"
+  ],
+  "year": 2023,
+  "source_url": "https://arxiv.org/abs/2304.09842",
+  "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/871ed095b734818cfba48db6aeb25a62-Paper-Conference.pdf",
+  "pdf_sha256": "b9ee5aca6c48dd8a6ef25a14a0c812a3bcda9b2958c58388a65615baf2b7ceb2",
+  "version": "official conference PDF",
+  "original_figure": "Figure 6",
+  "pdf_page_1based": 10,
+  "original_crop_pdf_bp": [
+    282,
+    413,
+    506,
+    572
+  ],
+  "crop_coordinate_system": "PDF bp, top-left origin",
+  "source_kind": "original_figure",
+  "style": "precise quantitative graphics; TeX typography",
+  "short_title": "Chameleon: error-category analysis",
+  "chart_type": "15-bar grouped error counts",
+  "source_assets": [
+    {
+      "path": "data.json",
+      "role": "transcribed numeric annotations / calibrated source graphic coordinates"
+    },
+    {
+      "path": "extraction.json",
+      "role": "selected original PDF vector paths and explicit axis calibration"
+    }
+  ],
+  "attribution": "Reconstruction of Figure 6 in Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models (2023). Original authors: Pan Lu; Baolin Peng; Hao Cheng; Michel Galley; Kai-Wei Chang; Ying Nian Wu; Song-Chun Zhu; Jianfeng Gao. Scientific values are attributed to the original study; the editable layout and TeX reconstruction are newly authored.",
+  "method_context_pages_1based": [
+    10
+  ],
+  "original_full_figure_included": true,
+  "original_reference_policy": "Pinned source URL plus executable crop/extraction verification recipe; no complete third-party PDF redistributed."
+}

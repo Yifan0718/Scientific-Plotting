@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "v1_4:B12",
+    "source_url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/",
+    "pdf_url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf",
+    "version": "Author-hosted low-size TOG 42(4) 2023 PDF (3d_gaussian_splatting_low.pdf); SHA256 pinned",
+    "pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+    "pdf_bytes": 24343676,
+    "pdf_pages": 14
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 12,
+    "numbered_tables": 9,
+    "numbered_algorithms": 2,
+    "total_items": 23,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P032",
+  "reviewer": "reader-51f5e2",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2.1 Traditional reconstruction",
+    "2.2 Neural rendering",
+    "2.3 Point rendering",
+    "3 Overview",
+    "4 Differentiable 3D Gaussians",
+    "5.1 Optimization",
+    "5.2 Adaptive density",
+    "6 Differentiable tile rasterizer",
+    "7.1 Implementation and schedules",
+    "7.2 Real synthetic compactness evaluations",
+    "7.3 All ablations",
+    "7.4 Limitations",
+    "8 Discussion conclusions acknowledgments",
+    "Complete References",
+    "A All derivative details",
+    "B Optimization algorithm",
+    "C Rasterizer and numerical stability",
+    "D All per-scene metrics Tables4–9"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "actual_view_event": "P032-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P032-V005"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 5,
+      "actual_view_event": "P032-V005"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "actual_view_event": "P032-V006"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 7,
+      "actual_view_event": "P032-V007"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P032-V008"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P032-V010"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P032-V010"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "actual_view_event": "P032-V010"
+    },
+    {
+      "item_id": "F10",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "actual_view_event": "P032-V011"
+    },
+    {
+      "item_id": "F11",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "actual_view_event": "P032-V011"
+    },
+    {
+      "item_id": "F12",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "actual_view_event": "P032-V011"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P032-V008"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "actual_view_event": "P032-V008"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "actual_view_event": "P032-V009"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P032-V014"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P032-V014"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P032-V014"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P032-V014"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P032-V014"
+    },
+    {
+      "item_id": "T9",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P032-V014"
+    },
+    {
+      "item_id": "A1",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "actual_view_event": "P032-V013"
+    },
+    {
+      "item_id": "A2",
+      "kind": "algorithm",
+      "numbered": true,
+      "pdf_page_1based": 14,
+      "actual_view_event": "P032-V014"
+    }
+  ],
+  "core_150_eligible": true,
+  "bibliographic_crosscheck": {
+    "official_fixed_pdf": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf",
+    "official_project": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/",
+    "formal_publication": "https://www-sop.inria.fr/reves/Basilic/2023/KKLD23/",
+    "tool_references": [
+      "turn461973465view0",
+      "turn641367364view0",
+      "turn515262747view0"
+    ],
+    "formal_appendices": "A–D included pp13–14 fully read; no separate PDF linked from project/publication record",
+    "additional_project_videos": "Not watched; no temporal validation claimed",
+    "source_code_execution_claimed": false,
+    "relevant_code_crosschecks": [
+      {
+        "url": "https://raw.githubusercontent.com/graphdeco-inria/diff-gaussian-rasterization/main/cuda_rasterizer/backward.cu",
+        "sha256": "f37bd8192453b05b299c54d060649ab12d114d46cef0a54d728fc130f23c99d6",
+        "read_scope": "alpha clamp and backward transmittance update T/(1-alpha)"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/graphdeco-inria/gaussian-splatting/main/scene/gaussian_model.py",
+        "sha256": "546ba41528a879af4d83bd280a3ef3cbcca9a5e9132204185aaa8f8ee9ffa310",
+        "read_scope": "densify_and_clone, split positions/scales, pruning; current source is a convention crosscheck, not historical model reproduction"
+      }
+    ]
+  },
+  "reading_completed_utc": "2026-12-08T21:36:47.801883+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "b6c8df697d33cce682a28f01618b0604aac4589a1557080e268df2911faeb432",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P032-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+      "render_dpi": 135,
+      "render_sha256": "110e97a1ee1862ebe6572aed721908adcdae1a4a908f0117d236697873f71a14",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P032-V005",
+      "pdf_page_1based": 5,
+      "source_pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+      "render_dpi": 135,
+      "render_sha256": "edbab5d30f1927fc8f38dcdbde70a95051163243520bef7ff718f178b7b3bff1",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P032-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+      "render_dpi": 135,
+      "render_sha256": "89a622537aeb16569fa5092d46ac6464ac9e5061272a39ad65b0c6fd9287870f",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P032-V007",
+      "pdf_page_1based": 7,
+      "source_pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+      "render_dpi": 135,
+      "render_sha256": "c6dd068d88b7f1c5c01d83302eea1f87ee3801589405644722d1608d40f5b1df",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P032-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+      "render_dpi": 135,
+      "render_sha256": "afc443b98f275cdde5a2b3bdc42e390dd0fd6a843c572c36cf4e2ea0d5768ea4",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P032-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+      "render_dpi": 135,
+      "render_sha256": "e54472a612732820f9cb2d294f6b43840853d9188348931776073169612dd447",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P032-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+      "render_dpi": 135,
+      "render_sha256": "dbc462c0d0cd144b62ebff00101a37177f93a1a69ec7929fc3bc538b98cb82d2",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P032-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+      "render_dpi": 135,
+      "render_sha256": "1da5c209df6988257faf83bddafead56dac6b733ce0aa33029f4a0ed17367c15",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P032-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+      "render_dpi": 135,
+      "render_sha256": "3f6dd8dcdd415007d27c710289307672954b823896b4a589f13b0eb5da8bd9e0",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P032-V014",
+      "pdf_page_1based": 14,
+      "source_pdf_sha256": "d4b85a5d86f389dcd702203e6c4f21cdcce7f49450f33bc4adeadfee6edca2c7",
+      "render_dpi": 135,
+      "render_sha256": "9842add8f32129451dd4ff887da49bd8b12d8940cf7f76c26aa3e34e977dfbef",
+      "actual_display_confirmed_by": "reader-51f5e2",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ],
+  "formal_materials_status": "IN_MAIN_DOCUMENT",
+  "formal_materials_basis": "Official author-hosted full PDF includes all identified written appendices; official project/publication pages checked. Extra demonstration videos were not claimed watched."
+}

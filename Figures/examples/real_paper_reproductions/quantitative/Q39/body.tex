@@ -1,0 +1,5 @@
+Lin et al. define the ground-truth class probability as $p_t=p$ for $y=1$ and $p_t=1-p$ for $y=-1$. The unweighted loss in Figure~\ref{fig:Q39} is
+ \[\operatorname{FL}(p_t)=-(1-p_t)^\gamma\log p_t.\]
+ Thus $\operatorname{CE}/\operatorname{FL}=(1-p_t)^{-\gamma}$; at $p_t=0.9$ and $\gamma=2$ the ratio is 100. For $\gamma>0$, focal loss reduces the relative loss of well-classified examples ($p_t>0.5$), directing attention to hard, misclassified examples. RetinaNet uses a separate class-balancing factor $\alpha_t$ in its training objective and sums over anchors, normalizing by assigned positive anchors. Focal loss enables the training of highly accurate dense object detectors even in the presence of vast numbers of easy background examples. Lin et al. found that $\gamma=2$ worked best in their experiments.
+
+\textbf{Source.} Focal Loss for Dense Object Detection, 2017, Figure 1. \href{https://openaccess.thecvf.com/content_iccv_2017/html/Lin_Focal_Loss_for_ICCV_2017_paper.html}{Primary paper.}

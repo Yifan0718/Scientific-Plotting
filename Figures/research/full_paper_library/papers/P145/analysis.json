@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.5-full-paper-analysis-1",
+  "status": "FULL_PAPER_ANALYZED",
+  "source": {
+    "source_tag": "qual_new:V29",
+    "source_url": "https://arxiv.org/abs/2312.14132v1",
+    "pdf_url": "https://arxiv.org/pdf/2312.14132v1",
+    "version": "2312.14132v1",
+    "pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+    "pdf_bytes": 8404054,
+    "pdf_pages": 23
+  },
+  "confirmed_inventory": {
+    "numbered_figures": 9,
+    "numbered_tables": 8,
+    "total_items": 17,
+    "checked_against_full_text_and_pages": true
+  },
+  "paper_id": "P145",
+  "title": "DUSt3R: Geometric 3D Vision Made Easy",
+  "reviewer": "v15_fullread_b",
+  "text_read_pages_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "section_coverage": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related work",
+    "3 Pointmaps, cameras and scene",
+    "3.1 Overview, architecture, discussion",
+    "3.2 Regression and confidence-aware objectives",
+    "3.3 Matching, intrinsics, relative/absolute pose",
+    "3.4 Pairwise graph, global alignment, camera recovery",
+    "4 Training data, training setup, evaluation",
+    "4.1 Visual localization",
+    "4.2 Multi-view pose",
+    "4.3 Monocular depth",
+    "4.4 Multi-view depth",
+    "4.5 3D reconstruction",
+    "4.6 Ablation",
+    "5 Conclusion",
+    "Appendix B Qualitative results and supplementary video description",
+    "Appendix C Extended related work",
+    "Appendix D Additional pose results",
+    "Appendix E Unknown-intrinsic localization",
+    "Appendix F Ground-truth maps, datasets, augmentation, hyperparameters",
+    "References 1–188"
+  ],
+  "items": [
+    {
+      "item_id": "F1",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 1,
+      "analysis_heading": "一个接口、六组真实几何结果",
+      "actual_view_event": "P145-V001"
+    },
+    {
+      "item_id": "F2",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 4,
+      "analysis_heading": "两路身份与共同坐标系",
+      "actual_view_event": "P145-V004"
+    },
+    {
+      "item_id": "F3",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 6,
+      "analysis_heading": "原始两图重建与多图对齐的并列成果",
+      "actual_view_event": "P145-V006"
+    },
+    {
+      "item_id": "F4",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "大视角跨度的双视图重建",
+      "actual_view_event": "P145-V010"
+    },
+    {
+      "item_id": "F5",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 10,
+      "analysis_heading": "横竖照片共存的身份保持",
+      "actual_view_event": "P145-V010"
+    },
+    {
+      "item_id": "F6",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "五个户外场景的自然轮廓画廊",
+      "actual_view_event": "P145-V011"
+    },
+    {
+      "item_id": "F7",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 11,
+      "analysis_heading": "七个室内结果的紧凑排列",
+      "actual_view_event": "P145-V011"
+    },
+    {
+      "item_id": "F8",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 12,
+      "analysis_heading": "近乎相对视角的四组解释性案例",
+      "actual_view_event": "P145-V012"
+    },
+    {
+      "item_id": "F9",
+      "kind": "figure",
+      "numbered": true,
+      "pdf_page_1based": 13,
+      "analysis_heading": "四帧输入对一幅全局重建",
+      "actual_view_event": "P145-V013"
+    },
+    {
+      "item_id": "T1",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "室内外定位分组与成对误差",
+      "actual_view_event": "P145-V008"
+    },
+    {
+      "item_id": "T2",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 8,
+      "analysis_heading": "两个不同任务不能共用同一排序",
+      "actual_view_event": "P145-V008"
+    },
+    {
+      "item_id": "T3",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "有输入先验的协议矩阵",
+      "actual_view_event": "P145-V009"
+    },
+    {
+      "item_id": "T4",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 9,
+      "analysis_heading": "三维距离指标的独立含义",
+      "actual_view_event": "P145-V009"
+    },
+    {
+      "item_id": "T5",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 15,
+      "analysis_heading": "3/5/10 帧协议和近似读数",
+      "actual_view_event": "P145-V015"
+    },
+    {
+      "item_id": "T6",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 16,
+      "analysis_heading": "已知焦距与估计尺度的条件对照",
+      "actual_view_event": "P145-V016"
+    },
+    {
+      "item_id": "T7",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "训练阶段的可复用表格设计",
+      "actual_view_event": "P145-V017"
+    },
+    {
+      "item_id": "T8",
+      "kind": "table",
+      "numbered": true,
+      "pdf_page_1based": 17,
+      "analysis_heading": "数据构成保持可审计单位",
+      "actual_view_event": "P145-V017"
+    }
+  ],
+  "bibliography": {
+    "authors": [
+      "Shuzhe Wang",
+      "Vincent Leroy",
+      "Yohann Cabon",
+      "Boris Chidlovskii",
+      "Jerome Revaud"
+    ],
+    "venue": "CVPR 2024",
+    "year": 2024,
+    "examined_preprint_year": 2023,
+    "arxiv_version": "2312.14132v1"
+  },
+  "bibliographic_crosscheck": {
+    "official_author_page": "https://europe.naverlabs.com/research/publications/dust3r-geometric-3d-vision-made-easy/",
+    "official_code": "https://github.com/naver/dust3r",
+    "tool_references": [
+      "turn240082707search5",
+      "turn240082707search6"
+    ],
+    "verified": "Author publication page and official code identify CVPR 2024; reviewed numbers and figures remain v1 2023. CVF HTML and project host failed in web tool; no false access claim."
+  },
+  "reading_completed_utc": "2026-12-08T20:08:20.836981+00:00",
+  "analysis_file": "analysis.md",
+  "analysis_sha256": "704c7e4fab86710ec7f986ebf63a80a44547e2bcbb4047dc80e9eba00b67bcf8",
+  "reproduction_count_contribution": 0,
+  "visual_events": [
+    {
+      "event_id": "P145-V001",
+      "pdf_page_1based": 1,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "1c4c12c81188fecdcc5ba75350351f327660cadb5347b7339aa64fbb937c5240",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P145-V004",
+      "pdf_page_1based": 4,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "2271c1a25d2cc90dd337de5f3cf805994c3fc04c0e6b5cc04271739c77c673cb",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P145-V006",
+      "pdf_page_1based": 6,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "77cdcc123b74504b55fb7774677b79c4a46f345b6685d5d59c777647fafac80a",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P145-V008",
+      "pdf_page_1based": 8,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "0b01e385051bc25f29afeedd65ac8f18033b56075d89261f389d5cfeeeb13628",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P145-V009",
+      "pdf_page_1based": 9,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "692ebe3776a9080826f78ecd7e8a0aa99b7d5474abef444149909c0083f98295",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P145-V010",
+      "pdf_page_1based": 10,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "3755e89a29bc9c3acb41235f3d1d3060f6fc83ab83eb7f93c60c75d8ff06dc53",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P145-V011",
+      "pdf_page_1based": 11,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "7a9dc11078a8ee9a33a3b269970ddd03b4fab19780cd92c48e324f71b382bfeb",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P145-V012",
+      "pdf_page_1based": 12,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "d316d3954d10e1d5b6ff5889f7f8d7293009e131d22f2e154ed8879761dd2f55",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P145-V013",
+      "pdf_page_1based": 13,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "8422c272a0ddc3b9d4cffec2d06fcf7edc747822336aeec00929f1f072629527",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P145-V015",
+      "pdf_page_1based": 15,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "eceb94d72004db4530d505fcf71eb52590d6495acf43a664f54ae5885502f8c8",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P145-V016",
+      "pdf_page_1based": 16,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "01d2fceb6c10733f049fdd820e888fbab331d1f6eaff62ec76523c823333b78a",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    },
+    {
+      "event_id": "P145-V017",
+      "pdf_page_1based": 17,
+      "source_pdf_sha256": "ecc0405513c126c362effd497cc4e75798e794f74082dae56baf2b0f4715db2f",
+      "render_dpi": 135,
+      "render_sha256": "38341d29be693cdfa95ebd5a7bd1572faf7bc908db807fc4f5cd2e420eae0d52",
+      "actual_display_confirmed_by": "v15_fullread_b",
+      "display_scope": "whole page; every figure/table assessed"
+    }
+  ]
+}

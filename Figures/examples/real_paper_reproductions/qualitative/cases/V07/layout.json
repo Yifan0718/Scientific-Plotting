@@ -1,0 +1,208 @@
+{
+  "size_mm": [
+    180,
+    74
+  ],
+  "font": "TeX via shared paper_fonts.tex and figure_typography.tex",
+  "text_source": "figure.tex",
+  "elements": [
+    {
+      "type": "text",
+      "x": 14.75,
+      "y": 1,
+      "text": "Input",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 44.45,
+      "y": 1,
+      "text": "Sketch 1",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 74.15,
+      "y": 1,
+      "text": "Sketch 2",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 103.85,
+      "y": 1,
+      "text": "Sketch 3",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 134.75,
+      "y": 1,
+      "text": "Artwork",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "text",
+      "x": 164.45,
+      "y": 1,
+      "text": "Sketch",
+      "size": 8,
+      "anchor": "middle",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "image",
+      "asset": "object_0",
+      "file": "assets/object_0.png",
+      "x": 3.517605633802818,
+      "y": 7.000000000000002,
+      "w": 22.464788732394364,
+      "h": 27.499999999999996
+    },
+    {
+      "type": "image",
+      "asset": "object_1",
+      "file": "assets/object_1.png",
+      "x": 33.68239436619719,
+      "y": 7.000000000000002,
+      "w": 21.535211267605632,
+      "h": 27.499999999999996
+    },
+    {
+      "type": "image",
+      "asset": "object_2",
+      "file": "assets/object_2.png",
+      "x": 63.26619718309859,
+      "y": 7.000000000000002,
+      "w": 21.767605633802816,
+      "h": 27.499999999999996
+    },
+    {
+      "type": "image",
+      "asset": "object_3",
+      "file": "assets/object_3.png",
+      "x": 91.76549295774647,
+      "y": 7.000000000000002,
+      "w": 24.16901408450704,
+      "h": 27.499999999999996
+    },
+    {
+      "type": "image",
+      "asset": "object_8",
+      "file": "assets/object_8.png",
+      "x": 121.0,
+      "y": 11.792225201072387,
+      "w": 27.499999999999996,
+      "h": 17.915549597855225
+    },
+    {
+      "type": "image",
+      "asset": "object_9",
+      "file": "assets/object_9.png",
+      "x": 150.7,
+      "y": 10.427762039660056,
+      "w": 27.5,
+      "h": 20.644475920679888
+    },
+    {
+      "type": "image",
+      "asset": "object_4",
+      "file": "assets/object_4.png",
+      "x": 1.0000000000000018,
+      "y": 39.433098591549296,
+      "w": 27.499999999999996,
+      "h": 24.633802816901408
+    },
+    {
+      "type": "image",
+      "asset": "object_5",
+      "file": "assets/object_5.png",
+      "x": 30.7,
+      "y": 39.185344827586206,
+      "w": 27.5,
+      "h": 25.129310344827587
+    },
+    {
+      "type": "image",
+      "asset": "object_6",
+      "file": "assets/object_6.png",
+      "x": 60.4,
+      "y": 38.92741935483871,
+      "w": 27.5,
+      "h": 25.64516129032258
+    },
+    {
+      "type": "image",
+      "asset": "object_7",
+      "file": "assets/object_7.png",
+      "x": 90.1,
+      "y": 38.17080745341615,
+      "w": 27.5,
+      "h": 27.1583850931677
+    },
+    {
+      "type": "image",
+      "asset": "object_10",
+      "file": "assets/object_10.png",
+      "x": 122.60074626865672,
+      "y": 38.0,
+      "w": 24.29850746268657,
+      "h": 27.5
+    },
+    {
+      "type": "image",
+      "asset": "object_11",
+      "file": "assets/object_11.png",
+      "x": 154.36935483870965,
+      "y": 38.0,
+      "w": 20.161290322580644,
+      "h": 27.5
+    },
+    {
+      "type": "line",
+      "x1": 119,
+      "y1": 1,
+      "x2": 119,
+      "y2": 66,
+      "color": "#AEB5BD",
+      "width": 0.18,
+      "arrow": false
+    },
+    {
+      "type": "text",
+      "x": 49,
+      "y": 67,
+      "text": "Fewer strokes",
+      "size": 7.8,
+      "anchor": "start",
+      "bold": false,
+      "color": "#202326"
+    },
+    {
+      "type": "line",
+      "x1": 76,
+      "y1": 69,
+      "x2": 116,
+      "y2": 69,
+      "color": "#AEB5BD",
+      "width": 0.18,
+      "arrow": true
+    }
+  ]
+}

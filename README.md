@@ -1,6 +1,6 @@
 # 科研绘图流程
 
-[下载写作指南](https://github.com/Yifan0718/Scientific-Writing/archive/refs/heads/main.zip)　·　[下载绘图工具](https://github.com/Yifan0718/Scientific-Plotting/archive/refs/heads/main.zip)　·　**[下载写作与绘图合集](https://github.com/Yifan0718/Scientific-Plotting/releases/download/bundle/Research-Toolkit.zip)**
+[跳转到配套写作指南](https://github.com/Yifan0718/Scientific-Writing)　·　[下载绘图工具](https://github.com/Yifan0718/Scientific-Plotting/archive/refs/heads/main.zip)　·　**[下载写作与绘图合集](https://github.com/Yifan0718/Scientific-Plotting/releases/download/bundle/Research-Toolkit.zip)**
 
 从一个读者关心的问题出发，把论文中的方法、数据和图像做成可以阅读、编辑、重建的科研图件。
 
